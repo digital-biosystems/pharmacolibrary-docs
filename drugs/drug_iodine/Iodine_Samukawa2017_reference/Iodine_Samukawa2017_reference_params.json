@@ -1,0 +1,35 @@
+{
+ "dose_source": "library default",
+ "model_id": "Iodine_Samukawa2017_reference",
+ "molar_masses": {
+  "central.C": 0.2538089
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 7.722222222222222e-07,
+  "F": 1.0,
+  "MM": 0.2538089,
+  "Tlag": 626.4,
+  "VdPerKg": 0.0003014285714285714,
+  "VdpPerKg": 0.00027,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 1.0250000000000001e-06,
+  "k21": 1.0250000000000001e-06,
+  "ka": 0.0056388888888888895,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1823.78908809913
+ },
+ "reference_peaks": {
+  "central.C": 0.004417838106949204
+ },
+ "stop_time": 97200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

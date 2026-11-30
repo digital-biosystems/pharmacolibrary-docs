@@ -1,0 +1,42 @@
+{
+ "as_of": "30 Nov 2026",
+ "drugs": {
+  "drugs": 1784,
+  "drugs_with_models": 874,
+  "models": 3226,
+  "papers": 5505,
+  "parameters": 26213,
+  "pd": 5297,
+  "pd_rejected": 965,
+  "pgx": 569,
+  "pgx_rejected": 15,
+  "pk": 3613,
+  "pk_rejected": 3214
+ },
+ "total": {
+  "drugs": 2614,
+  "drugs_with_models": 1595,
+  "models": 7858,
+  "papers": 8998,
+  "parameters": 46056,
+  "pd": 7045,
+  "pd_rejected": 1303,
+  "pgx": 829,
+  "pgx_rejected": 24,
+  "pk": 8014,
+  "pk_rejected": 6597
+ },
+ "toxins": {
+  "drugs": 830,
+  "drugs_with_models": 721,
+  "models": 4632,
+  "papers": 3972,
+  "parameters": 19843,
+  "pd": 1748,
+  "pd_rejected": 338,
+  "pgx": 260,
+  "pgx_rejected": 9,
+  "pk": 4401,
+  "pk_rejected": 3383
+ }
+}

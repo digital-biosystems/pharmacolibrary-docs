@@ -1,0 +1,29 @@
+{
+ "dose_source": "library default",
+ "model_id": "Lutetium177luOxodotreotide_Barakat2023_base_structural_model",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 7.444444444444444e-07,
+  "F": 1.0,
+  "VdPerKg": 0.001112857142857143,
+  "VdpPerKg": 0.0027142857142857142,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.8833333333333334e-06,
+  "k21": 1.8833333333333334e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662069
+ },
+ "reference_peaks": {
+  "central.C": 0.0001270812567285699
+ },
+ "stop_time": 432000.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 180 mg oral (B01AC24)",
+ "model_id": "Ticagrelor_Henrich2021_reference",
+ "molar_masses": {
+  "central.C": 0.522568
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 2.363888888888889e-06,
+  "F": 0.9,
+  "MM": 0.522568,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00024285714285714289,
+  "VdpPerKg": 0.0007342857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00018,
+  "k12": 8.861111111111112e-07,
+  "k21": 8.861111111111112e-07,
+  "ka": 0.0016527777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1866.12392087758
+ },
+ "reference_peaks": {
+  "central.C": 0.007157256231311653
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

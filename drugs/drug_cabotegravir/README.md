@@ -1,0 +1,122 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;cabotegravir&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cabotegravir_Renou2026_han_et_al&quot;,&quot;label&quot;:&quot;Renou_2026_han_et_al&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cabotegravir_Renou2026_thoueille_et_al&quot;,&quot;label&quot;:&quot;Renou_2026_thoueille_et_al&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cabotegravir/Cabotegravir_Renou2026_thoueille_et_al.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+
+# cabotegravir
+
+- **generic name:** cabotegravir
+- **ATC codes:** `J05AJ04`
+- **DrugBank:** [DB11751](https://go.drugbank.com/drugs/DB11751) · **PubChem:** [CID 54713659](https://pubchem.ncbi.nlm.nih.gov/compound/54713659)
+- **molar mass:** 405.358 g/mol (C19H17F2N3O5) — DrugBank
+- **groups:** approved, investigational
+
+## About
+
+Cabotegravir is an integrase inhibitor used to treat and prevent HIV infections. It is given by mouth as a tablet or as an intramuscular injection. The drug is authorised in the European Union and is used for pre-exposure prophylaxis.
+
+<small>Summary written by `qwen3.8-27b` from [Wikidata Q15411012](https://www.wikidata.org/wiki/Q15411012), [Wikipedia](https://en.wikipedia.org/wiki/Cabotegravir?oldid=1370052941) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
+
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| cabotegravir | parent | 405.358 | C19H17F2N3O5 | DrugBank | [54713659](https://pubchem.ncbi.nlm.nih.gov/compound/54713659) | Renou_2026, Thoueille_2024, Yu_2022 |
+
+## Start here
+
+> **Renou_2026_han_et_al** — <span class="pk-badge pk-badge--orange">Needs review</span> HIV-infected adults (CARLAPOP), n = 736. [Run it in the simulator](drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al.md?tab=Simulation) · [record](drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="296.1" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 0.201 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Renou_2026 · CL/F</text><circle cx="252.6" cy="46.0" r="4" fill="#ef6c00"><title>Renou_2026 · CL/F: 0.151 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Renou_2026 · CL/F</text><circle cx="296.1" cy="62.0" r="4" fill="#ef6c00"><title>Renou_2026 · CL/F: 0.201 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · V</text><circle cx="495.1" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · V: 7.44 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Renou_2026 · V/F</text><circle cx="495.1" cy="46.0" r="4" fill="#ef6c00"><title>Renou_2026 · V/F: 7.44 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Renou_2026 · V1/F</text><circle cx="442.6" cy="62.0" r="4" fill="#ef6c00"><title>Renou_2026 · V1/F: 5.27 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
+## popPK records
+
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Renou_2026_han_et_al](drugs/drug_cabotegravir/Cabotegravir_Renou2026_han_et_al.md) | ▶ model + simulator | 2-compartment, oral | 6 (+2 cov.) | Renou Q et al., External Evaluation of Population Pharm…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70180](https://doi.org/10.1002/psp4.70180) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ thoueille_et_al](drugs/drug_cabotegravir/Cabotegravir_Renou2026_thoueille_et_al.md) | ▶ model + simulator | 1-compartment, oral | 3 (+2 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C1_half_life_beta failed (ratio 0.6258)</sub> | [Thoueille_2024_reference](drugs/drug_cabotegravir/Cabotegravir_Thoueille2024_reference.md) | — | 1-compartment (no model) | 3 | Thoueille P et al., Population Pharmacokinetics of Cabotegr…, Clinical pharmacology and t… (2024) | [10.1002/cpt.3240](https://doi.org/10.1002/cpt.3240) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Han_2024_2_reference](drugs/drug_cabotegravir/Cabotegravir_Han2024v2_reference.md) | — | 1-compartment (no model) | 0 | Han K et al., Population pharmacokinetics of cabotegr…, Antimicrobial agents and ch… (2024) | [10.1128/aac.00880-24](https://doi.org/10.1128/aac.00880-24) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Yu_2022_reference](drugs/drug_cabotegravir/Cabotegravir_Yu2022_reference.md) | — | 1-compartment (no model) | 1 | Yu Y et al., A population pharmacokinetic model base…, British journal of clinical… (2022) | [10.1111/bcp.15477](https://doi.org/10.1111/bcp.15477) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Schneiderman_2022_PVL](drugs/drug_cabotegravir/pd_Schneiderman_2022_PVL.md) | HTLV-1 proviral load ← cabotegravir · inhibition effect | — | Schneiderman BS et al., Cabotegravir, the Long-Acting Integrase…, Frontiers in medicine (2022) | [10.3389/fmed.2022.889621](https://doi.org/10.3389/fmed.2022.889621) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Schneiderman_2022_strand_transfer](drugs/drug_cabotegravir/pd_Schneiderman_2022_strand_transfer.md) | HTLV-1 IN strand transfer activity ← cabotegravir · inhibition effect | — | Schneiderman BS et al., Cabotegravir, the Long-Acting Integrase…, Frontiers in medicine (2022) | [10.3389/fmed.2022.889621](https://doi.org/10.3389/fmed.2022.889621) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Smith_2025_Infectivity](drugs/drug_cabotegravir/pd_Smith_2025_Infectivity.md) | HIV-1 vector infectivity (luciferase activity) in single-round infection assay ← cabotegravir · direct sigmoid Emax (Hill) effect | — | Smith SJ et al., Comparative Analyses of Antiviral Poten…, Viruses (2025) | [10.3390/v17010121](https://doi.org/10.3390/v17010121) |
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+<details class="pk-pipeline"><summary>Pipeline details</summary>
+
+## Extraction summary
+
+| extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-23 19:54 | 1:05 | 3/2/0 | 3/0/0 | 0/0/0 | 19,633/5,129 | einfracz / qwen3.8-27b | 13 | 4/9 | 13/0 | 0 |
+
+## Coverage
+
+- **PubMed hits:** 30 matched, 20 returned
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Yu_2022.pdf` | Yu Y et al., A population pharmacokinetic model base…, British journal of clinical… (2022) | popPK | 10 | [10.1111/bcp.15477](https://doi.org/10.1111/bcp.15477) | [35949044](https://pubmed.ncbi.nlm.nih.gov/35949044) | The paper describes a population PK model for cabotegravir and reports specific covariate effects (e.g., 67% higher ka in males) and model statistics, but the central numeric parameter estimates (CL, V, ka values) are likely in tables/figures not fully reproduced in the text snippet. |
+
+<sub>queue written 2026-11-23 19:53 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Cheung_2022 | irrelevant | 0 | 0 | The paper is an in-vitro molecular study assessing phenotypic resistance (EC50 changes) and does not report pharmacokinetic disposition parameters. |
+| PGx | Cheung_2022 | not_relevant | 3 | 10 | The paper reports the impact of HIV viral integrase mutations on drug susceptibility (phenotypic resistance/virological PD), not human host pharmacogenomic variants affecting cabotegravir PK or PD. |
+| popPK | Di_2026 | irrelevant | 0 | 0 | The paper is a review focused on the pharmacokinetics of Bictegravir (BIC), Emtricitabine (FTC), and Tenofovir alafenamide (TAF); Cabotegravir (CAB) is mentioned only as a comparator or context, with no PK parameter values reported for it. |
+| PGx | Di_2026 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetic and pharmacodynamic properties of the BIC/FTC/TAF regimen and mentions cabotegravir only in the context of long-acting injectables, without reporting any gene variant effects on its PK/PD. |
+| popPK | Fernández-González_2025 | irrelevant | 3 | 3 | Observational cohort reporting only CAB trough concentrations and covariate associations; no CL, V, ka, half-life, or population-PK model parameters, and detailed values largely in supplementary figures/tables. |
+| popPK | Fernández_2026 | irrelevant | 2 | 0 | The study reports raw concentration data in specific tissues (semen, rectal, CVF) rather than quantitative population-pharmacokinetic parameters (CL, V, ka, t1/2) for cabotegravir. |
+| PGx | Fernández_2026 | not_relevant | 0 | 0 | The paper reports pharmacokinetic distribution and efficacy but does not analyze or report any association with genetic variants or genotypes. |
+| popPK | Ford_2025 | relevant | 8 | 4 | Population PK modeling and NCA of cabotegravir LA in humans, but the actual parameter values (GMRs, model estimates) live in Tables 2 and Figures 3–6 and supplementary material not fully provided; only scattered numbers (half-life 6.4 weeks, Cτ benchmark 0.45 µg/mL, one Cmax 60.9 µg/mL) appear in text. |
+| popPK | Han_2025 | relevant | 8 | 3 | Population PK analysis of cabotegravir in humans, but numeric parameter values (KALA, CL/F, V2/F) appear only in Figure 1, not provided in the evidence. |
+| popPK | Hassounah_2017 | irrelevant | 0 | 0 | The study reports antiviral activity and resistance profiles (EC50) for cabotegravir and bictegravir, not pharmacokinetic parameters like clearance or volume. |
+| PGx | Hassounah_2017 | not_relevant | 0 | 0 | The paper reports antiviral susceptibility (EC50) changes against integrase resistance mutations (virus genetics), not human host pharmacogenomic effects on PK or PD. |
+| popPK | Ivashchenko_2020 | irrelevant | 1 | 0 | The study focuses on the synthesis and in silico modeling of new INSTIs, using cabotegravir only as a comparator in biological and limited preclinical comparisons without reporting quantitative population PK parameters (CL, V, etc.) for cabotegravir. |
+| PGx | Ivashchenko_2020 | not_relevant | 0 | 0 | The paper reports on the synthesis and in vitro/animal PK/PD of novel integrase strand transfer inhibitors, not pharmacogenomic effects for cabotegravir. |
+| popPK | Letendre_2020 | irrelevant | 3 | 2 | CSF distribution study reporting concentrations and CSF/plasma ratios, not disposition PK parameters (CL, V, ka, model); half-life values cited only from prior literature. |
+| popPK | Li_2022 | irrelevant | 0 | 0 | This is a review of HIV reverse transcriptase inhibitors (NRTIs/NNRTIs); cabotegravir is an integrase inhibitor mentioned only as a component of combination regimens (Cabenuva) with no specific PK parameters reported for it. |
+| PGx | Li_2022 | not_relevant | 0 | 0 | The paper is a review of approved RT inhibitors and does not report any pharmacogenomic effects on the PK or PD of cabotegravir. |
+| popPK | Ndashimye_2021 | irrelevant | 0 | 0 | The study reports in-vitro susceptibility and resistance data (EC50) for HIV-1 integrase, not pharmacokinetic disposition parameters (CL, V, ka) for cabotegravir. |
+| PGx | Ndashimye_2021 | not_relevant | 0 | 0 | The paper reports HIV-1 drug resistance mutations affecting viral susceptibility (EC50) to cabotegravir, not human host pharmacogenomic effects on the drug's PK or PD parameters. |
+| popPK | Padilla_2026 | irrelevant | 1 | 0 | The study reports descriptive plasma concentrations and a comparison of injection sites, but does not present a compartmental or population pharmacokinetic model with estimated parameters (CL, V, Q, ka) for cabotegravir. |
+| PGx | Padilla_2026 | not_relevant | 0 | 0 | The study investigates the effect of point-of-care ultrasound guidance on cabotegravir pharmacokinetics and tolerability, not the impact of genetic variants. |
+| popPK | Schneiderman_2022 | irrelevant | 1 | 1 | In vitro antiviral potency study (IC50/EC50) with no PK disposition parameters for cabotegravir; only half-life mentioned in passing from literature. |
+| popPK | Smith_2025 | irrelevant | 0 | 0 | This is an in-vitro antiviral potency (EC50) study against HIV integrase mutants; cabotegravir is only a comparator drug and no PK parameters (CL, V, ka, half-life) are reported. |
+| popPK | Trezza_2015 | relevant | 8 | 2 | The paper is a review summarizing PK parameters (half-life, AUC ratios, tissue ratios) for cabotegravir in humans, but it lacks a compartmental model or specific numeric values for Clearance (CL), Volume of Distribution (V), or Absorption Rate (ka); the detailed population PK parameter estimates are referenced as being in cited external studies (e.g., [16]) or figures not provided. |
+| PGx | Trezza_2015 | not_relevant | 0 | 0 | The paper reviews the formulation and general pharmacokinetics of cabotegravir but does not report any pharmacogenomic effects (gene variant impacts) on PK or PD parameters. |
+| PGx | Yu_2022 | not_relevant | 0 | 0 | The study identifies sex, body weight, and between-occasion variability as PK covariates, but does not investigate or report any genetic variants or pharmacogenomic effects on cabotegravir pharmacokinetics. |
+
+
+</details>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcabotegravir%5D&body=Drug%3A%20cabotegravir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cabotegravir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Pharmacolibrary · newest extraction 2026-11-23 19:53 UTC</sub>

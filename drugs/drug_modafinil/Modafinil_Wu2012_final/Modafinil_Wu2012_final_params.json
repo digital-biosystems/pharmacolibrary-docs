@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Modafinil_Wu2012_final",
+ "molar_masses": {
+  "central.C": 0.274334
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  200.0
+ ],
+ "parameters": {
+  "Cl": 1.3722222222222224e-06,
+  "F": 1.0,
+  "MM": 0.274334,
+  "Tlag": 0.0,
+  "VdPerKg": 3.9000000000000006e-05,
+  "VdpPerKg": 0.0005,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "k12": 1.95e-06,
+  "k21": 1.95e-06,
+  "ka": 0.00020972222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2233.050332534091
+ },
+ "reference_peaks": {
+  "central.C": 0.00892169546473557
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

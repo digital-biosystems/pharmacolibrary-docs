@@ -1,0 +1,50 @@
+{
+ "dose_source": "paper",
+ "model_id": "Omadacycline_Lakota2020_reference",
+ "molar_masses": {
+  "central.C": 0.5566599999999999
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  100.0,
+  300.0,
+  450.0,
+  600.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Lakota_2020:discussion_prose",
+    "value_si": 9.0
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.861111111111111e-06,
+  "F": 0.9,
+  "MM": 0.5566599999999999,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0003014285714285714,
+  "VdpPerKg": 0.0011414285714285717,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 5.916666666666666e-06,
+  "k21": 5.916666666666666e-06,
+  "ka": 0.00048333333333333334,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2725.901799973465
+ },
+ "reference_peaks": {
+  "central.C": 0.001723271384653666
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

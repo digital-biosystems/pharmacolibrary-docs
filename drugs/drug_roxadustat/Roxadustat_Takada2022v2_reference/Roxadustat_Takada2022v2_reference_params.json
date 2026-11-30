@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Roxadustat_Takada2022v2_reference",
+ "molar_masses": {
+  "central.C": 0.352346
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  20.0,
+  250.0
+ ],
+ "parameters": {
+  "Cl": 2.538888888888889e-07,
+  "F": 1.0,
+  "MM": 0.352346,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00020571428571428574,
+  "VdpPerKg": 4.128571428571429e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2e-05,
+  "k12": 3.6388888888888895e-08,
+  "k21": 3.6388888888888895e-08,
+  "ka": 0.0001775,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 14293.6780610273
+ },
+ "reference_peaks": {
+  "central.C": 0.00105270691052211
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Potassium_Zhu2026_reference",
+ "molar_masses": {
+  "central.C": 0.0390983
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.6833333333333334e-05,
+  "F": 1.0,
+  "MM": 0.0390983,
+  "VdPerKg": 4.214285714285715e-05,
+  "VdpPerKg": 0.0006450000000000001,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.2666666666666667e-05,
+  "k21": 1.2666666666666667e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662044
+ },
+ "reference_peaks": {
+  "central.C": 0.0005897345361828008
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

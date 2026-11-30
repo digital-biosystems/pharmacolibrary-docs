@@ -1,0 +1,47 @@
+{
+ "dose_source": "paper",
+ "model_id": "Valbenazine_Nguyen2025_reference",
+ "molar_masses": {
+  "central.C": 0.41857799999999995
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  20.0,
+  40.0,
+  60.0,
+  80.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Nguyen_2025:results_prose",
+    "value_si": 1.83
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 6.444444444444444e-06,
+  "F": 1.0,
+  "MM": 0.41857799999999995,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0032285714285714287,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 4e-05,
+  "ka": 0.0023416666666666664,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2197.263611735143
+ },
+ "reference_peaks": {
+  "central.C": 8.25569074887318e-05
+ },
+ "stop_time": 93600.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}

@@ -1,0 +1,31 @@
+{
+ "guid": "{12a514d2-1209-4f86-8380-62bd14c9af09}",
+ "model": "Pharmacolibrary.Pharmacodynamic.IndirectTurnoverSweep",
+ "model_identifier": "Pharmacolibrary_Pharmacodynamic_IndirectTurnoverSweep",
+ "generation_tool": "OpenModelica Compiler OpenModelica 1.26.7",
+ "start_time": 0.0,
+ "stop_time": 1000.0,
+ "tolerance": 1e-06,
+ "vr": {
+  "exposure": 0,
+  "frac": 1,
+  "inhibition_pct": 2,
+  "response": 3,
+  "stimulation": 4,
+  "E0": 5,
+  "EC50": 6,
+  "Emax": 7,
+  "exposure_per_s": 8,
+  "gamma": 9
+ },
+ "parameters": {
+  "E0": 0.0,
+  "EC50": 1.0,
+  "Emax": 1.0,
+  "exposure_per_s": 1.0,
+  "gamma": 1.0
+ },
+ "outputs": [],
+ "fmu_sha256": "ec955a0c884c04787652cf06372a5b3e214e45c9e003210f79c238f042e2b069",
+ "js_bytes": 4756371
+}

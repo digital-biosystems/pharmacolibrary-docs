@@ -1,0 +1,49 @@
+{
+ "model_id": "Favipiravir_Erameh2026_PD_ct",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 0.0,
+  "exposure_per_s": 0.001,
+  "slope": 1.30555555556e-05
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 0.0,
+  "0.0009999999999999998": 1.3055555555555553e-08
+ },
+ "stop_time": 1000.0,
+ "subtitle": "GPC gene RT–PCR (Ct) against dose",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Dose–response simulated by the PD model",
+ "units": {
+  "exposure": {
+   "display_only": false,
+   "display_unit": "mg l−1",
+   "factor": 0.0009999999999999998,
+   "si_unit": "kg/m3"
+  },
+  "response_unit": "Ct",
+  "slope": {
+   "display_only": false,
+   "display_unit": "/h",
+   "factor": 0.0002777777777777778,
+   "si_unit": "1 / second"
+  }
+ },
+ "x_axis": {
+  "display_unit": "mg l−1",
+  "factor": 0.0009999999999999998,
+  "label": "dose",
+  "per_s": 0.001,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "Ct",
+  "factor": 1.0,
+  "label": "GPC gene RT–PCR (Ct)"
+ }
+}

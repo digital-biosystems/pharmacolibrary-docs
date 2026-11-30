@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Paracetamol_Hakim2019_reference",
+ "molar_masses": {
+  "central.C": 0.151165
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  1000.0
+ ],
+ "parameters": {
+  "Cl": 2.9444444444444445e-06,
+  "F": 0.9,
+  "MM": 0.151165,
+  "Tlag": 252.0,
+  "VdPerKg": 0.0002914285714285714,
+  "VdpPerKg": 0.00024000000000000003,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "k12": 1.036111111111111e-05,
+  "k21": 1.036111111111111e-05,
+  "ka": 0.002711111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1441.326404195945
+ },
+ "reference_peaks": {
+  "central.C": 0.02871458927375931
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Encorafenib_Yang2026_reference",
+ "molar_masses": {
+  "central.C": 0.54001
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  50.0,
+  700.0
+ ],
+ "parameters": {
+  "Cl": 3.3994444444444444e-06,
+  "F": 1.0,
+  "MM": 0.54001,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0008818571428571429,
+  "VdpPerKg": 0.0007792714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-05,
+  "k12": 2.9027777777777775e-07,
+  "k21": 2.9027777777777775e-07,
+  "ka": 0.000265,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 7640.293280532445
+ },
+ "reference_peaks": {
+  "central.C": 0.0005249919238064036
+ },
+ "stop_time": 1209600.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

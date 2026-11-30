@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Semaglutide_Overgaard2021_subjects_with_t2d",
+ "molar_masses": {
+  "central.C": 4.113640999999999
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  5.0,
+  10.0
+ ],
+ "parameters": {
+  "Cl": 1.0833333333333333e-08,
+  "F": 0.69,
+  "MM": 4.113640999999999,
+  "Tlag": 0.0,
+  "VdPerKg": 5.285714285714286e-05,
+  "VdpPerKg": 6.000000000000001e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-06,
+  "k12": 8.611111111111111e-08,
+  "k21": 8.611111111111111e-08,
+  "ka": 0.0005805555555555555,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 6096.805171026757
+ },
+ "reference_peaks": {
+  "central.C": 0.0008088611357011241
+ },
+ "stop_time": 3024000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

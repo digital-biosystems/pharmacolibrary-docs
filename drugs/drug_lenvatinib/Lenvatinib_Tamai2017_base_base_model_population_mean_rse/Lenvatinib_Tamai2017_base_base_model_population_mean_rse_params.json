@@ -1,0 +1,44 @@
+{
+ "dose_source": "paper",
+ "model_id": "Lenvatinib_Tamai2017_base_base_model_population_mean_rse",
+ "molar_masses": {
+  "central.C": 0.42686
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  8.0,
+  12.0,
+  16.0
+ ],
+ "parameters": {
+  "Cl": 1.8055555555555557e-06,
+  "F": 1.0,
+  "MM": 0.42686,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0006514285714285715,
+  "Vdp2PerKg": 0.00048000000000000007,
+  "VdpPerKg": 0.00044857142857142855,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 8e-06,
+  "k12": 1.0861111111111113e-06,
+  "k13": 2.0111111111111112e-07,
+  "k21": 1.0861111111111113e-06,
+  "k31": 2.0111111111111112e-07,
+  "ka": 0.00028333333333333335,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 7226.300142063735
+ },
+ "reference_peaks": {
+  "central.C": 0.00011288169138204
+ },
+ "stop_time": 100800.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 700 mg oral (P01CC01)",
+ "model_id": "Nifurtimox_Boberg2025_reference",
+ "molar_masses": {
+  "central.C": 0.28729000000000005
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 4.777777777777777e-06,
+  "F": 1.0,
+  "MM": 0.28729000000000005,
+  "Tlag": 1609.2,
+  "VdPerKg": 0.0007857142857142857,
+  "VdpPerKg": 0.0009471428571428571,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0007,
+  "k12": 2.225e-06,
+  "k21": 2.225e-06,
+  "ka": 0.0003222222222222222,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 6829.194963518734
+ },
+ "reference_peaks": {
+  "central.C": 0.006985909816968016
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

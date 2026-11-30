@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Doxorubicin_Luo2019_reference",
+ "molar_masses": {
+  "central.C": 0.5435193
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  280.0,
+  490.0,
+  700.0
+ ],
+ "parameters": {
+  "Cl": 3.072222222222222e-08,
+  "F": 1.0,
+  "MM": 0.5435193,
+  "VdPerKg": 0.00017714285714285716,
+  "VdpPerKg": 4.26e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00028,
+  "k12": 4.1805555555555554e-08,
+  "k21": 4.1805555555555554e-08,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662114
+ },
+ "reference_peaks": {
+  "central.C": 0.02254113291389094
+ },
+ "stop_time": 1468800.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

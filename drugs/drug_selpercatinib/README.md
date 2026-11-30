@@ -1,0 +1,74 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;selpercatinib&quot;}]"></div>
+
+# selpercatinib
+
+- **generic name:** selpercatinib
+- **ATC codes:** `L01EX22`
+- **DrugBank:** [DB15685](https://go.drugbank.com/drugs/DB15685) · **PubChem:** none
+- **molar mass:** 525.613 g/mol (C29H31N7O3) — DrugBank
+- **groups:** approved, investigational
+
+## About
+
+Selpercatinib is a protein kinase inhibitor used to treat non-small-cell lung carcinoma and thyroid medullary carcinoma. It is given by mouth as capsules or tablets. It is authorised in the European Union and is the first therapy approved specifically for cancers with RET gene alterations.
+
+<small>Summary written by `qwen3.8-27b` from [Wikidata Q96405266](https://www.wikidata.org/wiki/Q96405266), [Wikipedia](https://en.wikipedia.org/wiki/Selpercatinib?oldid=1329368775) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
+
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| selpercatinib | parent | 525.613 | C29H31N7O3 | DrugBank | — | Liu_2025 |
+
+## popPK records
+
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Liu_2025_reference](drugs/drug_selpercatinib/Selpercatinib_Liu2025_reference.md) | — | 1-compartment (no model) | 2 | Liu D et al., Population Pharmacokinetics Modeling of…, CPT: pharmacometrics & syst… (2025) | [10.1002/psp4.70042](https://doi.org/10.1002/psp4.70042) |
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+<details class="pk-pipeline"><summary>Pipeline details</summary>
+
+## Extraction summary
+
+| extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-24 03:28 | 0:03 | 1/0/0 | 0/0/0 | 0/0/0 | 3,837/149 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+
+## Coverage
+
+- **PubMed hits:** 8 matched, 8 returned
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **scholar-agent fallback query used:** not captured
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Barsouk_2024 | irrelevant | 0 | 0 | This is a clinical case report describing a treatment response and does not report any pharmacokinetic parameters or models. |
+| PGx | Barsouk_2024 | not_relevant | 0 | 0 | The paper is a single patient case report describing a clinical response to a targeted therapy, not a study of how genetic variants affect pharmacokinetics or pharmacodynamics. |
+| popPK | Cognigni_2024 | irrelevant | 0 | 0 | This is a clinical case report focusing on therapeutic efficacy and toxicity management, not a pharmacokinetic study, and contains no quantitative PK parameters (CL, V, etc.). |
+| PGx | Cognigni_2024 | not_relevant | 0 | 0 | The paper is a clinical case report regarding treatment efficacy and toxicity, containing no data on genetic variants or pharmacogenomics. |
+| popPK | De_2024 | irrelevant | 0 | 0 | This is a clinical case report regarding the efficacy and adverse events of selpercatinib, containing no pharmacokinetic parameter values (CL, V, t1/2, etc.). |
+| PGx | De_2024 | not_relevant | 0 | 0 | The paper reports a clinical case of selpercatinib efficacy in a patient with a specific tumor driver mutation (ANK3-RET fusion), which is a biomarker for disease response (predictive pharmacogenomics), not a germline or somatic variant affecting the pharmacokinetics (absorption, distribution, metabolism, excretion) or pharmacodynamic mechanisms of the drug itself. |
+| popPK | Kollu_2026 | irrelevant | 0 | 0 | The paper describes a stability and forced degradation study of selpercatinib using LC-MS and NMR, reporting no pharmacokinetic parameters. |
+| PGx | Kollu_2026 | not_relevant | 0 | 0 | The paper reports on the chemical stability and degradation products of selpercatinib, not pharmacogenomic effects on PK or PD parameters. |
+| popPK | Nanjo_2026 | irrelevant | 0 | 0 | This is a clinical case report focusing on QTc prolongation adverse events and treatment management, containing no original pharmacokinetic data, models, or quantitative disposition parameters for selpercatinib. |
+| PGx | Nanjo_2026 | not_relevant | 0 | 0 | The paper reports adverse effects (QTc prolongation) in two cases but does not investigate or report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
+| popPK | Raez_2024 | irrelevant | 0 | 0 | The paper is a safety analysis of the LIBRETTO-001 trial focusing on adverse events and does not report quantitative pharmacokinetic parameters such as clearance, volume of distribution, or population PK model estimates. |
+| PGx | Raez_2024 | not_relevant | 0 | 0 | The study is a clinical safety analysis and does not report genetic variants or pharmacokinetic/pharmacodynamic parameters. |
+
+
+</details>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselpercatinib%5D&body=Drug%3A%20selpercatinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_selpercatinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-07 06:47 UTC</sub>

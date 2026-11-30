@@ -1,0 +1,33 @@
+{
+ "dose_source": "library default",
+ "model_id": "Sufentanil_Khaowroongrueng2024_reference",
+ "molar_masses": {
+  "central.C": 0.386551
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.4388888888888888e-05,
+  "F": 1.0,
+  "MM": 0.386551,
+  "VdPerKg": 0.0010357142857142856,
+  "VdpPerKg": 0.005571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 1.5333333333333334e-05,
+  "k21": 1.5333333333333334e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662096
+ },
+ "reference_peaks": {
+  "central.C": 0.0001223369297482831
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

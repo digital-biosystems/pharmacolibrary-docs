@@ -1,0 +1,37 @@
+{
+ "dose_source": "paper",
+ "model_id": "Vancomycin_Goyal2022_population_typical_value",
+ "molar_masses": {
+  "central.C": 1.4492539999999998
+ },
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  3000.0
+ ],
+ "parameters": {
+  "Cl": 2.7777777777777776e-07,
+  "F": 1.0,
+  "MM": 1.4492539999999998,
+  "VdPerKg": 7.142857142857143e-05,
+  "VdpPerKg": 7.142857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.003,
+  "k12": 5.555555555555555e-07,
+  "k21": 5.555555555555555e-07,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662052
+ },
+ "reference_peaks": {
+  "central.C": 0.5713914356769371
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

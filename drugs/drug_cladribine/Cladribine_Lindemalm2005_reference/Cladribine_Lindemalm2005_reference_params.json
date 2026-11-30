@@ -1,0 +1,38 @@
+{
+ "dose_source": "WHO ATC DDD 0.34 mg oral (L04AA40)",
+ "model_id": "Cladribine_Lindemalm2005_reference",
+ "molar_masses": {
+  "central.C": 0.285687
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 1.0916666666666665e-05,
+  "F": 0.353,
+  "MM": 0.285687,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0010242857142857143,
+  "Vdp2PerKg": 0.0010514285714285714,
+  "VdpPerKg": 0.006785714285714286,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3.4000000000000003e-07,
+  "k12": 1.4194444444444445e-05,
+  "k13": 2.9166666666666666e-05,
+  "k21": 1.4194444444444445e-05,
+  "k31": 2.9166666666666666e-05,
+  "ka": 0.0003638888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 2770.340681362725
+ },
+ "reference_peaks": {
+  "central.C": 4.597551166110895e-07
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

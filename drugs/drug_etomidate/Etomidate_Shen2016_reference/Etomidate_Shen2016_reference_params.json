@@ -1,0 +1,36 @@
+{
+ "dose_source": "library default",
+ "model_id": "Etomidate_Shen2016_reference",
+ "molar_masses": {
+  "central.C": 0.24428899999999998
+ },
+ "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 2.7833333333333333e-05,
+  "F": 1.0,
+  "MM": 0.24428899999999998,
+  "VdPerKg": 0.00011500000000000002,
+  "Vdp2PerKg": 0.0005899999999999999,
+  "VdpPerKg": 0.00019571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 5.583333333333333e-05,
+  "k13": 9.383333333333332e-06,
+  "k21": 5.583333333333333e-05,
+  "k31": 9.383333333333332e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662021
+ },
+ "reference_peaks": {
+  "central.C": 0.0002989164708364733
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C",
+ "template_fmu": "PK_3C.fmu"
+}

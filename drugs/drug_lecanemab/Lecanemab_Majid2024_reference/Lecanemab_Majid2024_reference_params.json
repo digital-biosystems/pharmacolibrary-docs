@@ -1,0 +1,35 @@
+{
+ "dose_source": "paper",
+ "model_id": "Lecanemab_Majid2024_reference",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  175.0,
+  350.0,
+  700.0
+ ],
+ "parameters": {
+  "Cl": 4.444444444444445e-07,
+  "F": 1.0,
+  "VdPerKg": 1.1414285714285714e-05,
+  "VdpPerKg": 5.842857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.000175,
+  "k12": 1.175e-06,
+  "k21": 1.175e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.0000000662058
+ },
+ "reference_peaks": {
+  "central.C": 0.129735585115461
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

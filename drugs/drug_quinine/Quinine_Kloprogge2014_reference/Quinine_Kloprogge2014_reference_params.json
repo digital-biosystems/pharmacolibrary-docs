@@ -1,0 +1,55 @@
+{
+ "dose_source": "paper",
+ "model_id": "Quinine_Kloprogge2014_reference",
+ "molar_masses": {
+  "central.C": 0.3244168
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  700.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Kloprogge_2014:results_prose",
+    "value_si": 4.06
+   },
+   {
+    "source": "Kloprogge_2014:results_prose",
+    "value_si": 3.95
+   },
+   {
+    "source": "Kloprogge_2014:results_prose",
+    "value_si": 4.16
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.8888888888888894e-06,
+  "F": 1.0,
+  "MM": 0.3244168,
+  "Tlag": 0.0,
+  "VdPerKg": 0.002485714285714286,
+  "VdpPerKg": 0.0007757142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0007,
+  "k12": 2.972222222222222e-06,
+  "k21": 2.972222222222222e-06,
+  "ka": 0.00022694444444444444,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 10996.28071065229
+ },
+ "reference_peaks": {
+  "central.C": 0.002951478972781209
+ },
+ "stop_time": 259200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

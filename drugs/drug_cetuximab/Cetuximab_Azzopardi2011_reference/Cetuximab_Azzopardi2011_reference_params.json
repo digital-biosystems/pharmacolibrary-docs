@@ -1,0 +1,29 @@
+{
+ "dose_source": "library default",
+ "model_id": "Cetuximab_Azzopardi2011_reference",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 5.752314814814815e-09,
+  "F": 1.0,
+  "VdPerKg": 4.228571428571429e-05,
+  "VdpPerKg": 6.642857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "k12": 9.675925925925925e-09,
+  "k21": 9.675925925925925e-09,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 660.000000066209
+ },
+ "reference_peaks": {
+  "central.C": 0.0033731026118837
+ },
+ "stop_time": 1814400.0,
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
+}

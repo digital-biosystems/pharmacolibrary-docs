@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 250 mg oral (L04AD01)",
+ "model_id": "Ciclosporin_Kauv2025_reference",
+ "molar_masses": {
+  "central.C": 1.202635
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 3.972222222222223e-06,
+  "F": 1.0,
+  "MM": 1.202635,
+  "Tlag": 900.0,
+  "VdPerKg": 0.00039142857142857143,
+  "VdpPerKg": 0.09424285714285714,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00025,
+  "k12": 2e-08,
+  "k21": 2e-08,
+  "ka": 0.0003361111111111111,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 5657.567835749782
+ },
+ "reference_peaks": {
+  "central.C": 0.004809368679762044
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

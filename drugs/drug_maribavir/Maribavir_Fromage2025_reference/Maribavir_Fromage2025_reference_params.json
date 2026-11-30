@@ -1,0 +1,61 @@
+{
+ "dose_source": "paper",
+ "model_id": "Maribavir_Fromage2025_reference",
+ "molar_masses": {
+  "central.C": 0.37623
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  400.0,
+  480.0,
+  960.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Fromage_2025:other_prose",
+    "value_si": 0.0149
+   },
+   {
+    "source": "Fromage_2025:other_prose",
+    "value_si": 0.039200000000000006
+   },
+   {
+    "source": "Fromage_2025:discussion_prose",
+    "value_si": 0.025
+   },
+   {
+    "source": "Fromage_2025:discussion_prose",
+    "value_si": 0.0296
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.0833333333333333e-06,
+  "F": 1.0,
+  "MM": 0.37623,
+  "Tlag": 936.0,
+  "VdPerKg": 0.00027142857142857144,
+  "VdpPerKg": 0.00012142857142857144,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0004,
+  "k12": 2.3055555555555556e-07,
+  "k21": 2.3055555555555556e-07,
+  "ka": 8.333333333333333e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 14804.00801603206
+ },
+ "reference_peaks": {
+  "central.C": 0.008577245661433244
+ },
+ "stop_time": 97200.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

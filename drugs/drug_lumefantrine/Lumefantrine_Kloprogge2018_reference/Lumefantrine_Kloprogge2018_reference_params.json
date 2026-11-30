@@ -1,0 +1,42 @@
+{
+ "dose_source": "paper",
+ "model_id": "Lumefantrine_Kloprogge2018_reference",
+ "molar_masses": {
+  "central.C": 0.5289400000000001
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  120.0,
+  180.0,
+  240.0,
+  360.0
+ ],
+ "parameters": {
+  "Cl": 3.75e-07,
+  "F": 1.0,
+  "MM": 0.5289400000000001,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00015999999999999999,
+  "VdpPerKg": 0.0008428571428571429,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00012,
+  "k12": 9.555555555555554e-08,
+  "k21": 9.555555555555554e-08,
+  "ka": 1.0722222222222223e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 44655.95447103056
+ },
+ "reference_peaks": {
+  "central.C": 0.001720754203056898
+ },
+ "stop_time": 432000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

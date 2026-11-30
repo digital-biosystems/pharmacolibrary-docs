@@ -1,0 +1,110 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;ipilimumab&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ipilimumab_van2019_reference&quot;,&quot;label&quot;:&quot;van_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ipilimumab/Ipilimumab_van2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ipilimumab_Leven2019_reference&quot;,&quot;label&quot;:&quot;Leven_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ipilimumab/Ipilimumab_Leven2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ipilimumab_Shang2022_reference&quot;,&quot;label&quot;:&quot;Shang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ipilimumab/Ipilimumab_Shang2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+
+# ipilimumab
+
+- **generic name:** ipilimumab
+- **ATC codes:** `L01FX04`
+- **DrugBank:** [DB06186](https://go.drugbank.com/drugs/DB06186) · **PubChem:** none
+- **groups:** approved, investigational
+
+## About
+
+Ipilimumab is a monoclonal antibody used to treat melanoma, renal cell carcinoma, and non-small-cell lung cancer. It is administered by intravenous injection. The drug is authorised in the European Union for several cancers including melanoma and colorectal neoplasms.
+
+<small>Summary written by `qwen3.8-27b` from [Wikidata Q2459042](https://www.wikidata.org/wiki/Q2459042), [Wikipedia](https://en.wikipedia.org/wiki/Ipilimumab?oldid=1347861520) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
+
+## Start here
+
+> **van_2019_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_ipilimumab/Ipilimumab_van2019_reference.md?tab=Simulation) · [record](drugs/drug_ipilimumab/Ipilimumab_van2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.001</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">0.01</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">0.1</text><text x="184" y="34.0" font-size="11" text-anchor="end">van_2019 · CL</text><circle cx="347.1" cy="30.0" r="4" fill="#78909c"><title>van_2019 · CL: 0.0079 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Hu_2024 · CL</text><circle cx="387.8" cy="46.0" r="4" fill="#ef6c00"><title>Hu_2024 · CL: 0.0135 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Sanghavi_2020 · CL</text><circle cx="391.1" cy="62.0" r="4" fill="#ef6c00"><title>Sanghavi_2020 · CL: 0.0141 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hu_2024 · V</text><circle cx="344.9" cy="30.0" r="4" fill="#ef6c00"><title>Hu_2024 · V: 2.77 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sanghavi_2020 · V</text><circle cx="398.8" cy="46.0" r="4" fill="#ef6c00"><title>Sanghavi_2020 · V: 3.95 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Feng_2014 · V</text><circle cx="406.3" cy="62.0" r="4" fill="#ef6c00"><title>Feng_2014 · V: 4.15 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">van_2019 · V</text><circle cx="495.7" cy="78.0" r="4" fill="#78909c"><title>van_2019 · V: 7.47 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Hu_2024 · V1</text><circle cx="401.1" cy="94.0" r="4" fill="#ef6c00"><title>Hu_2024 · V1: 4.01 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
+## popPK records
+
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [van_2019_reference](drugs/drug_ipilimumab/Ipilimumab_van2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | van Bussel MTJ et al., Intracranial antitumor responses of niv…, BMC cancer (2019) | [10.1186/s12885-019-5741-y](https://doi.org/10.1186/s12885-019-5741-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q23 — no SI value to build from</sub><br><sub>blocking: C1_half_life_beta failed (ratio 0.3048)</sub> | [Feng_2014_reference](drugs/drug_ipilimumab/Ipilimumab_Feng2014_reference.md) | — | 1-compartment (no model) | 5 | Feng Y et al., Model-based clinical pharmacology profi…, British journal of clinical… (2014) | [10.1111/bcp.12323](https://doi.org/10.1111/bcp.12323) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Hu_2024_reference](drugs/drug_ipilimumab/Ipilimumab_Hu2024_reference.md) | held back | 2-compartment, oral | 5 (+3 cov.) | Hu Z et al., Nivolumab and ipilimumab population pha…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13098](https://doi.org/10.1002/psp4.13098) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q63, Q354 — no SI value to build fr…</sub> | [Sanghavi_2020_reference](drugs/drug_ipilimumab/Ipilimumab_Sanghavi2020_reference.md) | — | 2-compartment (no model) | 5 | Sanghavi K et al., Population Pharmacokinetics of Ipilimum…, CPT: pharmacometrics & syst… (2020) | [10.1002/psp4.12477](https://doi.org/10.1002/psp4.12477) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Leven_2019_reference](drugs/drug_ipilimumab/Ipilimumab_Leven2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Shang_2022_reference](drugs/drug_ipilimumab/Ipilimumab_Shang2022_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Shang J et al., Population pharmacokinetic models of an…, Frontiers in immunology (2022) | [10.3389/fimmu.2022.871372](https://doi.org/10.3389/fimmu.2022.871372) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Leven_2019_ORR](drugs/drug_ipilimumab/pd_Leven_2019_ORR.md) | response ← ipilimumab · model not identified | — | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Leven_2019_irAE](drugs/drug_ipilimumab/pd_Leven_2019_irAE.md) | irAE of grade 2 or higher ← ipilimumab · model not identified | — | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Leven_2019_irAE_2](drugs/drug_ipilimumab/pd_Leven_2019_irAE_2.md) | irAE of grade 3 or higher ← ipilimumab · model not identified | — | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sangro_2023_OS](drugs/drug_ipilimumab/pd_Sangro_2023_OS.md) | overall survival ← ipilimumab · direct linear effect | — | Sangro B et al., Exposure-response analysis for nivoluma…, Clinical and translational… (2023) | [10.1111/cts.13544](https://doi.org/10.1111/cts.13544) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sangro_2023_OTR](drugs/drug_ipilimumab/pd_Sangro_2023_OTR.md) | objective tumor response ← ipilimumab · direct linear effect | — | Sangro B et al., Exposure-response analysis for nivoluma…, Clinical and translational… (2023) | [10.1111/cts.13544](https://doi.org/10.1111/cts.13544) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Blanchet_2026_PFS](drugs/drug_ipilimumab/pd_Blanchet_2026_PFS.md) | PFS ← ipilimumab · time-to-event model | — | Blanchet B et al., Exposure-response relationship of nivol…, British journal of cancer (2026) | [10.1038/s41416-026-03340-1](https://doi.org/10.1038/s41416-026-03340-1) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Du_2024_gr2_IMAEs](drugs/drug_ipilimumab/pd_Du_2024_gr2_IMAEs.md) | time to first occurrence of gr2+ IMAEs ← ipilimumab · time-to-event model | — | Du S et al., Pediatric model-based dose optimization…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13070](https://doi.org/10.1002/psp4.13070) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Feng_2013_CR_or_PR](drugs/drug_ipilimumab/pd_Feng_2013_CR_or_PR.md) | complete or partial tumor response ← ipilimumab · categorical (graded) response model | — | Feng Y et al., Exposure-response relationships of the…, Clinical cancer research :… (2013) | [10.1158/1078-0432.CCR-12-3243](https://doi.org/10.1158/1078-0432.CCR-12-3243) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Feng_2013_OS](drugs/drug_ipilimumab/pd_Feng_2013_OS.md) | overall survival ← ipilimumab · time-to-event model | — | Feng Y et al., Exposure-response relationships of the…, Clinical cancer research :… (2013) | [10.1158/1078-0432.CCR-12-3243](https://doi.org/10.1158/1078-0432.CCR-12-3243) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Feng_2013_irAEs](drugs/drug_ipilimumab/pd_Feng_2013_irAEs.md) | immune-related adverse events ← ipilimumab · categorical (graded) response model | — | Feng Y et al., Exposure-response relationships of the…, Clinical cancer research :… (2013) | [10.1158/1078-0432.CCR-12-3243](https://doi.org/10.1158/1078-0432.CCR-12-3243) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Leven_2019_OS](drugs/drug_ipilimumab/pd_Leven_2019_OS.md) | overall survival ← ipilimumab · time-to-event model | — | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Leven_2019_irAE_3](drugs/drug_ipilimumab/pd_Leven_2019_irAE_3.md) | first irAE occurring at any time ← ipilimumab · time-to-event model | — | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+<details class="pk-pipeline"><summary>Pipeline details</summary>
+
+## Extraction summary
+
+| extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-23 23:08 | 0:06 | 4/2/0 | 12/0/0 | 0/0/0 | 3,834/172 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+
+## Coverage
+
+- **PubMed hits:** 22 matched, 16 returned
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 6  ·  extracted 1  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **scholar-agent fallback query used:** not captured
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Bajaj_2019 | relevant | 8 | 1 | A reduced population-PK model for ipilimumab is reported, but no numeric disposition parameter values are provided in the evidence. |
+| popPK | Blanchet_2026 | irrelevant | 3 | 1 | Study reports exposure-response (Cmin) for ipilimumab but does not provide quantitative PK parameters such as clearance, volume, or compartmental models. |
+| PGx | Blanchet_2026 | not_relevant | 0 | 0 | The study reports the relationship between drug exposure (Cmin) and efficacy (PFS) but does not investigate how genetic variants affect the pharmacokinetics or pharmacodynamics of ipilimumab. |
+| popPK | Du_2024 | irrelevant | 1 | 0 | This is an exposure–response safety analysis, and ipilimumab PK disposition values are not reported (the cited PopPK model is unpublished). |
+| popPK | Feng_2013 | irrelevant | 2 | 0 | The study focuses on exposure-response relationships (efficacy/safety) and reports trough concentrations (Cminss) rather than quantitative pharmacokinetic disposition parameters like clearance (CL) or volume (V). |
+| PGx | Feng_2013 | not_relevant | 0 | 0 | The paper analyzes exposure-response relationships but does not investigate any genetic variants or pharmacogenomic factors influencing ipilimumab PK or PD. |
+| PGx | Feng_2014 | not_relevant | 0 | 0 | The study explicitly reports that HLA-A*0201 genotype status did not affect ipilimumab clearance. |
+| PGx | Hu_2024 | not_relevant | 0 | 0 | The study analyzes population PK covariates such as age, body size, and tumor type, but does not investigate pharmacogenomic variants or genotypes. |
+| popPK | Ivetić_2025 | irrelevant | 0 | 0 | This human meta-analysis reports efficacy and safety outcomes, not quantitative ipilimumab pharmacokinetic parameters. |
+| popPK | Kim_2019 | irrelevant | 0 | 0 | This is a review article discussing PK/PD considerations for melanoma treatments generally, and the provided text does not contain specific quantitative PK parameter values for ipilimumab. |
+| PGx | Kim_2019 | not_relevant | 0 | 0 | The text is a general introduction to a review on melanoma therapies and mentions PK/PD concepts but does not report any specific pharmacogenomic effects on ipilimumab's PK or PD parameters. |
+| popPK | Leven_2019 | irrelevant | 3 | 9 | This is a review summarizing human ipilimumab popPK estimates rather than reporting an original PK study, though numeric values are present. |
+| PGx | Sanghavi_2020 | not_relevant | 0 | 0 | The paper describes a population pharmacokinetic model for ipilimumab but does not evaluate any gene variants, genotypes, or phenotypes as covariates affecting PK parameters. |
+| popPK | Sangro_2023 | irrelevant | 2 | 1 | The study is an exposure-response analysis that uses pre-existing PK models to derive exposure metrics (Cavg1) for efficacy/safety assessment, and does not report the specific quantitative disposition parameters (CL, V, Q, etc.) of ipilimumab in the text. |
+| PGx | Sangro_2023 | not_relevant | 0 | 0 | The paper investigates exposure-response relationships based on dose levels but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
+| popPK | Shang_2022 | irrelevant | 0 | 0 | This review reports PK models for other anti-PD-1 drugs; ipilimumab appears only as a covariate, with no ipilimumab parameter values. |
+| popPK | Smith_2022 | irrelevant | 0 | 0 | This human cohort evaluates immune-mediated hepatitis, not ipilimumab pharmacokinetic disposition parameters. |
+| popPK | Zhang_2019 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for nivolumab, while ipilimumab is only a co-administered drug used as a covariate. |
+| PGx | Zhang_2019 | not_relevant | 0 | 0 | The paper analyzes population pharmacokinetics of nivolumab and how co-administration of ipilimumab affects nivolumab clearance, but it does not report pharmacogenomic effects (gene variants) on the pharmacokinetics or pharmacodynamics of ipilimumab. |
+| popPK | Zhao_2025 | irrelevant | 0 | 0 | The study focuses on nivolumab pharmacokinetics and immunogenicity, with ipilimumab serving only as a co-administered drug in combination therapy without reporting specific ipilimumab disposition parameters. |
+| PGx | Zhao_2025 | not_relevant | 0 | 0 | The paper reports immunogenicity (ADA) effects on nivolumab pharmacokinetics, not pharmacogenomic effects (gene variants/genotypes) on ipilimumab. |
+| popPK | van_2019 | irrelevant | 2 | 9 | This is a review, but readable numeric ipilimumab clearance and volume values are included in the text. |
+
+
+</details>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bipilimumab%5D&body=Drug%3A%20ipilimumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ipilimumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Pharmacolibrary · newest extraction 2026-11-23 14:18 UTC</sub>

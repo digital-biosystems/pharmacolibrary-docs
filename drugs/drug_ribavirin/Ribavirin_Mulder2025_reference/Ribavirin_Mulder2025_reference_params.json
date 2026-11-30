@@ -1,0 +1,41 @@
+{
+ "dose_source": "paper",
+ "model_id": "Ribavirin_Mulder2025_reference",
+ "molar_masses": {
+  "central.C": 0.2442047
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  200.0,
+  400.0,
+  600.0
+ ],
+ "parameters": {
+  "Cl": 7.333333333333333e-06,
+  "F": 0.9,
+  "MM": 0.2442047,
+  "Tlag": 0.0,
+  "VdPerKg": 0.010985714285714286,
+  "VdpPerKg": 0.051000000000000004,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0002,
+  "k12": 2.888888888888889e-05,
+  "k21": 2.888888888888889e-05,
+  "ka": 0.0008083333333333333,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4142.242622610405
+ },
+ "reference_peaks": {
+  "central.C": 0.0001964514794126846
+ },
+ "stop_time": 15552000.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

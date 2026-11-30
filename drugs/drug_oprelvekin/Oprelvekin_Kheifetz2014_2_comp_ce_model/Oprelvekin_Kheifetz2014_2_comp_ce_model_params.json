@@ -1,0 +1,35 @@
+{
+ "dose_source": "paper",
+ "model_id": "Oprelvekin_Kheifetz2014_2_comp_ce_model",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  3.5
+ ],
+ "parameters": {
+  "Cl": 4.083333333333333e-06,
+  "F": 0.9,
+  "Tlag": 0.0,
+  "VdPerKg": 6.942857142857144e-05,
+  "VdpPerKg": 0.00015571428571428572,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 3.5e-06,
+  "k12": 1.2722222222222223e-07,
+  "k21": 1.2722222222222223e-07,
+  "ka": 4.222222222222222e-05,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 3982.364729458918
+ },
+ "reference_peaks": {
+  "central.C": 2.705898356334204e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

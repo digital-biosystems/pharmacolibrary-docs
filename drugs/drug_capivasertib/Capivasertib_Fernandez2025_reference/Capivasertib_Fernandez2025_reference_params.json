@@ -1,0 +1,51 @@
+{
+ "dose_source": "paper",
+ "model_id": "Capivasertib_Fernandez2025_reference",
+ "molar_masses": {
+  "central.C": 0.42891500000000005
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  80.0,
+  800.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Fernandez_2025:other_prose",
+    "value_si": 0.00146
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 1.6555555555555556e-05,
+  "F": 1.0,
+  "MM": 0.42891500000000005,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0007,
+  "Vdp2PerKg": 0.0014714285714285714,
+  "VdpPerKg": 0.0016142857142857144,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 8e-05,
+  "k12": 6.5000000000000004e-06,
+  "k13": 7.000000000000001e-07,
+  "k21": 6.5000000000000004e-06,
+  "k31": 7.000000000000001e-07,
+  "ka": 0.0001225,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4365.089870932922
+ },
+ "reference_peaks": {
+  "central.C": 0.0002641928591663289
+ },
+ "stop_time": 86400.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

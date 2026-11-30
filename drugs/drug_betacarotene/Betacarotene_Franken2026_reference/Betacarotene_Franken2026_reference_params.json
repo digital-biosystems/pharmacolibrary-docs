@@ -1,0 +1,35 @@
+{
+ "dose_source": "WHO ATC DDD 100 mg oral (D02BB01)",
+ "model_id": "Betacarotene_Franken2026_reference",
+ "molar_masses": {
+  "central.C": 0.536888
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "parameters": {
+  "Cl": 0.0001491388888888889,
+  "F": 0.9,
+  "MM": 0.536888,
+  "Tlag": 1404.0,
+  "VdPerKg": 0.008830000000000001,
+  "VdpPerKg": 0.0088,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 0.00020475,
+  "k21": 0.00020475,
+  "ka": 0.00036111111111111115,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4600.739248283484
+ },
+ "reference_peaks": {
+  "central.C": 4.652569601742281e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

@@ -1,0 +1,68 @@
+{
+ "dose_source": "paper",
+ "model_id": "Cannabidiol_Eichler2023_population_value",
+ "molar_masses": {
+  "central.C": 0.314469
+ },
+ "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  14.0,
+  70.0,
+  210.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Eichler_2023:other_prose",
+    "value_si": 3.8999999999999997e-07
+   },
+   {
+    "source": "Eichler_2023:other_prose",
+    "value_si": 7e-07
+   },
+   {
+    "source": "Eichler_2023:other_prose",
+    "value_si": 0.72
+   },
+   {
+    "source": "Eichler_2023:other_prose",
+    "value_si": 0.8
+   },
+   {
+    "source": "Eichler_2023:discussion_prose",
+    "value_si": 0.72
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 0.00020902777777777781,
+  "F": 1.0,
+  "MM": 0.314469,
+  "Tlag": 0.0,
+  "VdPerKg": 0.07712999999999999,
+  "Vdp2PerKg": 0.24198,
+  "VdpPerKg": 0.31317,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.4e-05,
+  "k12": 2.625e-05,
+  "k13": 0.0007433611111111111,
+  "k21": 2.625e-05,
+  "k31": 0.0007433611111111111,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 7394.789579158317
+ },
+ "reference_peaks": {
+  "central.C": 8.747341187382422e-07
+ },
+ "stop_time": 90000.0,
+ "template": "PK_3C_enteral",
+ "template_fmu": "PK_3C_enteral.fmu"
+}

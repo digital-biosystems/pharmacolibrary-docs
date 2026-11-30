@@ -1,0 +1,39 @@
+{
+ "dose_source": "paper",
+ "model_id": "Ibuprofen_Morse2022_estimate",
+ "molar_masses": {
+  "central.C": 0.2062808
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  1000.0
+ ],
+ "parameters": {
+  "Cl": 6.666666666666667e-06,
+  "F": 0.9,
+  "MM": 0.2062808,
+  "Tlag": 318.0,
+  "VdPerKg": 0.0006242857142857144,
+  "VdpPerKg": 0.0004242857142857143,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.001,
+  "k12": 1.2083333333333335e-05,
+  "k21": 1.2083333333333335e-05,
+  "ka": 0.0001822777777777778,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 6842.51581029338
+ },
+ "reference_peaks": {
+  "central.C": 0.006096620669722188
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

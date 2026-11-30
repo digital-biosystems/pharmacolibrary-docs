@@ -1,0 +1,55 @@
+{
+ "model_id": "Fluorouracil_Sakai2021_PD_tumor_volume",
+ "note": "Values for the shared PD_LinearSweep.fmu. A sweep is a static map: simulated time is the exposure (exposure = exposure_per_s * time), so plot `response` against `exposure`, not time. reference_points are the record's own algebra at exposure 0, EC50 and the end of the sweep.",
+ "observables": [
+  "response"
+ ],
+ "parameters": {
+  "E0": 1.8e-05,
+  "exposure_per_s": 0.001,
+  "slope": 648.0
+ },
+ "reference_peaks": {},
+ "reference_points": {
+  "0": 1.8e-05,
+  "0.0009999999999999998": 0.6480180000000001
+ },
+ "stop_time": 1000.0,
+ "subtitle": "tumor volume against 5-fluorouracil concentration",
+ "template": "PD_LinearSweep",
+ "template_fmu": "PD_LinearSweep.fmu",
+ "title": "Exposure–response simulated by the PD model",
+ "units": {
+  "E0": {
+   "display_only": false,
+   "display_unit": "mg",
+   "factor": 1e-06,
+   "si_unit": "kg"
+  },
+  "exposure": {
+   "display_only": false,
+   "display_unit": "μmol/L",
+   "factor": 0.0009999999999999998,
+   "si_unit": "mol/m3"
+  },
+  "response_unit": "mg",
+  "slope": {
+   "display_only": false,
+   "display_unit": "L/μmol/h",
+   "factor": 3600000.000000001,
+   "si_unit": "meter ** 3 * second / mole"
+  }
+ },
+ "x_axis": {
+  "display_unit": "μmol/L",
+  "factor": 0.0009999999999999998,
+  "label": "5-fluorouracil concentration",
+  "per_s": 0.001,
+  "variable": "exposure"
+ },
+ "y_axis": {
+  "display_unit": "mg",
+  "factor": 1e-06,
+  "label": "tumor volume"
+ }
+}

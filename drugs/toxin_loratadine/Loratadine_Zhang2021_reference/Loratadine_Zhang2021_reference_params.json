@@ -1,0 +1,112 @@
+{
+ "dose_source": "paper",
+ "model_id": "Loratadine_Zhang2021_reference",
+ "molar_masses": {
+  "central.C": 0.38288799999999995
+ },
+ "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  10.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.7169999999999997e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.941e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.777e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.000472
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.00044649999999999996
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.0004969
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 1.524
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 1.442
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 1.605
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.00039319999999999996
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 5.4669999999999995e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.1139999999999997e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 2.4199999999999997e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.914e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 3.8119999999999997e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 2.276e-06
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.0004718
+   },
+   {
+    "source": "Zhang_2021:other_prose",
+    "value_si": 0.00035810000000000003
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 8.294444444444446e-07,
+  "F": 1.0,
+  "MM": 0.38288799999999995,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0004056,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1e-05,
+  "ka": 0.0001388888888888889,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 14529.85971943888
+ },
+ "reference_peaks": {
+  "central.C": 0.0002324999608646099
+ },
+ "stop_time": 136800.0,
+ "template": "PK_1C_enteral",
+ "template_fmu": "PK_1C_enteral.fmu"
+}
