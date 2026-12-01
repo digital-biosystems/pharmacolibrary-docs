@@ -47,7 +47,8 @@ Built for model-informed drug development, precision dosing research and teachin
     <span>See where a medicine goes in the body and why two people can respond to the same dose differently.</span>
     <ul>
       <li><a href="#/drugs/drug_allopurinol/Allopurinol_Wright2024_reference?tab=Simulation">Pharmacokinetics: how allopurinol moves through the body</a></li>
-      <li><a href="#/drugs/drug_allopurinol/pd_Wright_2024_E_ULT?tab=Simulation">Pharmacodynamics: how allopurinol lowers serum urate</a></li>
+      <li><a href="#/drugs/drug_allopurinol/pd_Wen_2023_SU?tab=Simulation">Pharmacodynamics: how allopurinol lowers serum urate</a></li>
+      <li><a href="#/sites?drugs=tolvaptan,telmisartan,hydrochlorothiazide,cilazapril,allopurinol">ADME sites and potential interactions: five drugs taken together</a></li>
     </ul>
   </div>
 </div>

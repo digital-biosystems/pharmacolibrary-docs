@@ -52,7 +52,8 @@ Built for model-informed drug development, precision dosing research and teachin
     <span>See where a medicine goes in the body and why two people can respond to the same dose differently.</span>
     <ul>
       <li><a href="#/drugs/drug_allopurinol/Allopurinol_Wright2024_reference?tab=Simulation">Pharmacokinetics: how allopurinol moves through the body</a></li>
-      <li><a href="#/drugs/drug_allopurinol/pd_Wright_2024_E_ULT?tab=Simulation">Pharmacodynamics: how allopurinol lowers serum urate</a></li>
+      <li><a href="#/drugs/drug_allopurinol/pd_Wen_2023_SU?tab=Simulation">Pharmacodynamics: how allopurinol lowers serum urate</a></li>
+      <li><a href="#/sites?drugs=tolvaptan,telmisartan,hydrochlorothiazide,cilazapril,allopurinol">ADME sites and potential interactions: five drugs taken together</a></li>
     </ul>
   </div>
 </div>
@@ -89,5 +90,5 @@ Built for model-informed drug development, precision dosing research and teachin
 <p class="pnote">What each row counts, and how it relates to the Zenodo research dataset: <a href="#/pipeline">About</a>.</p>
 </div>
 
-<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 01/12/2026 11:31:40 UTC</p>
+<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 01/12/2026 13:30:41 UTC</p>
 <!-- AUTOGEN:intro END -->
