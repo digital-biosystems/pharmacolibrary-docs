@@ -6,6 +6,12 @@ Pharmacolibrary collects pharmacokinetic, pharmacodynamic and pharmacogenomic mo
 
 ## How to cite
 
+For the knowledge base and its executable models:
+
+Kulhánek, T., Denil, S., Izmirli, B., & Ertaylan, G. (2026). Pharmacolibrary: Interoperable executable models for PK, PD and PGx derived from published evidence. *bioRxiv* (preprint). [https://doi.org/10.64898/2026.11.16.766960](https://doi.org/10.64898/2026.11.16.766960)
+
+For the Pharmacolibrary Modelica library:
+
 Kulhanek, T., Jezek, F., Kofránek, J., Mateják, M., & Rommes, S. (2025, October). Pharmacolibrary-Free Library to Model Pharmacology. In *Modelica Conferences* (pp. 61-72). [https://doi.org/10.3384/ecp21861](https://doi.org/10.3384/ecp21861)
 
 ## Pharmacolibrary Modelica library
