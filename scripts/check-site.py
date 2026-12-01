@@ -43,6 +43,7 @@ GENERATED_BUDGET_BYTES = 2_500_000   # no generated route should ship a freeze-c
 MODULE_ORDER = (
     'assets/js/docsify-config.js',
     'assets/js/pk-legacy-routes.js',
+    'assets/js/pk-redirect.js',
     'assets/js/pk-disclaimer.js',
     'assets/js/pk-page-title.js',
     'assets/js/pk-cover.js',
