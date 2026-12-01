@@ -20,7 +20,7 @@ Literature is retrieved from PubMed and available full-text sources. Extraction 
 
 A record counts unless its final status (the reviewer's verdict where there is one, else validation's) is *Rejected* or outside the [status vocabulary](#record-status). A PD record is one response of a paper; a PGx record is one paper and gene; a hand-authored curated exemplar is a record (status *Curated*); a phenotype supplement is shown with its model and not counted again. A paper is its DOI. A generated model is one Modelica file of a record (its SBML, CellML, MATLAB and FMU files are exports of it); models the checks quarantined are included. The Zenodo research dataset counts with the same code and holds the drugs only: the toxins and the Modelica library are not in it.
 
-| After validation and review (live, 30 Nov 2026) | Release 26.11 (Zenodo, drugs; snapshot 2026-11-30) | Live: drugs (vs release) | Live: toxins | Live: total |
+| After validation and review (live, 01 Dec 2026) | Release 26.11 (Zenodo, drugs; snapshot 2026-11-30) | Live: drugs (vs release) | Live: toxins | Live: total |
 |---|---:|---:|---:|---:|
 | Drugs with a counted record | 1,784 | 1,784 (=) | 830 | 2,614 |
 | popPK records | 3,613 | 3,613 (=) | 4,401 | 8,014 |
@@ -61,18 +61,18 @@ The live drugs column differs from the release by what changed in the knowledge 
 
 ## Record status
 
-| Status | Meaning | popPK | PD | PGx |
-|---|---|---|---|---|
-| **Curated (human-checked)** | Authored or checked by a person against the paper. | 9 | 0 | 0 |
-| **Reproduces paper** | The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified. | 108 | 0 | 0 |
-| **Reproduces with caveats** | Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated). | 1 | 0 | 0 |
-| **Simulated** | The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict. | 1,808 | 355 | 3 |
-| **Not simulated** | Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict. | 57 | 4,683 | 818 |
-| **Needs review** | Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified. | 6,031 | 2,007 | 8 |
-| **Rejected** | Not accepted; the values are shown for inspection only. | 6,597 | 1,303 | 24 |
-| other | A pipeline status outside this vocabulary (PGx evidence records, records not yet given a status). | 20 | 0 | 4,168 |
+| Status | Meaning | popPK (drug/toxin) | PD (drug/toxin) | PGx (drug/toxin) |
+|---|---|---:|---:|---:|
+| **Curated (human-checked)** | Authored or checked by a person against the paper. | 9/0 | 0/0 | 0/0 |
+| **Reproduces paper** | The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified. | 17/91 | 0/0 | 0/0 |
+| **Reproduces with caveats** | Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated). | 1/0 | 0/0 | 0/0 |
+| **Simulated** | The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict. | 408/1,400 | 295/60 | 3/0 |
+| **Not simulated** | Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict. | 25/32 | 3,497/1,186 | 562/256 |
+| **Needs review** | Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified. | 3,153/2,878 | 1,505/502 | 4/4 |
+| **Rejected** | Not accepted; the values are shown for inspection only. | 3,214/3,383 | 965/338 | 15/9 |
+| other | A pipeline status outside this vocabulary (PGx evidence records, records not yet given a status). | 20/0 | 0/0 | 2,790/1,378 |
 
-Records per status and domain, as the drug pages show them.
+Records per status and domain, as the drug and toxin pages show them; each cell is *drug records / toxin records* (9/0: nine drug records, no toxin record).
 
 Counts on this page and in the sidebar are record counts, not trust counts; each card names what it counts.
 

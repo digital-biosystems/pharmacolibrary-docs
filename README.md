@@ -72,7 +72,7 @@ Built for model-informed drug development, precision dosing research and teachin
 <div class="tile"><i>popPK · PD · PGx records</i><b>8,014 · 7,045 · 829</b><em>population pharmacokinetics · pharmacodynamics · pharmacogenomics records after validation and review, rejected ones not counted; PD per response, PGx per paper and gene</em></div>
 <div class="tile"><i>Papers behind the records</i><b>8,998</b><em>distinct papers (by DOI) with at least one such record</em></div><div class="tile"><i>Parameter values</i><b>46,056</b><em>values with units of the counted records (rejected ones not counted)</em></div></div>
 
-| Counted records (live, 30 Nov 2026) | Drugs | Toxins | Total |
+| Counted records (live, 01 Dec 2026) | Drugs | Toxins | Total |
 |---|---:|---:|---:|
 | Drugs with a counted record | 1,784 | 830 | 2,614 |
 | popPK records | 3,613 | 4,401 | 8,014 |
@@ -89,5 +89,5 @@ Built for model-informed drug development, precision dosing research and teachin
 <p class="pnote">What each row counts, and how it relates to the Zenodo research dataset: <a href="#/pipeline">About</a>.</p>
 </div>
 
-<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues" target="_blank" rel="noopener">GitHub issues</a> · Built 30/11/2026 08:18:17 UTC</p>
+<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues" target="_blank" rel="noopener">GitHub issues</a> · Built 01/12/2026 07:32:34 UTC</p>
 <!-- AUTOGEN:intro END -->
