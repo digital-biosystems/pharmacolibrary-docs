@@ -130,7 +130,7 @@
     - [trichloroethylene <sub>(0/6/0)</sub>](drugs/toxin_trichloroethylene/)
 - **Drugs by ATC**
   - **A Alimentary tract & metabolism**
-    - [A01A](atc/A01A.md)
+    - [A01A Stomatological preparations](atc/A01A.md)
       - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
       - adrenalone <sub>(0/0/0)</sub>
       - [amlexanox <sub>(0/0/0)</sub>](drugs/drug_amlexanox/)
@@ -175,8 +175,8 @@
       - [tetracycline <sub>(5/8/0)</sub>](drugs/drug_tetracycline/)
       - tibezonium iodide <sub>(0/0/0)</sub>
       - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
-    - A02
-      - [A02A](atc/A02A.md)
+    - A02 Drugs for acid related disorders
+      - [A02A Antacids](atc/A02A.md)
         - [algeldrate <sub>(0/0/1)</sub>](drugs/drug_algeldrate/)
         - almagate <sub>(0/0/0)</sub>
         - almasilate <sub>(0/0/0)</sub>
@@ -201,7 +201,7 @@
         - magnesium silicate <sub>(0/0/0)</sub>
         - ordinary salt combinations <sub>(0/0/0)</sub>
         - ordinary salt combinations and antiflatulents <sub>(0/0/0)</sub>
-      - [A02B](atc/A02B.md)
+      - [A02B Drugs for peptic ulcer & gastro-oesophageal reflux disease (GORD)](atc/A02B.md)
         - acetoxolone <sub>(0/0/0)</sub>
         - [alginic acid <sub>(0/0/0)</sub>](drugs/drug_alginic_acid/)
         - [amoxicillin <sub>(48/5/0)</sub>](drugs/drug_amoxicillin/)
@@ -272,7 +272,7 @@
         - vonoprazan and amoxicillin <sub>(0/0/0)</sub>
         - [zastaprazan <sub>(0/0/0)</sub>](drugs/drug_zastaprazan/)
         - [zolimidine <sub>(0/0/0)</sub>](drugs/drug_zolimidine/)
-    - A03
+    - A03 Drugs for functional gastrointestinal disorders
       - [A03A](atc/A03A.md)
         - 2 benzhydryloxyethyldiethyl methylammonium iodide <sub>(0/0/0)</sub>
         - [alosetron <sub>(0/0/0)</sub>](drugs/drug_alosetron/)
@@ -334,7 +334,7 @@
         - [trimebutine <sub>(0/0/0)</sub>](drugs/drug_trimebutine/)
         - trimethyldiphenylpropylamine <sub>(0/0/0)</sub>
         - valethamate <sub>(0/0/0)</sub>
-      - [A03B](atc/A03B.md)
+      - [A03B Belladonna & derivatives, plain](atc/A03B.md)
         - [atropine <sub>(2/0/0)</sub>](drugs/drug_atropine/)
         - [belladonna total alkaloids <sub>(0/0/0)</sub>](drugs/drug_belladonna_total_alkaloids/)
         - [butylscopolamine <sub>(0/0/0)</sub>](drugs/drug_butylscopolamine/)
@@ -345,7 +345,7 @@
         - [hyoscyamine <sub>(0/6/0)</sub>](drugs/drug_hyoscyamine/)
         - [methylatropine <sub>(0/0/0)</sub>](drugs/drug_methylatropine/)
         - [methylscopolamine <sub>(0/0/0)</sub>](drugs/drug_methylscopolamine/)
-      - [A03C](atc/A03C.md)
+      - [A03C Antispasmodics in combination with psycholeptics](atc/A03C.md)
         - ambutonium and psycholeptics <sub>(0/0/0)</sub>
         - [atropine <sub>(2/0/0)</sub>](drugs/drug_atropine/)
         - atropine and psycholeptics <sub>(0/0/0)</sub>
@@ -372,7 +372,7 @@
         - pipenzolate and psycholeptics <sub>(0/0/0)</sub>
         - [propantheline <sub>(1/1/0)</sub>](drugs/drug_propantheline/)
         - [propantheline and psycholeptics <sub>(0/0/0)</sub>](drugs/drug_propantheline_and_psycholeptics/)
-      - [A03D](atc/A03D.md)
+      - [A03D Antispasmodics in combination with analgesics](atc/A03D.md)
         - bevonium and analgesics <sub>(0/0/0)</sub>
         - [butylscopolamine <sub>(0/0/0)</sub>](drugs/drug_butylscopolamine/)
         - butylscopolamine and analgesics <sub>(0/0/0)</sub>
@@ -384,7 +384,7 @@
         - tropenzilone and analgesics <sub>(0/0/0)</sub>
         - [trospium <sub>(3/0/0)</sub>](drugs/drug_trospium/)
         - trospium and analgesics <sub>(0/0/0)</sub>
-      - [A03F](atc/A03F.md)
+      - [A03F Propulsives](atc/A03F.md)
         - [acotiamide <sub>(0/1/0)</sub>](drugs/drug_acotiamide/)
         - [alizapride <sub>(0/0/0)</sub>](drugs/drug_alizapride/)
         - [bromopride <sub>(1/0/0)</sub>](drugs/drug_bromopride/)
@@ -395,7 +395,7 @@
         - [itopride <sub>(0/0/0)</sub>](drugs/drug_itopride/)
         - [metoclopramide <sub>(3/1/0)</sub>](drugs/drug_metoclopramide/)
         - [mosapride <sub>(0/1/0)</sub>](drugs/drug_mosapride/)
-    - [A04A](atc/A04A.md)
+    - [A04A Antiemetics & antinauseants](atc/A04A.md)
       - [aprepitant <sub>(1/0/0)</sub>](drugs/drug_aprepitant/)
       - [casopitant <sub>(0/0/0)</sub>](drugs/drug_casopitant/)
       - cerium oxalate <sub>(0/0/0)</sub>
@@ -413,8 +413,8 @@
       - [scopolamine <sub>(3/11/0)</sub>](drugs/drug_scopolamine/)
       - scopolamine combinations <sub>(0/0/0)</sub>
       - [tropisetron <sub>(0/2/0)</sub>](drugs/drug_tropisetron/)
-    - A05
-      - [A05A](atc/A05A.md)
+    - A05 Bile & liver therapy
+      - [A05A Bile therapy](atc/A05A.md)
         - [chenodeoxycholic acid <sub>(0/0/0)</sub>](drugs/drug_chenodeoxycholic_acid/)
         - [cholic acid <sub>(0/0/0)</sub>](drugs/drug_cholic_acid/)
         - cyclobutyrol <sub>(0/0/0)</sub>
@@ -431,7 +431,7 @@
         - seladelpar <sub>(0/0/0)</sub>
         - [ursodeoxycholic acid <sub>(0/0/0)</sub>](drugs/drug_ursodeoxycholic_acid/)
         - ursodoxicoltaurine <sub>(0/0/0)</sub>
-      - [A05B](atc/A05B.md)
+      - [A05B Liver therapy, lipotropics](atc/A05B.md)
         - [arginine glutamate <sub>(1/0/0)</sub>](drugs/drug_arginine_glutamate/)
         - citiolone <sub>(0/0/0)</sub>
         - epomediol <sub>(0/0/0)</sub>
@@ -443,7 +443,7 @@
         - [resmetirom <sub>(0/0/0)</sub>](drugs/drug_resmetirom/)
         - [silymarin <sub>(0/1/0)</sub>](drugs/drug_silymarin/)
         - tidiacic arginine <sub>(0/0/0)</sub>
-    - [A06A](atc/A06A.md)
+    - [A06A Drugs for constipation](atc/A06A.md)
       - [alvimopan <sub>(0/0/0)</sub>](drugs/drug_alvimopan/)
       - [bisacodyl <sub>(0/0/0)</sub>](drugs/drug_bisacodyl/)
       - bisacodyl combinations <sub>(0/0/0)</sub>
@@ -509,8 +509,8 @@
       - [tegaserod <sub>(0/1/0)</sub>](drugs/drug_tegaserod/)
       - [tenapanor <sub>(0/2/0)</sub>](drugs/drug_tenapanor/)
       - triticum wheat fibre <sub>(0/0/0)</sub>
-    - A07
-      - [A07A](atc/A07A.md)
+    - A07 Antidiarrheals, intestinal antiinflammatory/antiinfective agents
+      - [A07A Intestinal antiinfectives](atc/A07A.md)
         - acetarsol <sub>(0/0/0)</sub>
         - [amphotericin B <sub>(2/0/0)</sub>](drugs/drug_amphotericin_b/)
         - broxyquinoline <sub>(0/0/0)</sub>
@@ -534,7 +534,7 @@
         - succinylsulfathiazole <sub>(0/0/0)</sub>
         - [sulfaguanidine <sub>(0/0/0)</sub>](drugs/drug_sulfaguanidine/)
         - [vancomycin <sub>(3/1/1)</sub>](drugs/drug_vancomycin/)
-      - [A07B](atc/A07B.md)
+      - [A07B Intestinal adsorbents](atc/A07B.md)
         - [attapulgite <sub>(0/0/0)</sub>](drugs/drug_attapulgite/)
         - attapulgite combinations <sub>(0/0/0)</sub>
         - crospovidone <sub>(0/0/0)</sub>
@@ -544,7 +544,7 @@
         - medicinal charcoal combinations <sub>(0/0/0)</sub>
         - other intestinal adsorbents a07bc30 <sub>(0/0/0)</sub>
         - [pectin <sub>(0/0/0)</sub>](drugs/drug_pectin/)
-      - [A07D](atc/A07D.md)
+      - [A07D Antipropulsives](atc/A07D.md)
         - difenoxin <sub>(0/0/0)</sub>
         - [diphenoxylate <sub>(0/0/0)</sub>](drugs/drug_diphenoxylate/)
         - eluxadoline <sub>(0/0/0)</sub>
@@ -553,7 +553,7 @@
         - loperamide oxide <sub>(0/0/0)</sub>
         - morphine combinations <sub>(0/0/0)</sub>
         - [opium <sub>(0/0/0)</sub>](drugs/drug_opium/)
-      - [A07E](atc/A07E.md)
+      - [A07E Intestinal antiinflammatory agents](atc/A07E.md)
         - [balsalazide <sub>(0/0/0)</sub>](drugs/drug_balsalazide/)
         - [beclometasone <sub>(0/0/0)</sub>](drugs/drug_beclometasone/)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
@@ -566,19 +566,19 @@
         - [prednisone <sub>(2/3/0)</sub>](drugs/drug_prednisone/)
         - [sulfasalazine <sub>(0/0/0)</sub>](drugs/drug_sulfasalazine/)
         - [tixocortol <sub>(0/0/0)</sub>](drugs/drug_tixocortol/)
-      - [A07F](atc/A07F.md)
+      - [A07F Antidiarrheal microorganisms](atc/A07F.md)
         - [escherichia coli <sub>(6/0/0)</sub>](drugs/drug_escherichia_coli/)
         - lactic acid producing organisms <sub>(0/0/0)</sub>
         - lactic acid producing organisms combinations <sub>(0/0/0)</sub>
         - [saccharomyces boulardii <sub>(0/0/0)</sub>](drugs/drug_saccharomyces_boulardii/)
-      - [A07X](atc/A07X.md)
+      - [A07X Other antidiarrheals](atc/A07X.md)
         - albumin tannate <sub>(0/0/0)</sub>
         - albumin tannate combinations <sub>(0/0/0)</sub>
         - [calcium compounds <sub>(0/0/0)</sub>](drugs/drug_calcium_compounds/)
         - [ceratonia <sub>(0/1/0)</sub>](drugs/drug_ceratonia/)
         - [crofelemer <sub>(0/0/0)</sub>](drugs/drug_crofelemer/)
         - [racecadotril <sub>(0/0/0)</sub>](drugs/drug_racecadotril/)
-    - [A08A](atc/A08A.md)
+    - [A08A Antiobesity preparations, excl. diet products](atc/A08A.md)
       - [amfepramone <sub>(0/0/0)</sub>](drugs/drug_amfepramone/)
       - [bupropion <sub>(1/0/0)</sub>](drugs/drug_bupropion/)
       - bupropion and naltrexone <sub>(0/0/0)</sub>
@@ -599,7 +599,7 @@
       - setmelanotide <sub>(0/0/0)</sub>
       - [sibutramine <sub>(0/1/0)</sub>](drugs/drug_sibutramine/)
       - [topiramate <sub>(3/4/0)</sub>](drugs/drug_topiramate/)
-    - [A09A](atc/A09A.md)
+    - [A09A Digestives, incl. enzymes](atc/A09A.md)
       - [betaine <sub>(0/2/0)</sub>](drugs/drug_betaine/)
       - [betaine hydrochloride <sub>(0/0/0)</sub>](drugs/drug_betaine_hydrochloride/)
       - [citric acid <sub>(0/0/0)</sub>](drugs/drug_citric_acid/)
@@ -612,8 +612,8 @@
       - [pepsin <sub>(0/0/0)</sub>](drugs/drug_pepsin/)
       - pepsin and acid preparations <sub>(0/0/0)</sub>
       - [tilactase <sub>(0/0/0)</sub>](drugs/drug_tilactase/)
-    - A10
-      - [A10A](atc/A10A.md)
+    - A10 Drugs used in diabetes
+      - [A10A Insulins & analogues](atc/A10A.md)
         - [insulin aspart <sub>(1/3/0)</sub>](drugs/drug_insulin_aspart/)
         - [insulin (beef) <sub>(0/0/0)</sub>](drugs/drug_insulin_beef/)
         - [insulin degludec <sub>(0/1/0)</sub>](drugs/drug_insulin_degludec/)
@@ -634,7 +634,7 @@
         - insulins and analogues for injection long acting a10ae30 <sub>(0/0/0)</sub>
         - [liraglutide <sub>(3/9/0)</sub>](drugs/drug_liraglutide/)
         - [lixisenatide <sub>(0/0/0)</sub>](drugs/drug_lixisenatide/)
-      - [A10B](atc/A10B.md)
+      - [A10B Blood glucose lowering drugs, excl. insulins](atc/A10B.md)
         - [acarbose <sub>(0/1/0)</sub>](drugs/drug_acarbose/)
         - [acetohexamide <sub>(0/0/0)</sub>](drugs/drug_acetohexamide/)
         - [albiglutide <sub>(0/0/0)</sub>](drugs/drug_albiglutide/)
@@ -731,19 +731,19 @@
         - [troglitazone <sub>(0/2/0)</sub>](drugs/drug_troglitazone/)
         - [vildagliptin <sub>(2/0/0)</sub>](drugs/drug_vildagliptin/)
         - [voglibose <sub>(0/1/0)</sub>](drugs/drug_voglibose/)
-      - [A10X](atc/A10X.md)
+      - [A10X Other drugs used in diabetes](atc/A10X.md)
         - donislecel <sub>(0/0/0)</sub>
         - teplizumab <sub>(0/0/0)</sub>
         - [tolrestat <sub>(0/0/0)</sub>](drugs/drug_tolrestat/)
-    - A11
-      - [A11A](atc/A11A.md)
+    - A11 Vitamins
+      - [A11A Multivitamins, combinations](atc/A11A.md)
         - [calcium <sub>(1/1/1)</sub>](drugs/drug_calcium/)
         - [iron <sub>(1/3/1)</sub>](drugs/drug_iron/)
         - multivitamins and calcium <sub>(0/0/0)</sub>
         - multivitamins and iron <sub>(0/0/0)</sub>
         - multivitamins and other minerals incl combinations <sub>(0/0/0)</sub>
         - multivitamins and trace elements <sub>(0/0/0)</sub>
-      - [A11C](atc/A11C.md)
+      - [A11C Vitamin A & D, incl. combinations of the two](atc/A11C.md)
         - [alfacalcidol <sub>(0/0/0)</sub>](drugs/drug_alfacalcidol/)
         - [betacarotene <sub>(1/0/0)</sub>](drugs/drug_betacarotene/)
         - [calcifediol <sub>(0/0/0)</sub>](drugs/drug_calcifediol/)
@@ -755,17 +755,17 @@
         - [retinol <sub>(2/0/0)</sub>](drugs/drug_retinol/)
         - [retinol (vit A) <sub>(0/0/0)</sub>](drugs/drug_retinol_vit_a/)
         - vitamin d and analogues a11cc20 <sub>(0/0/0)</sub>
-      - [A11D](atc/A11D.md)
+      - [A11D Vitamin B1, plain & in combination with vitamin B6 & B12](atc/A11D.md)
         - [benfotiamine <sub>(0/0/0)</sub>](drugs/drug_benfotiamine/)
         - sulbutiamine <sub>(0/0/0)</sub>
         - [thiamine <sub>(0/1/0)</sub>](drugs/drug_thiamine/)
         - [thiamine (vit B1) <sub>(0/0/0)</sub>](drugs/drug_thiamine_vit_b1/)
-      - [A11G](atc/A11G.md)
+      - [A11G Ascorbic acid (vitamin C), incl. combinations](atc/A11G.md)
         - [ascorbic acid <sub>(0/0/0)</sub>](drugs/drug_ascorbic_acid/)
         - [ascorbic acid (vit C) <sub>(1/0/0)</sub>](drugs/drug_ascorbic_acid_vit_c/)
         - ascorbic acid vit c and calcium <sub>(0/0/0)</sub>
         - [calcium <sub>(1/1/1)</sub>](drugs/drug_calcium/)
-      - [A11H](atc/A11H.md)
+      - [A11H Other plain vitamin preparations](atc/A11H.md)
         - [biotin <sub>(1/0/0)</sub>](drugs/drug_biotin/)
         - [calcium pantothenate <sub>(0/0/0)</sub>](drugs/drug_calcium_pantothenate/)
         - [dexpanthenol <sub>(0/0/0)</sub>](drugs/drug_dexpanthenol/)
@@ -780,8 +780,8 @@
         - [tocofersolan <sub>(0/0/0)</sub>](drugs/drug_tocofersolan/)
         - [tocopherol <sub>(0/0/0)</sub>](drugs/drug_tocopherol/)
         - [tocopherol (vit E) <sub>(0/0/0)</sub>](drugs/drug_tocopherol_vit_e/)
-    - A12
-      - [A12A](atc/A12A.md)
+    - A12 Mineral supplements
+      - [A12A Calcium](atc/A12A.md)
         - [calcium carbonate <sub>(0/1/0)</sub>](drugs/drug_calcium_carbonate/)
         - [calcium chloride <sub>(1/1/0)</sub>](drugs/drug_calcium_chloride/)
         - [calcium citrate <sub>(0/0/0)</sub>](drugs/drug_calcium_citrate/)
@@ -796,7 +796,7 @@
         - calcium laevulate <sub>(0/0/0)</sub>
         - calcium pangamate <sub>(0/0/0)</sub>
         - [calcium phosphate <sub>(0/0/0)</sub>](drugs/drug_calcium_phosphate/)
-      - [A12B](atc/A12B.md)
+      - [A12B Potassium](atc/A12B.md)
         - [potassium chloride <sub>(0/0/0)</sub>](drugs/drug_potassium_chloride/)
         - [potassium citrate <sub>(0/0/0)</sub>](drugs/drug_potassium_citrate/)
         - potassium combinations <sub>(0/0/0)</sub>
@@ -804,7 +804,7 @@
         - [potassium gluconate <sub>(0/0/0)</sub>](drugs/drug_potassium_gluconate/)
         - [potassium hydrogencarbonate <sub>(0/0/0)</sub>](drugs/drug_potassium_hydrogencarbonate/)
         - potassium hydrogentartrate <sub>(0/0/0)</sub>
-      - [A12C](atc/A12C.md)
+      - [A12C Other mineral supplements](atc/A12C.md)
         - fluoride combinations <sub>(0/0/0)</sub>
         - magnesium aspartate <sub>(0/0/0)</sub>
         - [magnesium chloride <sub>(0/0/0)</sub>](drugs/drug_magnesium_chloride/)
@@ -828,7 +828,7 @@
         - [zinc orotate <sub>(0/0/0)</sub>](drugs/drug_zinc_orotate/)
         - zinc protein complex <sub>(0/0/0)</sub>
         - [zinc sulfate <sub>(0/2/0)</sub>](drugs/drug_zinc_sulfate/)
-    - [A14A](atc/A14A.md)
+    - [A14A Anabolic steroids](atc/A14A.md)
       - androstanolone <sub>(0/0/0)</sub>
       - ethylestrenol <sub>(0/0/0)</sub>
       - metandienone <sub>(0/0/0)</sub>
@@ -841,7 +841,7 @@
       - prasterone <sub>(0/0/0)</sub>
       - quinbolone <sub>(0/0/0)</sub>
       - [stanozolol <sub>(0/0/0)</sub>](drugs/drug_stanozolol/)
-    - [A16A](atc/A16A.md)
+    - [A16A Other alimentary tract & metabolism products](atc/A16A.md)
       - [ademetionine <sub>(0/2/0)</sub>](drugs/drug_ademetionine/)
       - [agalsidase alfa <sub>(0/0/0)</sub>](drugs/drug_agalsidase_alfa/)
       - [agalsidase beta <sub>(0/0/0)</sub>](drugs/drug_agalsidase_beta/)
@@ -910,7 +910,7 @@
       - [zinc <sub>(1/0/0)</sub>](drugs/drug_zinc/)
       - [zinc acetate <sub>(0/0/0)</sub>](drugs/drug_zinc_acetate/)
   - **B Blood & blood-forming organs**
-    - [B01A](atc/B01A.md)
+    - [B01A Antithrombotic agents](atc/B01A.md)
       - [abciximab <sub>(0/4/0)</sub>](drugs/drug_abciximab/)
       - [acenocoumarol <sub>(5/2/13)</sub>](drugs/drug_acenocoumarol/)
       - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
@@ -991,8 +991,8 @@
       - [vorapaxar <sub>(0/1/0)</sub>](drugs/drug_vorapaxar/)
       - [warfarin <sub>(20/19/50)</sub>](drugs/drug_warfarin/)
       - [ximelagatran <sub>(1/1/0)</sub>](drugs/drug_ximelagatran/)
-    - B02
-      - [B02A](atc/B02A.md)
+    - B02 Antihemorrhagics
+      - [B02A Antifibrinolytics](atc/B02A.md)
         - [alfa1 antitrypsin <sub>(0/0/0)</sub>](drugs/drug_alfa1_antitrypsin/)
         - [aminocaproic acid <sub>(4/0/0)</sub>](drugs/drug_aminocaproic_acid/)
         - aminomethylbenzoic acid <sub>(0/0/0)</sub>
@@ -1000,7 +1000,7 @@
         - [camostat <sub>(1/1/0)</sub>](drugs/drug_camostat/)
         - [tranexamic acid <sub>(2/5/0)</sub>](drugs/drug_tranexamic_acid/)
         - [ulinastatin <sub>(0/0/0)</sub>](drugs/drug_ulinastatin/)
-      - [B02B](atc/B02B.md)
+      - [B02B Vitamin K & other hemostatics](atc/B02B.md)
         - absorbable gelatin sponge <sub>(0/0/0)</sub>
         - arvenacogene sanparvovec <sub>(0/0/0)</sub>
         - [avatrombopag <sub>(1/1/1)</sub>](drugs/drug_avatrombopag/)
@@ -1040,8 +1040,8 @@
         - [valoctocogene roxaparvovec <sub>(0/0/0)</sub>](drugs/drug_valoctocogene_roxaparvovec/)
         - [von Willebrand factor <sub>(6/4/0)</sub>](drugs/drug_von_willebrand_factor/)
         - von willebrand factor and coagulation factor viii in combination <sub>(0/0/0)</sub>
-    - B03
-      - [B03A](atc/B03A.md)
+    - B03 Antianemic preparations
+      - [B03A Iron preparations](atc/B03A.md)
         - chondroitin sulfate iron complex <sub>(0/0/0)</sub>
         - ferric acetyl transferrin <sub>(0/0/0)</sub>
         - [ferric hydroxide <sub>(0/0/0)</sub>](drugs/drug_ferric_hydroxide/)
@@ -1075,7 +1075,7 @@
         - iron vitamin b12 and folic acid <sub>(0/0/0)</sub>
         - [saccharated iron oxide <sub>(0/0/0)</sub>](drugs/drug_saccharated_iron_oxide/)
         - sodium feredetate <sub>(0/0/0)</sub>
-      - [B03B](atc/B03B.md)
+      - [B03B Vitamin B12 & folic acid](atc/B03B.md)
         - cobamamide <sub>(0/0/0)</sub>
         - [cyanocobalamin <sub>(0/0/0)</sub>](drugs/drug_cyanocobalamin/)
         - cyanocobalamin combinations <sub>(0/0/0)</sub>
@@ -1085,7 +1085,7 @@
         - [hydroxocobalamin <sub>(2/0/0)</sub>](drugs/drug_hydroxocobalamin/)
         - hydroxocobalamin combinations <sub>(0/0/0)</sub>
         - [mecobalamin <sub>(0/0/0)</sub>](drugs/drug_mecobalamin/)
-      - [B03X](atc/B03X.md)
+      - [B03X Other antianemic preparations](atc/B03X.md)
         - [daprodustat <sub>(1/1/0)</sub>](drugs/drug_daprodustat/)
         - [darbepoetin alfa <sub>(5/3/0)</sub>](drugs/drug_darbepoetin_alfa/)
         - efepoetin alfa <sub>(0/0/0)</sub>
@@ -1096,8 +1096,8 @@
         - [peginesatide <sub>(1/1/0)</sub>](drugs/drug_peginesatide/)
         - [roxadustat <sub>(6/2/0)</sub>](drugs/drug_roxadustat/)
         - [vadadustat <sub>(0/0/0)</sub>](drugs/drug_vadadustat/)
-    - B05
-      - [B05A](atc/B05A.md)
+    - B05 Blood substitutes & perfusion solutions
+      - [B05A Blood & related products](atc/B05A.md)
         - [albumin <sub>(0/0/0)</sub>](drugs/drug_albumin/)
         - [blood plasma <sub>(2/0/1)</sub>](drugs/drug_blood_plasma/)
         - [dextran <sub>(0/0/0)</sub>](drugs/drug_dextran/)
@@ -1112,7 +1112,7 @@
         - other plasma protein fractions <sub>(0/0/0)</sub>
         - stem cells from umbilical cord blood <sub>(0/0/0)</sub>
         - [thrombocytes <sub>(0/1/0)</sub>](drugs/drug_thrombocytes/)
-      - [B05B](atc/B05B.md)
+      - [B05B I.V. solutions](atc/B05B.md)
         - [amino acids <sub>(1/2/0)</sub>](drugs/drug_amino_acids/)
         - [carbamide <sub>(0/0/0)</sub>](drugs/drug_carbamide/)
         - [carbohydrates <sub>(0/0/0)</sub>](drugs/drug_carbohydrates/)
@@ -1124,7 +1124,7 @@
         - [protein hydrolysates <sub>(0/0/0)</sub>](drugs/drug_protein_hydrolysates/)
         - solutions for parenteral nutrition b05ba10 <sub>(0/0/0)</sub>
         - [trometamol <sub>(0/0/0)</sub>](drugs/drug_trometamol/)
-      - [B05C](atc/B05C.md)
+      - [B05C Irrigating solutions](atc/B05C.md)
         - antiinfectives b05ca10 <sub>(0/0/0)</sub>
         - [cetylpyridinium <sub>(0/11/0)</sub>](drugs/drug_cetylpyridinium/)
         - [chlorhexidine <sub>(0/1/0)</sub>](drugs/drug_chlorhexidine/)
@@ -1146,7 +1146,7 @@
         - [sorbitol <sub>(0/1/0)</sub>](drugs/drug_sorbitol/)
         - [sulfamethizole <sub>(0/0/0)</sub>](drugs/drug_sulfamethizole/)
         - [taurolidine <sub>(0/1/0)</sub>](drugs/drug_taurolidine/)
-      - [B05X](atc/B05X.md)
+      - [B05X I.V. solution additives](atc/B05X.md)
         - [alanyl glutamine <sub>(0/0/0)</sub>](drugs/drug_alanyl_glutamine/)
         - [ammonium chloride <sub>(0/3/0)</sub>](drugs/drug_ammonium_chloride/)
         - [arginine <sub>(1/2/0)</sub>](drugs/drug_arginine/)
@@ -1174,7 +1174,7 @@
         - [zinc <sub>(1/0/0)</sub>](drugs/drug_zinc/)
         - [zinc chloride <sub>(0/4/0)</sub>](drugs/drug_zinc_chloride/)
         - [zinc sulfate <sub>(0/2/0)</sub>](drugs/drug_zinc_sulfate/)
-    - B06
+    - B06 Other hematological agents
       - [B06A](atc/B06A.md)
         - [berotralstat <sub>(1/0/0)</sub>](drugs/drug_berotralstat/)
         - betibeglogene autotemcel <sub>(0/0/0)</sub>
@@ -1202,8 +1202,8 @@
       - [B06C](atc/B06C.md)
         - [conestat alfa <sub>(1/0/0)</sub>](drugs/drug_conestat_alfa/)
   - **C Cardiovascular system**
-    - C01
-      - [C01A](atc/C01A.md)
+    - C01 Cardiac therapy
+      - [C01A Cardiac glycosides](atc/C01A.md)
         - [acetyldigitoxin <sub>(0/0/0)</sub>](drugs/drug_acetyldigitoxin/)
         - [acetyldigoxin <sub>(0/0/0)</sub>](drugs/drug_acetyldigoxin/)
         - acetyldigoxin combinations <sub>(0/0/0)</sub>
@@ -1219,7 +1219,7 @@
         - peruvoside <sub>(0/0/0)</sub>
         - [proscillaridin <sub>(0/1/0)</sub>](drugs/drug_proscillaridin/)
         - proscillaridin combinations <sub>(0/0/0)</sub>
-      - [C01B](atc/C01B.md)
+      - [C01B Antiarrhythmics, class I & III](atc/C01B.md)
         - [ajmaline <sub>(2/9/0)</sub>](drugs/drug_ajmaline/)
         - [amiodarone <sub>(11/2/0)</sub>](drugs/drug_amiodarone/)
         - [aprindine <sub>(1/0/0)</sub>](drugs/drug_aprindine/)
@@ -1250,7 +1250,7 @@
         - [tedisamil <sub>(0/3/0)</sub>](drugs/drug_tedisamil/)
         - [tocainide <sub>(5/12/0)</sub>](drugs/drug_tocainide/)
         - [vernakalant <sub>(1/2/0)</sub>](drugs/drug_vernakalant/)
-      - [C01C](atc/C01C.md)
+      - [C01C Cardiac stimulants excl. cardiac glycosides](atc/C01C.md)
         - adrenergic and dopaminergic agents c01ca30 <sub>(0/0/0)</sub>
         - [amezinium metilsulfate <sub>(0/0/0)</sub>](drugs/drug_amezinium_metilsulfate/)
         - [amrinone <sub>(1/3/0)</sub>](drugs/drug_amrinone/)
@@ -1289,7 +1289,7 @@
         - [prenalterol <sub>(0/1/0)</sub>](drugs/drug_prenalterol/)
         - [theodrenaline <sub>(0/3/0)</sub>](drugs/drug_theodrenaline/)
         - [xamoterol <sub>(0/0/0)</sub>](drugs/drug_xamoterol/)
-      - [C01D](atc/C01D.md)
+      - [C01D Vasodilators used in cardiac diseases](atc/C01D.md)
         - [benziodarone <sub>(0/2/0)</sub>](drugs/drug_benziodarone/)
         - benziodarone combinations <sub>(0/0/0)</sub>
         - carbocromen <sub>(0/0/0)</sub>
@@ -1333,7 +1333,7 @@
         - trolnitrate <sub>(0/0/0)</sub>
         - trolnitrate combinations <sub>(0/0/0)</sub>
         - [vericiguat <sub>(2/0/0)</sub>](drugs/drug_vericiguat/)
-      - [C01E](atc/C01E.md)
+      - [C01E Other cardiac preparations](atc/C01E.md)
         - [acadesine <sub>(0/0/0)</sub>](drugs/drug_acadesine/)
         - [acoramidis <sub>(0/0/0)</sub>](drugs/drug_acoramidis/)
         - [adenosine <sub>(0/2/0)</sub>](drugs/drug_adenosine/)
@@ -1354,8 +1354,8 @@
         - [tiracizine <sub>(0/0/0)</sub>](drugs/drug_tiracizine/)
         - [trimetazidine <sub>(0/0/0)</sub>](drugs/drug_trimetazidine/)
         - [ubidecarenone <sub>(1/0/0)</sub>](drugs/drug_ubidecarenone/)
-    - C02
-      - [C02A](atc/C02A.md)
+    - C02 Antihypertensives
+      - [C02A Antiadrenergic agents, centrally acting](atc/C02A.md)
         - bietaserpine <sub>(0/0/0)</sub>
         - bietaserpine combinations <sub>(0/0/0)</sub>
         - [clonidine <sub>(3/8/0)</sub>](drugs/drug_clonidine/)
@@ -1374,10 +1374,10 @@
         - reserpine combinations <sub>(0/0/0)</sub>
         - [rilmenidine <sub>(0/0/0)</sub>](drugs/drug_rilmenidine/)
         - tolonidine <sub>(0/0/0)</sub>
-      - [C02B](atc/C02B.md)
+      - [C02B Antiadrenergic agents, ganglion-blocking](atc/C02B.md)
         - [mecamylamine <sub>(0/4/0)</sub>](drugs/drug_mecamylamine/)
         - [trimetaphan <sub>(0/0/0)</sub>](drugs/drug_trimetaphan/)
-      - [C02C](atc/C02C.md)
+      - [C02C Antiadrenergic agents, peripherally acting](atc/C02C.md)
         - [betanidine <sub>(0/0/0)</sub>](drugs/drug_betanidine/)
         - [debrisoquine <sub>(0/0/0)</sub>](drugs/drug_debrisoquine/)
         - [doxazosin <sub>(14/9/1)</sub>](drugs/drug_doxazosin/)
@@ -1390,7 +1390,7 @@
         - [prazosin <sub>(3/0/0)</sub>](drugs/drug_prazosin/)
         - [trimazosin <sub>(2/0/0)</sub>](drugs/drug_trimazosin/)
         - [urapidil <sub>(0/0/0)</sub>](drugs/drug_urapidil/)
-      - [C02D](atc/C02D.md)
+      - [C02D Arteriolar smooth muscle, agents acting on](atc/C02D.md)
         - cadralazine <sub>(0/0/0)</sub>
         - [diazoxide <sub>(0/0/0)</sub>](drugs/drug_diazoxide/)
         - [dihydralazine <sub>(0/0/0)</sub>](drugs/drug_dihydralazine/)
@@ -1399,7 +1399,7 @@
         - [minoxidil <sub>(0/0/0)</sub>](drugs/drug_minoxidil/)
         - [nitroprusside <sub>(0/4/0)</sub>](drugs/drug_nitroprusside/)
         - [pinacidil <sub>(0/2/0)</sub>](drugs/drug_pinacidil/)
-      - [C02K](atc/C02K.md)
+      - [C02K Other antihypertensives](atc/C02K.md)
         - [ambrisentan <sub>(2/0/0)</sub>](drugs/drug_ambrisentan/)
         - ambrisentan and tadalafil <sub>(0/0/0)</sub>
         - [aprocitentan <sub>(0/1/0)</sub>](drugs/drug_aprocitentan/)
@@ -1415,7 +1415,7 @@
         - [sotatercept <sub>(1/4/0)</sub>](drugs/drug_sotatercept/)
         - [tadalafil <sub>(3/7/0)</sub>](drugs/drug_tadalafil/)
         - [veratrum <sub>(0/0/0)</sub>](drugs/drug_veratrum/)
-      - [C02L](atc/C02L.md)
+      - [C02L Antihypertensives & diuretics in combination](atc/C02L.md)
         - bietaserpine and diuretics <sub>(0/0/0)</sub>
         - [clonidine <sub>(3/8/0)</sub>](drugs/drug_clonidine/)
         - clonidine and diuretics <sub>(0/0/0)</sub>
@@ -1453,8 +1453,8 @@
         - [syrosingopine <sub>(0/0/0)</sub>](drugs/drug_syrosingopine/)
         - syrosingopine and diuretics <sub>(0/0/0)</sub>
         - veratrum and diuretics <sub>(0/0/0)</sub>
-    - C03
-      - [C03A](atc/C03A.md)
+    - C03 Diuretics
+      - [C03A Low-ceiling diuretics, thiazides](atc/C03A.md)
         - [bendroflumethiazide <sub>(2/0/0)</sub>](drugs/drug_bendroflumethiazide/)
         - bendroflumethiazide and potassium <sub>(0/0/0)</sub>
         - [chlorothiazide <sub>(0/0/0)</sub>](drugs/drug_chlorothiazide/)
@@ -1478,7 +1478,7 @@
         - [potassium <sub>(1/0/0)</sub>](drugs/drug_potassium/)
         - [trichlormethiazide <sub>(0/0/0)</sub>](drugs/drug_trichlormethiazide/)
         - trichlormethiazide and potassium <sub>(0/0/0)</sub>
-      - [C03B](atc/C03B.md)
+      - [C03B Low-ceiling diuretics, excl. thiazides](atc/C03B.md)
         - [chlortalidone <sub>(1/0/0)</sub>](drugs/drug_chlortalidone/)
         - chlortalidone and potassium <sub>(0/0/0)</sub>
         - [cicletanine <sub>(0/0/0)</sub>](drugs/drug_cicletanine/)
@@ -1500,7 +1500,7 @@
         - quinethazone and potassium <sub>(0/0/0)</sub>
         - [theobromine <sub>(0/0/0)</sub>](drugs/drug_theobromine/)
         - [xipamide <sub>(0/0/0)</sub>](drugs/drug_xipamide/)
-      - [C03C](atc/C03C.md)
+      - [C03C High-ceiling diuretics](atc/C03C.md)
         - [bumetanide <sub>(1/0/0)</sub>](drugs/drug_bumetanide/)
         - bumetanide and potassium <sub>(0/0/0)</sub>
         - [etacrynic acid <sub>(0/0/0)</sub>](drugs/drug_etacrynic_acid/)
@@ -1512,7 +1512,7 @@
         - [potassium <sub>(1/0/0)</sub>](drugs/drug_potassium/)
         - [tienilic acid <sub>(0/0/0)</sub>](drugs/drug_tienilic_acid/)
         - [torasemide <sub>(1/0/0)</sub>](drugs/drug_torasemide/)
-      - [C03D](atc/C03D.md)
+      - [C03D Aldosterone antagonists & other potassium-sparing agents](atc/C03D.md)
         - [amiloride <sub>(0/1/0)</sub>](drugs/drug_amiloride/)
         - [canrenone <sub>(14/0/0)</sub>](drugs/drug_canrenone/)
         - [eplerenone <sub>(1/6/0)</sub>](drugs/drug_eplerenone/)
@@ -1521,7 +1521,7 @@
         - [potassium canrenoate <sub>(3/0/0)</sub>](drugs/drug_potassium_canrenoate/)
         - [spironolactone <sub>(12/0/0)</sub>](drugs/drug_spironolactone/)
         - [triamterene <sub>(1/2/0)</sub>](drugs/drug_triamterene/)
-      - [C03E](atc/C03E.md)
+      - [C03E Diuretics & potassium-sparing agents in combination](atc/C03E.md)
         - altizide and potassium sparing agents <sub>(0/0/0)</sub>
         - [bendroflumethiazide <sub>(2/0/0)</sub>](drugs/drug_bendroflumethiazide/)
         - bendroflumethiazide and potassium sparing agents <sub>(0/0/0)</sub>
@@ -1544,10 +1544,10 @@
         - torasemide and potassium sparing agents <sub>(0/0/0)</sub>
         - [trichlormethiazide <sub>(0/0/0)</sub>](drugs/drug_trichlormethiazide/)
         - trichlormethiazide and potassium sparing agents <sub>(0/0/0)</sub>
-      - [C03X](atc/C03X.md)
+      - [C03X Other diuretics](atc/C03X.md)
         - [conivaptan <sub>(0/0/0)</sub>](drugs/drug_conivaptan/)
         - [tolvaptan <sub>(8/3/1)</sub>](drugs/drug_tolvaptan/)
-    - [C04A](atc/C04A.md)
+    - [C04A Peripheral vasodilators](atc/C04A.md)
       - azapetine <sub>(0/0/0)</sub>
       - [bamethan <sub>(0/0/0)</sub>](drugs/drug_bamethan/)
       - [bencyclane <sub>(0/0/0)</sub>](drugs/drug_bencyclane/)
@@ -1585,8 +1585,8 @@
       - [vincamine <sub>(0/0/0)</sub>](drugs/drug_vincamine/)
       - visnadine <sub>(0/0/0)</sub>
       - xantinol nicotinate <sub>(0/0/0)</sub>
-    - C05
-      - [C05A](atc/C05A.md)
+    - C05 Vasoprotectives
+      - [C05A Agents for treatment of hemorrhoids & anal fissures for topical use](atc/C05A.md)
         - aluminium preparations <sub>(0/0/0)</sub>
         - [benzocaine <sub>(0/1/0)</sub>](drugs/drug_benzocaine/)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
@@ -1613,7 +1613,7 @@
         - tribenoside <sub>(0/0/0)</sub>
         - [zinc <sub>(1/0/0)</sub>](drugs/drug_zinc/)
         - [zinc preparations <sub>(1/0/0)</sub>](drugs/drug_zinc_preparations/)
-      - [C05B](atc/C05B.md)
+      - [C05B Antivaricose therapy](atc/C05B.md)
         - [calcium dobesilate <sub>(0/2/0)</sub>](drugs/drug_calcium_dobesilate/)
         - calcium dobesilate combinations <sub>(0/0/0)</sub>
         - glucose combinations <sub>(0/0/0)</sub>
@@ -1628,7 +1628,7 @@
         - polidocanol <sub>(0/0/0)</sub>
         - sodium apolate <sub>(0/0/0)</sub>
         - sodium tetradecyl sulfate <sub>(0/0/0)</sub>
-      - [C05C](atc/C05C.md)
+      - [C05C Capillary stabilizing agents](atc/C05C.md)
         - [diosmin <sub>(0/0/0)</sub>](drugs/drug_diosmin/)
         - diosmin combinations <sub>(0/0/0)</sub>
         - hidrosmin <sub>(0/0/0)</sub>
@@ -1639,7 +1639,7 @@
         - rutoside combinations <sub>(0/0/0)</sub>
         - [troxerutin <sub>(0/0/0)</sub>](drugs/drug_troxerutin/)
         - troxerutin combinations <sub>(0/0/0)</sub>
-    - C07
+    - C07 Beta blocking agents
       - [C07A](atc/C07A.md)
         - [acebutolol <sub>(0/3/0)</sub>](drugs/drug_acebutolol/)
         - [alprenolol <sub>(0/0/0)</sub>](drugs/drug_alprenolol/)
@@ -1671,7 +1671,7 @@
         - [talinolol <sub>(0/0/0)</sub>](drugs/drug_talinolol/)
         - [tertatolol <sub>(0/0/0)</sub>](drugs/drug_tertatolol/)
         - [timolol <sub>(2/3/1)</sub>](drugs/drug_timolol/)
-      - [C07B](atc/C07B.md)
+      - [C07B Beta blocking agents & thiazides](atc/C07B.md)
         - [acebutolol <sub>(0/3/0)</sub>](drugs/drug_acebutolol/)
         - acebutolol and thiazides <sub>(0/0/0)</sub>
         - [atenolol <sub>(3/7/1)</sub>](drugs/drug_atenolol/)
@@ -1699,7 +1699,7 @@
         - sotalol and thiazides <sub>(0/0/0)</sub>
         - [timolol <sub>(2/3/1)</sub>](drugs/drug_timolol/)
         - timolol and thiazides <sub>(0/0/0)</sub>
-      - [C07C](atc/C07C.md)
+      - [C07C Beta blocking agents & other diuretics](atc/C07C.md)
         - [atenolol <sub>(3/7/1)</sub>](drugs/drug_atenolol/)
         - atenolol and other diuretics <sub>(0/0/0)</sub>
         - atenolol and other diuretics combinations <sub>(0/0/0)</sub>
@@ -1715,7 +1715,7 @@
         - penbutolol and other diuretics <sub>(0/0/0)</sub>
         - [pindolol <sub>(0/0/0)</sub>](drugs/drug_pindolol/)
         - pindolol and other diuretics <sub>(0/0/0)</sub>
-      - [C07F](atc/C07F.md)
+      - [C07F Beta blocking agents, other combinations](atc/C07F.md)
         - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - [atenolol <sub>(3/7/1)</sub>](drugs/drug_atenolol/)
@@ -1739,8 +1739,8 @@
         - propranolol and other combinations <sub>(0/0/0)</sub>
         - [sotalol <sub>(3/8/0)</sub>](drugs/drug_sotalol/)
         - sotalol and acetylsalicylic acid <sub>(0/0/0)</sub>
-    - C08
-      - [C08C](atc/C08C.md)
+    - C08 Calcium channel blockers
+      - [C08C Selective calcium channel blockers with mainly vascular effects](atc/C08C.md)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - amlodipine and celecoxib <sub>(0/0/0)</sub>
         - [barnidipine <sub>(0/0/0)</sub>](drugs/drug_barnidipine/)
@@ -1762,24 +1762,24 @@
         - [nimodipine <sub>(1/0/0)</sub>](drugs/drug_nimodipine/)
         - [nisoldipine <sub>(0/0/0)</sub>](drugs/drug_nisoldipine/)
         - [nitrendipine <sub>(0/1/0)</sub>](drugs/drug_nitrendipine/)
-      - [C08D](atc/C08D.md)
+      - [C08D Selective calcium channel blockers with direct cardiac effects](atc/C08D.md)
         - [diltiazem <sub>(3/2/0)</sub>](drugs/drug_diltiazem/)
         - [etripamil <sub>(0/0/0)</sub>](drugs/drug_etripamil/)
         - [gallopamil <sub>(0/1/0)</sub>](drugs/drug_gallopamil/)
         - [verapamil <sub>(0/1/0)</sub>](drugs/drug_verapamil/)
         - verapamil combinations <sub>(0/0/0)</sub>
-      - [C08E](atc/C08E.md)
+      - [C08E Non-selective calcium channel blockers](atc/C08E.md)
         - [bepridil <sub>(0/0/0)</sub>](drugs/drug_bepridil/)
         - [fendiline <sub>(0/0/0)</sub>](drugs/drug_fendiline/)
         - [lidoflazine <sub>(0/0/0)</sub>](drugs/drug_lidoflazine/)
         - [perhexiline <sub>(0/4/0)</sub>](drugs/drug_perhexiline/)
-      - [C08G](atc/C08G.md)
+      - [C08G Calcium channel blockers & diuretics](atc/C08G.md)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - amlodipine and diuretics <sub>(0/0/0)</sub>
         - [nifedipine <sub>(3/4/0)</sub>](drugs/drug_nifedipine/)
         - nifedipine and diuretics <sub>(0/0/0)</sub>
-    - C09
-      - [C09A](atc/C09A.md)
+    - C09 Agents acting on the renin-angiotensin system
+      - [C09A ACE inhibitors, plain](atc/C09A.md)
         - [benazepril <sub>(0/1/2)</sub>](drugs/drug_benazepril/)
         - [captopril <sub>(4/3/1)</sub>](drugs/drug_captopril/)
         - [cilazapril <sub>(10/8/0)</sub>](drugs/drug_cilazapril/)
@@ -1796,7 +1796,7 @@
         - [temocapril <sub>(0/0/0)</sub>](drugs/drug_temocapril/)
         - [trandolapril <sub>(0/0/0)</sub>](drugs/drug_trandolapril/)
         - [zofenopril <sub>(0/0/0)</sub>](drugs/drug_zofenopril/)
-      - [C09B](atc/C09B.md)
+      - [C09B ACE inhibitors, combinations](atc/C09B.md)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - [benazepril <sub>(0/1/2)</sub>](drugs/drug_benazepril/)
         - benazepril and amlodipine <sub>(0/0/0)</sub>
@@ -1849,7 +1849,7 @@
         - zofenopril and amlodipine <sub>(0/0/0)</sub>
         - zofenopril and diuretics <sub>(0/0/0)</sub>
         - zofenopril and nebivolol <sub>(0/0/0)</sub>
-      - [C09C](atc/C09C.md)
+      - [C09C Angiotensin II receptor blockers (ARBs), plain](atc/C09C.md)
         - [azilsartan medoxomil <sub>(1/0/0)</sub>](drugs/drug_azilsartan_medoxomil/)
         - [candesartan <sub>(2/0/0)</sub>](drugs/drug_candesartan/)
         - [eprosartan <sub>(0/1/0)</sub>](drugs/drug_eprosartan/)
@@ -1861,7 +1861,7 @@
         - [tasosartan <sub>(0/0/0)</sub>](drugs/drug_tasosartan/)
         - [telmisartan <sub>(15/11/3)</sub>](drugs/drug_telmisartan/)
         - [valsartan <sub>(0/2/1)</sub>](drugs/drug_valsartan/)
-      - [C09D](atc/C09D.md)
+      - [C09D Angiotensin II receptor blockers (ARBs), combinations](atc/C09D.md)
         - [aliskiren <sub>(0/0/0)</sub>](drugs/drug_aliskiren/)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - [azilsartan medoxomil <sub>(1/0/0)</sub>](drugs/drug_azilsartan_medoxomil/)
@@ -1904,7 +1904,7 @@
         - valsartan and lercanidipine <sub>(0/0/0)</sub>
         - valsartan and nebivolol <sub>(0/0/0)</sub>
         - valsartan and sacubitril <sub>(0/0/0)</sub>
-      - [C09X](atc/C09X.md)
+      - [C09X Other agents acting on the renin-angiotensin system](atc/C09X.md)
         - [aliskiren <sub>(0/0/0)</sub>](drugs/drug_aliskiren/)
         - aliskiren amlodipine and hydrochlorothiazide <sub>(0/0/0)</sub>
         - aliskiren and amlodipine <sub>(0/0/0)</sub>
@@ -1913,8 +1913,8 @@
         - [hydrochlorothiazide <sub>(15/6/5)</sub>](drugs/drug_hydrochlorothiazide/)
         - [remikiren <sub>(0/0/0)</sub>](drugs/drug_remikiren/)
         - [sparsentan <sub>(1/0/0)</sub>](drugs/drug_sparsentan/)
-    - C10
-      - [C10A](atc/C10A.md)
+    - C10 Lipid modifying agents
+      - [C10A Lipid modifying agents, plain](atc/C10A.md)
         - [acipimox <sub>(0/0/0)</sub>](drugs/drug_acipimox/)
         - alipogene tiparvovec <sub>(0/0/0)</sub>
         - [alirocumab <sub>(3/1/0)</sub>](drugs/drug_alirocumab/)
@@ -1963,7 +1963,7 @@
         - [simvastatin <sub>(13/7/6)</sub>](drugs/drug_simvastatin/)
         - tiadenol <sub>(0/0/0)</sub>
         - volanesorsen <sub>(0/0/0)</sub>
-      - [C10B](atc/C10B.md)
+      - [C10B Lipid modifying agents, combinations](atc/C10B.md)
         - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
         - [amlodipine <sub>(24/19/2)</sub>](drugs/drug_amlodipine/)
         - [atorvastatin <sub>(9/12/5)</sub>](drugs/drug_atorvastatin/)
@@ -2023,8 +2023,8 @@
         - [telmisartan <sub>(15/11/3)</sub>](drugs/drug_telmisartan/)
         - [valsartan <sub>(0/2/1)</sub>](drugs/drug_valsartan/)
   - **D Dermatologicals**
-    - D01
-      - [D01A](atc/D01A.md)
+    - D01 Antifungals for dermatological use
+      - [D01A Antifungals for topical use](atc/D01A.md)
         - 2 4 chlorphenoxy ethanol <sub>(0/0/0)</sub>
         - amorolfine <sub>(0/0/0)</sub>
         - antibiotics in combination with corticosteroids <sub>(0/0/0)</sub>
@@ -2081,21 +2081,21 @@
         - tribromometacresol <sub>(0/0/0)</sub>
         - [undecylenic acid <sub>(0/0/0)</sub>](drugs/drug_undecylenic_acid/)
         - undecylenic acid combinations <sub>(0/0/0)</sub>
-      - [D01B](atc/D01B.md)
+      - [D01B Antifungals for systemic use](atc/D01B.md)
         - [fosravuconazole <sub>(0/0/0)</sub>](drugs/drug_fosravuconazole/)
         - [griseofulvin <sub>(0/0/0)</sub>](drugs/drug_griseofulvin/)
         - [terbinafine <sub>(0/0/0)</sub>](drugs/drug_terbinafine/)
-    - D02
+    - D02 Emollients & protectives
       - [D02A](atc/D02A.md)
         - [carbamide <sub>(0/0/0)</sub>](drugs/drug_carbamide/)
         - carbamide combinations <sub>(0/0/0)</sub>
-      - [D02B](atc/D02B.md)
+      - [D02B Protectives against uv-radiation](atc/D02B.md)
         - afamelanotide <sub>(0/0/0)</sub>
         - [aminobenzoic acid <sub>(0/0/0)</sub>](drugs/drug_aminobenzoic_acid/)
         - [betacarotene <sub>(1/0/0)</sub>](drugs/drug_betacarotene/)
         - octinoxate <sub>(0/0/0)</sub>
-    - D03
-      - [D03A](atc/D03A.md)
+    - D03 Preparations for treatment of wounds & ulcers
+      - [D03A Cicatrizants](atc/D03A.md)
         - [becaplermin <sub>(0/4/0)</sub>](drugs/drug_becaplermin/)
         - beremagene geperpavec <sub>(0/0/0)</sub>
         - betulae cortex <sub>(0/0/0)</sub>
@@ -2111,12 +2111,12 @@
         - sodium chlorite <sub>(0/0/0)</sub>
         - trafermin <sub>(0/0/0)</sub>
         - [trolamine <sub>(0/0/0)</sub>](drugs/drug_trolamine/)
-      - [D03B](atc/D03B.md)
+      - [D03B Enzymes](atc/D03B.md)
         - bromelains <sub>(0/0/0)</sub>
         - collagenase <sub>(0/0/0)</sub>
         - collagenase combinations <sub>(0/0/0)</sub>
         - [trypsin <sub>(0/0/0)</sub>](drugs/drug_trypsin/)
-    - [D04A](atc/D04A.md)
+    - [D04A Antipruritics, incl. antihistamines, anesthetics, etc.](atc/D04A.md)
       - [bamipine <sub>(1/0/0)</sub>](drugs/drug_bamipine/)
       - [benzocaine <sub>(0/1/0)</sub>](drugs/drug_benzocaine/)
       - chloropyramine <sub>(0/0/0)</sub>
@@ -2140,8 +2140,8 @@
       - thonzylamine <sub>(0/0/0)</sub>
       - tolpropamine <sub>(0/0/0)</sub>
       - [tripelennamine <sub>(1/0/0)</sub>](drugs/drug_tripelennamine/)
-    - D05
-      - [D05A](atc/D05A.md)
+    - D05 Antipsoriatics
+      - [D05A Antipsoriatics for topical use](atc/D05A.md)
         - calcipotriol <sub>(0/0/0)</sub>
         - calcipotriol combinations <sub>(0/0/0)</sub>
         - [calcitriol <sub>(0/1/0)</sub>](drugs/drug_calcitriol/)
@@ -2156,14 +2156,14 @@
         - tazarotene and ulobetasol <sub>(0/0/0)</sub>
         - trioxysalen <sub>(0/0/0)</sub>
         - [ulobetasol <sub>(0/0/0)</sub>](drugs/drug_ulobetasol/)
-      - [D05B](atc/D05B.md)
+      - [D05B Antipsoriatics for systemic use](atc/D05B.md)
         - [acitretin <sub>(0/0/0)</sub>](drugs/drug_acitretin/)
         - [bergapten <sub>(0/0/0)</sub>](drugs/drug_bergapten/)
         - etretinate <sub>(0/0/0)</sub>
         - fumaric acid derivatives combinations <sub>(0/0/0)</sub>
         - [methoxsalen <sub>(0/1/0)</sub>](drugs/drug_methoxsalen/)
-    - D06
-      - [D06A](atc/D06A.md)
+    - D06 Antibiotics & chemotherapeutics for dermatological use
+      - [D06A Antibiotics for topical use](atc/D06A.md)
         - [amikacin <sub>(13/14/5)</sub>](drugs/drug_amikacin/)
         - bacitracin <sub>(0/0/0)</sub>
         - [chloramphenicol <sub>(5/9/0)</sub>](drugs/drug_chloramphenicol/)
@@ -2181,7 +2181,7 @@
         - [tetracycline <sub>(5/8/0)</sub>](drugs/drug_tetracycline/)
         - tyrothricin <sub>(0/0/0)</sub>
         - virginiamycin <sub>(0/0/0)</sub>
-      - [D06B](atc/D06B.md)
+      - [D06B Chemotherapeutics for topical use](atc/D06B.md)
         - [aciclovir <sub>(2/0/0)</sub>](drugs/drug_aciclovir/)
         - aciclovir combinations <sub>(0/0/0)</sub>
         - berdazimer sodium <sub>(0/0/0)</sub>
@@ -2206,8 +2206,8 @@
         - [sulfathiazole <sub>(1/1/0)</sub>](drugs/drug_sulfathiazole/)
         - tirbanibulin <sub>(0/0/0)</sub>
         - tromantadine <sub>(0/0/0)</sub>
-    - D07
-      - [D07A](atc/D07A.md)
+    - D07 Corticosteroids, dermatological preparations
+      - [D07A Corticosteroids, plain](atc/D07A.md)
         - [alclometasone <sub>(0/0/0)</sub>](drugs/drug_alclometasone/)
         - amcinonide <sub>(0/0/0)</sub>
         - [beclometasone <sub>(0/0/0)</sub>](drugs/drug_beclometasone/)
@@ -2246,7 +2246,7 @@
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - [ulobetasol <sub>(0/0/0)</sub>](drugs/drug_ulobetasol/)
-      - [D07B](atc/D07B.md)
+      - [D07B Corticosteroids, combinations with antiseptics](atc/D07B.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - betamethasone and antiseptics <sub>(0/0/0)</sub>
         - [desonide <sub>(0/0/0)</sub>](drugs/drug_desonide/)
@@ -2266,7 +2266,7 @@
         - prednisolone and antiseptics <sub>(0/0/0)</sub>
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - triamcinolone and antiseptics <sub>(0/0/0)</sub>
-      - [D07C](atc/D07C.md)
+      - [D07C Corticosteroids, combinations with antibiotics](atc/D07C.md)
         - beclometasone and antibiotics <sub>(0/0/0)</sub>
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - betamethasone and antibiotics <sub>(0/0/0)</sub>
@@ -2293,7 +2293,7 @@
         - prednisolone and antibiotics <sub>(0/0/0)</sub>
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - triamcinolone and antibiotics <sub>(0/0/0)</sub>
-      - [D07X](atc/D07X.md)
+      - [D07X Corticosteroids, other combinations](atc/D07X.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - [dexamethasone <sub>(4/6/0)</sub>](drugs/drug_dexamethasone/)
         - [flumetasone <sub>(0/0/0)</sub>](drugs/drug_flumetasone/)
@@ -2303,7 +2303,7 @@
         - [mometasone <sub>(0/10/0)</sub>](drugs/drug_mometasone/)
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
-    - [D08A](atc/D08A.md)
+    - [D08A Antiseptics & disinfectants](atc/D08A.md)
       - [aminoacridine <sub>(0/6/0)</sub>](drugs/drug_aminoacridine/)
       - [benzalkonium <sub>(0/11/0)</sub>](drugs/drug_benzalkonium/)
       - [benzethonium <sub>(0/8/0)</sub>](drugs/drug_benzethonium/)
@@ -2361,7 +2361,7 @@
       - tosylchloramide <sub>(0/0/0)</sub>
       - tosylchloramide sodium <sub>(0/0/0)</sub>
       - [triclosan <sub>(1/3/0)</sub>](drugs/drug_triclosan/)
-    - [D09A](atc/D09A.md)
+    - [D09A Medicated dressings](atc/D09A.md)
       - aluminium chlorohydrate <sub>(0/0/0)</sub>
       - [benzalkonium <sub>(0/11/0)</sub>](drugs/drug_benzalkonium/)
       - benzododecinium <sub>(0/0/0)</sub>
@@ -2377,8 +2377,8 @@
       - [triclosan <sub>(1/3/0)</sub>](drugs/drug_triclosan/)
       - zinc bandage with supplements <sub>(0/0/0)</sub>
       - zinc bandage without supplements <sub>(0/0/0)</sub>
-    - D10
-      - [D10A](atc/D10A.md)
+    - D10 Anti-acne preparations
+      - [D10A Anti-acne preparations for topical use](atc/D10A.md)
         - [adapalene <sub>(0/0/0)</sub>](drugs/drug_adapalene/)
         - adapalene combinations <sub>(0/0/0)</sub>
         - [aluminium chloride <sub>(0/0/0)</sub>](drugs/drug_aluminium_chloride/)
@@ -2413,10 +2413,10 @@
         - tretinoin <sub>(0/0/0)</sub>
         - tretinoin combinations <sub>(0/0/0)</sub>
         - trifarotene <sub>(0/0/0)</sub>
-      - [D10B](atc/D10B.md)
+      - [D10B Anti-acne preparations for systemic use](atc/D10B.md)
         - ichtasol <sub>(0/0/0)</sub>
         - [isotretinoin <sub>(2/0/0)</sub>](drugs/drug_isotretinoin/)
-    - [D11A](atc/D11A.md)
+    - [D11A Other dermatological preparations](atc/D11A.md)
       - [abrocitinib <sub>(1/2/0)</sub>](drugs/drug_abrocitinib/)
       - [alitretinoin <sub>(0/1/0)</sub>](drugs/drug_alitretinoin/)
       - aminobenzoate potassium <sub>(0/0/0)</sub>
@@ -2462,7 +2462,7 @@
       - [tralokinumab <sub>(1/0/0)</sub>](drugs/drug_tralokinumab/)
       - xenysalate <sub>(0/0/0)</sub>
   - **G Genito-urinary system & sex hormones**
-    - [G01A](atc/G01A.md)
+    - [G01A Antiinfectives & antiseptics, excl. combinations with corticosteroids](atc/G01A.md)
       - [acetic acid <sub>(0/3/0)</sub>](drugs/drug_acetic_acid/)
       - [amphotericin B <sub>(2/0/0)</sub>](drugs/drug_amphotericin_b/)
       - [ascorbic acid <sub>(0/0/0)</sub>](drugs/drug_ascorbic_acid/)
@@ -2509,8 +2509,8 @@
       - terconazole <sub>(0/0/0)</sub>
       - [tinidazole <sub>(0/0/0)</sub>](drugs/drug_tinidazole/)
       - [tioconazole <sub>(0/3/0)</sub>](drugs/drug_tioconazole/)
-    - G02
-      - [G02A](atc/G02A.md)
+    - G02 Other gynecologicals
+      - [G02A Uterotonics](atc/G02A.md)
         - [carboprost <sub>(0/0/0)</sub>](drugs/drug_carboprost/)
         - dinoprost <sub>(0/0/0)</sub>
         - dinoprostone <sub>(0/0/0)</sub>
@@ -2542,8 +2542,8 @@
         - [quinagolide <sub>(0/0/0)</sub>](drugs/drug_quinagolide/)
         - [ritodrine <sub>(0/0/0)</sub>](drugs/drug_ritodrine/)
         - [terguride <sub>(0/1/0)</sub>](drugs/drug_terguride/)
-    - G03
-      - [G03A](atc/G03A.md)
+    - G03 Sex hormones & modulators of the genital system
+      - [G03A Hormonal contraceptives for systemic use](atc/G03A.md)
         - [chlormadinone <sub>(0/0/0)</sub>](drugs/drug_chlormadinone/)
         - chlormadinone and ethinylestradiol <sub>(0/0/0)</sub>
         - [desogestrel <sub>(0/6/0)</sub>](drugs/drug_desogestrel/)
@@ -2585,12 +2585,12 @@
         - quingestanol <sub>(0/0/0)</sub>
         - quingestanol and ethinylestradiol <sub>(0/0/0)</sub>
         - ulipristal <sub>(0/0/0)</sub>
-      - [G03B](atc/G03B.md)
+      - [G03B Androgens](atc/G03B.md)
         - fluoxymesterone <sub>(0/0/0)</sub>
         - mesterolone <sub>(0/0/0)</sub>
         - [methyltestosterone <sub>(0/0/0)</sub>](drugs/drug_methyltestosterone/)
         - [testosterone <sub>(1/2/0)</sub>](drugs/drug_testosterone/)
-      - [G03C](atc/G03C.md)
+      - [G03C Estrogens](atc/G03C.md)
         - [bazedoxifene <sub>(0/0/1)</sub>](drugs/drug_bazedoxifene/)
         - chlorotrianisene <sub>(0/0/0)</sub>
         - conjugated estrogens <sub>(0/0/0)</sub>
@@ -2607,7 +2607,7 @@
         - moxestrol <sub>(0/0/0)</sub>
         - promestriene <sub>(0/0/0)</sub>
         - [tibolone <sub>(0/2/0)</sub>](drugs/drug_tibolone/)
-      - [G03D](atc/G03D.md)
+      - [G03D Progestogens](atc/G03D.md)
         - allylestrenol <sub>(0/0/0)</sub>
         - [chlormadinone <sub>(0/0/0)</sub>](drugs/drug_chlormadinone/)
         - demegestone <sub>(0/0/0)</sub>
@@ -2624,13 +2624,13 @@
         - [norethisterone <sub>(0/6/0)</sub>](drugs/drug_norethisterone/)
         - [progesterone <sub>(0/1/0)</sub>](drugs/drug_progesterone/)
         - [promegestone <sub>(0/0/0)</sub>](drugs/drug_promegestone/)
-      - [G03E](atc/G03E.md)
+      - [G03E Androgens & female sex hormones in combination](atc/G03E.md)
         - [methyltestosterone <sub>(0/0/0)</sub>](drugs/drug_methyltestosterone/)
         - methyltestosterone and estrogen <sub>(0/0/0)</sub>
         - prasterone and estrogen <sub>(0/0/0)</sub>
         - [testosterone <sub>(1/2/0)</sub>](drugs/drug_testosterone/)
         - testosterone and estrogen <sub>(0/0/0)</sub>
-      - [G03F](atc/G03F.md)
+      - [G03F Progestogens & estrogens in combination](atc/G03F.md)
         - [chlormadinone <sub>(0/0/0)</sub>](drugs/drug_chlormadinone/)
         - chlormadinone and estrogen <sub>(0/0/0)</sub>
         - [desogestrel <sub>(0/6/0)</sub>](drugs/drug_desogestrel/)
@@ -2666,7 +2666,7 @@
         - progesterone and estrogen <sub>(0/0/0)</sub>
         - trimegestone <sub>(0/0/0)</sub>
         - trimegestone and estrogen <sub>(0/0/0)</sub>
-      - [G03G](atc/G03G.md)
+      - [G03G Gonadotropins & other ovulation stimulants](atc/G03G.md)
         - choriogonadotropin alfa <sub>(0/0/0)</sub>
         - [chorionic gonadotrophin <sub>(0/0/0)</sub>](drugs/drug_chorionic_gonadotrophin/)
         - clomifene <sub>(0/0/0)</sub>
@@ -2682,10 +2682,10 @@
         - lutropin alfa <sub>(0/0/0)</sub>
         - serum gonadotrophin <sub>(0/0/0)</sub>
         - [urofollitropin <sub>(0/0/0)</sub>](drugs/drug_urofollitropin/)
-      - [G03H](atc/G03H.md)
+      - [G03H Antiandrogens](atc/G03H.md)
         - [cyproterone <sub>(0/3/0)</sub>](drugs/drug_cyproterone/)
         - cyproterone and estrogen <sub>(0/0/0)</sub>
-      - [G03X](atc/G03X.md)
+      - [G03X Other sex hormones & modulators of the genital system](atc/G03X.md)
         - [bazedoxifene <sub>(0/0/1)</sub>](drugs/drug_bazedoxifene/)
         - danazol <sub>(0/0/0)</sub>
         - [gestrinone <sub>(0/1/0)</sub>](drugs/drug_gestrinone/)
@@ -2695,7 +2695,7 @@
         - [ormeloxifene <sub>(0/0/0)</sub>](drugs/drug_ormeloxifene/)
         - [ospemifene <sub>(1/0/0)</sub>](drugs/drug_ospemifene/)
         - [raloxifene <sub>(0/6/0)</sub>](drugs/drug_raloxifene/)
-    - G04
+    - G04 Urologicals
       - [G04B](atc/G04B.md)
         - [acetohydroxamic acid <sub>(0/0/0)</sub>](drugs/drug_acetohydroxamic_acid/)
         - [alprostadil <sub>(0/2/0)</sub>](drugs/drug_alprostadil/)
@@ -2739,7 +2739,7 @@
         - vardenafil <sub>(0/0/0)</sub>
         - vibegron <sub>(0/0/0)</sub>
         - [yohimbine <sub>(1/0/0)</sub>](drugs/drug_yohimbine/)
-      - [G04C](atc/G04C.md)
+      - [G04C Drugs used in benign prostatic hypertrophy](atc/G04C.md)
         - alfuzosin <sub>(0/0/0)</sub>
         - alfuzosin and finasteride <sub>(0/0/0)</sub>
         - [doxazosin <sub>(14/9/1)</sub>](drugs/drug_doxazosin/)
@@ -2759,8 +2759,8 @@
         - tamsulosin and tadalafil <sub>(0/0/0)</sub>
         - [terazosin <sub>(1/9/0)</sub>](drugs/drug_terazosin/)
   - **H Systemic hormones (excl. sex hormones, insulins)**
-    - H01
-      - [H01A](atc/H01A.md)
+    - H01 Pituitary & hypothalamic hormones & analogues
+      - [H01A Anterior pituitary lobe hormones & analogues](atc/H01A.md)
         - [corticotropin <sub>(0/2/0)</sub>](drugs/drug_corticotropin/)
         - lonapegsomatropin <sub>(0/0/0)</sub>
         - mecasermin <sub>(0/0/0)</sub>
@@ -2774,7 +2774,7 @@
         - tesamorelin <sub>(0/0/0)</sub>
         - [tetracosactide <sub>(0/0/0)</sub>](drugs/drug_tetracosactide/)
         - thyrotropin alfa <sub>(0/0/0)</sub>
-      - [H01B](atc/H01B.md)
+      - [H01B Posterior pituitary lobe hormones](atc/H01B.md)
         - [carbetocin <sub>(0/1/0)</sub>](drugs/drug_carbetocin/)
         - demoxytocin <sub>(0/0/0)</sub>
         - [desmopressin <sub>(1/4/0)</sub>](drugs/drug_desmopressin/)
@@ -2783,7 +2783,7 @@
         - [oxytocin <sub>(3/0/0)</sub>](drugs/drug_oxytocin/)
         - terlipressin <sub>(0/0/0)</sub>
         - [vasopressin (argipressin) <sub>(0/0/0)</sub>](drugs/drug_vasopressin_argipressin/)
-      - [H01C](atc/H01C.md)
+      - [H01C Hypothalamic hormones](atc/H01C.md)
         - [cetrorelix <sub>(0/11/0)</sub>](drugs/drug_cetrorelix/)
         - [elagolix <sub>(0/6/0)</sub>](drugs/drug_elagolix/)
         - elagolix estradiol and norethisterone <sub>(0/0/0)</sub>
@@ -2800,8 +2800,8 @@
         - relugolix estradiol and norethisterone <sub>(0/0/0)</sub>
         - [somatostatin <sub>(0/0/0)</sub>](drugs/drug_somatostatin/)
         - vapreotide <sub>(0/0/0)</sub>
-    - H02
-      - [H02A](atc/H02A.md)
+    - H02 Corticosteroids for systemic use
+      - [H02A Corticosteroids for systemic use, plain](atc/H02A.md)
         - [aldosterone <sub>(0/2/0)</sub>](drugs/drug_aldosterone/)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - [cloprednol <sub>(0/2/0)</sub>](drugs/drug_cloprednol/)
@@ -2822,13 +2822,13 @@
         - rimexolone <sub>(0/0/0)</sub>
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - [vamorolone <sub>(0/0/0)</sub>](drugs/drug_vamorolone/)
-      - [H02C](atc/H02C.md)
+      - [H02C Antiadrenal preparations](atc/H02C.md)
         - [ketoconazole <sub>(0/5/0)</sub>](drugs/drug_ketoconazole/)
         - levoketoconazole <sub>(0/0/0)</sub>
         - [osilodrostat <sub>(0/1/0)</sub>](drugs/drug_osilodrostat/)
         - [trilostane <sub>(0/1/0)</sub>](drugs/drug_trilostane/)
-    - H03
-      - [H03A](atc/H03A.md)
+    - H03 Thyroid therapy
+      - [H03A Thyroid preparations](atc/H03A.md)
         - combinations of levothyroxine and liothyronine <sub>(0/0/0)</sub>
         - [levothyroxine <sub>(5/1/0)</sub>](drugs/drug_levothyroxine/)
         - [levothyroxine sodium <sub>(6/0/0)</sub>](drugs/drug_levothyroxine_sodium/)
@@ -2836,7 +2836,7 @@
         - [liothyronine <sub>(0/0/0)</sub>](drugs/drug_liothyronine/)
         - [liothyronine sodium <sub>(0/0/0)</sub>](drugs/drug_liothyronine_sodium/)
         - thyroid gland preparations <sub>(0/0/0)</sub>
-      - [H03B](atc/H03B.md)
+      - [H03B Antithyroid preparations](atc/H03B.md)
         - benzylthiouracil <sub>(0/0/0)</sub>
         - [carbimazole <sub>(0/4/0)</sub>](drugs/drug_carbimazole/)
         - dibromotyrosine <sub>(0/0/0)</sub>
@@ -2846,17 +2846,17 @@
         - [propylthiouracil <sub>(2/1/0)</sub>](drugs/drug_propylthiouracil/)
         - [thiamazole <sub>(0/0/0)</sub>](drugs/drug_thiamazole/)
         - thiamazole combinations <sub>(0/0/0)</sub>
-    - [H04A](atc/H04A.md)
+    - [H04A Glycogenolytic hormones](atc/H04A.md)
       - [dasiglucagon <sub>(0/2/0)</sub>](drugs/drug_dasiglucagon/)
       - glucagon <sub>(0/0/0)</sub>
-    - H05
-      - [H05A](atc/H05A.md)
+    - H05 Calcium homeostasis
+      - [H05A Parathyroid hormones & analogues](atc/H05A.md)
         - [abaloparatide <sub>(0/3/0)</sub>](drugs/drug_abaloparatide/)
         - palopegteriparatide <sub>(0/0/0)</sub>
         - parathyroid gland extract <sub>(0/0/0)</sub>
         - [parathyroid hormone <sub>(0/2/0)</sub>](drugs/drug_parathyroid_hormone/)
         - [teriparatide <sub>(0/5/0)</sub>](drugs/drug_teriparatide/)
-      - [H05B](atc/H05B.md)
+      - [H05B Anti-parathyroid agents](atc/H05B.md)
         - [calcifediol <sub>(0/0/0)</sub>](drugs/drug_calcifediol/)
         - [calcitonin (human synthetic) <sub>(0/0/0)</sub>](drugs/drug_calcitonin_human_synthetic/)
         - calcitonin pork natural <sub>(0/0/0)</sub>
@@ -2868,8 +2868,8 @@
         - evocalcet <sub>(0/0/0)</sub>
         - [paricalcitol <sub>(0/4/0)</sub>](drugs/drug_paricalcitol/)
   - **J Anti-infectives for systemic use**
-    - J01
-      - [J01A](atc/J01A.md)
+    - J01 Antibacterials for systemic use
+      - [J01A Tetracyclines](atc/J01A.md)
         - [chlortetracycline <sub>(1/0/0)</sub>](drugs/drug_chlortetracycline/)
         - clomocycline <sub>(0/0/0)</sub>
         - combinations of tetracyclines <sub>(0/0/0)</sub>
@@ -2886,11 +2886,11 @@
         - sarecycline <sub>(0/0/0)</sub>
         - [tetracycline <sub>(5/8/0)</sub>](drugs/drug_tetracycline/)
         - [tigecycline <sub>(3/6/0)</sub>](drugs/drug_tigecycline/)
-      - [J01B](atc/J01B.md)
+      - [J01B Amphenicols](atc/J01B.md)
         - [chloramphenicol <sub>(5/9/0)</sub>](drugs/drug_chloramphenicol/)
         - [thiamphenicol <sub>(2/0/0)</sub>](drugs/drug_thiamphenicol/)
         - thiamphenicol combinations <sub>(0/0/0)</sub>
-      - [J01C](atc/J01C.md)
+      - [J01C Beta-lactam antibacterials, penicillins](atc/J01C.md)
         - [amoxicillin <sub>(48/5/0)</sub>](drugs/drug_amoxicillin/)
         - amoxicillin and beta lactamase inhibitor <sub>(0/0/0)</sub>
         - [ampicillin <sub>(8/14/0)</sub>](drugs/drug_ampicillin/)
@@ -2938,7 +2938,7 @@
         - [temocillin <sub>(3/4/0)</sub>](drugs/drug_temocillin/)
         - [ticarcillin <sub>(4/2/0)</sub>](drugs/drug_ticarcillin/)
         - ticarcillin and beta lactamase inhibitor <sub>(0/0/0)</sub>
-      - [J01D](atc/J01D.md)
+      - [J01D Other beta-lactam antibacterials](atc/J01D.md)
         - [aztreonam <sub>(0/0/0)</sub>](drugs/drug_aztreonam/)
         - aztreonam and beta lactamase inhibitor <sub>(0/0/0)</sub>
         - [betamipron <sub>(0/0/0)</sub>](drugs/drug_betamipron/)
@@ -3019,7 +3019,7 @@
         - sulopenem and probenecid <sub>(0/0/0)</sub>
         - [tebipenem pivoxil <sub>(1/0/0)</sub>](drugs/drug_tebipenem_pivoxil/)
         - [vaborbactam <sub>(3/0/0)</sub>](drugs/drug_vaborbactam/)
-      - [J01E](atc/J01E.md)
+      - [J01E Sulfonamides & trimethoprim](atc/J01E.md)
         - [brodimoprim <sub>(0/0/0)</sub>](drugs/drug_brodimoprim/)
         - [iclaprim <sub>(0/0/0)</sub>](drugs/drug_iclaprim/)
         - intermediate acting sulfonamides j01ec20 <sub>(0/0/0)</sub>
@@ -3055,7 +3055,7 @@
         - sulfathiourea <sub>(0/0/0)</sub>
         - tetroxoprim <sub>(0/0/0)</sub>
         - [trimethoprim <sub>(5/2/0)</sub>](drugs/drug_trimethoprim/)
-      - [J01F](atc/J01F.md)
+      - [J01F Macrolides, lincosamides & streptogramins](atc/J01F.md)
         - [azithromycin <sub>(5/11/8)</sub>](drugs/drug_azithromycin/)
         - [clarithromycin <sub>(1/2/0)</sub>](drugs/drug_clarithromycin/)
         - [clindamycin <sub>(2/2/0)</sub>](drugs/drug_clindamycin/)
@@ -3076,7 +3076,7 @@
         - [spiramycin <sub>(2/1/0)</sub>](drugs/drug_spiramycin/)
         - [telithromycin <sub>(1/0/0)</sub>](drugs/drug_telithromycin/)
         - [troleandomycin <sub>(0/0/0)</sub>](drugs/drug_troleandomycin/)
-      - [J01G](atc/J01G.md)
+      - [J01G Aminoglycoside antibacterials](atc/J01G.md)
         - [amikacin <sub>(13/14/5)</sub>](drugs/drug_amikacin/)
         - [arbekacin <sub>(3/5/0)</sub>](drugs/drug_arbekacin/)
         - bekanamycin <sub>(0/0/0)</sub>
@@ -3092,7 +3092,7 @@
         - streptoduocin <sub>(0/0/0)</sub>
         - [streptomycin <sub>(1/2/0)</sub>](drugs/drug_streptomycin/)
         - [tobramycin <sub>(1/4/0)</sub>](drugs/drug_tobramycin/)
-      - [J01M](atc/J01M.md)
+      - [J01M Quinolone antibacterials](atc/J01M.md)
         - [cinoxacin <sub>(1/0/0)</sub>](drugs/drug_cinoxacin/)
         - [ciprofloxacin <sub>(46/13/1)</sub>](drugs/drug_ciprofloxacin/)
         - [delafloxacin <sub>(0/2/0)</sub>](drugs/drug_delafloxacin/)
@@ -3125,7 +3125,7 @@
         - [temafloxacin <sub>(0/2/0)</sub>](drugs/drug_temafloxacin/)
         - tosufloxacin <sub>(0/0/0)</sub>
         - [trovafloxacin <sub>(0/0/1)</sub>](drugs/drug_trovafloxacin/)
-      - [J01R](atc/J01R.md)
+      - [J01R Combinations of antibacterials](atc/J01R.md)
         - [amikacin <sub>(13/14/5)</sub>](drugs/drug_amikacin/)
         - [azithromycin <sub>(5/11/8)</sub>](drugs/drug_azithromycin/)
         - azithromycin fluconazole and secnidazole <sub>(0/0/0)</sub>
@@ -3164,7 +3164,7 @@
         - tetracycline and nystatin <sub>(0/0/0)</sub>
         - tetracycline and oleandomycin <sub>(0/0/0)</sub>
         - [tinidazole <sub>(0/0/0)</sub>](drugs/drug_tinidazole/)
-      - [J01X](atc/J01X.md)
+      - [J01X Other antibacterials](atc/J01X.md)
         - [clofoctol <sub>(0/0/0)</sub>](drugs/drug_clofoctol/)
         - [colistin <sub>(2/0/0)</sub>](drugs/drug_colistin/)
         - [dalbavancin <sub>(2/2/0)</sub>](drugs/drug_dalbavancin/)
@@ -3191,7 +3191,7 @@
         - [tinidazole <sub>(0/0/0)</sub>](drugs/drug_tinidazole/)
         - [vancomycin <sub>(3/1/1)</sub>](drugs/drug_vancomycin/)
         - xibornol <sub>(0/0/0)</sub>
-    - [J02A](atc/J02A.md)
+    - [J02A Antimycotics for systemic use](atc/J02A.md)
       - [amphotericin B <sub>(2/0/0)</sub>](drugs/drug_amphotericin_b/)
       - [anidulafungin <sub>(0/0/0)</sub>](drugs/drug_anidulafungin/)
       - [caspofungin <sub>(2/1/0)</sub>](drugs/drug_caspofungin/)
@@ -3208,8 +3208,8 @@
       - [rezafungin <sub>(1/0/0)</sub>](drugs/drug_rezafungin/)
       - [rezafungin acetate <sub>(4/0/0)</sub>](drugs/drug_rezafungin_acetate/)
       - [voriconazole <sub>(3/7/0)</sub>](drugs/drug_voriconazole/)
-    - J04
-      - [J04A](atc/J04A.md)
+    - J04 Antimycobacterials
+      - [J04A Drugs for treatment of tuberculosis](atc/J04A.md)
         - [4-aminosalicylic acid <sub>(2/0/0)</sub>](drugs/drug_4_aminosalicylic_acid/)
         - [bedaquiline <sub>(2/6/0)</sub>](drugs/drug_bedaquiline/)
         - calcium aminosalicylate <sub>(0/0/0)</sub>
@@ -3251,14 +3251,14 @@
         - thioacetazone and isoniazid <sub>(0/0/0)</sub>
         - tiocarlide <sub>(0/0/0)</sub>
         - [trimethoprim <sub>(5/2/0)</sub>](drugs/drug_trimethoprim/)
-      - [J04B](atc/J04B.md)
+      - [J04B Drugs for treatment of lepra](atc/J04B.md)
         - aldesulfone sodium <sub>(0/0/0)</sub>
         - [clofazimine <sub>(1/20/0)</sub>](drugs/drug_clofazimine/)
         - [dapsone <sub>(6/5/0)</sub>](drugs/drug_dapsone/)
         - dapsone and rifampicin <sub>(0/0/0)</sub>
         - dapsone rifampicin and clofazimine <sub>(0/0/0)</sub>
         - [rifampicin <sub>(2/3/0)</sub>](drugs/drug_rifampicin/)
-    - [J05A](atc/J05A.md)
+    - [J05A Direct acting antivirals](atc/J05A.md)
       - [abacavir <sub>(18/0/48)</sub>](drugs/drug_abacavir/)
       - [aciclovir <sub>(2/0/0)</sub>](drugs/drug_aciclovir/)
       - [adefovir dipivoxil <sub>(0/1/0)</sub>](drugs/drug_adefovir_dipivoxil/)
@@ -3399,15 +3399,15 @@
       - zidovudine and lamivudine <sub>(0/0/0)</sub>
       - zidovudine lamivudine and abacavir <sub>(0/0/0)</sub>
       - zidovudine lamivudine and nevirapine <sub>(0/0/0)</sub>
-    - J06
-      - [J06A](atc/J06A.md)
+    - J06 Immune sera & immunoglobulins
+      - [J06A Immune sera](atc/J06A.md)
         - botulinum antitoxin <sub>(0/0/0)</sub>
         - diphtheria antitoxin <sub>(0/0/0)</sub>
         - gas gangrene sera <sub>(0/0/0)</sub>
         - rabies serum <sub>(0/0/0)</sub>
         - [snake venom antiserum <sub>(0/0/0)</sub>](drugs/drug_snake_venom_antiserum/)
         - tetanus antitoxin <sub>(0/0/0)</sub>
-      - [J06B](atc/J06B.md)
+      - [J06B Immunoglobulins](atc/J06B.md)
         - ansuvimab <sub>(0/0/0)</sub>
         - anthrax immunoglobulin <sub>(0/0/0)</sub>
         - [anti-D (rh) immunoglobulin <sub>(0/0/0)</sub>](drugs/drug_anti_d_rh_immunoglobulin/)
@@ -3446,8 +3446,8 @@
         - tixagevimab and cilgavimab <sub>(0/0/0)</sub>
         - vaccinia immunoglobulin <sub>(0/0/0)</sub>
         - varicella zoster immunoglobulin <sub>(0/0/0)</sub>
-    - J07
-      - [J07A](atc/J07A.md)
+    - J07 Vaccines
+      - [J07A Bacterial vaccines](atc/J07A.md)
         - anthrax antigen <sub>(0/0/0)</sub>
         - brucella antigen <sub>(0/0/0)</sub>
         - cholera combinations with typhoid vaccine inactivated whole cell <sub>(0/0/0)</sub>
@@ -3488,7 +3488,7 @@
         - typhoid oral live attenuated <sub>(0/0/0)</sub>
         - [typhoid, purified polysaccharide antigen <sub>(0/1/0)</sub>](drugs/drug_typhoid_purified_polysaccharide_antigen/)
         - typhus exanthematicus inactivated whole cell <sub>(0/0/0)</sub>
-      - [J07B](atc/J07B.md)
+      - [J07B Viral vaccines](atc/J07B.md)
         - chikungunya live attenuated <sub>(0/0/0)</sub>
         - chikungunya virus like particles <sub>(0/0/0)</sub>
         - covid 19 inactivated virus <sub>(0/0/0)</sub>
@@ -3538,8 +3538,8 @@
         - zoster live attenuated <sub>(0/0/0)</sub>
         - zoster purified antigen <sub>(0/0/0)</sub>
   - **L Antineoplastic & immunomodulating agents**
-    - L01
-      - [L01A](atc/L01A.md)
+    - L01 Antineoplastic agents
+      - [L01A Alkylating agents](atc/L01A.md)
         - [bendamustine <sub>(1/3/0)</sub>](drugs/drug_bendamustine/)
         - [busulfan <sub>(0/1/1)</sub>](drugs/drug_busulfan/)
         - carboquone <sub>(0/0/0)</sub>
@@ -3568,7 +3568,7 @@
         - triaziquone <sub>(0/0/0)</sub>
         - [trofosfamide <sub>(0/0/0)</sub>](drugs/drug_trofosfamide/)
         - uramustine <sub>(0/0/0)</sub>
-      - [L01B](atc/L01B.md)
+      - [L01B Antimetabolites](atc/L01B.md)
         - [azacitidine <sub>(0/0/0)</sub>](drugs/drug_azacitidine/)
         - [capecitabine <sub>(8/2/29)</sub>](drugs/drug_capecitabine/)
         - [carmofur <sub>(0/0/0)</sub>](drugs/drug_carmofur/)
@@ -3592,7 +3592,7 @@
         - tegafur combinations <sub>(0/0/0)</sub>
         - [tioguanine <sub>(0/0/6)</sub>](drugs/drug_tioguanine/)
         - trifluridine combinations <sub>(0/0/0)</sub>
-      - [L01C](atc/L01C.md)
+      - [L01C Plant alkaloids & other natural products](atc/L01C.md)
         - [belotecan <sub>(0/0/0)</sub>](drugs/drug_belotecan/)
         - [cabazitaxel <sub>(7/0/0)</sub>](drugs/drug_cabazitaxel/)
         - [demecolcine <sub>(0/0/0)</sub>](drugs/drug_demecolcine/)
@@ -3612,7 +3612,7 @@
         - [vinflunine <sub>(1/7/0)</sub>](drugs/drug_vinflunine/)
         - [vinorelbine <sub>(5/0/0)</sub>](drugs/drug_vinorelbine/)
         - vintafolide <sub>(0/0/0)</sub>
-      - [L01D](atc/L01D.md)
+      - [L01D Cytotoxic antibiotics & related substances](atc/L01D.md)
         - [aclarubicin <sub>(1/1/0)</sub>](drugs/drug_aclarubicin/)
         - [amrubicin <sub>(0/1/0)</sub>](drugs/drug_amrubicin/)
         - [bleomycin <sub>(30/11/1)</sub>](drugs/drug_bleomycin/)
@@ -3630,7 +3630,7 @@
         - utidelone <sub>(0/0/0)</sub>
         - [valrubicin <sub>(0/1/0)</sub>](drugs/drug_valrubicin/)
         - zorubicin <sub>(0/0/0)</sub>
-      - [L01E](atc/L01E.md)
+      - [L01E Protein kinase inhibitors](atc/L01E.md)
         - [abemaciclib <sub>(2/6/0)</sub>](drugs/drug_abemaciclib/)
         - [acalabrutinib <sub>(4/3/0)</sub>](drugs/drug_acalabrutinib/)
         - [afatinib <sub>(2/2/0)</sub>](drugs/drug_afatinib/)
@@ -3730,7 +3730,7 @@
         - vimseltinib <sub>(0/0/0)</sub>
         - [zanubrutinib <sub>(1/0/0)</sub>](drugs/drug_zanubrutinib/)
         - zongertinib <sub>(0/0/0)</sub>
-      - [L01F](atc/L01F.md)
+      - [L01F Monoclonal antibodies & antibody drug conjugates](atc/L01F.md)
         - [amivantamab <sub>(0/1/0)</sub>](drugs/drug_amivantamab/)
         - [atezolizumab <sub>(4/8/0)</sub>](drugs/drug_atezolizumab/)
         - [avelumab <sub>(5/10/0)</sub>](drugs/drug_avelumab/)
@@ -3810,7 +3810,7 @@
         - [tremelimumab <sub>(3/5/0)</sub>](drugs/drug_tremelimumab/)
         - zanidatamab <sub>(0/0/0)</sub>
         - [zolbetuximab <sub>(3/5/0)</sub>](drugs/drug_zolbetuximab/)
-      - [L01X](atc/L01X.md)
+      - [L01X Other antineoplastic agents](atc/L01X.md)
         - [abiraterone <sub>(2/3/0)</sub>](drugs/drug_abiraterone/)
         - adagrasib <sub>(0/0/0)</sub>
         - [afatinib <sub>(2/2/0)</sub>](drugs/drug_afatinib/)
@@ -3950,8 +3950,8 @@
         - [vorasidenib <sub>(0/0/0)</sub>](drugs/drug_vorasidenib/)
         - [vorinostat <sub>(0/0/0)</sub>](drugs/drug_vorinostat/)
         - vosaroxin <sub>(0/0/0)</sub>
-    - L02
-      - [L02A](atc/L02A.md)
+    - L02 Endocrine therapy
+      - [L02A Hormones & related agents](atc/L02A.md)
         - [bicalutamide <sub>(1/1/0)</sub>](drugs/drug_bicalutamide/)
         - buserelin <sub>(0/0/0)</sub>
         - [diethylstilbestrol <sub>(0/6/0)</sub>](drugs/drug_diethylstilbestrol/)
@@ -3965,7 +3965,7 @@
         - [megestrol <sub>(0/0/0)</sub>](drugs/drug_megestrol/)
         - [polyestradiol phosphate <sub>(0/0/0)</sub>](drugs/drug_polyestradiol_phosphate/)
         - [triptorelin <sub>(4/1/0)</sub>](drugs/drug_triptorelin/)
-      - [L02B](atc/L02B.md)
+      - [L02B Hormone antagonists & related agents](atc/L02B.md)
         - [abarelix <sub>(0/1/0)</sub>](drugs/drug_abarelix/)
         - [abiraterone <sub>(2/3/0)</sub>](drugs/drug_abiraterone/)
         - abiraterone and corticosteroids <sub>(0/0/0)</sub>
@@ -3988,7 +3988,7 @@
         - [tamoxifen <sub>(2/12/4)</sub>](drugs/drug_tamoxifen/)
         - [toremifene <sub>(0/0/0)</sub>](drugs/drug_toremifene/)
         - [vorozole <sub>(1/0/0)</sub>](drugs/drug_vorozole/)
-    - [L03A](atc/L03A.md)
+    - [L03A Immunostimulants](atc/L03A.md)
       - [albinterferon alfa-2b <sub>(1/1/0)</sub>](drugs/drug_albinterferon_alfa_2b/)
       - [aldesleukin <sub>(2/0/0)</sub>](drugs/drug_aldesleukin/)
       - ancestim <sub>(0/0/0)</sub>
@@ -4050,7 +4050,7 @@
       - tasonermin <sub>(0/0/0)</sub>
       - [thymalfasin <sub>(0/1/0)</sub>](drugs/drug_thymalfasin/)
       - thymopentin <sub>(0/0/0)</sub>
-    - [L04A](atc/L04A.md)
+    - [L04A Immunosuppressants](atc/L04A.md)
       - [abatacept <sub>(0/4/0)</sub>](drugs/drug_abatacept/)
       - abetimus <sub>(0/0/0)</sub>
       - [adalimumab <sub>(3/5/0)</sub>](drugs/drug_adalimumab/)
@@ -4166,8 +4166,8 @@
     - [LX1X](atc/LX1X.md)
       - [asparaginase <sub>(4/1/0)</sub>](drugs/drug_asparaginase/)
   - **M Musculo-skeletal system**
-    - M01
-      - [M01A](atc/M01A.md)
+    - M01 Antiinflammatory & antirheumatic products
+      - [M01A Antiinflammatory & antirheumatic products, non-steroids](atc/M01A.md)
         - [aceclofenac <sub>(0/4/1)</sub>](drugs/drug_aceclofenac/)
         - [acemetacin <sub>(0/1/0)</sub>](drugs/drug_acemetacin/)
         - [alclofenac <sub>(1/0/0)</sub>](drugs/drug_alclofenac/)
@@ -4253,14 +4253,14 @@
         - [tolmetin <sub>(2/1/0)</sub>](drugs/drug_tolmetin/)
         - [valdecoxib <sub>(1/0/0)</sub>](drugs/drug_valdecoxib/)
         - zomepirac <sub>(0/0/0)</sub>
-      - [M01B](atc/M01B.md)
+      - [M01B Antiinflammatory/antirheumatic agents in combination](atc/M01B.md)
         - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
         - acetylsalicylic acid and corticosteroids <sub>(0/0/0)</sub>
         - dipyrocetyl <sub>(0/0/0)</sub>
         - dipyrocetyl and corticosteroids <sub>(0/0/0)</sub>
         - [phenylbutazone <sub>(2/3/0)</sub>](drugs/drug_phenylbutazone/)
         - phenylbutazone and corticosteroids <sub>(0/0/0)</sub>
-      - [M01C](atc/M01C.md)
+      - [M01C Specific antirheumatic agents](atc/M01C.md)
         - auranofin <sub>(0/0/0)</sub>
         - [aurothioglucose <sub>(0/3/0)</sub>](drugs/drug_aurothioglucose/)
         - aurotioprol <sub>(0/0/0)</sub>
@@ -4269,7 +4269,7 @@
         - [penicillamine <sub>(0/0/0)</sub>](drugs/drug_penicillamine/)
         - [sodium aurothiomalate <sub>(0/4/0)</sub>](drugs/drug_sodium_aurothiomalate/)
         - sodium aurotiosulfate <sub>(0/0/0)</sub>
-    - [M02A](atc/M02A.md)
+    - [M02A Topical products for joint & muscular pain](atc/M02A.md)
       - [aceclofenac <sub>(0/4/1)</sub>](drugs/drug_aceclofenac/)
       - [bendazac <sub>(1/0/0)</sub>](drugs/drug_bendazac/)
       - [benzydamine <sub>(0/0/0)</sub>](drugs/drug_benzydamine/)
@@ -4303,8 +4303,8 @@
       - [tolmetin <sub>(2/1/0)</sub>](drugs/drug_tolmetin/)
       - tolperisone <sub>(0/0/0)</sub>
       - zucapsaicin <sub>(0/0/0)</sub>
-    - M03
-      - [M03A](atc/M03A.md)
+    - M03 Muscle relaxants
+      - [M03A Muscle relaxants, peripherally acting agents](atc/M03A.md)
         - [alcuronium <sub>(0/3/0)</sub>](drugs/drug_alcuronium/)
         - [atracurium <sub>(3/22/0)</sub>](drugs/drug_atracurium/)
         - [botulinum toxin <sub>(0/1/0)</sub>](drugs/drug_botulinum_toxin/)
@@ -4325,7 +4325,7 @@
         - [suxamethonium <sub>(1/2/0)</sub>](drugs/drug_suxamethonium/)
         - [tubocurarine <sub>(1/3/0)</sub>](drugs/drug_tubocurarine/)
         - [vecuronium <sub>(4/14/0)</sub>](drugs/drug_vecuronium/)
-      - [M03B](atc/M03B.md)
+      - [M03B Muscle relaxants, centrally acting agents](atc/M03B.md)
         - [baclofen <sub>(3/9/0)</sub>](drugs/drug_baclofen/)
         - [carisoprodol <sub>(0/0/0)</sub>](drugs/drug_carisoprodol/)
         - carisoprodol combinations excl psycholeptics <sub>(0/0/0)</sub>
@@ -4357,9 +4357,9 @@
         - [thiocolchicoside <sub>(0/0/0)</sub>](drugs/drug_thiocolchicoside/)
         - thiocolchicoside combinations <sub>(0/0/0)</sub>
         - [tizanidine <sub>(0/0/0)</sub>](drugs/drug_tizanidine/)
-      - [M03C](atc/M03C.md)
+      - [M03C Muscle relaxants, directly acting agents](atc/M03C.md)
         - [dantrolene <sub>(0/4/0)</sub>](drugs/drug_dantrolene/)
-    - [M04A](atc/M04A.md)
+    - [M04A Antigout preparations](atc/M04A.md)
       - [allopurinol <sub>(11/15/17)</sub>](drugs/drug_allopurinol/)
       - allopurinol combinations <sub>(0/0/0)</sub>
       - [benzbromarone <sub>(0/0/0)</sub>](drugs/drug_benzbromarone/)
@@ -4375,7 +4375,7 @@
       - [sulfinpyrazone <sub>(0/0/0)</sub>](drugs/drug_sulfinpyrazone/)
       - tisopurine <sub>(0/0/0)</sub>
       - urate oxidase <sub>(0/0/0)</sub>
-    - [M05B](atc/M05B.md)
+    - [M05B Drugs affecting bone structure & mineralization](atc/M05B.md)
       - [alendronic acid <sub>(0/2/0)</sub>](drugs/drug_alendronic_acid/)
       - alendronic acid and alfacalcidol sequential <sub>(0/0/0)</sub>
       - alendronic acid and colecalciferol <sub>(0/0/0)</sub>
@@ -4405,7 +4405,7 @@
       - [vosoritide <sub>(0/7/0)</sub>](drugs/drug_vosoritide/)
       - [zoledronic acid <sub>(0/2/0)</sub>](drugs/drug_zoledronic_acid/)
       - zoledronic acid calcium and colecalciferol sequential <sub>(0/0/0)</sub>
-    - [M09A](atc/M09A.md)
+    - [M09A Other drugs for disorders of the musculo-skeletal system](atc/M09A.md)
       - aceneuramic acid <sub>(0/0/0)</sub>
       - apitegromab <sub>(0/0/0)</sub>
       - ataluren <sub>(0/0/0)</sub>
@@ -4427,8 +4427,8 @@
       - trypsin combinations <sub>(0/0/0)</sub>
       - viltolarsen <sub>(0/0/0)</sub>
   - **N Nervous system**
-    - N01
-      - [N01A](atc/N01A.md)
+    - N01 Anesthetics
+      - [N01A Anesthetics, general](atc/N01A.md)
         - [alfaxalone <sub>(7/0/0)</sub>](drugs/drug_alfaxalone/)
         - [alfentanil <sub>(9/2/0)</sub>](drugs/drug_alfentanil/)
         - anileridine <sub>(0/0/0)</sub>
@@ -4459,7 +4459,7 @@
         - [trichloroethylene <sub>(0/1/0)</sub>](drugs/drug_trichloroethylene/)
         - vinyl ether <sub>(0/0/0)</sub>
         - [xenon <sub>(0/2/0)</sub>](drugs/drug_xenon/)
-      - [N01B](atc/N01B.md)
+      - [N01B Anesthetics, local](atc/N01B.md)
         - amides n01bb20 <sub>(0/0/0)</sub>
         - [articaine <sub>(0/0/0)</sub>](drugs/drug_articaine/)
         - articaine combinations <sub>(0/0/0)</sub>
@@ -4491,8 +4491,8 @@
         - [ropivacaine <sub>(4/16/0)</sub>](drugs/drug_ropivacaine/)
         - [tetracaine <sub>(0/7/0)</sub>](drugs/drug_tetracaine/)
         - tetracaine combinations <sub>(0/0/0)</sub>
-    - N02
-      - [N02A](atc/N02A.md)
+    - N02 Analgesics
+      - [N02A Opioids](atc/N02A.md)
         - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
         - [bezitramide <sub>(0/0/0)</sub>](drugs/drug_bezitramide/)
         - [buprenorphine <sub>(7/10/1)</sub>](drugs/drug_buprenorphine/)
@@ -4560,7 +4560,7 @@
         - tramadol and dexketoprofen <sub>(0/0/0)</sub>
         - tramadol and other non opioid analgesics <sub>(0/0/0)</sub>
         - tramadol and paracetamol <sub>(0/0/0)</sub>
-      - [N02B](atc/N02B.md)
+      - [N02B Other analgesics & antipyretics](atc/N02B.md)
         - [acetylsalicylic acid <sub>(4/3/0)</sub>](drugs/drug_acetylsalicylic_acid/)
         - acetylsalicylic acid combinations excl psycholeptics <sub>(0/0/0)</sub>
         - acetylsalicylic acid combinations with psycholeptics <sub>(0/0/0)</sub>
@@ -4621,7 +4621,7 @@
         - [tanezumab <sub>(0/0/0)</sub>](drugs/drug_tanezumab/)
         - [viminol <sub>(0/0/0)</sub>](drugs/drug_viminol/)
         - [ziconotide <sub>(0/0/0)</sub>](drugs/drug_ziconotide/)
-      - [N02C](atc/N02C.md)
+      - [N02C Antimigraine preparations](atc/N02C.md)
         - [almotriptan <sub>(0/0/0)</sub>](drugs/drug_almotriptan/)
         - [atogepant <sub>(3/1/0)</sub>](drugs/drug_atogepant/)
         - [clonidine <sub>(3/8/0)</sub>](drugs/drug_clonidine/)
@@ -4653,7 +4653,7 @@
         - [ubrogepant <sub>(0/2/0)</sub>](drugs/drug_ubrogepant/)
         - [zavegepant <sub>(1/0/0)</sub>](drugs/drug_zavegepant/)
         - [zolmitriptan <sub>(0/2/0)</sub>](drugs/drug_zolmitriptan/)
-    - [N03A](atc/N03A.md)
+    - [N03A Antiepileptics](atc/N03A.md)
       - [aminobutyric acid <sub>(0/0/0)</sub>](drugs/drug_aminobutyric_acid/)
       - aminodiphenylhydantoin valeric acid <sub>(0/0/0)</sub>
       - [barbexaclone <sub>(0/0/0)</sub>](drugs/drug_barbexaclone/)
@@ -4704,10 +4704,10 @@
       - [valpromide <sub>(0/0/0)</sub>](drugs/drug_valpromide/)
       - [vigabatrin <sub>(1/0/0)</sub>](drugs/drug_vigabatrin/)
       - [zonisamide <sub>(3/0/0)</sub>](drugs/drug_zonisamide/)
-    - N04
+    - N04 Anti-parkinson drugs
       - [N04;](atc/N04;.md)
         - [opicapone <sub>(0/0/0)</sub>](drugs/drug_opicapone/)
-      - [N04A](atc/N04A.md)
+      - [N04A Anticholinergic agents](atc/N04A.md)
         - benzatropine <sub>(0/0/0)</sub>
         - [biperiden <sub>(1/1/0)</sub>](drugs/drug_biperiden/)
         - bornaprine <sub>(0/0/0)</sub>
@@ -4723,7 +4723,7 @@
         - profenamine <sub>(0/0/0)</sub>
         - [trihexyphenidyl <sub>(0/2/0)</sub>](drugs/drug_trihexyphenidyl/)
         - tropatepine <sub>(0/0/0)</sub>
-      - [N04B](atc/N04B.md)
+      - [N04B Dopaminergic agents](atc/N04B.md)
         - [amantadine <sub>(5/2/0)</sub>](drugs/drug_amantadine/)
         - [apomorphine <sub>(2/10/0)</sub>](drugs/drug_apomorphine/)
         - [bromocriptine <sub>(0/1/0)</sub>](drugs/drug_bromocriptine/)
@@ -4750,10 +4750,10 @@
         - [safinamide <sub>(0/0/0)</sub>](drugs/drug_safinamide/)
         - [selegiline <sub>(0/0/0)</sub>](drugs/drug_selegiline/)
         - [tolcapone <sub>(6/2/0)</sub>](drugs/drug_tolcapone/)
-      - [N04C](atc/N04C.md)
+      - [N04C Other antiparkinson drugs](atc/N04C.md)
         - [istradefylline <sub>(1/4/0)</sub>](drugs/drug_istradefylline/)
-    - N05
-      - [N05A](atc/N05A.md)
+    - N05 Psycholeptics
+      - [N05A Antipsychotics](atc/N05A.md)
         - [acepromazine <sub>(4/4/0)</sub>](drugs/drug_acepromazine/)
         - acetophenazine <sub>(0/0/0)</sub>
         - [amisulpride <sub>(8/5/0)</sub>](drugs/drug_amisulpride/)
@@ -4825,7 +4825,7 @@
         - [ziprasidone <sub>(2/4/0)</sub>](drugs/drug_ziprasidone/)
         - [zotepine <sub>(0/1/0)</sub>](drugs/drug_zotepine/)
         - [zuclopenthixol <sub>(0/1/0)</sub>](drugs/drug_zuclopenthixol/)
-      - [N05B](atc/N05B.md)
+      - [N05B Anxiolytics](atc/N05B.md)
         - [adinazolam <sub>(0/1/0)</sub>](drugs/drug_adinazolam/)
         - [alprazolam <sub>(5/10/0)</sub>](drugs/drug_alprazolam/)
         - [bentazepam <sub>(1/0/0)</sub>](drugs/drug_bentazepam/)
@@ -4865,7 +4865,7 @@
         - [potassium clorazepate <sub>(3/0/0)</sub>](drugs/drug_potassium_clorazepate/)
         - [prazepam <sub>(1/0/0)</sub>](drugs/drug_prazepam/)
         - [tofisopam <sub>(0/0/0)</sub>](drugs/drug_tofisopam/)
-      - [N05C](atc/N05C.md)
+      - [N05C Hypnotics & sedatives](atc/N05C.md)
         - acetylglycinamide chloral hydrate <sub>(0/0/0)</sub>
         - allobarbital <sub>(0/0/0)</sub>
         - [amobarbital <sub>(1/0/0)</sub>](drugs/drug_amobarbital/)
@@ -4941,8 +4941,8 @@
         - [zaleplon <sub>(0/0/0)</sub>](drugs/drug_zaleplon/)
         - [zolpidem <sub>(4/5/0)</sub>](drugs/drug_zolpidem/)
         - [zopiclone <sub>(1/5/0)</sub>](drugs/drug_zopiclone/)
-    - N06
-      - [N06A](atc/N06A.md)
+    - N06 Psychoanaleptics
+      - [N06A Antidepressants](atc/N06A.md)
         - [agomelatine <sub>(0/2/1)</sub>](drugs/drug_agomelatine/)
         - [alaproclate <sub>(0/1/0)</sub>](drugs/drug_alaproclate/)
         - [amineptine <sub>(0/0/0)</sub>](drugs/drug_amineptine/)
@@ -5012,7 +5012,7 @@
         - [vortioxetine <sub>(2/4/0)</sub>](drugs/drug_vortioxetine/)
         - [zimeldine <sub>(1/0/0)</sub>](drugs/drug_zimeldine/)
         - [zuranolone <sub>(0/2/0)</sub>](drugs/drug_zuranolone/)
-      - [N06B](atc/N06B.md)
+      - [N06B Psychostimulants, agents used for ADHD & nootropics](atc/N06B.md)
         - acetylcarnitine <sub>(0/0/0)</sub>
         - adrafinil <sub>(0/0/0)</sub>
         - [amfetamine <sub>(0/2/0)</sub>](drugs/drug_amfetamine/)
@@ -5052,13 +5052,13 @@
         - [solriamfetol <sub>(0/0/0)</sub>](drugs/drug_solriamfetol/)
         - temgicoluril <sub>(0/0/0)</sub>
         - [vinpocetine <sub>(3/5/0)</sub>](drugs/drug_vinpocetine/)
-      - [N06C](atc/N06C.md)
+      - [N06C Psycholeptics & psychoanaleptics in combination](atc/N06C.md)
         - [amitriptyline <sub>(0/4/2)</sub>](drugs/drug_amitriptyline/)
         - amitriptyline and psycholeptics <sub>(0/0/0)</sub>
         - [fluoxetine <sub>(1/5/0)</sub>](drugs/drug_fluoxetine/)
         - fluoxetine and psycholeptics <sub>(0/0/0)</sub>
         - melitracen and psycholeptics <sub>(0/0/0)</sub>
-      - [N06D](atc/N06D.md)
+      - [N06D Anti-dementia drugs](atc/N06D.md)
         - [aducanumab <sub>(0/4/0)</sub>](drugs/drug_aducanumab/)
         - [benzgalantamine <sub>(0/1/0)</sub>](drugs/drug_benzgalantamine/)
         - [blarcamesine <sub>(0/0/0)</sub>](drugs/drug_blarcamesine/)
@@ -5075,8 +5075,8 @@
         - other anti dementia drugs n06dx30 <sub>(0/0/0)</sub>
         - [rivastigmine <sub>(0/2/0)</sub>](drugs/drug_rivastigmine/)
         - [tacrine <sub>(0/2/0)</sub>](drugs/drug_tacrine/)
-    - N07
-      - [N07A](atc/N07A.md)
+    - N07 Other nervous system drugs
+      - [N07A Parasympathomimetics](atc/N07A.md)
         - [ambenonium <sub>(0/0/0)</sub>](drugs/drug_ambenonium/)
         - [bethanechol <sub>(0/4/0)</sub>](drugs/drug_bethanechol/)
         - [carbachol <sub>(0/6/0)</sub>](drugs/drug_carbachol/)
@@ -5087,7 +5087,7 @@
         - neostigmine combinations <sub>(0/0/0)</sub>
         - [pilocarpine <sub>(0/0/0)</sub>](drugs/drug_pilocarpine/)
         - [pyridostigmine <sub>(1/6/0)</sub>](drugs/drug_pyridostigmine/)
-      - [N07B](atc/N07B.md)
+      - [N07B Drugs used in addictive disorders](atc/N07B.md)
         - acamprosate <sub>(0/0/0)</sub>
         - [buprenorphine <sub>(7/10/1)</sub>](drugs/drug_buprenorphine/)
         - buprenorphine combinations <sub>(0/0/0)</sub>
@@ -5104,7 +5104,7 @@
         - [nicotine <sub>(2/1/0)</sub>](drugs/drug_nicotine/)
         - ondelopran <sub>(0/0/0)</sub>
         - [varenicline <sub>(1/17/0)</sub>](drugs/drug_varenicline/)
-      - [N07C](atc/N07C.md)
+      - [N07C Antivertigo preparations](atc/N07C.md)
         - [acetylleucine <sub>(0/0/0)</sub>](drugs/drug_acetylleucine/)
         - betahistine <sub>(0/0/0)</sub>
         - [cinnarizine <sub>(0/3/0)</sub>](drugs/drug_cinnarizine/)
@@ -5143,8 +5143,8 @@
       - [odronextamab <sub>(0/0/0)</sub>](drugs/drug_odronextamab/)
       - trenibotulinumtoxine <sub>(0/0/0)</sub>
   - **P Antiparasitics, insecticides & repellents**
-    - P01
-      - [P01A](atc/P01A.md)
+    - P01 Antiprotozoals
+      - [P01A Agents against amoebiasis & other protozoal diseases](atc/P01A.md)
         - arsthinol <sub>(0/0/0)</sub>
         - [atovaquone <sub>(0/6/0)</sub>](drugs/drug_atovaquone/)
         - [azanidazole <sub>(0/8/0)</sub>](drugs/drug_azanidazole/)
@@ -5180,7 +5180,7 @@
         - [tinidazole <sub>(0/0/0)</sub>](drugs/drug_tinidazole/)
         - tinidazole and diloxanide <sub>(0/0/0)</sub>
         - [trimetrexate <sub>(1/1/0)</sub>](drugs/drug_trimetrexate/)
-      - [P01B](atc/P01B.md)
+      - [P01B Antimalarials](atc/P01B.md)
         - [amodiaquine <sub>(5/4/0)</sub>](drugs/drug_amodiaquine/)
         - [artemether <sub>(2/8/0)</sub>](drugs/drug_artemether/)
         - artemether and lumefantrine <sub>(0/0/0)</sub>
@@ -5219,7 +5219,7 @@
         - [sulfadoxine <sub>(4/2/0)</sub>](drugs/drug_sulfadoxine/)
         - [sulfalene <sub>(0/0/0)</sub>](drugs/drug_sulfalene/)
         - [tafenoquine <sub>(3/3/0)</sub>](drugs/drug_tafenoquine/)
-      - [P01C](atc/P01C.md)
+      - [P01C Agents against leishmaniasis & trypanosomiasis](atc/P01C.md)
         - [benznidazole <sub>(4/7/0)</sub>](drugs/drug_benznidazole/)
         - [eflornithine <sub>(6/2/0)</sub>](drugs/drug_eflornithine/)
         - [fexinidazole <sub>(1/1/0)</sub>](drugs/drug_fexinidazole/)
@@ -5233,8 +5233,8 @@
         - [sodium stibogluconate <sub>(2/3/0)</sub>](drugs/drug_sodium_stibogluconate/)
         - [suramin <sub>(1/7/0)</sub>](drugs/drug_suramin/)
         - [suramin sodium <sub>(2/10/0)</sub>](drugs/drug_suramin_sodium/)
-    - P02
-      - [P02B](atc/P02B.md)
+    - P02 Anthelmintics
+      - [P02B Antitrematodals](atc/P02B.md)
         - [arpraziquantel <sub>(1/2/0)</sub>](drugs/drug_arpraziquantel/)
         - [bithionol <sub>(0/0/0)</sub>](drugs/drug_bithionol/)
         - metrifonate <sub>(0/0/0)</sub>
@@ -5243,7 +5243,7 @@
         - [praziquantel <sub>(4/2/0)</sub>](drugs/drug_praziquantel/)
         - stibophen <sub>(0/0/0)</sub>
         - [triclabendazole <sub>(2/0/0)</sub>](drugs/drug_triclabendazole/)
-      - [P02C](atc/P02C.md)
+      - [P02C Antinematodal agents](atc/P02C.md)
         - [albendazole <sub>(5/7/0)</sub>](drugs/drug_albendazole/)
         - albendazole and ivermectin <sub>(0/0/0)</sub>
         - [bephenium <sub>(0/1/0)</sub>](drugs/drug_bephenium/)
@@ -5260,12 +5260,12 @@
         - [piperazine <sub>(0/2/0)</sub>](drugs/drug_piperazine/)
         - [pyrantel <sub>(0/5/0)</sub>](drugs/drug_pyrantel/)
         - [pyrvinium <sub>(0/4/0)</sub>](drugs/drug_pyrvinium/)
-      - [P02D](atc/P02D.md)
+      - [P02D Anticestodals](atc/P02D.md)
         - desaspidin <sub>(0/0/0)</sub>
         - [dichlorophen <sub>(0/1/0)</sub>](drugs/drug_dichlorophen/)
         - [niclosamide <sub>(1/4/0)</sub>](drugs/drug_niclosamide/)
-    - P03
-      - [P03A](atc/P03A.md)
+    - P03 Ectoparasiticides, incl. scabicides, insecticides & repellents
+      - [P03A Ectoparasiticides, incl. scabicides](atc/P03A.md)
         - abametapir <sub>(0/0/0)</sub>
         - benzyl alcohol <sub>(0/0/0)</sub>
         - benzyl benzoate <sub>(0/0/0)</sub>
@@ -5289,7 +5289,7 @@
         - pyrethrum combinations <sub>(0/0/0)</sub>
         - [quassia <sub>(0/0/0)</sub>](drugs/drug_quassia/)
         - [thiram <sub>(0/1/0)</sub>](drugs/drug_thiram/)
-      - [P03B](atc/P03B.md)
+      - [P03B Insecticides & repellents](atc/P03B.md)
         - [cyfluthrin <sub>(1/0/0)</sub>](drugs/drug_cyfluthrin/)
         - [cypermethrin <sub>(0/7/0)</sub>](drugs/drug_cypermethrin/)
         - [decamethrin <sub>(1/15/0)</sub>](drugs/drug_decamethrin/)
@@ -5301,8 +5301,8 @@
         - etohexadiol <sub>(0/0/0)</sub>
         - [tetramethrin <sub>(0/0/0)</sub>](drugs/drug_tetramethrin/)
   - **R Respiratory system**
-    - R01
-      - [R01A](atc/R01A.md)
+    - R01 Nasal preparations
+      - [R01A Decongestants & other nasal preparations for topical use](atc/R01A.md)
         - [antazoline <sub>(0/1/0)</sub>](drugs/drug_antazoline/)
         - [azelastine <sub>(1/8/0)</sub>](drugs/drug_azelastine/)
         - [beclometasone <sub>(0/0/0)</sub>](drugs/drug_beclometasone/)
@@ -5351,14 +5351,14 @@
         - [tuaminoheptane <sub>(0/0/0)</sub>](drugs/drug_tuaminoheptane/)
         - tymazoline <sub>(0/0/0)</sub>
         - xylometazoline <sub>(0/0/0)</sub>
-      - [R01B](atc/R01B.md)
+      - [R01B Nasal decongestants for systemic use](atc/R01B.md)
         - [phenylephrine <sub>(1/1/0)</sub>](drugs/drug_phenylephrine/)
         - phenylephrine combinations <sub>(0/0/0)</sub>
         - [phenylpropanolamine <sub>(0/0/0)</sub>](drugs/drug_phenylpropanolamine/)
         - phenylpropanolamine combinations <sub>(0/0/0)</sub>
         - [pseudoephedrine <sub>(1/2/0)</sub>](drugs/drug_pseudoephedrine/)
         - pseudoephedrine combinations <sub>(0/0/0)</sub>
-    - [R02A](atc/R02A.md)
+    - [R02A Throat preparations](atc/R02A.md)
       - [acriflavinium chloride <sub>(0/0/0)</sub>](drugs/drug_acriflavinium_chloride/)
       - ambazone <sub>(0/0/0)</sub>
       - [ambroxol <sub>(1/8/0)</sub>](drugs/drug_ambroxol/)
@@ -5385,8 +5385,8 @@
       - [oxyquinoline <sub>(0/0/0)</sub>](drugs/drug_oxyquinoline/)
       - [phenol <sub>(1/5/0)</sub>](drugs/drug_phenol/)
       - [povidone-iodine <sub>(0/0/0)</sub>](drugs/drug_povidone_iodine/)
-    - R03
-      - [R03A](atc/R03A.md)
+    - R03 Drugs for obstructive airway diseases
+      - [R03A Adrenergics, inhalants](atc/R03A.md)
         - [aclidinium <sub>(0/2/0)</sub>](drugs/drug_aclidinium/)
         - [aclidinium bromide <sub>(0/0/0)</sub>](drugs/drug_aclidinium_bromide/)
         - bitolterol <sub>(0/0/0)</sub>
@@ -5448,7 +5448,7 @@
         - vilanterol and fluticasone furoate <sub>(0/0/0)</sub>
         - vilanterol and umeclidinium bromide <sub>(0/0/0)</sub>
         - vilanterol umeclidinium bromide and fluticasone furoate <sub>(0/0/0)</sub>
-      - [R03B](atc/R03B.md)
+      - [R03B Other drugs for obstructive airway diseases, inhalants](atc/R03B.md)
         - [aclidinium <sub>(0/2/0)</sub>](drugs/drug_aclidinium/)
         - [aclidinium bromide <sub>(0/0/0)</sub>](drugs/drug_aclidinium_bromide/)
         - [beclometasone <sub>(0/0/0)</sub>](drugs/drug_beclometasone/)
@@ -5477,7 +5477,7 @@
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - [umeclidinium <sub>(6/4/0)</sub>](drugs/drug_umeclidinium/)
         - [umeclidinium bromide <sub>(7/1/0)</sub>](drugs/drug_umeclidinium_bromide/)
-      - [R03C](atc/R03C.md)
+      - [R03C Adrenergics for systemic use](atc/R03C.md)
         - [ambroxol <sub>(1/8/0)</sub>](drugs/drug_ambroxol/)
         - [bambuterol <sub>(0/0/0)</sub>](drugs/drug_bambuterol/)
         - clenbuterol and ambroxol <sub>(0/0/0)</sub>
@@ -5497,7 +5497,7 @@
         - [terbutaline <sub>(0/8/0)</sub>](drugs/drug_terbutaline/)
         - terbutaline combinations <sub>(0/0/0)</sub>
         - [tulobuterol <sub>(0/0/0)</sub>](drugs/drug_tulobuterol/)
-      - [R03D](atc/R03D.md)
+      - [R03D Other systemic drugs for obstructive airway diseases](atc/R03D.md)
         - acefylline <sub>(0/0/0)</sub>
         - acefylline piperazine <sub>(0/0/0)</sub>
         - [aminophylline <sub>(7/0/0)</sub>](drugs/drug_aminophylline/)
@@ -5539,8 +5539,8 @@
         - theophylline combinations excl psycholeptics <sub>(0/0/0)</sub>
         - theophylline combinations with psycholeptics <sub>(0/0/0)</sub>
         - [zafirlukast <sub>(0/4/0)</sub>](drugs/drug_zafirlukast/)
-    - R05
-      - [R05C](atc/R05C.md)
+    - R05 Cough & cold preparations
+      - [R05C Expectorants, excl. combinations with cough suppressants](atc/R05C.md)
         - [acetylcysteine <sub>(0/5/0)</sub>](drugs/drug_acetylcysteine/)
         - altheae radix <sub>(0/0/0)</sub>
         - [ambroxol <sub>(1/8/0)</sub>](drugs/drug_ambroxol/)
@@ -5570,7 +5570,7 @@
         - sobrerol <sub>(0/0/0)</sub>
         - [stepronin <sub>(0/0/0)</sub>](drugs/drug_stepronin/)
         - [tyloxapol <sub>(0/0/0)</sub>](drugs/drug_tyloxapol/)
-      - [R05D](atc/R05D.md)
+      - [R05D Cough suppressants, excl. combinations with expectorants](atc/R05D.md)
         - acetyldihydrocodeine <sub>(0/0/0)</sub>
         - benproperine <sub>(0/0/0)</sub>
         - benzonatate <sub>(0/0/0)</sub>
@@ -5611,7 +5611,7 @@
         - thebacon <sub>(0/0/0)</sub>
         - tipepidine <sub>(0/0/0)</sub>
         - zipeprol <sub>(0/0/0)</sub>
-    - [R06A](atc/R06A.md)
+    - [R06A Antihistamines for systemic use](atc/R06A.md)
       - [acrivastine <sub>(0/0/0)</sub>](drugs/drug_acrivastine/)
       - [alimemazine <sub>(0/0/0)</sub>](drugs/drug_alimemazine/)
       - [antazoline <sub>(0/1/0)</sub>](drugs/drug_antazoline/)
@@ -5689,7 +5689,7 @@
       - [tripelennamine <sub>(1/0/0)</sub>](drugs/drug_tripelennamine/)
       - [triprolidine <sub>(0/0/0)</sub>](drugs/drug_triprolidine/)
       - tritoqualine <sub>(0/0/0)</sub>
-    - [R07A](atc/R07A.md)
+    - [R07A Other respiratory system products](atc/R07A.md)
       - [almitrine <sub>(0/0/0)</sub>](drugs/drug_almitrine/)
       - bemegride <sub>(0/0/0)</sub>
       - [colfosceril palmitate <sub>(0/1/0)</sub>](drugs/drug_colfosceril_palmitate/)
@@ -5715,8 +5715,8 @@
       - [tezacaftor <sub>(2/1/0)</sub>](drugs/drug_tezacaftor/)
       - vanzacaftor <sub>(0/0/0)</sub>
   - **S Sensory organs**
-    - S01
-      - [S01A](atc/S01A.md)
+    - S01 Ophthalmologicals
+      - [S01A Antiinfectives](atc/S01A.md)
         - [aciclovir <sub>(2/0/0)</sub>](drugs/drug_aciclovir/)
         - [amikacin <sub>(13/14/5)</sub>](drugs/drug_amikacin/)
         - [ampicillin <sub>(8/14/0)</sub>](drugs/drug_ampicillin/)
@@ -5778,7 +5778,7 @@
         - [vancomycin <sub>(3/1/1)</sub>](drugs/drug_vancomycin/)
         - [vidarabine <sub>(1/7/0)</sub>](drugs/drug_vidarabine/)
         - zinc compounds <sub>(0/0/0)</sub>
-      - [S01B](atc/S01B.md)
+      - [S01B Antiinflammatory agents](atc/S01B.md)
         - [alclometasone <sub>(0/0/0)</sub>](drugs/drug_alclometasone/)
         - [bendazac <sub>(1/0/0)</sub>](drugs/drug_bendazac/)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
@@ -5810,7 +5810,7 @@
         - prednisolone and mydriatics <sub>(0/0/0)</sub>
         - [salicylic acid <sub>(2/1/0)</sub>](drugs/drug_salicylic_acid/)
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
-      - [S01C](atc/S01C.md)
+      - [S01C Antiinflammatory agents & antiinfectives in combination](atc/S01C.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - betamethasone and antiinfectives <sub>(0/0/0)</sub>
         - chloroprednisone <sub>(0/0/0)</sub>
@@ -5839,7 +5839,7 @@
         - methylprednisolone and antiinfectives <sub>(0/0/0)</sub>
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
         - prednisolone and antiinfectives <sub>(0/0/0)</sub>
-      - [S01E](atc/S01E.md)
+      - [S01E Antiglaucoma preparations & miotics](atc/S01E.md)
         - [aceclidine <sub>(0/1/0)</sub>](drugs/drug_aceclidine/)
         - aceclidine combinations <sub>(0/0/0)</sub>
         - [acetazolamide <sub>(0/3/0)</sub>](drugs/drug_acetazolamide/)
@@ -5888,7 +5888,7 @@
         - timolol combinations <sub>(0/0/0)</sub>
         - [travoprost <sub>(0/5/0)</sub>](drugs/drug_travoprost/)
         - [unoprostone <sub>(0/0/0)</sub>](drugs/drug_unoprostone/)
-      - [S01F](atc/S01F.md)
+      - [S01F Mydriatics & cycloplegics](atc/S01F.md)
         - [atropine <sub>(2/0/0)</sub>](drugs/drug_atropine/)
         - [cyclopentolate <sub>(0/0/0)</sub>](drugs/drug_cyclopentolate/)
         - cyclopentolate combinations <sub>(0/0/0)</sub>
@@ -5902,7 +5902,7 @@
         - [scopolamine <sub>(3/11/0)</sub>](drugs/drug_scopolamine/)
         - tropicamide <sub>(0/0/0)</sub>
         - tropicamide combinations <sub>(0/0/0)</sub>
-      - [S01G](atc/S01G.md)
+      - [S01G Decongestants & antiallergics](atc/S01G.md)
         - alcaftadine <sub>(0/0/0)</sub>
         - [azelastine <sub>(1/8/0)</sub>](drugs/drug_azelastine/)
         - [bilastine <sub>(3/4/0)</sub>](drugs/drug_bilastine/)
@@ -5924,7 +5924,7 @@
         - [phenylephrine <sub>(1/1/0)</sub>](drugs/drug_phenylephrine/)
         - tetryzoline combinations <sub>(0/0/0)</sub>
         - xylometazoline combinations <sub>(0/0/0)</sub>
-      - [S01H](atc/S01H.md)
+      - [S01H Local anesthetics](atc/S01H.md)
         - [cinchocaine <sub>(0/2/0)</sub>](drugs/drug_cinchocaine/)
         - [cocaine <sub>(0/15/0)</sub>](drugs/drug_cocaine/)
         - [lidocaine <sub>(1/7/0)</sub>](drugs/drug_lidocaine/)
@@ -5932,18 +5932,18 @@
         - [procaine <sub>(3/4/0)</sub>](drugs/drug_procaine/)
         - proxymetacaine <sub>(0/0/0)</sub>
         - [tetracaine <sub>(0/7/0)</sub>](drugs/drug_tetracaine/)
-      - [S01J](atc/S01J.md)
+      - [S01J Diagnostic agents](atc/S01J.md)
         - [fluorescein <sub>(1/0/0)</sub>](drugs/drug_fluorescein/)
         - fluorescein combinations <sub>(0/0/0)</sub>
         - [rose bengal <sub>(0/0/0)</sub>](drugs/drug_rose_bengal/)
         - [rose bengal sodium <sub>(0/0/0)</sub>](drugs/drug_rose_bengal_sodium/)
-      - [S01K](atc/S01K.md)
+      - [S01K Surgical AIDS](atc/S01K.md)
         - [chymotrypsin <sub>(0/0/0)</sub>](drugs/drug_chymotrypsin/)
         - [hyaluronic acid <sub>(2/0/0)</sub>](drugs/drug_hyaluronic_acid/)
         - hyaluronic acid combinations <sub>(0/0/0)</sub>
         - hypromellose <sub>(0/0/0)</sub>
         - [trypan blue <sub>(0/0/0)</sub>](drugs/drug_trypan_blue/)
-      - [S01L](atc/S01L.md)
+      - [S01L Ocular vascular disorder agents](atc/S01L.md)
         - [abicipar pegol <sub>(1/0/0)</sub>](drugs/drug_abicipar_pegol/)
         - [aflibercept <sub>(2/0/0)</sub>](drugs/drug_aflibercept/)
         - anecortave <sub>(0/0/0)</sub>
@@ -5953,7 +5953,7 @@
         - [pegaptanib <sub>(14/0/0)</sub>](drugs/drug_pegaptanib/)
         - [ranibizumab <sub>(2/4/0)</sub>](drugs/drug_ranibizumab/)
         - [verteporfin <sub>(0/3/0)</sub>](drugs/drug_verteporfin/)
-      - [S01X](atc/S01X.md)
+      - [S01X Other ophthalmologicals](atc/S01X.md)
         - [acetylcysteine <sub>(0/5/0)</sub>](drugs/drug_acetylcysteine/)
         - [alteplase <sub>(0/1/0)</sub>](drugs/drug_alteplase/)
         - [alum <sub>(0/1/0)</sub>](drugs/drug_alum/)
@@ -5983,8 +5983,8 @@
         - [sodium edetate <sub>(0/0/0)</sub>](drugs/drug_sodium_edetate/)
         - [varenicline <sub>(1/17/0)</sub>](drugs/drug_varenicline/)
         - [voretigene neparvovec <sub>(0/1/0)</sub>](drugs/drug_voretigene_neparvovec/)
-    - S02
-      - [S02A](atc/S02A.md)
+    - S02 Otologicals
+      - [S02A Antiinfectives](atc/S02A.md)
         - [acetic acid <sub>(0/3/0)</sub>](drugs/drug_acetic_acid/)
         - aluminium acetotartrate <sub>(0/0/0)</sub>
         - antiinfectives combinations <sub>(0/0/0)</sub>
@@ -6004,13 +6004,13 @@
         - [polymyxin B <sub>(5/4/0)</sub>](drugs/drug_polymyxin_b/)
         - [rifamycin <sub>(0/1/0)</sub>](drugs/drug_rifamycin/)
         - [tetracycline <sub>(5/8/0)</sub>](drugs/drug_tetracycline/)
-      - [S02B](atc/S02B.md)
+      - [S02B Corticosteroids](atc/S02B.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - [dexamethasone <sub>(4/6/0)</sub>](drugs/drug_dexamethasone/)
         - [fluocinolone acetonide <sub>(0/3/0)</sub>](drugs/drug_fluocinolone_acetonide/)
         - [hydrocortisone <sub>(3/1/0)</sub>](drugs/drug_hydrocortisone/)
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
-      - [S02C](atc/S02C.md)
+      - [S02C Corticosteroids & antiinfectives in combination](atc/S02C.md)
         - [dexamethasone <sub>(4/6/0)</sub>](drugs/drug_dexamethasone/)
         - [fludrocortisone <sub>(2/2/0)</sub>](drugs/drug_fludrocortisone/)
         - [flumetasone <sub>(0/0/0)</sub>](drugs/drug_flumetasone/)
@@ -6020,14 +6020,14 @@
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
         - [triamcinolone <sub>(0/5/0)</sub>](drugs/drug_triamcinolone/)
         - triamcinolone and antiinfectives <sub>(0/0/0)</sub>
-      - [S02D](atc/S02D.md)
+      - [S02D Other otologicals](atc/S02D.md)
         - analgesics and anesthetics s02da30 <sub>(0/0/0)</sub>
         - [cinchocaine <sub>(0/2/0)</sub>](drugs/drug_cinchocaine/)
         - [cocaine <sub>(0/15/0)</sub>](drugs/drug_cocaine/)
         - [lidocaine <sub>(1/7/0)</sub>](drugs/drug_lidocaine/)
         - [phenazone <sub>(0/0/0)</sub>](drugs/drug_phenazone/)
-    - S03
-      - [S03A](atc/S03A.md)
+    - S03 Ophthalmological & otological preparations
+      - [S03A Antiinfectives](atc/S03A.md)
         - [chloramphenicol <sub>(5/9/0)</sub>](drugs/drug_chloramphenicol/)
         - [chlorhexidine <sub>(0/1/0)</sub>](drugs/drug_chlorhexidine/)
         - [ciprofloxacin <sub>(46/13/1)</sub>](drugs/drug_ciprofloxacin/)
@@ -6035,11 +6035,11 @@
         - [neomycin <sub>(4/0/0)</sub>](drugs/drug_neomycin/)
         - [polymyxin B <sub>(5/4/0)</sub>](drugs/drug_polymyxin_b/)
         - [tetracycline <sub>(5/8/0)</sub>](drugs/drug_tetracycline/)
-      - [S03B](atc/S03B.md)
+      - [S03B Corticosteroids](atc/S03B.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - [dexamethasone <sub>(4/6/0)</sub>](drugs/drug_dexamethasone/)
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
-      - [S03C](atc/S03C.md)
+      - [S03C Corticosteroids & antiinfectives in combination](atc/S03C.md)
         - [betamethasone <sub>(3/0/0)</sub>](drugs/drug_betamethasone/)
         - [dexamethasone <sub>(4/6/0)</sub>](drugs/drug_dexamethasone/)
         - [fludrocortisone <sub>(2/2/0)</sub>](drugs/drug_fludrocortisone/)
@@ -6047,7 +6047,7 @@
         - [methylprednisolone <sub>(6/21/0)</sub>](drugs/drug_methylprednisolone/)
         - [prednisolone <sub>(1/6/1)</sub>](drugs/drug_prednisolone/)
   - **V Various**
-    - [V01A](atc/V01A.md)
+    - [V01A Allergens](atc/V01A.md)
       - allergen extracts v01aa20 <sub>(0/0/0)</sub>
       - animals <sub>(0/0/0)</sub>
       - feather <sub>(0/0/0)</sub>
@@ -6059,7 +6059,7 @@
       - mould fungus and yeast fungus <sub>(0/0/0)</sub>
       - textiles <sub>(0/0/0)</sub>
       - tree pollen <sub>(0/0/0)</sub>
-    - [V03A](atc/V03A.md)
+    - [V03A All other therapeutic products](atc/V03A.md)
       - 4 dimethylaminophenol <sub>(0/0/0)</sub>
       - [acetylcysteine <sub>(0/5/0)</sub>](drugs/drug_acetylcysteine/)
       - amifostine <sub>(0/0/0)</sub>
@@ -6133,7 +6133,7 @@
       - [sugammadex <sub>(9/5/0)</sub>](drugs/drug_sugammadex/)
       - [thiosulfate <sub>(1/0/0)</sub>](drugs/drug_thiosulfate/)
       - [trilaciclib <sub>(2/9/0)</sub>](drugs/drug_trilaciclib/)
-    - [V04C](atc/V04C.md)
+    - [V04C Other diagnostic agents](atc/V04C.md)
       - [13C-urea <sub>(0/0/0)</sub>](drugs/drug_13c_urea/)
       - alsactide <sub>(0/0/0)</sub>
       - [aminohippuric acid <sub>(3/0/0)</sub>](drugs/drug_aminohippuric_acid/)
@@ -6186,11 +6186,11 @@
       - [vitamin A <sub>(0/0/0)</sub>](drugs/drug_vitamin_a/)
       - vitamin a concentrates <sub>(0/0/0)</sub>
       - [xenon <sub>(0/2/0)</sub>](drugs/drug_xenon/)
-    - [V06D](atc/V06D.md)
+    - [V06D Other nutrients](atc/V06D.md)
       - [fructose <sub>(0/1/0)</sub>](drugs/drug_fructose/)
       - [glucose <sub>(6/0/0)</sub>](drugs/drug_glucose/)
-    - V08
-      - [V08A](atc/V08A.md)
+    - V08 Contrast media
+      - [V08A X-ray contrast media, iodinated](atc/V08A.md)
         - acetrizoic acid <sub>(0/0/0)</sub>
         - [adipiodone <sub>(0/2/0)</sub>](drugs/drug_adipiodone/)
         - calcium iopodate <sub>(0/0/0)</sub>
@@ -6227,11 +6227,11 @@
         - propyliodone <sub>(0/0/0)</sub>
         - sodium iopodate <sub>(0/0/0)</sub>
         - tyropanoic acid <sub>(0/0/0)</sub>
-      - [V08B](atc/V08B.md)
+      - [V08B X-ray contrast media, non-iodinated](atc/V08B.md)
         - barium sulfate <sub>(0/0/0)</sub>
         - barium sulfate with suspending agents <sub>(0/0/0)</sub>
         - [barium sulfate without suspending agents <sub>(0/0/0)</sub>](drugs/drug_barium_sulfate_without_suspending_agents/)
-      - [V08C](atc/V08C.md)
+      - [V08C Magnetic resonance imaging contrast media](atc/V08C.md)
         - ferric ammonium citrate <sub>(0/0/0)</sub>
         - ferristene <sub>(0/0/0)</sub>
         - ferumoxsil <sub>(0/0/0)</sub>
@@ -6249,7 +6249,7 @@
         - [iron oxide, nanoparticles <sub>(0/2/0)</sub>](drugs/drug_iron_oxide_nanoparticles/)
         - [mangafodipir <sub>(0/1/0)</sub>](drugs/drug_mangafodipir/)
         - perflubron <sub>(0/0/0)</sub>
-      - [V08D](atc/V08D.md)
+      - [V08D Ultrasound contrast media](atc/V08D.md)
         - [galactose <sub>(1/0/0)</sub>](drugs/drug_galactose/)
         - microparticles of galactose <sub>(0/0/0)</sub>
         - [perflenapent <sub>(0/0/0)</sub>](drugs/drug_perflenapent/)
@@ -6257,8 +6257,8 @@
         - [perflutren, human albumin microspheres <sub>(0/3/0)</sub>](drugs/drug_perflutren_human_albumin_microspheres/)
         - perflutren phospholipid microspheres <sub>(0/0/0)</sub>
         - [sulfur hexafluoride, phospholipid microspheres <sub>(0/1/0)</sub>](drugs/drug_sulfur_hexafluoride_phospholipid_microspheres/)
-    - V09
-      - [V09A](atc/V09A.md)
+    - V09 Diagnostic radiopharmaceuticals
+      - [V09A Central nervous system](atc/V09A.md)
         - florbetaben 18f <sub>(0/0/0)</sub>
         - florbetapir 18f <sub>(0/0/0)</sub>
         - flortaucipir 18f <sub>(0/0/0)</sub>
@@ -6271,7 +6271,7 @@
         - ioflupane 123i <sub>(0/0/0)</sub>
         - technetium 99mtc bicisate <sub>(0/0/0)</sub>
         - [technetium (99mTc) exametazime <sub>(0/0/0)</sub>](drugs/drug_technetium_99mtc_exametazime/)
-      - [V09C](atc/V09C.md)
+      - [V09C Renal system](atc/V09C.md)
         - chromium 51cr edetate <sub>(0/0/0)</sub>
         - sodium iodohippurate 123i <sub>(0/0/0)</sub>
         - sodium iodohippurate 131i <sub>(0/0/0)</sub>
@@ -6282,7 +6282,7 @@
         - [technetium (99mTc) mertiatide <sub>(0/0/0)</sub>](drugs/drug_technetium_99mtc_mertiatide/)
         - technetium 99mtc pentetic acid <sub>(0/0/0)</sub>
         - [technetium (99mTc) succimer <sub>(0/0/0)</sub>](drugs/drug_technetium_99mtc_succimer/)
-      - [V09D](atc/V09D.md)
+      - [V09D Hepatic & reticulo endothelial system](atc/V09D.md)
         - selenium 75se tauroselcholic acid <sub>(0/0/0)</sub>
         - [technetium (99mTc) disofenin <sub>(0/0/0)</sub>](drugs/drug_technetium_99mtc_disofenin/)
         - technetium 99mtc etifenin <sub>(0/0/0)</sub>
@@ -6296,19 +6296,19 @@
         - technetium 99mtc rheniumsulfide colloid <sub>(0/0/0)</sub>
         - technetium 99mtc sulfur colloid <sub>(0/0/0)</sub>
         - technetium 99mtc tin colloid <sub>(0/0/0)</sub>
-      - [V09E](atc/V09E.md)
+      - [V09E Respiratory system](atc/V09E.md)
         - krypton 81mkr gas <sub>(0/0/0)</sub>
         - technetium 99mtc macrosalb <sub>(0/0/0)</sub>
         - technetium 99mtc microspheres <sub>(0/0/0)</sub>
         - technetium 99mtc technegas <sub>(0/0/0)</sub>
         - [xenon (127Xe) gas <sub>(1/0/0)</sub>](drugs/drug_xenon_127xe_gas/)
         - [xenon (133Xe) gas <sub>(0/0/0)</sub>](drugs/drug_xenon_133xe_gas/)
-      - [V09F](atc/V09F.md)
+      - [V09F Thyroid](atc/V09F.md)
         - [sodium iodide (123I) <sub>(0/0/0)</sub>](drugs/drug_sodium_iodide_123i/)
         - sodium iodide 124i <sub>(0/0/0)</sub>
         - [sodium iodide (131I) <sub>(2/2/0)</sub>](drugs/drug_sodium_iodide_131i/)
         - technetium 99mtc pertechnetate <sub>(0/0/0)</sub>
-      - [V09G](atc/V09G.md)
+      - [V09G Cardiovascular system](atc/V09G.md)
         - ammonia 13n <sub>(0/0/0)</sub>
         - chromium 51cr chromate labelled cells <sub>(0/0/0)</sub>
         - [fibrinogen (125I) <sub>(0/1/0)</sub>](drugs/drug_fibrinogen_125i/)
@@ -6324,7 +6324,7 @@
         - [technetium (99mTc) teboroxime <sub>(1/0/0)</sub>](drugs/drug_technetium_99mtc_teboroxime/)
         - technetium 99mtc tetrofosmin <sub>(0/0/0)</sub>
         - thallium 201tl chloride <sub>(0/0/0)</sub>
-      - [V09H](atc/V09H.md)
+      - [V09H Inflammation & infection detection](atc/V09H.md)
         - gallium 67ga citrate <sub>(0/0/0)</sub>
         - indium 111in oxinate labelled cells <sub>(0/0/0)</sub>
         - indium 111in tropolonate labelled cells <sub>(0/0/0)</sub>
@@ -6333,7 +6333,7 @@
         - technetium 99mtc exametazime labelled cells <sub>(0/0/0)</sub>
         - technetium 99mtc human immunoglobulin <sub>(0/0/0)</sub>
         - [technetium (99mTc) sulesomab <sub>(0/0/0)</sub>](drugs/drug_technetium_99mtc_sulesomab/)
-      - [V09I](atc/V09I.md)
+      - [V09I Tumour detection](atc/V09I.md)
         - capromab pendetide <sub>(0/0/0)</sub>
         - copper 64cu oxodotreotide <sub>(0/0/0)</sub>
         - [depreotide <sub>(0/0/0)</sub>](drugs/drug_depreotide/)
@@ -6371,7 +6371,7 @@
         - technetium 99mtc votumumab <sub>(0/0/0)</sub>
         - tilmanocept <sub>(0/0/0)</sub>
         - vidoflufolastat 18f <sub>(0/0/0)</sub>
-      - [V09X](atc/V09X.md)
+      - [V09X Other diagnostic radiopharmaceuticals](atc/V09X.md)
         - [cobalt (57Co) cyanocobalamine <sub>(0/0/0)</sub>](drugs/drug_cobalt_57co_cyanocobalamine/)
         - cobalt 58co cyanocobalamine <sub>(0/0/0)</sub>
         - ferric 59fe citrate <sub>(0/0/0)</sub>
@@ -6379,12 +6379,12 @@
         - iodine 131i norcholesterol <sub>(0/0/0)</sub>
         - iodocholesterol 131i <sub>(0/0/0)</sub>
         - selenium 75se norcholesterol <sub>(0/0/0)</sub>
-    - V10
-      - [V10B](atc/V10B.md)
+    - V10 Therapeutic radiopharmaceuticals
+      - [V10B Pain palliation (bone seeking agents)](atc/V10B.md)
         - rhenium 186re etidronic acid <sub>(0/0/0)</sub>
         - [samarium (153Sm) lexidronam <sub>(0/0/0)</sub>](drugs/drug_samarium_153sm_lexidronam/)
         - [strontium (89Sr) chloride <sub>(0/0/0)</sub>](drugs/drug_strontium_89sr_chloride/)
-      - [V10X](atc/V10X.md)
+      - [V10X Other therapeutic radiopharmaceuticals](atc/V10X.md)
         - [ibritumomab tiuxetan <sub>(0/0/0)</sub>](drugs/drug_ibritumomab_tiuxetan/)
         - [ibritumomab tiuxetan (90Y) <sub>(0/0/0)</sub>](drugs/drug_ibritumomab_tiuxetan_90y/)
         - [iobenguane (131I) <sub>(0/0/0)</sub>](drugs/drug_iobenguane_131i/)

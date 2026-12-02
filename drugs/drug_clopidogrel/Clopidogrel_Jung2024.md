@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;clopidogrel&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/&quot;},{&quot;label&quot;:&quot;Jung_2024 \u00b7 EM&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Yousef2013_reference&quot;,&quot;label&quot;:&quot;Yousef_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Yousef2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Henrich2021_reference&quot;,&quot;label&quot;:&quot;Henrich_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Henrich2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024&quot;,&quot;label&quot;:&quot;Jung_2024_EM&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked) \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Yousef2013_reference&quot;,&quot;label&quot;:&quot;Yousef_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Yousef2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Henrich2021_reference&quot;,&quot;label&quot;:&quot;Henrich_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Henrich2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -21,8 +21,10 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** apparent.  
-**Parameters:** 15 extracted.  
-**Availability:** No model was generated from this record.
+**Parameters:** 17 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024.svg" alt="Clopidogrel_Jung2024 diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 | parameter | value | unit |
@@ -36,6 +38,8 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 | Tlag | 0.196 |  |
 | fm1 | 0.125 |  |
 | fm2 | 0.960 |  |
+| fmH4 (= fm1·fm2) | 0.120 |  |
+| fmcarbo (= (1−fm1)·fm2) | 0.840 |  |
 | Vm1 | 51.45 |  |
 | CLm1 | 74.25 |  |
 | Vm2 | 17.34 |  |
@@ -75,18 +79,20 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 | `Q369` · Qc | 845.70 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q49` · ka | 19.64 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q83` · Tlag | 0.196 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
-| `Q45` · fm1 | 0.125 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
+| `Q900` · fm1 | 0.125 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q900` · fm2 | 0.960 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
+| `Q45` · fmH4 (= fm1·fm2) | 0.120 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
+| `Q45` · fmcarbo (= (1−fm1)·fm2) | 0.840 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q61` · Vm1 | 51.45 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q22` · CLm1 | 74.25 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q63` · Vm2 | 17.34 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q64` · Vp2 | 51.89 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q22` · CLm2 | 7.248 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
 | `Q30` · Qm2 | 4.476 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024'} |
-| `Q45` · fm1 | 0.125 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
+| `Q900` · fm1 | 0.125 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
 | `Q900` · fm2 | 0.960 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
-| `Q900` · fmH4 | 0.120 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
-| `Q900` · fmcarbo | 0.840 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
+| `Q45` · fmH4 | 0.120 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
+| `Q45` · fmcarbo | 0.840 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
 | `Q900` · fmothers | 0.040 |  | curated (1) | {'kind': 'curated_truth', 'record': 'Jung_2024::EM'} |
 
 <details class="legend">
@@ -174,15 +180,55 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_fmi.zip" download>Clopidogrel_Jung2024_fmi.zip</a> <span class="pk-size">(1.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_modelica.zip" download>Clopidogrel_Jung2024_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_fmi.zip" download>Clopidogrel_Jung2024_fmi.zip</a> <span class="pk-size">(1.3 MB)</span><br><a href="models/fmu/PK_3M_3C.fmu" download>PK_3M_3C.fmu</a> <span class="pk-size">(1.4 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_matlab.zip" download>Clopidogrel_Jung2024_matlab.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_matlab_simbio.zip" download>Clopidogrel_Jung2024_matlab_simbio.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_sbml.zip" download>Clopidogrel_Jung2024_sbml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_cellml.zip" download>Clopidogrel_Jung2024_cellml.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_3M_3C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 705.6 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0003 | kg |
+| input | model | `CL1` | 0.0001029 | m3/s |
+| input | model | `CLm1` | 2.062e-05 | m3/s |
+| input | model | `CLm2` | 2.013e-06 | m3/s |
+| input | model | `Vd1` | 1.464 |  |
+| input | model | `Vd1m1` | 0.05145 | m3 |
+| input | model | `Vd1m2` | 0.01734 | m3 |
+| input | model | `Vd2` | 1.464 |  |
+| input | model | `Vd2m2` | 0.05189 |  |
+| input | model | `Vd3` | 2.824 |  |
+| input | model | `ka` | 0.005456 | 1/s |
+| input | model | `q12` | 0.0002349 |  |
+| input | model | `q1_m11` | 0.0003086 | m3/s |
+| input | model | `q1_m21` | 0.00216 | m3/s |
+| input | model | `q21` | 0.0002349 |  |
+| input | model | `q23` | 0.0001633 |  |
+| input | model | `q32` | 0.0001633 |  |
+| input | model | `qm21_m22` | 1.243e-06 |  |
+| input | model | `qm22_m21` | 1.243e-06 |  |
+| output | concentration | `C_central` |  | kg/m3 |
+| output | concentration | `C_M1` |  | kg/m3 |
+| output | concentration | `C_M2` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_3M_3C`, compiled by OpenModelica Compiler OpenModelica 1.26.7.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- Parent–metabolite exports (MATLAB, SBML, CellML) are checked against OpenModelica, Octave and roadrunner to 1e-5 in the generator's test suite (`test/test_three_m_formats.py`).
 
 ## How to cite
 
@@ -203,10 +249,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 300 mg, single dose, first-order absorption into a hepatic compartment first (first pass) (ka 19.6 /h, lag 11.8 min, F 1). _The dose is the curated model's own, taken from the paper._
+
+<dbs-fmusim paramsurl="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_params.json" metaurl="assets/fmu/PK_3M_3C.vr.json" wasmurl="assets/fmu/PK_3M_3C.js" controlsurl="drugs/drug_clopidogrel/Clopidogrel_Jung2024/Clopidogrel_Jung2024_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_3M_3C` · parameters `Clopidogrel_Jung2024_params.json` · controls `Clopidogrel_Jung2024_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclopidogrel%5D%20Clopidogrel_Jung2024&body=Drug%3A%20clopidogrel%0ARecord%3A%20Clopidogrel_Jung2024%0APaper%3A%20Jung_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clopidogrel/Clopidogrel_Jung2024%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclopidogrel%5D%20Clopidogrel_Jung2024&amp;body=Drug%3A%20clopidogrel%0ARecord%3A%20Clopidogrel_Jung2024%0APaper%3A%20Jung_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clopidogrel%2FClopidogrel_Jung2024%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 05:52 UTC</sub>

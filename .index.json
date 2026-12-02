@@ -52993,7 +52993,7 @@
     "label": "Jung_2024 \u00b7 reference",
     "model_id": "Clopidogrel_Jung2024_reference",
     "refused": "",
-    "stale": false,
+    "stale": true,
     "status": "curated",
     "xc": "disputed"
    },
@@ -53170,8 +53170,8 @@
    "drug_clopidogrel/Xie_2014"
   ],
   "parameters": {
-   "all": 194,
-   "counted": 144
+   "all": 196,
+   "counted": 146
   },
   "records": 17,
   "rejected": 7,
@@ -53179,11 +53179,12 @@
   "replication": {
    "fail": 1,
    "no_check": 11,
-   "no_reference": 5
+   "no_reference": 4,
+   "stale": 1
   },
-  "simulatable": 8,
+  "simulatable": 9,
   "slug": "clopidogrel",
-  "stale": 0,
+  "stale": 1,
   "tally": {
    "pd": [
     11,
