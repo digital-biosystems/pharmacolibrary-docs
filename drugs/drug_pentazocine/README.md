@@ -39,7 +39,7 @@ Pentazocine is an opioid analgesic in the benzomorphan class used to treat pain.
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Omori_2022_reference](drugs/drug_pentazocine/Pentazocine_Omori2022_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Omori T et al., Pharmacokinetic/Pharmacodynamic Modelin…, Biological & pharmaceutical… (2022) | [10.1248/bpb.b22-00398](https://doi.org/10.1248/bpb.b22-00398) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Omori_2022_reference](drugs/drug_pentazocine/Pentazocine_Omori2022_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Omori T et al., Pharmacokinetic/Pharmacodynamic Modelin…, Biological & pharmaceutical… (2022) | [10.1248/bpb.b22-00398](https://doi.org/10.1248/bpb.b22-00398) |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Peterson_1979_reference](drugs/drug_pentazocine/Pentazocine_Peterson1979_reference.md) | — | 1-compartment (no model) | 2 | Peterson JE et al., Plasma pentazocine radioimmunoassay, Journal of pharmaceutical s… (1979) | [10.1002/jps.2600680530](https://doi.org/10.1002/jps.2600680530) |
 
 ## Pharmacodynamics (PD)
@@ -160,5 +160,5 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpentazocine%5D&body=Drug%3A%20pentazocine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pentazocine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpentazocine%5D&amp;body=Drug%3A%20pentazocine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pentazocine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 06:15 UTC</sub>

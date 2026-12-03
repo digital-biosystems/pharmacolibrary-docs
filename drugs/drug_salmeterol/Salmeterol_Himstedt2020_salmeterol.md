@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03A&quot;,&quot;href&quot;:&quot;atc/R03A.md&quot;},{&quot;label&quot;:&quot;salmeterol&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/&quot;},{&quot;label&quot;:&quot;Himstedt_2020 \u00b7 salmeterol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Berkhout2025_reference&quot;,&quot;label&quot;:&quot;Berkhout_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Berkhout2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Himstedt2020_salmeterol&quot;,&quot;label&quot;:&quot;Himstedt_2020_salmeterol&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Salmeterol_Thoueille2026_reference&quot;,&quot;label&quot;:&quot;Thoueille_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # salmeterol — `Salmeterol_Himstedt2020_salmeterol`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> model_quarantined: negative parameter value(s): ka=-0.0002472; t6_deviations.
-
-<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Himstedt2020_salmeterol" status="model_quarantined" stale="false" population="rats after intravenous administration" measured-compound="salmeterol" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Himstedt2020_salmeterol" status="simulated" stale="false" population="rats after intravenous administration" measured-compound="salmeterol" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic Understanding of Localized Pulmonary Tissue Retention-A Combined In Vivo/In Silico Approach Based on Four Model Drugs. Pharmaceutics 12(5):E408 (2020).
@@ -23,15 +21,15 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameters:** 6 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol.svg" alt="Salmeterol_Himstedt2020_salmeterol diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_salmeterol v1_salmeterol q_salmeterol v2_salmeterol kp_salmeterol qb_salmeterol kabs_salmeterol tlag_salmeterol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_salmeterol v1_salmeterol q_salmeterol v2_salmeterol kp_salmeterol qb_salmeterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,14 +39,12 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 | VP | V2 | 3.77 | L/kg |
 | Kp,T | Kp | 6.52 |  |
 | QB 1 | Qb | 0.777 | L/h/kg |
-| KA | kabs | -0.89 | h−1 |
-| Absorption lag gut | tlag | 1.5 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,13 +54,11 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 
 ### Reviewer guidance
 
-**model_quarantined: negative parameter value(s): ka=-0.0002472; t6_deviations.**
-
-Extracted — salmeterol: CL 3.86 L/h/kg, V1 0.123 L/kg, Q 3.24 L/h/kg, V2 3.77 L/kg, Kp 6.52, Qb 0.777 L/h/kg, kabs -0.89 h−1, tlag 1.5 h.
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption lag gut: this record has 1.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -76,8 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | VP | `Q64` · V2 | 3.77 | L/kg | 0.2639 | m3 | L | exact (1) | pharmaceutics-12-00408-t001:row4:col2 |
 | Kp,T | `Q410` · Kp | 6.52 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-12-00408-t001:row5:col2 |
 | QB 1 | `Q54` · Qb | 0.777 | L/h/kg | 1.511e-05 | m3/s | L/h | llm_confirmed (0.6) | pharmaceutics-12-00408-t001:row9:col2 |
-| KA | `Q49` · kabs | -0.89 | h−1 | -0.0002472 | 1/s | 1/h | review_gapfill (0.7) | Ambery_2015:review |
-| Absorption lag gut | `Q83` · tlag | 1.5 | h | 5400 | s | h | review_gapfill (0.7) | Heuberger_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,8 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'QB 1' → L/h/kg (from the paper text: "Text states 'The bronchial blood flow amounted to 0.777 L/h/kg (21.5% CV)', matching QB = 0.777.")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=salmeterol
 - population split: 'salmeterol' subgroup of Himstedt_2020 (paper reports 4 populations: fluticasone propionate, salmeterol, t½ (human) 2, t½ (rat))
-- gap-filled Q49 (kabs) from Ambery_2015's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Heuberger_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-12-00408-t001:row1:col1 = 'L·h−1·kg−1'
@@ -146,11 +136,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row1:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row3:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ambery_2015:review'] |
 | C5_dimension_Q54 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row9:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['pharmaceutics-12-00408-t001:row2:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-12-00408-t001:row4:col2'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Heuberger_2018:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.86 | ['pharmaceutics-12-00408-t001:row1:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 270 L/h | ['pharmaceutics-12-00408-t001:row1:col2'] |
@@ -164,9 +152,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=salmeterol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | pass |  | verdict partial; agreement 0.833 (10 of 12 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -183,16 +171,42 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_modelica.zip" download>Salmeterol_Himstedt2020_salmeterol_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_fmi.zip" download>Salmeterol_Himstedt2020_salmeterol_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_modelica.zip" download>Salmeterol_Himstedt2020_salmeterol_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_fmi.zip" download>Salmeterol_Himstedt2020_salmeterol_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_matlab.zip" download>Salmeterol_Himstedt2020_salmeterol_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_matlab_simbio.zip" download>Salmeterol_Himstedt2020_salmeterol_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_matlab_simbio.zip" download>Salmeterol_Himstedt2020_salmeterol_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_sbml.zip" download>Salmeterol_Himstedt2020_salmeterol_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_cellml.zip" download>Salmeterol_Himstedt2020_salmeterol_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_cellml.zip" download>Salmeterol_Himstedt2020_salmeterol_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.4156 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 1e-05 | kg |
+| input | model | `Cl` | 7.506e-05 | m3/s |
+| input | model | `VdPerKg` | 0.000123 | m3/kg |
+| input | model | `VdpPerKg` | 0.00377 | m3/kg |
+| input | model | `k12` | 6.3e-05 | m3/s |
+| input | model | `k21` | 6.3e-05 | m3/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
 ## How to cite
 
@@ -213,10 +227,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
+
+<dbs-fmusim paramsurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol/Salmeterol_Himstedt2020_salmeterol_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Salmeterol_Himstedt2020_salmeterol_params.json` · controls `Salmeterol_Himstedt2020_salmeterol_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsalmeterol%5D%20Salmeterol_Himstedt2020_salmeterol&body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Himstedt2020_salmeterol%0APaper%3A%20Himstedt_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Himstedt2020_salmeterol&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Himstedt2020_salmeterol%0APaper%3A%20Himstedt_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2FSalmeterol_Himstedt2020_salmeterol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 14:51 UTC</sub>

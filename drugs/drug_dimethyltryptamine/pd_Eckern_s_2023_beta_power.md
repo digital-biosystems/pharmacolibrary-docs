@@ -1,8 +1,7 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dimethyltryptamine&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/&quot;},{&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 PD beta power&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dimethyltryptamine_Jiang2016_reference&quot;,&quot;label&quot;:&quot;Jiang_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/Dimethyltryptamine_Jiang2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_psychedelic_intensity&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022 \u00b7 psychedelic intensity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_psychedelic_intensity.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_LZc&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 LZc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_LZc.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_alpha_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 alpha power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_alpha_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_beta_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 beta power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# beta power — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--neutral" title="gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
+# beta power — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="pk-legend"><summary>PGx evidence and model availability</summary><table><tbody><tr><td><span class="pk-badge pk-badge--green">quantitative</span></td><td>Phenotype/genotype-specific effect on a named model parameter (θ).</td></tr><tr><td><span class="pk-badge pk-badge--neutral">qualitative</span></td><td>Gene–drug association without a quantitative parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">guideline estimate</span></td><td>CPIC/DPWG-derived estimate, not a primary-paper estimate.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">safety allele</span></td><td>Adverse-reaction risk allele; no quantitative PK/PD parameter effect.</td></tr><tr><td><span class="pk-badge pk-badge--orange">needs review</span></td><td>the extraction is incomplete or inconsistent.</td></tr><tr><td><span class="pk-badge pk-badge--red">rejected</span></td><td>not accepted.</td></tr><tr><td><span class="pk-badge pk-badge--green">▶ simulatable</span></td><td>Phenotype-specific browser simulation and downloadable PGx model available.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">model only</span></td><td>PGx model available; browser simulation unavailable.</td></tr></tbody></table></details>
 
@@ -16,7 +15,7 @@
 
 **As extracted:** DMT (measured concentrations) drives beta power: direct sigmoid Emax (Hill) effect.
 
-**Model:** Model and browser simulation available in **Models** and **Simulation**.
+**Model:** No model was generated from this record.
 
 > DMT plasma concentrations act on beta power via a direct sigmoidal Imax inhibitory effect mediated by an effect compartment to account for the distribution delay. The estimated parameters were R0 = 0.064, Imax = 0.70, IC50,e = 137 nM, Ke0 = 1.2 min−1, and γ = 5.2.
 >
@@ -48,55 +47,26 @@ Eckernäs E et al., N,N-dimethyltryptamine affects electroe…, CPT: pharmacomet
 </details>
 
 
-## Exposure-response model
-
-`Dimethyltryptamine_Eckerns2023_PD_beta_power` — sigmoid_emax, `response = E0 + Emax*frac`
-
-| parameter | value (paper units) | SI |
-|---|---|---|
-| E0 | 0.064 | — |
-| Emax | -0.7 | — |
-| EC50 | 137 nM | — |
-| gamma | 5.2 | — |
-
-Closed-form check points (response, SI): `at_0` = 0.064, `at_EC50` = -0.286, `at_inf` = -0.636
-
-Deviations:
-
-- `pd_binding_off_target_driver` — driver compound 'DMT' is not 'dimethyltryptamine' nor one of its metabolites — the curve belongs to that compound's exposure (S12)
-- `pd_binding_imax_as_negative_emax` — Imax (Q323) enters SigmoidEmaxSweep as −Emax
-- `pd_binding_exposure_unit_unresolved` — 'nM' — the x axis is in the paper's unit, not SI
-
-## Review
-
-Verdict <span class="pk-badge pk-badge--red">Rejected</span> · route to `scholar`
-
-| check | status | note |
-|---|---|---|
-| `T0_driver` | fail | off-target driver — the curve belongs to that compound |
-| `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
-| `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
-| `T2_direction` | pass | the response falls, as direct effect predicts |
-| `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
-| `T4_defaults` | pass | nothing defaulted |
-
-Blocking:
-
-- off_target_driver: 'DMT' is not 'dimethyltryptamine' (S12)
-
-Advisory:
-
-- exposure unit not resolved to SI — the x axis is in the paper's unit
-
-
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--neutral">unchecked</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | no answer | – | – (extracted nothing for this PD record) |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-_No second reader extracted anything for this PD record; it is not cross-checked._
+<details><summary>7 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `model_family` | sigmoid_emax | effect_compartment | mismatch |
+| `gpt-oss-120b` | `parameters[Q321]` |  | 137 (104; 186) | only_one_extracted |
+| `gpt-oss-120b` | `parameters[Q322]` | 137 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[Q323].value` | 0.70 | 0.70 (0.66; 0.72) | mismatch |
+| `gpt-oss-120b` | `parameters[Q324].value` | 0.064 | 0.064 (0.052; 0.079) | mismatch |
+| `gpt-oss-120b` | `parameters[Q325].value` | 5.2 | 5.2 (4.1; 6.7) | mismatch |
+| `gpt-oss-120b` | `parameters[Q326].value` | 1.2 | 1.2 (0.95; 1.7) | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -106,18 +76,26 @@ _No second reader extracted anything for this PD record; it is not cross-checked
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-<dbs-fmusim paramsurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2023_PD_beta_power/Dimethyltryptamine_Eckerns2023_PD_beta_power_params.json" metaurl="assets/fmu/PD_SigmoidEmaxSweep.vr.json" wasmurl="assets/fmu/PD_SigmoidEmaxSweep.js" controlsurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2023_PD_beta_power/Dimethyltryptamine_Eckerns2023_PD_beta_power_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PD_SigmoidEmaxSweep` · parameters `Dimethyltryptamine_Eckerns2023_PD_beta_power_params.json` · controls `Dimethyltryptamine_Eckerns2023_PD_beta_power_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdimethyltryptamine%5D%20pd_Eckern_s_2023_beta_power&body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20pd_Eckern_s_2023_beta_power%0APaper%3A%20Eckern%C3%A4s_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdimethyltryptamine%5D%20pd_Eckern_s_2023_beta_power&amp;body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20pd_Eckern_s_2023_beta_power%0APaper%3A%20Eckern%C3%A4s_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dimethyltryptamine%2Fpd_Eckern_s_2023_beta_power%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Dimethyltryptamine](drugs/drug_dimethyltryptamine/)</sub>

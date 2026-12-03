@@ -32,7 +32,6 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 | <span class="pk-rf" hidden data-species="monkey" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ding_1979_reference](drugs/drug_mercaptopurine/Mercaptopurine_Ding1979_reference.md) | — | general linear (no model) | 3 | Ding TL et al., Comparative bioavailability and pharmac…, Drug metabolism and disposi… (1979) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hawwa_2008_reference](drugs/drug_mercaptopurine/Mercaptopurine_Hawwa2008_reference.md) | — | general linear (no model) | 0 (+1 cov.) | Hawwa AF et al., Population pharmacokinetic and pharmaco…, British journal of clinical… (2008) | [10.1111/j.1365-2125.2008.03281.x](https://doi.org/10.1111/j.1365-2125.2008.03281.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Jost_2020_reference](drugs/drug_mercaptopurine/Mercaptopurine_Jost2020_reference.md) | — | general linear (no model) | 4 | Jost F et al., Model-Based Simulation of Maintenance T…, Frontiers in physiology (2020) | [10.3389/fphys.2020.00217](https://doi.org/10.3389/fphys.2020.00217) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Rosario_2017_2_reference](drugs/drug_mercaptopurine/Mercaptopurine_Rosario2017v2_reference.md) | — | 2-compartment (no model) | 3 | Rosario M et al., A Review of the Clinical Pharmacokineti…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0546-0](https://doi.org/10.1007/s40262-017-0546-0) |
 
 ## Pharmacodynamics (PD)
 
@@ -52,13 +51,13 @@ Mercaptopurine is an antimetabolite used to treat cancers such as leukemia and l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:55 | 3:43 | 0/4/0 | 1/0/0 | 0/0/0 | 244,094/15,353 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
+| 2026-10-07 16:55 | 3:43 | 0/3/0 | 1/0/0 | 0/0/0 | 244,094/15,353 | einfracz / qwen3.8-27b | 19 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 25 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 2
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -108,5 +107,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmercaptopurine%5D&body=Drug%3A%20mercaptopurine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mercaptopurine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmercaptopurine%5D&amp;body=Drug%3A%20mercaptopurine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mercaptopurine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 16:52 UTC</sub>

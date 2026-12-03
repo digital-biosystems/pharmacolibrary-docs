@@ -22,20 +22,19 @@ Brown M, Bjorksten A, Medved I, McKenna M. Pharmacokinetics of intravenous N-ace
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_n_acetylcysteine v_n_acetylcysteine cl_ratio_n_acetylcysteine kabs_n_acetylcysteine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_n_acetylcysteine v_n_acetylcysteine cl_ratio_n_acetylcysteine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Whole-body clearance (CL) ... reduced NAC (NACR) | CL | 0.58 | l kg(-1) h(-1) |
 | The central volume of distribution (V1) ... NACR | V | 0.064 | l kg(-1) |
 | Exercise ... reduction in CL of NACT | CL_ratio | 23 | % |
-| tvka | kabs | 0.14 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylcysteine/Acetylcysteine_Brown2004_reference/Acetylcysteine_Brown2004_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -45,7 +44,7 @@ Brown M, Bjorksten A, Medved I, McKenna M. Pharmacokinetics of intravenous N-ace
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -53,7 +52,7 @@ Brown M, Bjorksten A, Medved I, McKenna M. Pharmacokinetics of intravenous N-ace
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q31 unit % (dimensionless) vs None.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — acetylcysteine: CL 0.58 l kg(-1) h(-1), V 0.064 l kg(-1), CL_ratio 23 %, kabs 0.14 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — acetylcysteine: CL 0.58 l kg(-1) h(-1), V 0.064 l kg(-1), CL_ratio 23 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has N-acetylcysteine, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Whole-body clearance (CL) ... reduced NAC (NACR) | `Q22` · CL | 0.58 | l kg(-1) h(-1) | 1.128e-05 | m3/s | l/(h·kg) | llm_confirmed (0.6) | Brown_2004:abstract |
 | The central volume of distribution (V1) ... NACR | `Q61` · V | 0.064 | l kg(-1) | 0.00448 | m3 | l/kg | boundary_compartment (0.9) | Brown_2004:abstract |
 | Exercise ... reduction in CL of NACT | `Q31` · CL_ratio | 23 | % |  |  | % | llm_corrected (0.6) | Brown_2004:abstract |
-| tvka | `Q49` · kabs | 0.14 | h−1 | 3.889e-05 | 1/s | 1/h | review_gapfill (0.7) | Petkova_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Petkova_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Brown_2004_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -133,7 +130,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Brown_2004:abstract'] |
 | C5_dimension_Q31 | fail |  | % (dimensionless) | ['Brown_2004:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Petkova_2022:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Brown_2004:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.58 | ['Brown_2004:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -161,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacetylcysteine%5D%20Acetylcysteine_Brown2004_reference&body=Drug%3A%20acetylcysteine%0ARecord%3A%20Acetylcysteine_Brown2004_reference%0APaper%3A%20Brown_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_acetylcysteine/Acetylcysteine_Brown2004_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetylcysteine%5D%20Acetylcysteine_Brown2004_reference&amp;body=Drug%3A%20acetylcysteine%0ARecord%3A%20Acetylcysteine_Brown2004_reference%0APaper%3A%20Brown_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acetylcysteine%2FAcetylcysteine_Brown2004_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:28 UTC</sub>

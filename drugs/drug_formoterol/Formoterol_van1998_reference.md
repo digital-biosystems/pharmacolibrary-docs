@@ -23,19 +23,20 @@ van den Berg BT, Braat MC, van Boxtel CJ. Pharmacokinetics and effects of formot
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_formoterol auc_formoterol v_formoterol"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_formoterol auc_formoterol v_formoterol cl_formoterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Ka | kabs | 6.9 | h(-1) |
 | AUC | AUC | 741 | pg x h(-1) x l(-1) |
 | V(area/f) | V | 1470 | l |
+| CL (L·hr−1) [Budesonide] | CL | 18.4 | L·hr−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_formoterol/Formoterol_van1998_reference/Formoterol_van1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +54,7 @@ van den Berg BT, Braat MC, van Boxtel CJ. Pharmacokinetics and effects of formot
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit pg x h(-1) x l(-1) ([mass] / [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — formoterol: kabs 6.9 h(-1), AUC 741 pg x h(-1) x l(-1), V 1.47e+03 l.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — formoterol: kabs 6.9 h(-1), AUC 741 pg x h(-1) x l(-1), V 1.47e+03 l, CL 18.4 L·hr−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has formoterol, the second reading formoterol fumarate; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,6 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Ka | `Q49` · kabs | 6.9 | h(-1) | 0.001917 | 1/s | 1/h | exact (1) | van_1998:abstract |
 | AUC | `Q88` · AUC | 741 | pg x h(-1) x l(-1) |  |  | pg/(h·l) | exact (1) | van_1998:abstract |
 | V(area/f) | `Q61` · V | 1470 | l | 1.47 | m3 | l | exact (1) | van_1998:abstract |
+| CL (L·hr−1) [Budesonide] | `Q22` · CL | 18.4 | L·hr−1 | 5.111e-06 | m3/s | L/h | review_gapfill (0.7) | Back_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,6 +87,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q22 (CL) from Back_2020's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in van_1998_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -127,10 +133,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Back_2020:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['van_1998:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['van_1998:abstract'] |
 | C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | pg x h(-1) x l(-1) ([mass] / [time] / [length] ** 3) | ['van_1998:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 18.4 | ['Back_2020:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 18.4 L/h | ['Back_2020:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 1.47e+03 L | ['van_1998:abstract'] |
 
 <details class="legend">
@@ -154,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bformoterol%5D%20Formoterol_van1998_reference&body=Drug%3A%20formoterol%0ARecord%3A%20Formoterol_van1998_reference%0APaper%3A%20van_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_formoterol/Formoterol_van1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bformoterol%5D%20Formoterol_van1998_reference&amp;body=Drug%3A%20formoterol%0ARecord%3A%20Formoterol_van1998_reference%0APaper%3A%20van_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_formoterol%2FFormoterol_van1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:52 UTC</sub>

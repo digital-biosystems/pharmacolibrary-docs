@@ -112,6 +112,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
 - template fit: none — a metabolite is formed from another metabolite (a chain)
 - row roles (LLM): model_class=compartmental; 9/9 row label(s) assigned, 21 linked by role; re-tagged parent→morphine ×9
+- review gap-fill skipped: this record measures 'morphine', not diamorphine — the review values are the parent's
 
 **Extraction notes:**
 - table Cai_2025_table_2: unbound_uncertainty
@@ -207,5 +208,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiamorphine%5D%20Diamorphine_Cai2025_reference&body=Drug%3A%20diamorphine%0ARecord%3A%20Diamorphine_Cai2025_reference%0APaper%3A%20Cai_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_diamorphine/Diamorphine_Cai2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiamorphine%5D%20Diamorphine_Cai2025_reference&amp;body=Drug%3A%20diamorphine%0ARecord%3A%20Diamorphine_Cai2025_reference%0APaper%3A%20Cai_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_diamorphine%2FDiamorphine_Cai2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 08:43 UTC</sub>

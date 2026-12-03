@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;emapalumab&quot;,&quot;href&quot;:&quot;drugs/drug_emapalumab/&quot;},{&quot;label&quot;:&quot;Brossard_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emapalumab_Brossard2025_reference&quot;,&quot;label&quot;:&quot;Brossard_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emapalumab_Brossard2025_reference&quot;,&quot;label&quot;:&quot;Brossard_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # emapalumab — `Emapalumab_Brossard2025_reference`
 
-> ## <span class="pk-badge pk-badge--blue">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="emapalumab" model-id="Emapalumab_Brossard2025_reference" status="simulated" stale="false" population="" measured-compound="emapalumab" parameterization="mechanistic" topology="2C"></div>
+> param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.
+
+<div class="pk-model-meta" hidden drug="emapalumab" model-id="Emapalumab_Brossard2025_reference" status="needs_review" stale="false" population="" measured-compound="emapalumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Brossard P. Emapalumab in Patients With Macrophage Activation Syndrome Associated With Still's Disease: A Population Pharmacokinetic/Pharmacodynamic Analysis. Clinical and translational science 18(2):e70163 (2025).
@@ -27,6 +29,8 @@ Brossard P. Emapalumab in Patients With Macrophage Activation Syndrome Associate
 <figure class="pk-models-diagram"><img src="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference.svg" alt="Emapalumab_Brossard2025_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_emapalumab v1_emapalumab v2_emapalumab q_emapalumab"></div>
 
 | label | parameter | value | unit |
@@ -40,7 +44,7 @@ Brossard P. Emapalumab in Patients With Macrophage Activation Syndrome Associate
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.875). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.889). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,11 +54,13 @@ Brossard P. Emapalumab in Patients With Macrophage Activation Syndrome Associate
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.**
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of Q: this record has 0.105, the second reading none. That field does not shape the model.
+Extracted — emapalumab: CL 0.0143 L/h, V1 3.08 L, V2 4.28 L, Q 0.105 L/h.
 
-<sub>reviewed by rule template (no LLM)</sub>
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q314: this record has none, the second reading 0.569. That field does not shape the model.
+
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -79,17 +85,17 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.875 (7/8 fields) | 1 |
+| `gpt-oss-120b` | partly confirmed | 0.889 (8/9 fields) | 1 |
 
 <details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q30]` | 0.105 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q314]` |  | 0.569 | only_one_extracted |
 
 </details>
 
@@ -126,7 +132,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | pass |  | verdict partial; agreement 0.875 (7 of 8 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | a second reader did not contradict the extraction |
+| X1_cross_check | pass |  | verdict partial; agreement 0.889 (8 of 9 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -144,9 +150,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_modelica.zip" download>Emapalumab_Brossard2025_reference_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_fmi.zip" download>Emapalumab_Brossard2025_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_matlab.zip" download>Emapalumab_Brossard2025_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_matlab.zip" download>Emapalumab_Brossard2025_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_matlab_simbio.zip" download>Emapalumab_Brossard2025_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_sbml.zip" download>Emapalumab_Brossard2025_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_sbml.zip" download>Emapalumab_Brossard2025_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_emapalumab/Emapalumab_Brossard2025_reference/Emapalumab_Brossard2025_reference_cellml.zip" download>Emapalumab_Brossard2025_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -206,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bemapalumab%5D%20Emapalumab_Brossard2025_reference&body=Drug%3A%20emapalumab%0ARecord%3A%20Emapalumab_Brossard2025_reference%0APaper%3A%20Brossard_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_emapalumab/Emapalumab_Brossard2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemapalumab%5D%20Emapalumab_Brossard2025_reference&amp;body=Drug%3A%20emapalumab%0ARecord%3A%20Emapalumab_Brossard2025_reference%0APaper%3A%20Brossard_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emapalumab%2FEmapalumab_Brossard2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:57 UTC</sub>

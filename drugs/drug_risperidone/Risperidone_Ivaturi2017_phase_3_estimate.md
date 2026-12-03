@@ -99,6 +99,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - population split: 'phase-3 estimate' subgroup of Ivaturi_2017 (paper reports 2 populations: phase-3 estimate, pooled sad & mad estimate)
 - row roles: 2 per-group rows of 9-OH risperidone covariate_effect but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 23/23 row label(s) assigned, 44 linked by role; re-tagged parent→risperidone ×29, parent→9-OH risperidone ×17
+- skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 - engineer: parent_metabolite composite downgraded to a 1C model of the measured compound — the paper reports the metabolite's own CL and V but neither the parent's disposition nor a formation rate, so the parent sub-component could not be populated; the parent's concentration-time course is NOT produced by this model
 - derived CL=5.547 L/h from Ke × V = CL (Q47 × Q61); not separately reported
 
@@ -201,5 +205,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brisperidone%5D%20Risperidone_Ivaturi2017_phase_3_estimate&body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Ivaturi2017_phase_3_estimate%0APaper%3A%20Ivaturi_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_risperidone/Risperidone_Ivaturi2017_phase_3_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisperidone%5D%20Risperidone_Ivaturi2017_phase_3_estimate&amp;body=Drug%3A%20risperidone%0ARecord%3A%20Risperidone_Ivaturi2017_phase_3_estimate%0APaper%3A%20Ivaturi_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_risperidone%2FRisperidone_Ivaturi2017_phase_3_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 16:40 UTC</sub>

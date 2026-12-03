@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;epoprostenol&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Epoprostenol_Nicolas2012_reference&quot;,&quot;label&quot;:&quot;Nicolas_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epoprostenol_Keizer2010_reference&quot;,&quot;label&quot;:&quot;Keizer_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/Epoprostenol_Keizer2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epoprostenol_Vizza2017_reference&quot;,&quot;label&quot;:&quot;Vizza_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/Epoprostenol_Vizza2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Epoprostenol_Vucicevic2025_reference&quot;,&quot;label&quot;:&quot;Vucicevic_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/Epoprostenol_Vucicevic2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Nicolas_2012_CIn&quot;,&quot;label&quot;:&quot;Nicolas_2012 \u00b7 CIn&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/pd_Nicolas_2012_CIn.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Nicolas_2012_CIn&quot;,&quot;label&quot;:&quot;Nicolas_2012 \u00b7 CIn&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_epoprostenol/pd_Nicolas_2012_CIn.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # epoprostenol
 
@@ -24,20 +24,11 @@ Epoprostenol is a prostaglandin that inhibits platelet activation and dilates bl
 | epoprostenol | parent | 352.465 | C20H32O5 | DrugBank | [5280427](https://pubchem.ncbi.nlm.nih.gov/compound/5280427) | Nicolas_2012 |
 | 6-keto-prostacyclin F1a | metabolite | — (mass units only) | — | — | — | — |
 
-## Start here
-
-> **Nicolas_2012_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy male subjects. [Run it in the simulator](drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference.md?tab=Simulation) · [record](drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Nicolas_2012_reference](drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 (+3 cov.) | Nicolas LB et al., Integrated pharmacokinetics and pharmac…, British journal of clinical… (2012) | [10.1111/j.1365-2125.2012.04301.x](https://doi.org/10.1111/j.1365-2125.2012.04301.x) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Keizer_2010_reference](drugs/drug_epoprostenol/Epoprostenol_Keizer2010_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Keizer RJ et al., A model of hypertension and proteinuria…, Journal of pharmacokinetics… (2010) | [10.1007/s10928-010-9164-2](https://doi.org/10.1007/s10928-010-9164-2) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Vizza_2017_reference](drugs/drug_epoprostenol/Epoprostenol_Vizza2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Vizza CD et al., Efficacy of 1, 5, and 20 mg oral silden…, BMC pulmonary medicine (2017) | [10.1186/s12890-017-0374-x](https://doi.org/10.1186/s12890-017-0374-x) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Vucicevic_2025_reference](drugs/drug_epoprostenol/Epoprostenol_Vucicevic2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Vucicevic K et al., Population Pharmacokinetic-Pharmacogene…, Cureus (2025) | [10.7759/cureus.88533](https://doi.org/10.7759/cureus.88533) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Cl, Vd</sub> | [Nicolas_2012_reference](drugs/drug_epoprostenol/Epoprostenol_Nicolas2012_reference.md) | held back | 1-compartment, oral | 2 (+3 cov.) | Nicolas LB et al., Integrated pharmacokinetics and pharmac…, British journal of clinical… (2012) | [10.1111/j.1365-2125.2012.04301.x](https://doi.org/10.1111/j.1365-2125.2012.04301.x) |
 
 ## Pharmacodynamics (PD)
 
@@ -57,13 +48,13 @@ Epoprostenol is a prostaglandin that inhibits platelet activation and dilates bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 15:51 | 33:51 | 1/3/0 | 1/0/0 | 0/0/0 | 709,767/80,619 | ollama / qwen3.8:27b-mtp-q8_0 | 39 | 21/22 | 38/1 | 0 |
+| 2026-10-05 15:51 | 33:51 | 1/0/0 | 1/0/0 | 0/0/0 | 709,767/80,619 | ollama / qwen3.8:27b-mtp-q8_0 | 39 | 21/22 | 38/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2856 matched, 141 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -252,5 +243,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bepoprostenol%5D&body=Drug%3A%20epoprostenol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_epoprostenol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepoprostenol%5D&amp;body=Drug%3A%20epoprostenol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epoprostenol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 15:23 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;brivaracetam&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/&quot;},{&quot;label&quot;:&quot;Pressler_2024 \u00b7 all_patients&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brivaracetam_Pressler2024_all_patients&quot;,&quot;label&quot;:&quot;Pressler_2024_all_patients&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Brivaracetam_Pressler2024_individual_patient_data&quot;,&quot;label&quot;:&quot;Pressler_2024_individual_patient_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Pressler2024_individual_patient_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brivaracetam_Schoemaker2018_reference&quot;,&quot;label&quot;:&quot;Schoemaker_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brivaracetam_Klein2026_reference&quot;,&quot;label&quot;:&quot;Klein_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Klein2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brivaracetam_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brivaracetam_Yu2026_reference&quot;,&quot;label&quot;:&quot;Yu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Yu2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brivaracetam_Pressler2024_all_patients&quot;,&quot;label&quot;:&quot;Pressler_2024_all_patients&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Brivaracetam_Pressler2024_individual_patient_data&quot;,&quot;label&quot;:&quot;Pressler_2024_individual_patient_data&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Pressler2024_individual_patient_data.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Brivaracetam_Schoemaker2018_reference&quot;,&quot;label&quot;:&quot;Schoemaker_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brivaracetam/Brivaracetam_Schoemaker2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -43,7 +43,7 @@ Pressler R, Boylan G, Dempsey E, Klotz KA, Krauwinkel W, Will E et al. Pharmacok
 | V d (L) | V | 2.57 | L |
 | CL (L/h) | CL | 0.23 | L/h |
 | t ½ (h) | t1/2z | 7.65 | h |
-| absorption rate constant for the slow absorption component | kabs | 5.37 | h−1 |
+| Ka (1/h) | kabs | 1.84 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,7 +61,7 @@ Pressler R, Boylan G, Dempsey E, Klotz KA, Krauwinkel W, Will E et al. Pharmacok
 
 **F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC and Cmax), so that value has no SI equivalent. Extracted — brivaracetam: AUC 4.44 h*mg/L, Cmax 0.6 mg/L, tmax 16.8 min, V 2.57 L, CL 0.23 L/h, t1/2z 7.65 h, kabs 5.37 h−1.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC and Cmax), so that value has no SI equivalent. Extracted — brivaracetam: AUC 4.44 h*mg/L, Cmax 0.6 mg/L, tmax 16.8 min, V 2.57 L, CL 0.23 L/h, t1/2z 7.65 h, kabs 1.84 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has brivaracetam, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -77,7 +77,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 | V d (L) | `Q61` · V | 2.57 | L | 0.00257 | m3 | l | space_fold (0.95) | epi412875-tbl-0002:row6:col1 |
 | CL (L/h) | `Q22` · CL | 0.23 | L/h | 6.389e-08 | m3/s | l/h | exact (1) | epi412875-tbl-0002:row7:col1 |
 | t ½ (h) | `Q57` · t1/2z | 7.65 | h | 2.754e+04 | s | h | llm (0.6) | epi412875-tbl-0002:row9:col1 |
-| absorption rate constant for the slow absorption component | `Q49` · kabs | 5.37 | h−1 | 0.001492 | 1/s | 1/h | review_gapfill (0.7) | Klein_2026:review |
+| Ka (1/h) | `Q49` · kabs | 1.84 | 1/h | 0.0005111 | 1/s | 1/h | review_gapfill (0.7) | Schoemaker_2017_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,7 +97,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - population split: 'all patients (n = 6)' subgroup of Pressler_2024 (paper reports 2 populations: all patients (n = 6), individual patient data)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Klein_2026's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Schoemaker_2017_2's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell epi412875-tbl-0002:row2:col2 = '4.55 (3.71, 4.75)'
@@ -143,7 +143,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['epi412875-tbl-0002:row7:col1'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['epi412875-tbl-0002:row4:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Klein_2026:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Schoemaker_2017_2:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['epi412875-tbl-0002:row5:col1'] |
 | C5_dimension_Q57 | pass | [time] |  | ['epi412875-tbl-0002:row9:col1'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['epi412875-tbl-0002:row6:col1'] |
@@ -181,9 +181,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_modelica.zip" download>Brivaracetam_Pressler2024_all_patients_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_fmi.zip" download>Brivaracetam_Pressler2024_all_patients_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_matlab.zip" download>Brivaracetam_Pressler2024_all_patients_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_matlab.zip" download>Brivaracetam_Pressler2024_all_patients_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_matlab_simbio.zip" download>Brivaracetam_Pressler2024_all_patients_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_sbml.zip" download>Brivaracetam_Pressler2024_all_patients_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_sbml.zip" download>Brivaracetam_Pressler2024_all_patients_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_cellml.zip" download>Brivaracetam_Pressler2024_all_patients_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -205,7 +205,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 3.5e-05 | kg |
 | input | model | `Cl` | 6.389e-08 | m3/s |
 | input | model | `VdPerKg` | 3.671e-05 | m3/kg |
-| input | model | `ka` | 0.001492 | 1/s |
+| input | model | `ka` | 0.0005111 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -234,7 +234,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 35 mg, single dose, first-order absorption (ka 5.37 /h, F 0.9). Dose in the paper: 35 mg.
+**Administration: oral** — 35 mg, single dose, first-order absorption (ka 1.84 /h, F 0.9). Dose in the paper: 35 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients/Brivaracetam_Pressler2024_all_patients_sim_controls.json"></dbs-fmusim>
 
@@ -243,5 +243,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrivaracetam%5D%20Brivaracetam_Pressler2024_all_patients&body=Drug%3A%20brivaracetam%0ARecord%3A%20Brivaracetam_Pressler2024_all_patients%0APaper%3A%20Pressler_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brivaracetam/Brivaracetam_Pressler2024_all_patients%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrivaracetam%5D%20Brivaracetam_Pressler2024_all_patients&amp;body=Drug%3A%20brivaracetam%0ARecord%3A%20Brivaracetam_Pressler2024_all_patients%0APaper%3A%20Pressler_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brivaracetam%2FBrivaracetam_Pressler2024_all_patients%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:03 UTC</sub>

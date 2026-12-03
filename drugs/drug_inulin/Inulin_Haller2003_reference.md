@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V04C&quot;,&quot;href&quot;:&quot;atc/V04C.md&quot;},{&quot;label&quot;:&quot;Inulin&quot;,&quot;href&quot;:&quot;drugs/drug_inulin/&quot;},{&quot;label&quot;:&quot;Haller_2003 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Inulin_Duong2021_reference&quot;,&quot;label&quot;:&quot;Duong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_inulin/Inulin_Duong2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -79,6 +78,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=inulin
 - molar mass: none found for 'inulin' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Haller_2003_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -151,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binulin%5D%20Inulin_Haller2003_reference&body=Drug%3A%20inulin%0ARecord%3A%20Inulin_Haller2003_reference%0APaper%3A%20Haller_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_inulin/Inulin_Haller2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binulin%5D%20Inulin_Haller2003_reference&amp;body=Drug%3A%20inulin%0ARecord%3A%20Inulin_Haller2003_reference%0APaper%3A%20Haller_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_inulin%2FInulin_Haller2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:53 UTC</sub>

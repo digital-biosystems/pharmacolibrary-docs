@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;theophylline&quot;,&quot;href&quot;:&quot;drugs/drug_theophylline/&quot;},{&quot;label&quot;:&quot;Frymoyer_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Theophylline_Frymoyer2020_reference&quot;,&quot;label&quot;:&quot;Frymoyer_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_theophylline/Theophylline_Frymoyer2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +6,9 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).
+> The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21 (+3 more).
 
-<div class="pk-model-meta" hidden drug="theophylline" model-id="Theophylline_Frymoyer2020_reference" status="needs_review" stale="false" population="neonates with hypoxic ischemic encephalopathy undergoing therapeutic hypothermia" measured-compound="theophylline" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="theophylline" model-id="Theophylline_Frymoyer2020_reference" status="model_quarantined" stale="false" population="neonates with hypoxic ischemic encephalopathy undergoing therapeutic hypothermia" measured-compound="theophylline" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theophylline dosing and pharmacokinetics for renal protection in neonates with hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia. Pediatric research 88(6):871–877 (2020).
@@ -25,17 +24,15 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 1 covariate effect.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference.svg" alt="Theophylline_Frymoyer2020_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 3 extracted, plus 1 covariate effect.  
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v3_theophylline theta_q22_category_theophylline cl_theophylline v_theophylline kabs_theophylline"></div>
+<div class="pk-prov-rows" hidden data-keys="v3_theophylline theta_q22_category_theophylline cl_theophylline v_theophylline"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,7 +40,6 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 | theta_q22_category | theta_q22_category | 0.048 |  |
 | clearance | CL | 0.049 | L/h |
 | volume | V | 2.7 | L |
-| k a | kabs | 0.58 | min -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,9 +59,9 @@ Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theoph
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).**
+**The covariate scenarios were not simulated; model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21 (+3 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — theophylline: V3 2.7 L, CL 0.049 L/h, V 2.7 L, kabs 0.58 min -1.
+The base model was simulated, not the covariate effects the record defines. Extracted — theophylline: V3 2.7 L, CL 0.049 L/h, V 2.7 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k (rbc/plasma ratio)4: this record has none, the second reading 0.42; it also differs on 3 more fields. That field does not shape the model.
 
@@ -79,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | theta_q22_category | `Q900` · theta_q22_category | 0.048 |  |  |  |  |  | T2:row2:col1, T2:row2:col3, T2:row2:col4 |
 | clearance | `Q22` · CL | 0.049 | L/h | 1.361e-08 | m3/s | L/h | exact (1) | Frymoyer_2020:results_prose |
 | volume | `Q61` · V | 2.7 | L | 0.0027 | m3 | L | exact (1) | Frymoyer_2020:results_prose |
-| k a | `Q49` · kabs | 0.58 | min -1 | 0.009667 | 1/s | 1/h | review_gapfill (0.7) | Świerczek_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,9 +82,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 </details>
 
 ## Departures & gaps
-
-**Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
 - table section iiv: 'CL, %CV' routed out of structural estimates ('Interindividual variability')
@@ -110,7 +102,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Świerczek_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell T2:row2:col2 = '9.6%'
@@ -162,7 +153,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C1_half_life_beta | pass | 39.2 | 38.19 | 0.9743 | 0.25 | reported t½β |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Świerczek_2022:review'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  |  |  | ['T2:row3:col1', 'T2:row3:col3', 'T2:row3:col4'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.049 |  |  | ['Frymoyer_2020:results_prose'] |
 | C8_topology | pass |  |  |  |  |  |
@@ -176,8 +166,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_output_variable |  | pass | C_central (measured=theophylline) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.6 (6 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.6 | cross-check contradicted by a second reader: verdict disputed; agreement 0.6 (6 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | pass | 39.2 | 38.19 | 0.9741 | reported 39.2 hours→SI vs simulated h |
@@ -196,69 +186,22 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_modelica.zip" download>Theophylline_Frymoyer2020_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_fmi.zip" download>Theophylline_Frymoyer2020_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_matlab.zip" download>Theophylline_Frymoyer2020_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_matlab_simbio.zip" download>Theophylline_Frymoyer2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_sbml.zip" download>Theophylline_Frymoyer2020_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_cellml.zip" download>Theophylline_Frymoyer2020_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.1802 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.000126 | kg |
-| input | model | `Cl` | 1.361e-08 | m3/s |
-| input | model | `VdPerKg` | 3.857e-05 | m3/kg |
-| input | model | `ka` | 0.009667 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Frymoyer A, Van Meurs KP, Drover DR, Klawitter J, Christians U, Chock VY. Theophylline dosing and pharmacokinetics for renal protection in neonates with hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia. Pediatric research 88(6):871–877 (2020). [doi:10.1038/s41390-020-01140-8](https://doi.org/10.1038/s41390-020-01140-8)
-
-**This record:** Pharmacolibrary, model `Theophylline_Frymoyer2020_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_theophylline/Theophylline_Frymoyer2020_reference>
-
-```bibtex
-@misc{pharmacolibrary_TheophyllineFrymoyer2020reference,
-  title  = {{Pharmacolibrary model Theophylline_Frymoyer2020_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_theophylline/Theophylline_Frymoyer2020_reference},
-  note   = {Parameters from doi:10.1038/s41390-020-01140-8},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 126 mg, single dose, first-order absorption (ka 34.8 /h, F 0.9). Doses in the paper: 126, 350 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_theophylline/Theophylline_Frymoyer2020_reference/Theophylline_Frymoyer2020_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Theophylline_Frymoyer2020_reference_params.json` · controls `Theophylline_Frymoyer2020_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btheophylline%5D%20Theophylline_Frymoyer2020_reference&body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Frymoyer2020_reference%0APaper%3A%20Frymoyer_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_theophylline/Theophylline_Frymoyer2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btheophylline%5D%20Theophylline_Frymoyer2020_reference&amp;body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Frymoyer2020_reference%0APaper%3A%20Frymoyer_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_theophylline%2FTheophylline_Frymoyer2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:15 UTC</sub>

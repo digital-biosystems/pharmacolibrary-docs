@@ -75,7 +75,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 |---|---|---|
 | `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
 | `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
-| `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
+| `T1b_fmu` | pass | shared PD_IndirectTurnoverSweep FMU reproduces the reference points (worst 0.02%) |
 | `T2_direction` | pass | the response falls, as IDR-IV predicts |
 | `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
 | `T4_defaults` | advisory | only convention defaults (gamma = 1) |
@@ -115,10 +115,10 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_modelica.zip" download>Fimasartan_Kim2017_PD_dbp_modelica.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_fmi.zip" download>Fimasartan_Kim2017_PD_dbp_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/PD_IndirectTurnoverSweep.fmu" download>PD_IndirectTurnoverSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_matlab.zip" download>Fimasartan_Kim2017_PD_dbp_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_matlab.zip" download>Fimasartan_Kim2017_PD_dbp_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_sbml.zip" download>Fimasartan_Kim2017_PD_dbp_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_cellml.zip" download>Fimasartan_Kim2017_PD_dbp_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_sbml.zip" download>Fimasartan_Kim2017_PD_dbp_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fimasartan/Fimasartan_Kim2017_PD_dbp/Fimasartan_Kim2017_PD_dbp_cellml.zip" download>Fimasartan_Kim2017_PD_dbp_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_IndirectTurnoverSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -166,5 +166,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfimasartan%5D%20pd_Kim_2017_DBP&body=Drug%3A%20fimasartan%0ARecord%3A%20pd_Kim_2017_DBP%0APaper%3A%20Kim_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fimasartan/pd_Kim_2017_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfimasartan%5D%20pd_Kim_2017_DBP&amp;body=Drug%3A%20fimasartan%0ARecord%3A%20pd_Kim_2017_DBP%0APaper%3A%20Kim_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fimasartan%2Fpd_Kim_2017_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [fimasartan](drugs/drug_fimasartan/)</sub>

@@ -37,7 +37,7 @@ Marsot A, Guilhaumou R, Riff C, Blin O. Amikacin in Critically Ill Patients: A R
 |---|---|---|---|
 | [20] | Q | 0.001 | L/h |
 | CL | CL | 4.33 | liters/h |
-| V d | V | 1.19 | L |
+| V (L) | V | 4.99 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -47,7 +47,7 @@ Marsot A, Guilhaumou R, Riff C, Blin O. Amikacin in Critically Ill Patients: A R
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -55,7 +55,7 @@ Marsot A, Guilhaumou R, Riff C, Blin O. Amikacin in Critically Ill Patients: A R
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Albanell-Fernández_2025, Alhadab_2018) cannot stand in for this paper's evidence. Extracted — amikacin: Q 0.001 L/h, CL 4.33 liters/h, V 1.19 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Alhadab_2018, Alqahtani_2018) cannot stand in for this paper's evidence. Extracted — amikacin: Q 0.001 L/h, CL 4.33 liters/h, V 4.99 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,7 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 |---|---|---|---|---|---|---|---|---|
 | [20] | `Q30` · Q | 0.001 | L/h | 2.778e-10 | m3/s | L/h | llm (0.6) | tab_2:row7:col4 |
 | CL | `Q22` · CL | 4.33 | liters/h | 1.203e-06 | m3/s | L/h | review_gapfill (0.7) | Alhadab_2018:review |
-| V d | `Q61` · V | 1.19 | L | 0.00119 | m3 | L | review_gapfill (0.7) | Albanell-Fernández_2025:review |
+| V (L) | `Q61` · V | 4.99 | L | 0.00499 | m3 | L | review_gapfill (0.7) | Alqahtani_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,7 +88,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=amikacin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - gap-filled Q22 (CL) from Alhadab_2018's review values (primary lacked it)
-- gap-filled Q61 (V) from Albanell-Fernández_2025's review values (primary lacked it)
+- gap-filled Q61 (V) from Alqahtani_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
@@ -140,11 +140,11 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Alhadab_2018:review'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['tab_2:row7:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Albanell-Fernández_2025:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Alqahtani_2018:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.33 | ['Alhadab_2018:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 4.33 L/h | ['Alhadab_2018:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 1.19 L | ['Albanell-Fernández_2025:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 4.99 L | ['Alqahtani_2018:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -160,32 +160,15 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_modelica.zip" download>Amikacin_Marsot2017_reference_modelica.zip</a> <span class="pk-size">(3.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_fmi.zip" download>Amikacin_Marsot2017_reference_fmi.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_matlab.zip" download>Amikacin_Marsot2017_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_matlab_simbio.zip" download>Amikacin_Marsot2017_reference_matlab_simbio.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_sbml.zip" download>Amikacin_Marsot2017_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_amikacin/Amikacin_Marsot2017_reference/Amikacin_Marsot2017_reference_cellml.zip" download>Amikacin_Marsot2017_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Marsot A, Guilhaumou R, Riff C, Blin O. Amikacin in Critically Ill Patients: A Review of Population Pharmacokinetic Studies. Clinical pharmacokinetics 56(2):127–138 (2017). [doi:10.1007/s40262-016-0428-x](https://doi.org/10.1007/s40262-016-0428-x)
-
-**This record:** Pharmacolibrary, model `Amikacin_Marsot2017_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_amikacin/Amikacin_Marsot2017_reference>
-
-```bibtex
-@misc{pharmacolibrary_AmikacinMarsot2017reference,
-  title  = {{Pharmacolibrary model Amikacin_Marsot2017_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_amikacin/Amikacin_Marsot2017_reference},
-  note   = {Parameters from doi:10.1007/s40262-016-0428-x},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -194,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamikacin%5D%20Amikacin_Marsot2017_reference&body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Marsot2017_reference%0APaper%3A%20Marsot_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amikacin/Amikacin_Marsot2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamikacin%5D%20Amikacin_Marsot2017_reference&amp;body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Marsot2017_reference%0APaper%3A%20Marsot_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amikacin%2FAmikacin_Marsot2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 10:41 UTC</sub>

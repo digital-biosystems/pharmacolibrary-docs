@@ -153,32 +153,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_modelica.zip" download>Brexpiprazole_Higashi2025_1_mg_day_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_fmi.zip" download>Brexpiprazole_Higashi2025_1_mg_day_fmi.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_matlab.zip" download>Brexpiprazole_Higashi2025_1_mg_day_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_matlab_simbio.zip" download>Brexpiprazole_Higashi2025_1_mg_day_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_sbml.zip" download>Brexpiprazole_Higashi2025_1_mg_day_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day/Brexpiprazole_Higashi2025_1_mg_day_cellml.zip" download>Brexpiprazole_Higashi2025_1_mg_day_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Higashi K, Sasaki T, Aoki K, Sekine D, Maeda K, Shiomi Y et al. Population pharmacokinetics of brexpiprazole in Japanese healthy subjects and patients with schizophrenia. Drug metabolism and pharmacokinetics 62:101057 (2025). [doi:10.1016/j.dmpk.2025.101057](https://doi.org/10.1016/j.dmpk.2025.101057)
-
-**This record:** Pharmacolibrary, model `Brexpiprazole_Higashi2025_1_mg_day`. <https://pharmacolibrary.github.io/#/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day>
-
-```bibtex
-@misc{pharmacolibrary_BrexpiprazoleHigashi20251mgday,
-  title  = {{Pharmacolibrary model Brexpiprazole_Higashi2025_1_mg_day}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day},
-  note   = {Parameters from doi:10.1016/j.dmpk.2025.101057},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -187,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrexpiprazole%5D%20Brexpiprazole_Higashi2025_1_mg_day&body=Drug%3A%20brexpiprazole%0ARecord%3A%20Brexpiprazole_Higashi2025_1_mg_day%0APaper%3A%20Higashi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_1_mg_day%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrexpiprazole%5D%20Brexpiprazole_Higashi2025_1_mg_day&amp;body=Drug%3A%20brexpiprazole%0ARecord%3A%20Brexpiprazole_Higashi2025_1_mg_day%0APaper%3A%20Higashi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brexpiprazole%2FBrexpiprazole_Higashi2025_1_mg_day%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 11:17 UTC</sub>

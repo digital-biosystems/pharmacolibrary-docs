@@ -24,18 +24,17 @@ Jeong SH, Jang JH, Lee YB. Is Gender an Important Factor in the Precision Medici
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_f_levocetirizine kabs_levocetirizine"></div>
+<div class="pk-prov-rows" hidden data-keys="v_f_levocetirizine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | V/F | V/F | 33.14 | L |
-| ka (h−1) | kabs | 0.095 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levocetirizine/Levocetirizine_Jeong2024_reference/Levocetirizine_Jeong2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +52,7 @@ Jeong SH, Jang JH, Lee YB. Is Gender an Important Factor in the Precision Medici
 
 **Only volume was extracted — no clearance.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — levocetirizine: V/F 33.1 L, kabs 0.095 h−1.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — levocetirizine: V/F 33.1 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clp/f: this record has none, the second reading 13.8; it also differs on 3 more fields. That field does not shape the model.
 
@@ -64,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | V/F | `Q76` · V/F | 33.14 | L | 0.03314 | m3 | L | exact (1) | Jeong_2024:other_prose |
-| ka (h−1) | `Q49` · kabs | 0.095 | h−1 | 2.639e-05 | 1/s | 1/h | review_gapfill (0.7) | Melander_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Melander_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -119,7 +116,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Melander_2025:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q76 | pass | volume within physiological range | 33.1 L | ['Jeong_2024:other_prose'] |
@@ -155,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevocetirizine%5D%20Levocetirizine_Jeong2024_reference&body=Drug%3A%20levocetirizine%0ARecord%3A%20Levocetirizine_Jeong2024_reference%0APaper%3A%20Jeong_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levocetirizine/Levocetirizine_Jeong2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevocetirizine%5D%20Levocetirizine_Jeong2024_reference&amp;body=Drug%3A%20levocetirizine%0ARecord%3A%20Levocetirizine_Jeong2024_reference%0APaper%3A%20Jeong_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levocetirizine%2FLevocetirizine_Jeong2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:17 UTC</sub>

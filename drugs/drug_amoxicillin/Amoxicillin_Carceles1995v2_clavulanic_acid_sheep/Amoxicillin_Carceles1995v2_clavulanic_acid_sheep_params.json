@@ -13,7 +13,7 @@
   1750.0
  ],
  "parameters": {
-  "Cl": 3.277777777777778e-06,
+  "Cl": 5.916666666666666e-06,
   "F": 0.9,
   "MM": 0.365404,
   "Tlag": 450.0,
@@ -25,10 +25,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 14181.09083556431
+  "central.C": 10226.95269761345
  },
  "reference_peaks": {
-  "central.C": 0.01206911049901863
+  "central.C": 0.008058700522295558
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

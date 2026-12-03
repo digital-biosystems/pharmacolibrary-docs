@@ -89,6 +89,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0]
 - population split: 'model for scit + sdcit in plasma + breast milk' subgroup of Weisskopf_2020 (paper reports 3 populations: estimate, model for scit + sdcit in plasma, model for scit + sdcit in plasma + breast milk)
 - row roles (LLM): model_class=compartmental; 13/13 row label(s) assigned, 14 linked by role; re-tagged parent→demethylescitalopram ×11
+- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 - engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
@@ -172,5 +175,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcitalopram%5D%20Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea&body=Drug%3A%20citalopram%0ARecord%3A%20Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea%0APaper%3A%20Weisskopf_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_citalopram/Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcitalopram%5D%20Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea&amp;body=Drug%3A%20citalopram%0ARecord%3A%20Citalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea%0APaper%3A%20Weisskopf_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_citalopram%2FCitalopram_Weisskopf2020_model_for_scit_sdcit_in_plasma_brea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:21 UTC</sub>

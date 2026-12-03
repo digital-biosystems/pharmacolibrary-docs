@@ -27,11 +27,9 @@ Gadopentetic acid is a paramagnetic contrast agent used for magnetic resonance i
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Steingoetter_2011_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Steingoetter2011_reference.md) | — | 1-compartment (no model) | 5 | Steingoetter A et al., Assessing antiangiogenic therapy respon…, PloS one (2011) | [10.1371/journal.pone.0026366](https://doi.org/10.1371/journal.pone.0026366) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Daldrup_1998_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Daldrup1998_reference.md) | — | 1-compartment (no model) | 0 | Daldrup HE et al., Quantification of the extraction fracti…, Magnetic resonance in medic… (1998) | [10.1002/mrm.1910400406](https://doi.org/10.1002/mrm.1910400406) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Jurkiewicz_2022_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Jurkiewicz2022_reference.md) | — | 2-compartment (no model) | 3 | Jurkiewicz E et al., Pharmacokinetics, Safety, and Efficacy…, Investigative radiology (2022) | [10.1097/rli.0000000000000865](https://doi.org/10.1097/rli.0000000000000865) |
 | <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Notohamiprodjo_2011_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Notohamiprodjo2011_reference.md) | — | 1-compartment (no model) | 0 | Notohamiprodjo M et al., Comparison of Gd-DTPA and Gd-BOPTA for…, Journal of magnetic resonan… (2011) | [10.1002/jmri.22640](https://doi.org/10.1002/jmri.22640) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Scala_2018_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Scala2018_reference.md) | — | 2-compartment (no model) | 3 | Scala M et al., A Pharmacokinetics, Efficacy, and Safet…, Investigative radiology (2018) | [10.1097/rli.0000000000000412](https://doi.org/10.1097/rli.0000000000000412) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Steingoetter_2011_reference](drugs/drug_gadopentetic_acid/GadopenteticAcid_Steingoetter2011_reference.md) | — | 1-compartment (no model) | 6 | Steingoetter A et al., Assessing antiangiogenic therapy respon…, PloS one (2011) | [10.1371/journal.pone.0026366](https://doi.org/10.1371/journal.pone.0026366) |
 
 ## Pharmacodynamics (PD)
 
@@ -51,13 +49,13 @@ Gadopentetic acid is a paramagnetic contrast agent used for magnetic resonance i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:01 | 0:05 | 0/5/0 | 1/0/0 | 0/0/0 | 4,529/160 | einfracz / qwen3.8-27b | 21 | 1/15 | 21/0 | 0 |
+| 2026-11-23 23:01 | 0:05 | 1/2/0 | 1/0/0 | 0/0/0 | 4,529/160 | einfracz / qwen3.8-27b | 21 | 1/15 | 21/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 62 matched, 58 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -154,5 +152,5 @@ Gadopentetic acid is a paramagnetic contrast agent used for magnetic resonance i
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgadopentetic_acid%5D&body=Drug%3A%20gadopentetic_acid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gadopentetic_acid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgadopentetic_acid%5D&amp;body=Drug%3A%20gadopentetic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gadopentetic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 23:00 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;emapalumab&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emapalumab_Brossard2025_reference&quot;,&quot;label&quot;:&quot;Brossard_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Emapalumab_Brossard2025_reference&quot;,&quot;label&quot;:&quot;Brossard_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # emapalumab
 
@@ -16,13 +16,13 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 
 ## Start here
 
-> **Brossard_2025_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md?tab=Simulation) · [record](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md)
+> **Brossard_2025_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md?tab=Simulation) · [record](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Brossard_2025 · CL</text><circle cx="217.2" cy="30.0" r="4" fill="#78909c"><title>Brossard_2025 · CL: 0.0143 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Brossard_2024 · CL ·/kg</text><circle cx="502.8" cy="46.0" r="4" fill="#ef6c00"><title>Brossard_2024 · CL ·/kg: 0.6132 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Brossard_2025 · V1</text><circle cx="247.0" cy="30.0" r="4" fill="#78909c"><title>Brossard_2025 · V1: 3.08 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Brossard_2024 · V1 ·/kg</text><circle cx="476.4" cy="46.0" r="4" fill="#ef6c00"><title>Brossard_2024 · V1 ·/kg: 284.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.01</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1</text><text x="184" y="34.0" font-size="11" text-anchor="end">Brossard_2025 · CL</text><circle cx="217.2" cy="30.0" r="4" fill="#ef6c00"><title>Brossard_2025 · CL: 0.0143 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Brossard_2024 · CL ·/kg</text><circle cx="502.8" cy="46.0" r="4" fill="#ef6c00"><title>Brossard_2024 · CL ·/kg: 0.6132 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Brossard_2025 · V1</text><circle cx="247.0" cy="30.0" r="4" fill="#ef6c00"><title>Brossard_2025 · V1: 3.08 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Brossard_2024 · V1 ·/kg</text><circle cx="476.4" cy="46.0" r="4" fill="#ef6c00"><title>Brossard_2024 · V1 ·/kg: 284.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -30,8 +30,16 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Brossard_2025_reference](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q79 — no SI value to build from</sub> | [Brossard_2024_reference](drugs/drug_emapalumab/Emapalumab_Brossard2024_reference.md) | — | 2-compartment (no model) | 5 | Brossard P et al., Population Pharmacokinetics of the Anti…, Rheumatology and therapy (2024) | [10.1007/s40744-024-00669-y](https://doi.org/10.1007/s40744-024-00669-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Brossard_2025_reference](drugs/drug_emapalumab/Emapalumab_Brossard2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_CXCL9](drugs/drug_emapalumab/pd_Brossard_2025_CXCL9.md) | CXCL9 ← emapsalumab · indirect response — drug inhibits the production of CXCL9 | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_ferritin](drugs/drug_emapalumab/pd_Brossard_2025_ferritin.md) | ferritin ← emapsalumab · indirect response — drug inhibits the production of ferritin | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brossard_2025_sIL_2R](drugs/drug_emapalumab/pd_Brossard_2025_sIL_2R.md) | soluble interleukin‐2 receptor α ← emapsalumab · indirect response — drug inhibits the production of soluble interleukin‐2 receptor α | — | Brossard P, Emapalumab in Patients With Macrophage…, Clinical and translational… (2025) | [10.1111/cts.70163](https://doi.org/10.1111/cts.70163) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -45,13 +53,13 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:58 | 1:07 | 2/0/0 | 0/0/0 | 0/0/0 | 63,771/4,699 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
+| 2026-10-06 23:58 | 1:07 | 2/0/0 | 3/0/0 | 0/0/0 | 63,771/4,699 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3 matched, 3 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -64,5 +72,5 @@ Emapalumab is a monoclonal antibody used to treat hemophagocytic lymphohistiocyt
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bemapalumab%5D&body=Drug%3A%20emapalumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_emapalumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemapalumab%5D&amp;body=Drug%3A%20emapalumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emapalumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 23:57 UTC</sub>

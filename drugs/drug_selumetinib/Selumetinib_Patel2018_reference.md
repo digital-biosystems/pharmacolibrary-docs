@@ -85,6 +85,8 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which mo
 - molar mass: none of 1 PubChem candidate(s) is 'N-desmethyl selumetinib' (LLM) — left in mass units
 - molar mass: none found for 'N-desmethyl selumetinib' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
@@ -170,5 +172,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselumetinib%5D%20Selumetinib_Patel2018_reference&body=Drug%3A%20selumetinib%0ARecord%3A%20Selumetinib_Patel2018_reference%0APaper%3A%20Patel_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_selumetinib/Selumetinib_Patel2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselumetinib%5D%20Selumetinib_Patel2018_reference&amp;body=Drug%3A%20selumetinib%0ARecord%3A%20Selumetinib_Patel2018_reference%0APaper%3A%20Patel_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selumetinib%2FSelumetinib_Patel2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 04:25 UTC</sub>

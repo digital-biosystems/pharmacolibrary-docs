@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;flumazenil&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flumazenil_Jones1993_reference&quot;,&quot;label&quot;:&quot;Jones_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_Jones1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flumazenil_RousseauBlass2021_reference&quot;,&quot;label&quot;:&quot;Rousseau-Blass_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_RousseauBlass2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flumazenil_Cha2024_reference&quot;,&quot;label&quot;:&quot;Cha_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_Cha2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flumazenil_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flumazenil_Jones1993_reference&quot;,&quot;label&quot;:&quot;Jones_1993_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_Jones1993_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Flumazenil_RousseauBlass2021_reference&quot;,&quot;label&quot;:&quot;Rousseau-Blass_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flumazenil/Flumazenil_RousseauBlass2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # flumazenil
 
@@ -42,9 +42,6 @@ Flumazenil is a selective GABA-A receptor antagonist and antidote used to treat 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Jones_1993_reference](drugs/drug_flumazenil/Flumazenil_Jones1993_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Jones RD et al., Pharmacokinetics of flumazenil and mida…, British journal of anaesthe… (1993) | [10.1093/bja/70.3.286](https://doi.org/10.1093/bja/70.3.286) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: cross_check_disputed</sub> | [Rousseau-Blass_2021_reference](drugs/drug_flumazenil/Flumazenil_RousseauBlass2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Rousseau-Blass F et al., A Pharmacokinetic-Pharmacodynamic Study…, Journal of the American Ass… (2021) | [10.30802/AALAS-JAALAS-20-000084](https://doi.org/10.30802/AALAS-JAALAS-20-000084) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Cha_2024_reference](drugs/drug_flumazenil/Flumazenil_Cha2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Cha HJ et al., Development of a Web Application for Si…, Pharmaceutics (2024) | [10.3390/pharmaceutics16050689](https://doi.org/10.3390/pharmaceutics16050689) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Chen_2025_reference](drugs/drug_flumazenil/Flumazenil_Chen2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Chen J et al., Population pharmacokinetic analysis of…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1526266](https://doi.org/10.3389/fphar.2025.1526266) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Flores-Pérez_2023_reference](drugs/drug_flumazenil/Flumazenil_FloresPrez2023_reference.md) | — | 2-compartment (no model) | 4 | Flores-Pérez C et al., Pharmacokinetic-Pharmacodynamic Modelin…, Pharmaceutics (2023) | [10.3390/pharmaceutics15112565](https://doi.org/10.3390/pharmaceutics15112565) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [van_2005_reference](drugs/drug_flumazenil/Flumazenil_van2005_reference.md) | — | 1-compartment (no model) | 4 | van Rij CM et al., Population plasma pharmacokinetics of 1…, British journal of clinical… (2005) | [10.1111/j.1365-2125.2005.02487.x](https://doi.org/10.1111/j.1365-2125.2005.02487.x) |
 
 <details class="legend">
@@ -59,13 +56,13 @@ Flumazenil is a selective GABA-A receptor antagonist and antidote used to treat 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:37 | 3:53 | 2/4/0 | 0/0/0 | 0/0/0 | 23,601/7,951 | einfracz / qwen3.8-27b | 45 | 10/29 | 43/2 | 0 |
+| 2026-11-23 22:37 | 3:53 | 2/1/0 | 0/0/0 | 0/0/0 | 23,601/7,951 | einfracz / qwen3.8-27b | 45 | 10/29 | 43/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 415 matched, 149 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -307,5 +304,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bflumazenil%5D&body=Drug%3A%20flumazenil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_flumazenil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflumazenil%5D&amp;body=Drug%3A%20flumazenil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flumazenil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 22:33 UTC</sub>

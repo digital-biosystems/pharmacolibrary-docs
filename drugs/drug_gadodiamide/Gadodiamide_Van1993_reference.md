@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="gadodiamide" model-id="Gadodiamide_Van1993_reference" status="needs_review" stale="false" population="healthy male volunteers" measured-compound="gadodiamide" parameterization="mechanistic" topology="1C"></div>
 
@@ -21,19 +21,17 @@ Van Wagoner M, Worah D. Gadodiamide injection. First human experience with the n
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_gadodiamide cl_gadodiamide v_gadodiamide"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_gadodiamide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | serum elimination half-life | t1/2z | 70 | minutes |
-| 2–6 y Clearance | CL | 0.12 | L/h/kg |
-| Vdtotal | V | 0.2 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadodiamide/Gadodiamide_Van1993_reference/Gadodiamide_Van1993_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -49,9 +47,9 @@ Van Wagoner M, Worah D. Gadodiamide injection. First human experience with the n
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Jurkiewicz_2022, Scala_2018) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gadodiamide: t1/2z 70 minutes, CL 0.12 L/h/kg, V 0.2 L/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gadodiamide: t1/2z 70 minutes.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of 2-6 y clearance: this record has 0.12, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -62,8 +60,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | serum elimination half-life | `Q57` · t1/2z | 70 | minutes | 4200 | s | min | llm (0.6) | Van_1993:abstract |
-| 2–6 y Clearance | `Q22` · CL | 0.12 | L/h/kg | 2.333e-06 | m3/s | L/h | review_gapfill (0.7) | Jurkiewicz_2022:review |
-| Vdtotal | `Q61` · V | 0.2 | L/kg | 0.014 | m3 | L | review_gapfill (0.7) | Scala_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,8 +77,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gadodiamide
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Jurkiewicz_2022's review values (primary lacked it)
-- gap-filled Q61 (V) from Scala_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -122,14 +116,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Jurkiewicz_2022:review'] |
 | C5_dimension_Q44 | pass | dimensionless |  | ['Van_1993:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Van_1993:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Scala_2018:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.12 | ['Jurkiewicz_2022:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.4 L/h | ['Jurkiewicz_2022:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 14 L | ['Scala_2018:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -162,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgadodiamide%5D%20Gadodiamide_Van1993_reference&body=Drug%3A%20gadodiamide%0ARecord%3A%20Gadodiamide_Van1993_reference%0APaper%3A%20Van_1993%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gadodiamide/Gadodiamide_Van1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgadodiamide%5D%20Gadodiamide_Van1993_reference&amp;body=Drug%3A%20gadodiamide%0ARecord%3A%20Gadodiamide_Van1993_reference%0APaper%3A%20Van_1993%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gadodiamide%2FGadodiamide_Van1993_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:25 UTC</sub>

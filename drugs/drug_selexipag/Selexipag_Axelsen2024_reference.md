@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;selexipag&quot;,&quot;href&quot;:&quot;drugs/drug_selexipag/&quot;},{&quot;label&quot;:&quot;Axelsen_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Selexipag_Ruehs2021_reference&quot;,&quot;label&quot;:&quot;Ruehs_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_selexipag/Selexipag_Ruehs2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -24,22 +23,14 @@ Axelsen LN, Kümmel A, Perez Ruixo JJ, Russu A. Population pharmacokinetics of s
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, V/F — apparent_wrt_Fm, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** apparent_wrt_Fm.  
+**Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_selexipag v_f_selexipag kabs_selexipag"></div>
-
-| label | parameter | value | unit |
-|---|---|---|---|
-| CL/F | CL/F | 1.3 | L/h |
-| V/F | V/F | 38.9 | L |
-| ka | kabs | 1.5 | 1/h |
-
-<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_selexipag/Selexipag_Axelsen2024_reference/Selexipag_Axelsen2024_reference_provenance.json" list="off"></dbs-provenance></details>
+_No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -55,24 +46,11 @@ Axelsen LN, Kümmel A, Perez Ruixo JJ, Russu A. Population pharmacokinetics of s
 
 **The paper reports none of the model's key parameters.**
 
-The values on this record come from other papers. Extracted — selexipag: ? -0.374, ? -0.12, ? 2.89, ? 2.5, ? -2.95, ? -0.107, ? 1.77, ? 0.546, … (+6); JNJ-68006861: ? -2.29, ? -0.76, ? -1.7, ? 0.148, ? 0.164, ? 0.0633, ? 0.358.
+No clearance, volume or rate constant of the model is reported in it. Extracted — selexipag: ? -0.374, ? -0.12, ? 2.89, ? 2.5, ? -2.95, ? -0.107, ? 1.77, ? 0.546, … (+3); JNJ-68006861: ? -2.29, ? -0.76, ? -1.7, ? 0.148, ? 0.164, ? 0.0633, ? 0.358.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl/f: this record has 1.3, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
-
-### All parameter columns
-
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| CL/F | `Q27` · CL/F | 1.3 | L/h | 3.611e-07 | m3/s | L/h | review_gapfill (0.7) | Ruehs_2021:review |
-| V/F | `Q76` · V/F | 38.9 | L | 0.0389 | m3 | L | review_gapfill (0.7) | Ruehs_2021:review |
-| ka | `Q49` · kabs | 1.5 | 1/h | 0.0004167 | 1/s | 1/h | review_gapfill (0.7) | Ruehs_2021:review |
-
-<details class="legend">
-<summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
-</details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
 
@@ -107,11 +85,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - row roles (LLM): model_class=compartmental; 23/23 row label(s) assigned, 8 linked by role; re-tagged selexipag→parent ×11, selexipag→JNJ-68006861 ×7
 - molar mass: no plausible PubChem entry for 'JNJ-68006861' ('JNJ-68006861') — left in mass units
 - molar mass: none found for 'JNJ-68006861' — its concentrations stay mass-only
-- gap-filled Q27 (CL/F) from Ruehs_2021's review values (primary lacked it)
-- gap-filled Q76 (V/F) from Ruehs_2021's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Ruehs_2021's review values (primary lacked it)
 
 ## Validation
 
@@ -140,17 +115,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | fail |  | 0 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Ruehs_2021:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ruehs_2021:review'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Ruehs_2021:review'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 1.3 L/h | ['Ruehs_2021:review'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 38.9 L | ['Ruehs_2021:review'] |
+| check | status | obtained |
+|---|---|---|
+| C0_has_structural_params | fail | 0 |
+| C0b_disposition_core | fail |  |
+| C7_apparent_coherence | pass |  |
+| C8_topology | pass |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselexipag%5D%20Selexipag_Axelsen2024_reference&body=Drug%3A%20selexipag%0ARecord%3A%20Selexipag_Axelsen2024_reference%0APaper%3A%20Axelsen_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_selexipag/Selexipag_Axelsen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselexipag%5D%20Selexipag_Axelsen2024_reference&amp;body=Drug%3A%20selexipag%0ARecord%3A%20Selexipag_Axelsen2024_reference%0APaper%3A%20Axelsen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selexipag%2FSelexipag_Axelsen2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 18:20 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;enfuvirtide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Enfuvirtide_Soy2003_reference&quot;,&quot;label&quot;:&quot;Soy_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Enfuvirtide_Wang2019_reference&quot;,&quot;label&quot;:&quot;Wang_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Wang2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Enfuvirtide_Soy2003_reference&quot;,&quot;label&quot;:&quot;Soy_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # enfuvirtide
 
@@ -24,7 +24,7 @@ Enfuvirtide is a fusion inhibitor antiretroviral used to treat HIV infection and
 
 ## Start here
 
-> **Soy_2003_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> pediatric patients with human immunodeficiency virus. [Run it in the simulator](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md?tab=Simulation) · [record](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md)
+> **Soy_2003_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> pediatric patients with human immunodeficiency virus. [Run it in the simulator](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md?tab=Simulation) · [record](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -32,8 +32,7 @@ Enfuvirtide is a fusion inhibitor antiretroviral used to treat HIV infection and
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Soy_2003_reference](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Soy D et al., Population pharmacokinetics of enfuvirt…, Clinical pharmacology and t… (2003) | [10.1016/j.clpt.2003.09.002](https://doi.org/10.1016/j.clpt.2003.09.002) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Wang_2019_reference](drugs/drug_enfuvirtide/Enfuvirtide_Wang2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Wang C et al., Long-Acting HIV-1 Fusion Inhibitory Pep…, Viruses (2019) | [10.3390/v11090811](https://doi.org/10.3390/v11090811) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Soy_2003_reference](drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Soy D et al., Population pharmacokinetics of enfuvirt…, Clinical pharmacology and t… (2003) | [10.1016/j.clpt.2003.09.002](https://doi.org/10.1016/j.clpt.2003.09.002) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zhang_2007_reference](drugs/drug_enfuvirtide/Enfuvirtide_Zhang2007_reference.md) | — | 1-compartment (no model) | 0 | Zhang X et al., Population pharmacokinetics of enfuvirt…, Journal of clinical pharmac… (2007) | [10.1177/0091270006299089](https://doi.org/10.1177/0091270006299089) |
 
 ## Pharmacodynamics (PD)
@@ -58,13 +57,13 @@ Enfuvirtide is a fusion inhibitor antiretroviral used to treat HIV infection and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:42 | 17:15 | 1/2/0 | 5/0/0 | 0/0/0 | 751,904/46,847 | einfracz / qwen3.8-27b | 19 | 0/14 | 19/0 | 0 |
+| 2026-10-07 13:42 | 17:15 | 1/1/0 | 5/0/0 | 0/0/0 | 751,904/46,847 | einfracz / qwen3.8-27b | 19 | 0/14 | 19/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 124 matched, 92 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -137,5 +136,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Benfuvirtide%5D&body=Drug%3A%20enfuvirtide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_enfuvirtide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benfuvirtide%5D&amp;body=Drug%3A%20enfuvirtide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enfuvirtide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 13:32 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M03A&quot;,&quot;href&quot;:&quot;atc/M03A.md&quot;},{&quot;label&quot;:&quot;rocuronium bromide&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium_bromide/&quot;},{&quot;label&quot;:&quot;Khalil_1994 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RocuroniumBromide_Ji2023_reference&quot;,&quot;label&quot;:&quot;Ji_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium_bromide/RocuroniumBromide_Ji2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;RocuroniumBromide_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium_bromide/RocuroniumBromide_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;RocuroniumBromide_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium_bromide/RocuroniumBromide_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,20 +23,19 @@ Khalil M, D'Honneur G, Duvaldestin P, Slavov V, De Hys C, Gomeni R. Pharmacokine
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vnorm_rocuronium t1_2z_rocuronium cl_rocuronium v_rocuronium"></div>
+<div class="pk-prov-rows" hidden data-keys="vnorm_rocuronium t1_2z_rocuronium cl_rocuronium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | and 78 +/- 24 ml.kg-1 in normal patients (P &lt; 0.05) | Vnorm | 78 | ml.kg-1 |
 | The elimination half-life was 87.5 +/- 17.5 min in normal patients | t1/2z | 87.5 | min |
-| CL (L∙min−1) | CL | 0.07 | L∙min−1 |
-| V z (L) | V | 9.9 | L |
+| clearance rates | CL | 0.37 | L/h/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium_bromide/RocuroniumBromide_Khalil1994_reference/RocuroniumBromide_Khalil1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Khalil M, D'Honneur G, Duvaldestin P, Slavov V, De Hys C, Gomeni R. Pharmacokine
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Ji_2023) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rocuronium bromide: Vnorm 78 ml.kg-1, t1/2z 87.5 min, CL 0.07 L∙min−1, V 9.9 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Li_2025) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rocuronium bromide: Vnorm 78 ml.kg-1, t1/2z 87.5 min, CL 0.37 L/h/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rocuronium, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | and 78 +/- 24 ml.kg-1 in normal patients (P &lt; 0.05) | `Q352` · Vnorm | 78 | ml.kg-1 | 0.00546 | m3 | ml/kg | llm (0.6) | Khalil_1994:abstract |
 | The elimination half-life was 87.5 +/- 17.5 min in normal patients | `Q57` · t1/2z | 87.5 | min | 5250 | s | min | llm (0.6) | Khalil_1994:abstract |
-| CL (L∙min−1) | `Q22` · CL | 0.07 | L∙min−1 | 1.167e-06 | m3/s | L/h | review_gapfill (0.7) | Ji_2023:review |
-| V z (L) | `Q61` · V | 9.9 | L | 0.0099 | m3 | L | review_gapfill (0.7) | Ji_2023:review |
+| clearance rates | `Q22` · CL | 0.37 | L/h/kg | 7.194e-06 | m3/s | L/h | review_gapfill (0.7) | Li_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,8 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q57 ('and 96.0 +/- 36.8 min in cirrhotic patients (difference not significant)', value 96.0) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=rocuronium
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Ji_2023's review values (primary lacked it)
-- gap-filled Q61 (V) from Ji_2023's review values (primary lacked it)
+- gap-filled Q22 (CL) from Li_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -126,14 +123,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ji_2023:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Li_2025:review'] |
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['Khalil_1994:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Khalil_1994:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ji_2023:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.07 | ['Ji_2023:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.37 | ['Li_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 4.2 L/h | ['Ji_2023:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 9.9 L | ['Ji_2023:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 25.9 L/h | ['Li_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -166,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brocuronium_bromide%5D%20RocuroniumBromide_Khalil1994_reference&body=Drug%3A%20rocuronium_bromide%0ARecord%3A%20RocuroniumBromide_Khalil1994_reference%0APaper%3A%20Khalil_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rocuronium_bromide/RocuroniumBromide_Khalil1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brocuronium_bromide%5D%20RocuroniumBromide_Khalil1994_reference&amp;body=Drug%3A%20rocuronium_bromide%0ARecord%3A%20RocuroniumBromide_Khalil1994_reference%0APaper%3A%20Khalil_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rocuronium_bromide%2FRocuroniumBromide_Khalil1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 02:51 UTC</sub>

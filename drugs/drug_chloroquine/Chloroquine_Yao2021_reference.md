@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;chloroquine&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/&quot;},{&quot;label&quot;:&quot;Yao_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Chloroquine_Chairat2018_reference&quot;,&quot;label&quot;:&quot;Chairat_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Chairat2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0004, model 0.00177); the covariate scenarios were not simulated (+2 more).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0004, model 0.000119); the covariate scenarios were not simulated (+2 more).
 
 <div class="pk-model-meta" hidden drug="chloroquine" model-id="Chloroquine_Yao2021_reference" status="needs_review" stale="false" population="COVID-19 patients" measured-compound="chloroquine" parameterization="apparent" topology="1C"></div>
 
@@ -25,9 +25,9 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CL/F, Q/F, V/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted, plus 2 covariate effects.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 6 extracted, plus 2 covariate effects.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference.svg" alt="Chloroquine_Yao2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -35,7 +35,7 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_chloroquine v2_f_chloroquine q_f_chloroquine v3_f_chloroquine kabs_chloroquine tlag_chloroquine theta_q314_weight_chloroquine theta_v2_f_weight_chloroquine v_f_chloroquine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_chloroquine v2_f_chloroquine q_f_chloroquine v3_f_chloroquine kabs_chloroquine tlag_chloroquine theta_q314_weight_chloroquine theta_v2_f_weight_chloroquine"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -47,7 +47,6 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 | ALAG1 (h) | tlag | 0.149 | h | 20.4 |  |
 | theta_q314_weight | theta_q314_weight | 0.75 |  |  |  |
 | theta_v2_f_weight | theta_v2_f_weight | 1 |  |  |  |
-| V/FPRQ (L) | V/F | 156.0 | L |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -67,9 +66,9 @@ Yao X, Yan X, Wang X, Cai T, Zhang S, Cui C et al. Population-based meta-analysi
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0004, model 0.00177); the covariate scenarios were not simulated (+2 more).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0004, model 0.000119); the covariate scenarios were not simulated (+2 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — chloroquine: CL/F 33.3 l/h, V2/F 3.63e+03 l, Q/F 58.7 l/h, V3/F 5.12e+03 l, kabs 0.559 h−1, tlag 0.149 h, V/F 156 L.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — chloroquine: CL/F 33.3 l/h, V2/F 3.63e+03 l, Q/F 58.7 l/h, V3/F 5.12e+03 l, kabs 0.559 h−1, tlag 0.149 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has chloroquine phosphate, the second reading unknown; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -87,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | ALAG1 (h) | `Q83` · tlag | 0.149 | h | 536.4 | s | h | 20.4 | llm (0.6) | Tab4:row6:col1, Tab4:row6:col2 |  |
 | theta_q314_weight | `Q900` · theta_q314_weight | 0.75 |  |  |  |  |  |  | Tab4:row7:col1 |  |
 | theta_v2_f_weight | `Q900` · theta_v2_f_weight | 1 |  |  |  |  |  |  | Tab4:row8:col1 |  |
-| V/FPRQ (L) | `Q76` · V/F | 156.0 | L | 0.156 | m3 | L |  | review_gapfill (0.7) | Chairat_2018:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,12 +96,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Deviations:**
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - covariate effect for Q314 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=chloroquine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- gap-filled Q76 (V/F) from Chairat_2018's review values (primary lacked it)
+- nonmem_v2_central: 'V2/F (l)' read as the central volume and 'V3/F (l)' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - unparsed cell Tab4:row1:col3 = '33.7 (29.2, 38.6)'
@@ -173,14 +172,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab4:row1:col1', 'Tab4:row1:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab4:row5:col1', 'Tab4:row5:col2'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab4:row3:col1', 'Tab4:row3:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Chairat_2018:review'] |
 | C5_dimension_Q78 | pass | [length] ** 3 |  | ['Tab4:row4:col1', 'Tab4:row4:col2'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab4:row2:col1', 'Tab4:row2:col2'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Tab4:row6:col1', 'Tab4:row6:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 33.3 L/h | ['Tab4:row1:col1', 'Tab4:row1:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 156 L | ['Chairat_2018:review'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 3.63e+03 L | ['Tab4:row2:col1', 'Tab4:row2:col2'] |
 
 **Reviewer per-scenario checks:**
@@ -191,14 +188,14 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=chloroquine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | fail | 6 scholar param(s) emitted or defaulted | 5 covered |  | neither emitted nor in defaulted[]: ['V2/F'] |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.095 (2 of 21 compared fields agree, 17 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.095 | cross-check contradicted by a second reader: verdict disputed; agreement 0.095 (2 of 21 compared fields agree, 17 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | fail | 0.0004 | 0.001768 | 4.42 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004 | 0.001768 | 4.42 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0008 | 0.001768 | 2.21 | reported 800.0 ng/ml→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 0.0004 | 0.001768 | 4.42 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004 | 0.0001191 | 0.2979 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004 | 0.0001191 | 0.2979 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0008 | 0.0001191 | 0.1489 | reported 800.0 ng/ml→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0004 | 0.0001191 | 0.2979 | reported 400.0 ng/ml→SI vs simulated kg/m3 |
 | T1_cmin_ss | reference | skipped | 117.3 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 291.5 |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 280.5 |  |  | no simulated metric for this quantity (single reference sim) |
@@ -218,15 +215,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_modelica.zip" download>Chloroquine_Yao2021_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_fmi.zip" download>Chloroquine_Yao2021_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_matlab.zip" download>Chloroquine_Yao2021_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_modelica.zip" download>Chloroquine_Yao2021_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_fmi.zip" download>Chloroquine_Yao2021_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_matlab.zip" download>Chloroquine_Yao2021_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_matlab_simbio.zip" download>Chloroquine_Yao2021_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_sbml.zip" download>Chloroquine_Yao2021_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_cellml.zip" download>Chloroquine_Yao2021_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_sbml.zip" download>Chloroquine_Yao2021_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_cellml.zip" download>Chloroquine_Yao2021_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -243,14 +240,17 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0005 | kg |
 | input | model | `Cl` | 9.25e-06 | m3/s |
-| input | model | `VdPerKg` | 0.002229 | m3/kg |
+| input | model | `VdPerKg` | 0.05186 | m3/kg |
+| input | model | `VdpPerKg` | 0.07314 | m3/kg |
+| input | model | `k12` | 1.631e-05 | m3/s |
+| input | model | `k21` | 1.631e-05 | m3/s |
 | input | model | `ka` | 0.0001553 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -275,12 +275,12 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 **Administration: oral** — 500 mg, single dose, first-order absorption (ka 0.559 /h, lag 8.94 min, F 1). Dose in the paper: 500 mg.
 
-<dbs-fmusim paramsurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_chloroquine/Chloroquine_Yao2021_reference/Chloroquine_Yao2021_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Chloroquine_Yao2021_reference_params.json` · controls `Chloroquine_Yao2021_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Chloroquine_Yao2021_reference_params.json` · controls `Chloroquine_Yao2021_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_Yao2021_reference&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Yao2021_reference%0APaper%3A%20Yao_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chloroquine/Chloroquine_Yao2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_Yao2021_reference&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Yao2021_reference%0APaper%3A%20Yao_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chloroquine%2FChloroquine_Yao2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:19 UTC</sub>

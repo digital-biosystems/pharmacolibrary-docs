@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; cLint has no unit.
+> Only volume was extracted — no clearance; cLint has no unit.
 
 <div class="pk-model-meta" hidden drug="cobicistat" model-id="Cobicistat_Overbeek2025_reference" status="needs_review" stale="false" population="healthy volunteers and patients with rheumatoid arthritis, cancer, or HIV infection" measured-compound="cobicistat" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,21 +24,19 @@ Overbeek JK, van Erp NP, Burger DM, den Broeder AA, Koolen SLW, Huitema ADR et a
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_cobicistat clint_cobicistat fab_cobicistat cl_cobicistat kabs_cobicistat"></div>
+<div class="pk-prov-rows" hidden data-keys="v_cobicistat clint_cobicistat fab_cobicistat"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vc (L) | V | 8.7 | L |
 | CLint (L.h−1.Lliver−1) | CLint | 6.7 | L.h−1.Lliver−1 |
 | F1cobicistat | Fab | 6 |  |
-| darunavir clearance (9) | CL | 10.9 | L/h |
-| absorption rate constant | kabs | 0.306 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cobicistat/Cobicistat_Overbeek2025_reference/Cobicistat_Overbeek2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +52,9 @@ Overbeek JK, van Erp NP, Burger DM, den Broeder AA, Koolen SLW, Huitema ADR et a
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; cLint has no unit.**
+**Only volume was extracted — no clearance; cLint has no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Abdalla_2024, Courlet_2021) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CLint), so that value has no SI equivalent. Extracted — cobicistat: V 8.7 L, CLint 6.7 L.h−1.Lliver−1, Fab 6, CL 10.9 L/h, kabs 0.306 h−1.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CLint), so that value has no SI equivalent. Extracted — cobicistat: V 8.7 L, CLint 6.7 L.h−1.Lliver−1, Fab 6.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cobicistat, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,8 +67,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Vc (L) | `Q61` · V | 8.7 | L | 0.0087 | m3 | l | exact (1) | Tab2:row2:col1, Tab2:row2:col2, Overbeek_2025_table_3:row1:col1, Overbeek_2025_table_3:row1:col2 |
 | CLint (L.h−1.Lliver−1) | `Q3` · CLint | 6.7 | L.h−1.Lliver−1 |  |  | 1/(h·l·iver) | exact (1) | Tab2:row3:col1, Tab2:row3:col2 |
 | F1cobicistat | `Q40` · Fab | 6 |  |  |  |  | llm (0.6) | Overbeek_2025_table_3:row3:col1, Overbeek_2025_table_3:row3:col2 |
-| darunavir clearance (9) | `Q22` · CL | 10.9 | L/h | 3.028e-06 | m3/s | L/h | review_gapfill (0.7) | Abdalla_2024:review |
-| absorption rate constant | `Q49` · kabs | 0.306 | h−1 | 8.5e-05 | 1/s | 1/h | review_gapfill (0.7) | Courlet_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,10 +94,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'Vc (L)' is the general volume)
 - status held at "Needs review" — not promoted
-- gap-filled Q22 (CL) from Abdalla_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Courlet_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab2:row1:col1 = 'ktr (h−1)'
@@ -143,13 +137,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Abdalla_2024:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Courlet_2021:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Overbeek_2025_table_3:row1:col1', 'Overbeek_2025_table_3:row1:col2'] |
 | C5_unit_missing_Q3 | fail | [length] ** 3 / [mass] / [time] | L.h−1.Lliver−1 | ['Tab2:row3:col1', 'Tab2:row3:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.9 | ['Abdalla_2024:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 10.9 L/h | ['Abdalla_2024:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 8.7 L | ['Tab2:row2:col1', 'Tab2:row2:col2', 'Overbeek_2025_table_3:row1:col1', 'Overbeek_2025_table_3:row1:col2'] |
 
 <details class="legend">
@@ -183,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcobicistat%5D%20Cobicistat_Overbeek2025_reference&body=Drug%3A%20cobicistat%0ARecord%3A%20Cobicistat_Overbeek2025_reference%0APaper%3A%20Overbeek_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cobicistat/Cobicistat_Overbeek2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcobicistat%5D%20Cobicistat_Overbeek2025_reference&amp;body=Drug%3A%20cobicistat%0ARecord%3A%20Cobicistat_Overbeek2025_reference%0APaper%3A%20Overbeek_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cobicistat%2FCobicistat_Overbeek2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:26 UTC</sub>

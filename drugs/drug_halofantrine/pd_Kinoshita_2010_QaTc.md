@@ -88,5 +88,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhalofantrine%5D%20pd_Kinoshita_2010_QaTc&body=Drug%3A%20halofantrine%0ARecord%3A%20pd_Kinoshita_2010_QaTc%0APaper%3A%20Kinoshita_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_halofantrine/pd_Kinoshita_2010_QaTc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhalofantrine%5D%20pd_Kinoshita_2010_QaTc&amp;body=Drug%3A%20halofantrine%0ARecord%3A%20pd_Kinoshita_2010_QaTc%0APaper%3A%20Kinoshita_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_halofantrine%2Fpd_Kinoshita_2010_QaTc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [halofantrine](drugs/drug_halofantrine/)</sub>

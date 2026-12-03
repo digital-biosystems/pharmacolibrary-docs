@@ -76,6 +76,7 @@ Independently confirmed by `gpt-oss-120b`.
 - row roles: 2 per-group rows of AC886 variability but 0 reference group(s) — kept as printed
 - row roles: 2 per-group rows of AC886 residual_error but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 41/41 row label(s) assigned, 21 linked by role; re-tagged quizartinib→parent ×34, quizartinib→AC886 ×14
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - table jcph1680-tbl-0003: unbound_uncertainty
@@ -134,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquizartinib%5D%20Quizartinib_Kang2020_final_magnitude_of_interindividual_vari&body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Kang2020_final_magnitude_of_interindividual_vari%0APaper%3A%20Kang_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_quizartinib/Quizartinib_Kang2020_final_magnitude_of_interindividual_vari%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquizartinib%5D%20Quizartinib_Kang2020_final_magnitude_of_interindividual_vari&amp;body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Kang2020_final_magnitude_of_interindividual_vari%0APaper%3A%20Kang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quizartinib%2FQuizartinib_Kang2020_final_magnitude_of_interindividual_vari%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:05 UTC</sub>

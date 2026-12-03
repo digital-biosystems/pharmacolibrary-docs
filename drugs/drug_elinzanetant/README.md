@@ -29,7 +29,7 @@ Elinzanetant is a neurokinin receptor antagonist used to treat moderate to sever
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Willmann_2024_reference](drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference.md) | model (no simulator) | 4-compartment general linear | 20 | Willmann S et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13226](https://doi.org/10.1002/psp4.13226) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_param_coverage</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Willmann_2024_reference](drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference.md) | model (no simulator) | 4-compartment general linear | 20 | Willmann S et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13226](https://doi.org/10.1002/psp4.13226) |
 
 ## Pharmacodynamics (PD)
 
@@ -56,12 +56,12 @@ Elinzanetant is a neurokinin receptor antagonist used to treat moderate to sever
 
 - **PubMed hits:** 2 matched, 2 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Belinzanetant%5D&body=Drug%3A%20elinzanetant%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_elinzanetant/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belinzanetant%5D&amp;body=Drug%3A%20elinzanetant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elinzanetant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 08:15 UTC</sub>

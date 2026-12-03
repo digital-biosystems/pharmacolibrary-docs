@@ -21,13 +21,13 @@ Yang L, Yuan Y, Dai X. [Determination of felodipine concentration in human plasm
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_felodipine t1_2_felodipine_2 cmax_felodipine tmax_felodipine auc_felodipine tlag_felodipine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_felodipine t1_2_felodipine_2 cmax_felodipine tmax_felodipine auc_felodipine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -36,7 +36,6 @@ Yang L, Yuan Y, Dai X. [Determination of felodipine concentration in human plasm
 | Cmax | Cmax | 4.78 | ng.ml-1 |
 | Tmax | tmax | 2.01 | h |
 | AUC | AUC | 45.2 | h.ng.ml-1 |
-| tlag (h) | tlag | 0.4 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_felodipine/Felodipine_Yang1998_reference/Felodipine_Yang1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Yang L, Yuan Y, Dai X. [Determination of felodipine concentration in human plasm
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — felodipine: t1/2α 0.76 h, t1/2β 16.1 h, Cmax 4.78 ng.ml-1, tmax 2.01 h, AUC 45.2 h.ng.ml-1, tlag 0.4 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — felodipine: t1/2α 0.76 h, t1/2β 16.1 h, Cmax 4.78 ng.ml-1, tmax 2.01 h, AUC 45.2 h.ng.ml-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of tlag: this record has 0.4, the second reading none. That field does not shape the model.
 
@@ -69,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Cmax | `Q32` · Cmax | 4.78 | ng.ml-1 |  |  | ng/ml | exact (1) | Yang_1998:abstract |
 | Tmax | `Q56` · tmax | 2.01 | h | 7236 | s | h | exact (1) | Yang_1998:abstract |
 | AUC | `Q88` · AUC | 45.2 | h.ng.ml-1 |  |  | (h·ng)/ml | exact (1) | Yang_1998:abstract |
-| tlag (h) | `Q83` · tlag | 0.4 | h | 1440 | s | h | review_gapfill (0.7) | Kim_2014:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,7 +82,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Kim_2014's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Yang_1998_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
@@ -123,7 +120,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q56 | pass | [time] |  | ['Yang_1998:abstract'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Yang_1998:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Yang_1998:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Kim_2014:review'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Yang_1998:abstract'] |
 | C8_topology | pass |  |  |  |
 
@@ -158,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfelodipine%5D%20Felodipine_Yang1998_reference&body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Yang1998_reference%0APaper%3A%20Yang_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_felodipine/Felodipine_Yang1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfelodipine%5D%20Felodipine_Yang1998_reference&amp;body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Yang1998_reference%0APaper%3A%20Yang_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_felodipine%2FFelodipine_Yang1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 03:12 UTC</sub>

@@ -29,20 +29,13 @@ Phenylbutazone is a non-steroidal anti-inflammatory drug used for short-term rel
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lees_1987 · V ·/kg</text><circle cx="350.0" cy="30.0" r="4" fill="#ef6c00"><title>Lees_1987 · V ·/kg: 8.211 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kadir_1997 · V ·/kg</text><circle cx="380.0" cy="46.0" r="4" fill="#ef6c00"><title>Kadir_1997 · V ·/kg: 12.18 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="camelid" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span><br><sub>blocking: cross_check_disputed</sub> | [Kadir_1997_reference](drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Kadir A et al., Phenylbutazone pharmacokinetics and bio…, Journal of veterinary pharm… (1997) | [10.1046/j.1365-2885.1997.04427.x](https://doi.org/10.1046/j.1365-2885.1997.04427.x) |
-| <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Lees_1987_reference](drugs/drug_phenylbutazone/Phenylbutazone_Lees1987_reference.md) | — | 1-compartment (no model) | 5 | Lees P et al., Metabolism, excretion, pharmacokinetics…, The Cornell veterinarian (1987) | — |
+| <span class="pk-rf" hidden data-species="camelid" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (camelid), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">camelid</span><br><sub>blocking: cross_check_disputed</sub> | [Kadir_1997_reference](drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Kadir A et al., Phenylbutazone pharmacokinetics and bio…, Journal of veterinary pharm… (1997) | [10.1046/j.1365-2885.1997.04427.x](https://doi.org/10.1046/j.1365-2885.1997.04427.x) |
+| <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lees_1987_reference](drugs/drug_phenylbutazone/Phenylbutazone_Lees1987_reference.md) | — | 1-compartment (no model) | 2 | Lees P et al., Metabolism, excretion, pharmacokinetics…, The Cornell veterinarian (1987) | — |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Delbeke_1993_reference](drugs/drug_phenylbutazone/Phenylbutazone_Delbeke1993_reference.md) | — | 1-compartment (no model) | 0 | Delbeke FT et al., The disposition of suxibuzone in the ho…, Journal of veterinary pharm… (1993) | [10.1111/j.1365-2885.1993.tb00175.x](https://doi.org/10.1111/j.1365-2885.1993.tb00175.x) |
-| <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ekstrand_2026_reference](drugs/drug_phenylbutazone/Phenylbutazone_Ekstrand2026_reference.md) | — | 2-compartment (no model) | 5 | Ekstrand C et al., Differences in Plasma Exposure of Canna…, Journal of veterinary pharm… (2026) | [10.1111/jvp.70027](https://doi.org/10.1111/jvp.70027) |
 | <span class="pk-rf" hidden data-species="cattle" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Lees_1988_reference](drugs/drug_phenylbutazone/Phenylbutazone_Lees1988_reference.md) | — | 1-compartment (no model) | 0 | Lees P et al., Pharmacokinetics, metabolism and excret…, Research in veterinary scie… (1988) | — |
 
 ## Pharmacodynamics (PD)
@@ -65,13 +58,13 @@ Phenylbutazone is a non-steroidal anti-inflammatory drug used for short-term rel
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:57 | 11:44 | 2/3/0 | 3/0/0 | 0/0/0 | 414,037/28,616 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-10-07 01:57 | 11:44 | 2/2/0 | 3/0/0 | 0/0/0 | 414,037/28,616 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 164 matched, 100 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -157,5 +150,5 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bphenylbutazone%5D&body=Drug%3A%20phenylbutazone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_phenylbutazone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenylbutazone%5D&amp;body=Drug%3A%20phenylbutazone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenylbutazone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 01:55 UTC</sub>

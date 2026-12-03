@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 17, model 1.22); the covariate scenarios were not simulated (+1 more).
+> The model does not reproduce the paper's terminal half-life (paper 17, model 24.9); the covariate scenarios were not simulated (+1 more).
 
 <div class="pk-model-meta" hidden drug="mycophenolic acid" model-id="MycophenolicAcid_Wei2022_reference" status="needs_review" stale="false" population="pediatric patients after liver transplantation" measured-compound="mycophenolic acid" parameterization="apparent" topology="1C"></div>
 
@@ -25,7 +25,7 @@ Wei Y, Wu D, Chen Y, Dong C, Qi J, Wu Y et al. Population pharmacokinetics of my
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CLm/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
@@ -64,7 +64,7 @@ Wei Y, Wu D, Chen Y, Dong C, Qi J, Wu Y et al. Population pharmacokinetics of my
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 17, model 1.22); the covariate scenarios were not simulated (+1 more).**
+**The model does not reproduce the paper's terminal half-life (paper 17, model 24.9); the covariate scenarios were not simulated (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — mycophenolic acid: CLm/F 14.8 L/h, kabs 2 h−1, V1/F 6 L, V2/F 269 L, Q/F 15.4 L/h.
 
@@ -93,6 +93,7 @@ Independently confirmed by `gpt-oss-120b`.
 **Deviations:**
 - `defaulted_parameters`: ['Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'OFV' — extend the ontology if this is a real PK parameter (source ['T3:row2:col1', 'T3:row2:col4'])
@@ -159,11 +160,11 @@ _All readers agree on the compared fields of this record._
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=mycophenolic acid) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | fail | 4 scholar param(s) emitted or defaulted | 3 covered |  | neither emitted nor in defaulted[]: ['V2/F'] |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_t_half_terminal | reference | fail | 17 | 1.218 | 0.0716 | reported 17.0 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 17 | 24.85 | 1.462 | reported 17.0 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -179,15 +180,15 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_modelica.zip" download>MycophenolicAcid_Wei2022_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_fmi.zip" download>MycophenolicAcid_Wei2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_matlab.zip" download>MycophenolicAcid_Wei2022_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_matlab_simbio.zip" download>MycophenolicAcid_Wei2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_sbml.zip" download>MycophenolicAcid_Wei2022_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_cellml.zip" download>MycophenolicAcid_Wei2022_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_modelica.zip" download>MycophenolicAcid_Wei2022_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_fmi.zip" download>MycophenolicAcid_Wei2022_reference_fmi.zip</a> <span class="pk-size">(4.4 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_matlab.zip" download>MycophenolicAcid_Wei2022_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_matlab_simbio.zip" download>MycophenolicAcid_Wei2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_sbml.zip" download>MycophenolicAcid_Wei2022_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_cellml.zip" download>MycophenolicAcid_Wei2022_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -205,13 +206,16 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0007 | kg |
 | input | model | `Cl` | 4.111e-06 | m3/s |
 | input | model | `VdPerKg` | 8.571e-05 | m3/kg |
+| input | model | `VdpPerKg` | 0.003843 | m3/kg |
+| input | model | `k12` | 4.278e-06 | m3/s |
+| input | model | `k21` | 4.278e-06 | m3/s |
 | input | model | `ka` | 0.0005556 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -236,12 +240,12 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 **Administration: oral** — 700 mg, single dose, first-order absorption (ka 2 /h, F 1). Doses in the paper: 700–1050 mg.
 
-<dbs-fmusim paramsurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference/MycophenolicAcid_Wei2022_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `MycophenolicAcid_Wei2022_reference_params.json` · controls `MycophenolicAcid_Wei2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `MycophenolicAcid_Wei2022_reference_params.json` · controls `MycophenolicAcid_Wei2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Wei2022_reference&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Wei2022_reference%0APaper%3A%20Wei_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mycophenolic_acid/MycophenolicAcid_Wei2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Wei2022_reference&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Wei2022_reference%0APaper%3A%20Wei_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mycophenolic_acid%2FMycophenolicAcid_Wei2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 00:36 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;lecanemab&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/&quot;},{&quot;label&quot;:&quot;Hayato_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -51,7 +51,7 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.368). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.63). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 
 A reported unit could not be converted (CL_ratio), so that value has no SI equivalent. Extracted — lecanemab: CL 0.0181 L/h, V1 3.22 L, Q 0.0349 L/h, V2 2.19 L, CL_ratio 0.792 ratio.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 0.0181, the second reading 2.55; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has none, the second reading 2.55; it also differs on 9 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -147,29 +147,27 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.368 (7/19 fields) | 12 |
+| `gpt-oss-120b` | partly confirmed | 0.63 (17/27 fields) | 10 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 0.0181 | 2.55 | mismatch |
-| `gpt-oss-120b` | `parameters[females - cl].value` | 0.792 | 3.43 | mismatch |
-| `gpt-oss-120b` | `parameters[q].value` | 0.0349 | 8.02 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].value` | 1.09 | 0.586 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_weight_power]` |  | 9.73 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].value` | -0.243 | 17.2 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].value` | 0.403 | 7.52 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q87_category].value` | 0.998 | 4.07 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_race_power].value` | 0.455 | 24.4 | mismatch |
-| `gpt-oss-120b` | `parameters[v 1].value` | 3.22 | 1.18 | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].value` | 2.19 | 7.21 | mismatch |
+| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 2.55 | mismatch |
+| `gpt-oss-120b` | `parameters[females - cl].rse_percent` |  | 3.43 | mismatch |
+| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 8.02 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].rse_percent` |  | 0.586 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].rse_percent` |  | 17.2 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_weight_power].rse_percent` |  | 9.73 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q87_category].rse_percent` |  | 4.07 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_v2_race_power].rse_percent` |  | 24.4 | mismatch |
+| `gpt-oss-120b` | `parameters[v 1].rse_percent` |  | 1.18 | mismatch |
+| `gpt-oss-120b` | `parameters[v 2].rse_percent` |  | 7.21 | mismatch |
 
 </details>
 
@@ -219,5 +217,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blecanemab%5D%20Lecanemab_Hayato2022_reference&body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Hayato2022_reference%0APaper%3A%20Hayato_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lecanemab/Lecanemab_Hayato2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Hayato2022_reference&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Hayato2022_reference%0APaper%3A%20Hayato_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Hayato2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 02:53 UTC</sub>

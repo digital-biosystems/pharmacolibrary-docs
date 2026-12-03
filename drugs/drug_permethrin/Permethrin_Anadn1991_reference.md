@@ -24,13 +24,13 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Bringas P. Toxicokinetics of permeth
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_permethrin mrt_permethrin cl_permethrin tmax_permethrin fab_permethrin t1_2z_permethrin tlag_permethrin"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_permethrin mrt_permethrin cl_permethrin tmax_permethrin fab_permethrin t1_2z_permethrin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Bringas P. Toxicokinetics of permeth
 | Tmax | tmax | 3.52 | hr |
 | oral bioavailability of permethrin | Fab | 60.69 | % |
 | elimination half-life (t1/2el), hippocampus | t1/2z | 23.1 | hr |
-| Tlag [h] | tlag | 18.5 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_permethrin/Permethrin_Anadn1991_reference/Permethrin_Anadn1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Anadón A, Martinez-Larrañaga MR, Diaz MJ, Bringas P. Toxicokinetics of permeth
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — permethrin: t1/2β 8.67 hr, MRT 11.2 hr, CL 0.058 liter/hr, tmax 3.52 hr, Fab 60.7 %, t1/2z 23.1 hr, tlag 18.5 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — permethrin: t1/2β 8.67 hr, MRT 11.2 hr, CL 0.058 liter/hr, tmax 3.52 hr, Fab 60.7 %, t1/2z 23.1 hr.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has permethrin, the second reading unknown; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,7 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Tmax | `Q56` · tmax | 3.52 | hr | 1.267e+04 | s | h | exact (1) | Anadón_1991:abstract |
 | oral bioavailability of permethrin | `Q40` · Fab | 60.69 | % |  |  |  | llm_confirmed (0.6) | Anadón_1991:abstract |
 | elimination half-life (t1/2el), hippocampus | `Q57` · t1/2z | 23.1 | hr | 8.316e+04 | s | h | llm_confirmed (0.6) | Anadón_1991:abstract |
-| Tlag [h] | `Q83` · tlag | 18.5 | h | 6.66e+04 | s | h | review_gapfill (0.7) | Duthaler_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,7 +96,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Duthaler_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Anadón_1991_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -152,7 +149,6 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q56 | pass | [time] |  | ['Anadón_1991:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Anadón_1991:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Anadón_1991:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Duthaler_2021:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.058 | ['Anadón_1991:abstract'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['unknown', 'unknown'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.058 L/h | ['Anadón_1991:abstract'] |
@@ -178,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpermethrin%5D%20Permethrin_Anadn1991_reference&body=Drug%3A%20permethrin%0ARecord%3A%20Permethrin_Anadn1991_reference%0APaper%3A%20Anad%C3%B3n_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_permethrin/Permethrin_Anadn1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpermethrin%5D%20Permethrin_Anadn1991_reference&amp;body=Drug%3A%20permethrin%0ARecord%3A%20Permethrin_Anadn1991_reference%0APaper%3A%20Anad%C3%B3n_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_permethrin%2FPermethrin_Anadn1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 03:02 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;cannabidiol&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/&quot;},{&quot;label&quot;:&quot;Eichler_2023 \u00b7 second_trial_1_mg_kg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cannabidiol_McGilveray2005_reference&quot;,&quot;label&quot;:&quot;McGilveray_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_McGilveray2005_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_Snchez2023_reference&quot;,&quot;label&quot;:&quot;S\u00e1nchez_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_Snchez2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_Eichler2023_population_value&quot;,&quot;label&quot;:&quot;Eichler_2023_population_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_Eichler2023_population_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_LaporteAmargos2026_reference&quot;,&quot;label&quot;:&quot;Laporte-Amargos_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_LaporteAmargos2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_Shaik2026_reference&quot;,&quot;label&quot;:&quot;Shaik_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_Shaik2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cannabidiol_Snchez2023_reference&quot;,&quot;label&quot;:&quot;S\u00e1nchez_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_Snchez2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_Eichler2023_population_value&quot;,&quot;label&quot;:&quot;Eichler_2023_population_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_Eichler2023_population_value.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cannabidiol_McGilveray2005_reference&quot;,&quot;label&quot;:&quot;McGilveray_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cannabidiol/Cannabidiol_McGilveray2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
-> Only clearance was extracted — no volume; aUC has no unit.
+> This paper's disposition core is incomplete; aUC has no unit.
 
 <div class="pk-model-meta" hidden drug="cannabidiol" model-id="Cannabidiol_Eichler2023_second_trial_1_mg_kg" status="needs_review" stale="false" population="horses" measured-compound="cannabidiol" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,13 +27,13 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auct_cannabidiol cmax_cannabidiol tmax_cannabidiol auc_cannabidiol q_cannabidiol cl_cannabidiol"></div>
+<div class="pk-prov-rows" hidden data-keys="auct_cannabidiol cmax_cannabidiol tmax_cannabidiol auc_cannabidiol q_cannabidiol cl_cannabidiol v_cannabidiol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 | AUC0−12h(CBDPop_PK)AUC0−12h(CBDNCA) | AUC | 0.86 | CBDNCA |
 | Q2 | Q | 1.35 | L/h/kg |
 | clearance value | CL | 10.75 | L/h/kg |
+| Vd β | V | 32.0 | l kg -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cannabidiol/Cannabidiol_Eichler2023_second_trial_1_mg_kg/Cannabidiol_Eichler2023_second_trial_1_mg_kg_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +59,9 @@ Eichler F, Poźniak B, Machnik M, Schenk I, Wingender A, Baudisch N et al. Pharm
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume; aUC has no unit.**
+**This paper's disposition core is incomplete; aUC has no unit.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUCt, Cmax and AUC), so that value has no SI equivalent. Extracted — cannabidiol: AUCt 13.6 h·ng/mL, Cmax 3.1 ng/mL, tmax 1.02 hr, AUC 0.86 CBDNCA, Q 1.35 L/h/kg, CL 10.8 L/h/kg.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Lucas_2018) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (AUCt, Cmax and AUC), so that value has no SI equivalent. Extracted — cannabidiol: AUCt 13.6 h·ng/mL, Cmax 3.1 ng/mL, tmax 1.02 hr, AUC 0.86 CBDNCA, Q 1.35 L/h/kg, CL 10.8 L/h/kg, V 32 l kg -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-12 h].value`: this record has 13.64, the second reading 15.46; it also differs on 4 more fields. That field does not shape the model.
 
@@ -76,6 +77,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | AUC0−12h(CBDPop_PK)AUC0−12h(CBDNCA) | `Q88` · AUC | 0.86 | CBDNCA |  |  | cbdnca | llm (0.6) | Eichler_2023_table_5:row4:col2 |
 | Q2 | `Q30` · Q | 1.35 | L/h/kg | 2.625e-05 | m3/s | L/h | special_case (0.95) | Eichler_2023:discussion_prose |
 | clearance value | `Q22` · CL | 10.75 | L/h/kg | 0.000209 | m3/s | L/h | boundary (0.8) | Eichler_2023:discussion_prose |
+| Vd β | `Q61` · V | 32.0 | l kg -1 | 2.24 | m3 | L | review_gapfill (0.7) | Lucas_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,7 +99,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: 'second trial (1 mg/kg, n = 3)' subgroup of Eichler_2023 (paper reports 4 populations: first trial (0.2 mg/kg, n = 3), population value, second trial (1 mg/kg, n = 3), third trial (3 mg/kg, n = 5))
-- skipped review gap-fill of V from Laporte-Amargos_2026: its label names a different analyte ('piperacillin') — 'estimated Vd of piperacillin'
+- gap-filled Q61 (V) from Lucas_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
@@ -141,10 +143,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Eichler_2023_table_5:row0:col2'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Eichler_2023_table_5:row1:col2'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Eichler_2023_table_5:row2:col2'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Lucas_2018:review'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | CBDNCA | ['Eichler_2023_table_5:row4:col2'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.75 | ['Eichler_2023:discussion_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 753 L/h | ['Eichler_2023:discussion_prose'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 2.24e+03 L | ['Lucas_2018:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -177,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcannabidiol%5D%20Cannabidiol_Eichler2023_second_trial_1_mg_kg&body=Drug%3A%20cannabidiol%0ARecord%3A%20Cannabidiol_Eichler2023_second_trial_1_mg_kg%0APaper%3A%20Eichler_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cannabidiol/Cannabidiol_Eichler2023_second_trial_1_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcannabidiol%5D%20Cannabidiol_Eichler2023_second_trial_1_mg_kg&amp;body=Drug%3A%20cannabidiol%0ARecord%3A%20Cannabidiol_Eichler2023_second_trial_1_mg_kg%0APaper%3A%20Eichler_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cannabidiol%2FCannabidiol_Eichler2023_second_trial_1_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:10 UTC</sub>

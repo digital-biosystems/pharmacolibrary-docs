@@ -21,20 +21,19 @@ Xue FS, Liao X, Tong SY, Liu JH, Li L, Zou Q et al. Pharmacokinetics of vecuroni
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference.svg" alt="Vecuronium_Xue1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium t1_2z_vecuronium cl_vecuronium"></div>
+<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium t1_2z_vecuronium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean volume of the central compartment | V | 42.3 | ml kg-1 |
 | volume of distribution at steady state | Vss | 168.4 | ml kg-1 |
 | elimination half-life | t1/2z | 50.3 | min |
-| CL | CL | 3.02 | L/h/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | mean volume of the central compartment | `Q61` · V | 42.3 | ml kg-1 | 0.002961 | m3 | ml/kg | llm_confirmed (0.6) | Xue_1997:abstract, Xue_1997:abstract |
 | volume of distribution at steady state | `Q65` · Vss | 168.4 | ml kg-1 | 0.01179 | m3 | ml/kg | llm_corrected (0.6) | Xue_1997:abstract, Xue_1997:abstract |
 | elimination half-life | `Q57` · t1/2z | 50.3 | min | 3018 | s | min | llm (0.6) | Xue_1997:abstract, Xue_1997:abstract |
-| CL | `Q22` · CL | 3.02 | L/h/kg | 5.872e-05 | m3/s | L/h | review_gapfill (0.7) | Hammer_2008:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=vecuronium
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'mean volume of the central compartment' is the general volume)
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Hammer_2008's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - derived CL=2.4482 L/h from ln2/t½z × V = CL (Q57 × Q61); not separately reported
@@ -118,13 +115,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Hammer_2008:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Xue_1997:abstract', 'Xue_1997:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Xue_1997:abstract', 'Xue_1997:abstract'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Xue_1997:abstract', 'Xue_1997:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.02 | ['Hammer_2008:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 211 L/h | ['Hammer_2008:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 2.96 L | ['Xue_1997:abstract', 'Xue_1997:abstract'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 11.8 L | ['Xue_1997:abstract', 'Xue_1997:abstract'] |
 
@@ -136,7 +130,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_derived_parameters | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
 | T3_output_variable | pass | C_central (measured=vecuronium) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | pass |  | verdict partial; agreement 0.875 (7 of 8 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | a second reader did not contradict the extraction |
@@ -155,11 +149,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_modelica.zip" download>Vecuronium_Xue1997_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_modelica.zip" download>Vecuronium_Xue1997_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_fmi.zip" download>Vecuronium_Xue1997_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_matlab.zip" download>Vecuronium_Xue1997_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_matlab_simbio.zip" download>Vecuronium_Xue1997_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_sbml.zip" download>Vecuronium_Xue1997_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_sbml.zip" download>Vecuronium_Xue1997_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_vecuronium/Vecuronium_Xue1997_reference/Vecuronium_Xue1997_reference_cellml.zip" download>Vecuronium_Xue1997_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -217,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvecuronium%5D%20Vecuronium_Xue1997_reference&body=Drug%3A%20vecuronium%0ARecord%3A%20Vecuronium_Xue1997_reference%0APaper%3A%20Xue_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vecuronium/Vecuronium_Xue1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvecuronium%5D%20Vecuronium_Xue1997_reference&amp;body=Drug%3A%20vecuronium%0ARecord%3A%20Vecuronium_Xue1997_reference%0APaper%3A%20Xue_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vecuronium%2FVecuronium_Xue1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 03:19 UTC</sub>

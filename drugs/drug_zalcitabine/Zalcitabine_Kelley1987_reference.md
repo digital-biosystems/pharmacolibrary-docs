@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="zalcitabine" model-id="Zalcitabine_Kelley1987_reference" status="needs_review" stale="false" population="BDF1 mice and rhesus monkeys" measured-compound="2&#39;,3&#39;-dideoxycytidine (zalcitabine)" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,19 +24,17 @@ Kelley JA, Litterst CL, Roth JS, Vistica DT, Poplack DG, Cooney DA et al. The di
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_2_3_dideoxycytidine_zalcitabine v_2_3_dideoxycytidine_zalcitabine kabs_2_3_dideoxycytidine_zalcitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_2_3_dideoxycytidine_zalcitabine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | terminal t 1/2 in BDF1 mice | t1/2z | 67 | min |
-| V e D in occipital cortex in the baseline condition | V | 0.6 | ml g À1 |
-| ka | kabs | 50.0 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zalcitabine/Zalcitabine_Kelley1987_reference/Zalcitabine_Kelley1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,9 +50,9 @@ Kelley JA, Litterst CL, Roth JS, Vistica DT, Poplack DG, Cooney DA et al. The di
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Gründer_2003, Senek_2020) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is zalcitabine's own; they describe 2',3'-dideoxycytidine (zalcitabine). Extracted — 2',3'-dideoxycytidine (zalcitabine): t1/2z 67 min, V 0.6 ml g À1, kabs 50 h-1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is zalcitabine's own; they describe 2',3'-dideoxycytidine (zalcitabine). Extracted — 2',3'-dideoxycytidine (zalcitabine): t1/2z 67 min.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has 2',3'-dideoxycytidine (zalcitabine), the second reading 2',3'-dideoxycytidine; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,8 +63,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | terminal t 1/2 in BDF1 mice | `Q57` · t1/2z | 67 | min | 4020 | s | min | llm (0.6) | Kelley_1987:abstract |
-| V e D in occipital cortex in the baseline condition | `Q61` · V | 0.6 | ml g À1 | 0.042 | m3 | L | review_gapfill (0.7) | Gründer_2003:review |
-| ka | `Q49` · kabs | 50.0 | h-1 | 0.01389 | 1/s | 1/h | review_gapfill (0.7) | Senek_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,10 +79,8 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 - molar mass: no plausible PubChem entry for "2',3'-dideoxycytidine (zalcitabine)" ("2',3'-dideoxycytidine (zalcitabine)") — left in mass units
 - molar mass: none found for "2',3'-dideoxycytidine (zalcitabine)" — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Gründer_2003's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Senek_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Kelley_1987_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -125,11 +119,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Senek_2020:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Kelley_1987:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 / [mass] |  | ['Gründer_2003:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Gründer_2003:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -162,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzalcitabine%5D%20Zalcitabine_Kelley1987_reference&body=Drug%3A%20zalcitabine%0ARecord%3A%20Zalcitabine_Kelley1987_reference%0APaper%3A%20Kelley_1987%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zalcitabine/Zalcitabine_Kelley1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzalcitabine%5D%20Zalcitabine_Kelley1987_reference&amp;body=Drug%3A%20zalcitabine%0ARecord%3A%20Zalcitabine_Kelley1987_reference%0APaper%3A%20Kelley_1987%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zalcitabine%2FZalcitabine_Kelley1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 05:51 UTC</sub>

@@ -27,8 +27,8 @@ Felodipine is a dihydropyridine calcium channel blocker used to treat arterial h
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Fuhr_2022_reference](drugs/drug_felodipine/Felodipine_Fuhr2022_reference.md) | — | parent + metabolite (no model) | 4 (+3 cov.) | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Yang_1998_reference](drugs/drug_felodipine/Felodipine_Yang1998_reference.md) | — | 1-compartment (no model) | 6 | Yang L et al., [Determination of felodipine concentrat…, Yao xue xue bao = Acta phar… (1998) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Fuhr_2022_reference](drugs/drug_felodipine/Felodipine_Fuhr2022_reference.md) | — | parent + metabolite (no model) | 3 (+3 cov.) | Fuhr LM et al., A Physiologically Based Pharmacokinetic…, Pharmaceutics (2022) | [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Yang_1998_reference](drugs/drug_felodipine/Felodipine_Yang1998_reference.md) | — | 1-compartment (no model) | 5 | Yang L et al., [Determination of felodipine concentrat…, Yao xue xue bao = Acta phar… (1998) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -216,5 +216,5 @@ _40 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfelodipine%5D&body=Drug%3A%20felodipine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_felodipine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfelodipine%5D&amp;body=Drug%3A%20felodipine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_felodipine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 03:12 UTC</sub>

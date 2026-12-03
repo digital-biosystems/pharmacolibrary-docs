@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D07A&quot;,&quot;href&quot;:&quot;atc/D07A.md&quot;},{&quot;label&quot;:&quot;fluticasone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluticasone_Rebello2026_reference&quot;,&quot;label&quot;:&quot;Rebello_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mackie_2000_cortisol&quot;,&quot;label&quot;:&quot;Mackie_2000 \u00b7 cortisol&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/pd_Mackie_2000_cortisol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Mackie_2000_cortisol&quot;,&quot;label&quot;:&quot;Mackie_2000 \u00b7 cortisol&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/pd_Mackie_2000_cortisol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # fluticasone
 
@@ -25,19 +25,13 @@ Fluticasone is a glucocorticoid used to treat conditions such as nasal congestio
 | fluticasone furoate | metabolite | 538.577 | C27H29F3O6S | PubChem | [9854489](https://pubchem.ncbi.nlm.nih.gov/compound/9854489) | Mehta_2018, Mehta_2020, Siederer_2016 |
 | fluticasone propionate | metabolite | 500.572 | C25H31F3O5S | PubChem | [444036](https://pubchem.ncbi.nlm.nih.gov/compound/444036) | Möllmann_1998, Rebello_2026 |
 
-## Start here
-
-> **Rebello_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy volunteers. [Run it in the simulator](drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md?tab=Simulation) · [record](drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Mehta_2020_reference](drugs/drug_fluticasone/Fluticasone_Mehta2020_reference.md) | — | 1-compartment (no model) | 1 | Mehta R et al., Population Pharmacokinetic Analysis of…, Clinical pharmacokinetics (2020) | [10.1007/s40262-019-00794-w](https://doi.org/10.1007/s40262-019-00794-w) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Möllmann_1998_reference](drugs/drug_fluticasone/Fluticasone_Mllmann1998_reference.md) | — | 1-compartment (no model) | 3 | Möllmann H et al., Pharmacokinetic and pharmacodynamic eva…, European journal of clinica… (1998) | [10.1007/s002280050407](https://doi.org/10.1007/s002280050407) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub><br><sub>blocking: T1_tmax</sub> | [Rebello_2026_reference](drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 8 | Rebello J et al., Understanding Pulmonary and Systemic Ph…, European journal of drug me… (2026) | [10.1007/s13318-026-00989-0](https://doi.org/10.1007/s13318-026-00989-0) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Rebello_2026_reference](drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md) | held back | 3-compartment, oral | 8 | Rebello J et al., Understanding Pulmonary and Systemic Ph…, European journal of drug me… (2026) | [10.1007/s13318-026-00989-0](https://doi.org/10.1007/s13318-026-00989-0) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Siederer_2016_reference](drugs/drug_fluticasone/Fluticasone_Siederer2016_reference.md) | — | 1-compartment (no model) | 1 | Siederer S et al., Population Pharmacokinetics of Inhaled…, European journal of drug me… (2016) | [10.1007/s13318-015-0303-4](https://doi.org/10.1007/s13318-015-0303-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mehta_2018_reference](drugs/drug_fluticasone/Fluticasone_Mehta2018_reference.md) | — | 1-compartment (no model) | 0 | Mehta R et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2018) | [10.1002/jcph.1253](https://doi.org/10.1002/jcph.1253) |
 
@@ -115,5 +109,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluticasone%5D&body=Drug%3A%20fluticasone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fluticasone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluticasone%5D&amp;body=Drug%3A%20fluticasone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluticasone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 23:06 UTC</sub>

@@ -63,6 +63,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - model equation 'θi = θ× exp (ηi)where θ' not bound — neither LHS nor base term 'θ' linked to an ontology parameter
 - population split: 'overall p‐value' subgroup of Wang_2019 (paper reports 2 populations: overall p‐value, total cytarabine)
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - unparsed cell jcph1366-tbl-0004:row2:col2 = '64/262 (24.4)'
@@ -138,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcytarabine%5D%20Cytarabine_Wang2019_overall_p_value&body=Drug%3A%20cytarabine%0ARecord%3A%20Cytarabine_Wang2019_overall_p_value%0APaper%3A%20Wang_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cytarabine/Cytarabine_Wang2019_overall_p_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcytarabine%5D%20Cytarabine_Wang2019_overall_p_value&amp;body=Drug%3A%20cytarabine%0ARecord%3A%20Cytarabine_Wang2019_overall_p_value%0APaper%3A%20Wang_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cytarabine%2FCytarabine_Wang2019_overall_p_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:40 UTC</sub>

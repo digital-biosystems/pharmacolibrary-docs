@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;donepezil&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/&quot;},{&quot;label&quot;:&quot;Lee_2022 \u00b7 sr_2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Rolan2025_reference&quot;,&quot;label&quot;:&quot;Rolan_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Rolan2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -45,8 +45,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 | Vz/F (L) | V/F | 9291.73 | L |
 | CL/F (mL/min) | CL/F | 11840.78 | mL/min |
 | MRT (h) b | MRT | 9.76 | h |
-| Absorption rate constant, /hour | kabs | 2.73 | /hour |
-| Lag time, hours | tlag | 0.54 | hours |
+| Oral Ka (1/h) | kabs | 0.0497 | 1/h |
+| Tlag | tlag | 4.06 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Lee2022_sr_2/Donepezil_Lee2022_sr_2_provenance.json" list="off"></dbs-provenance></details>
 
@@ -82,8 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Vz/F (L) | `Q76` · V/F | 9291.73 | L | 9.292 | m3 | l | exact (1) | Lee_2022_table_3:row6:col3 |
 | CL/F (mL/min) | `Q27` · CL/F | 11840.78 | mL/min | 0.0001973 | m3/s | ml/min | exact (1) | Lee_2022_table_3:row7:col3 |
 | MRT (h) b | `Q53` · MRT | 9.76 | h | 3.514e+04 | s | h | llm_confirmed (0.6) | Lee_2022_table_3:row8:col3 |
-| Absorption rate constant, /hour | `Q49` · kabs | 2.73 | /hour | 0.0007583 | 1/s | 1/h | review_gapfill (0.7) | Bakker_2021:review |
-| Lag time, hours | `Q83` · tlag | 0.54 | hours | 1944 | s | h | review_gapfill (0.7) | Bakker_2021:review |
+| Oral Ka (1/h) | `Q49` · kabs | 0.0497 | 1/h | 1.381e-05 | 1/s | 1/h | review_gapfill (0.7) | Jung_2022:review |
+| Tlag | `Q83` · tlag | 4.06 | min | 243.6 | s | h | review_gapfill (0.7) | Kaikousidis_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -102,8 +102,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - population split: 'sr-2 (n = 3)' subgroup of Lee_2022 (paper reports 5 populations: ir (n = 3), population mean, sr-1 (n = 3), sr-2 (n = 3), sr-3 (n = 3))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bakker_2021's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Bakker_2021's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Jung_2022's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Kaikousidis_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-14-01226-t004:row1:col1 = 'V1'
@@ -167,12 +167,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Lee_2022_table_3:row7:col3'] |
 | C5_dimension_Q310 | fail | [time] | mg ([mass]) | ['Lee_2022_table_3:row0:col3'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Lee_2022_table_3:row3:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bakker_2021:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jung_2022:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Lee_2022_table_3:row8:col3'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Lee_2022_table_3:row1:col3'] |
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  | ['Lee_2022_table_3:row4:col3'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Lee_2022_table_3:row6:col3'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Bakker_2021:review'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Kaikousidis_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 710 L/h | ['Lee_2022_table_3:row7:col3'] |
@@ -199,5 +199,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonepezil%5D%20Donepezil_Lee2022_sr_2&body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Lee2022_sr_2%0APaper%3A%20Lee_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_donepezil/Donepezil_Lee2022_sr_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Lee2022_sr_2&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Lee2022_sr_2%0APaper%3A%20Lee_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Lee2022_sr_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:30 UTC</sub>

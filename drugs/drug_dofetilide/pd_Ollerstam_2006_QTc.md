@@ -57,14 +57,15 @@ Ollerstam A et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of pharm
 |---|---|---|
 | E0 | 212 ms | 0.212 s |
 | Emax | 59 ms | 0.059 s |
-| EC50 | 0.95 log (nM) | — |
+| EC50 | 8.913 nM | — |
 | gamma | 1.2 | — |
 
 Closed-form check points (response, SI): `at_0` = 0.212, `at_EC50` = 0.2415, `at_inf` = 0.271
 
 Deviations:
 
-- `pd_binding_exposure_unit_unresolved` — 'log (nM)' — the x axis is in the paper's unit, not SI
+- `pd_binding_log_potency` — EC50 reported as 0.95 'log (nM)' (log10 scale); bound as 8.913 nM
+- `pd_binding_exposure_unit_unresolved` — 'nM' — the x axis is in the paper's unit, not SI
 
 ## Review
 
@@ -116,12 +117,12 @@ Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_modelica.zip" download>Dofetilide_Ollerstam2006_PD_qtc_modelica.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_fmi.zip" download>Dofetilide_Ollerstam2006_PD_qtc_fmi.zip</a> <span class="pk-size">(4.5 kB)</span><br><a href="models/fmu/PD_SigmoidEmaxSweep.fmu" download>PD_SigmoidEmaxSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_matlab.zip" download>Dofetilide_Ollerstam2006_PD_qtc_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_modelica.zip" download>Dofetilide_Ollerstam2006_PD_qtc_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_fmi.zip" download>Dofetilide_Ollerstam2006_PD_qtc_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/PD_SigmoidEmaxSweep.fmu" download>PD_SigmoidEmaxSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_matlab.zip" download>Dofetilide_Ollerstam2006_PD_qtc_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_sbml.zip" download>Dofetilide_Ollerstam2006_PD_qtc_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_cellml.zip" download>Dofetilide_Ollerstam2006_PD_qtc_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dofetilide/Dofetilide_Ollerstam2006_PD_qtc/Dofetilide_Ollerstam2006_PD_qtc_cellml.zip" download>Dofetilide_Ollerstam2006_PD_qtc_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PD_SigmoidEmaxSweep.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -135,7 +136,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | model | `E0` | 0.212 |  |
-| input | model | `EC50` | 0.95 |  |
+| input | model | `EC50` | 8.913 |  |
 | input | model | `Emax` | 0.059 |  |
 | input | model | `exposure_per_s` | 1 |  |
 | input | model | `gamma` | 1.2 |  |
@@ -169,5 +170,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdofetilide%5D%20pd_Ollerstam_2006_QTc&body=Drug%3A%20dofetilide%0ARecord%3A%20pd_Ollerstam_2006_QTc%0APaper%3A%20Ollerstam_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dofetilide/pd_Ollerstam_2006_QTc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdofetilide%5D%20pd_Ollerstam_2006_QTc&amp;body=Drug%3A%20dofetilide%0ARecord%3A%20pd_Ollerstam_2006_QTc%0APaper%3A%20Ollerstam_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dofetilide%2Fpd_Ollerstam_2006_QTc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [dofetilide](drugs/drug_dofetilide/)</sub>

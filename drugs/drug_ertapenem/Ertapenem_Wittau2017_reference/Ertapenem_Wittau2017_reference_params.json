@@ -12,17 +12,17 @@
   "Cl": 3.416666666666667e-06,
   "F": 1.0,
   "MM": 0.47551499999999997,
-  "VdPerKg": 0.00020428571428571428,
+  "VdPerKg": 0.0008257142857142856,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.001,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 660.0000000662035
+  "central.C": 660.0000000662083
  },
  "reference_peaks": {
-  "central.C": 0.06514878120205558
+  "central.C": 0.01699782418711044
  },
  "stop_time": 86400.0,
  "template": "PK_1C",

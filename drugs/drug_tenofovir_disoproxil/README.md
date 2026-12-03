@@ -21,9 +21,10 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | tenofovir disoproxil fumarate (tenofovir_disoproxil) | parent | 519.448 | C19H30N5O10P | DrugBank | [5481350](https://pubchem.ncbi.nlm.nih.gov/compound/5481350) | Bouazza_2011, Mugwanya_2025, Rungtivasuwan_2017, Scott_2023 |
-| tenofovir (tenofovir (TFV)) | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Burns_2015, Rungtivasuwan_2017, Scott_2023 |
-| tenofovir diphosphate (tenofovir_diphosphate) | metabolite | 447.174 | C9H16N5O10P3 | PubChem | [5481180](https://pubchem.ncbi.nlm.nih.gov/compound/5481180) | Burns_2015, Mugwanya_2025 |
+| tenofovir | metabolite | 288.1 | — | the paper | — | Burns_2015, Rungtivasuwan_2017 |
+| tenofovir (TFV) | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Scott_2023 |
 | tenofovir-diphosphate | metabolite | — (mass units only) | — | — | — | — |
+| tenofovir_diphosphate (tenofovir diphosphate) | metabolite | 447.174 | C9H16N5O10P3 | PubChem | [5481180](https://pubchem.ncbi.nlm.nih.gov/compound/5481180) | Burns_2015, Mugwanya_2025 |
 | tenofovir_disoproxil_fumarate | metabolite | 635.52 | C23H34N5O14P | PubChem | [6398764](https://pubchem.ncbi.nlm.nih.gov/compound/6398764) | Burns_2015 |
 
 ## popPK records
@@ -105,5 +106,5 @@ Tenofovir disoproxil is a nucleoside reverse transcriptase inhibitor used to tre
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btenofovir_disoproxil%5D&body=Drug%3A%20tenofovir_disoproxil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tenofovir_disoproxil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btenofovir_disoproxil%5D&amp;body=Drug%3A%20tenofovir_disoproxil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tenofovir_disoproxil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 05:53 UTC</sub>

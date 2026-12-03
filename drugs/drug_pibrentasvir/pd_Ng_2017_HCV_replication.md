@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Pibrentasvir&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/&quot;},{&quot;label&quot;:&quot;Ng_2017 \u00b7 PD HCV replication in replicon cells (luciferase reporter activity)&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pibrentasvir_Thakre2026_reference&quot;,&quot;label&quot;:&quot;Thakre_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # HCV replication in replicon cells (luciferase reporter activity) — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
@@ -92,5 +93,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpibrentasvir%5D%20pd_Ng_2017_HCV_replication&body=Drug%3A%20pibrentasvir%0ARecord%3A%20pd_Ng_2017_HCV_replication%0APaper%3A%20Ng_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pibrentasvir/pd_Ng_2017_HCV_replication%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpibrentasvir%5D%20pd_Ng_2017_HCV_replication&amp;body=Drug%3A%20pibrentasvir%0ARecord%3A%20pd_Ng_2017_HCV_replication%0APaper%3A%20Ng_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pibrentasvir%2Fpd_Ng_2017_HCV_replication%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Pibrentasvir](drugs/drug_pibrentasvir/)</sub>

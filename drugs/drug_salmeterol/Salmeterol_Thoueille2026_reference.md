@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03A&quot;,&quot;href&quot;:&quot;atc/R03A.md&quot;},{&quot;label&quot;:&quot;salmeterol&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/&quot;},{&quot;label&quot;:&quot;Thoueille_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Berkhout2025_reference&quot;,&quot;label&quot;:&quot;Berkhout_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Berkhout2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Himstedt2020_salmeterol&quot;,&quot;label&quot;:&quot;Himstedt_2020_salmeterol&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salmeterol_Thoueille2026_reference&quot;,&quot;label&quot;:&quot;Thoueille_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # salmeterol — `Salmeterol_Thoueille2026_reference`
 
-> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
+> ## <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span>
 
-> The covariate scenarios were not simulated; model_quarantined: negative parameter value(s): ka=-0.0002472 (+3 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.94); ka use library defaults, not estimates from this paper (+5 more).
 
-<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Thoueille2026_reference" status="model_quarantined" stale="false" population="healthy participants, chronic asthmatics, and athletes" measured-compound="salmeterol" parameterization="apparent" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Thoueille2026_reference" status="rejected" stale="false" population="healthy participants, chronic asthmatics, and athletes" measured-compound="salmeterol" parameterization="apparent" topology="parent_metabolite"></div>
 
 ## Citation
 Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmacometric-Based Evaluation of Salmeterol and Its Metabolite α-Hydroxysalmeterol in Plasma and Urine: Practical Implications for Doping Control. CPT: pharmacometrics & systems pharmacology 15(2):e70187 (2026).
@@ -25,13 +25,15 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 9 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameters:** 8 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference/Salmeterol_Thoueille2026_reference.svg" alt="Salmeterol_Thoueille2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_f_salmeterol q_f_salmeterol v2_f_salmeterol cl_f_salmeterol kfm_hydroxysalmeterol cl_f_hydroxysalmeterol kel_salmeterol kel_hydroxysalmeterol athletes_salmeterol kabs_salmeterol"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_f_salmeterol q_f_salmeterol v2_f_salmeterol cl_f_salmeterol kfm_hydroxysalmeterol cl_f_hydroxysalmeterol kel_salmeterol kel_hydroxysalmeterol athletes_salmeterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,7 +46,6 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 | k14 (h −1 ) | kel | 0.00094 | h −1 |
 | k35 (h −1 ) | kel | 0.015 | h −1 |
 | θAthletes | θAthletes | 2.91 |  |
-| KA | kabs | -0.89 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference/Salmeterol_Thoueille2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,9 +65,9 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 
 ### Reviewer guidance
 
-**The covariate scenarios were not simulated; model_quarantined: negative parameter value(s): ka=-0.0002472 (+3 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.13, model 4.94); ka use library defaults, not estimates from this paper (+5 more).**
 
-The base model was simulated, not the covariate effects the record defines. Extracted — salmeterol: V1/F 446 L, Q/F 1.49e+03 L/h, V2/F 871 L, CL/F 193 L/h, kel 0.00094 h −1, kabs -0.89 h−1; α-hydroxysalmeterol: kfm 0.3 h −1, CL/F 233 L/h, kel 0.015 h −1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — salmeterol: V1/F 446 L, Q/F 1.49e+03 L/h, V2/F 871 L, CL/F 193 L/h, kel 0.00094 h −1; α-hydroxysalmeterol: kfm 0.3 h −1, CL/F 233 L/h, kel 0.015 h −1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has salmeterol → α-hydroxysalmeterol (metabolism), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -85,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | k14 (h −1 ) | `Q47` · kel | 0.00094 | h −1 | 2.611e-07 | 1/s | 1/h | exact (1) | psp470187-tbl-0002:row14:col1 |
 | k35 (h −1 ) | `Q47` · kel | 0.015 | h −1 | 4.167e-06 | 1/s | 1/h | exact (1) | psp470187-tbl-0002:row17:col1 |
 | θAthletes | `Q900` · θAthletes | 2.91 |  |  |  |  |  |  |
-| KA | `Q49` · kabs | -0.89 | h−1 | -0.0002472 | 1/s | 1/h | review_gapfill (0.7) | Ambery_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,6 +93,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['ka', 'Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
+- `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - dropped value-less row: 'Parameters'
@@ -103,8 +110,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - row roles: 3 per-group rows of salmeterol residual_error but 0 reference group(s) — kept as printed
 - row roles: 2 per-group rows of α-hydroxysalmeterol residual_error but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 27/27 row label(s) assigned, 8 linked by role; re-tagged parent→α-hydroxysalmeterol ×7
-- gap-filled Q49 (kabs) from Ambery_2015's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
 - unparsed cell psp470187-tbl-0002:row2:col2 = '446 [356–524]'
@@ -180,7 +187,6 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q305 | pass | 1 / [time] |  | ['psp470187-tbl-0002:row11:col1'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['psp470187-tbl-0002:row14:col1'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['psp470187-tbl-0002:row17:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ambery_2015:review'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['psp470187-tbl-0002:row4:col1'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['psp470187-tbl-0002:row6:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
@@ -198,15 +204,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | fail | Metabolite_C (measured=salmeterol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 8 scholar param(s) emitted or defaulted | 8 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 7 scholar param(s) emitted or defaulted | 7 covered |  | all structural parameters accounted for |
 | T3_rate_constant_conversion |  | pass | k13 (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_shared_parameters |  | pass | 3 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.5 (9 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (9 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_t_half_terminal | reference | skipped | 0.13 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 5 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped |  | 0 |  | the transcribed record carries no number for this value |
+| T1_t_half_terminal | reference | fail | 0.13 | 4.941 | 38.01 | reported 0.13 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 5 | 4.941 | 0.9883 | reported 5.0 h→SI vs simulated h |
+| T1_tmax | reference | skipped |  | 3.174 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -218,26 +224,20 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 0.1 mg, single dose, first-order absorption (ka 0.5 /h, F 1). Doses in the paper: 0.1, 0.2 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference/Salmeterol_Thoueille2026_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference/Salmeterol_Thoueille2026_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Salmeterol_Thoueille2026_reference_params.json` · controls `Salmeterol_Thoueille2026_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsalmeterol%5D%20Salmeterol_Thoueille2026_reference&body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Thoueille2026_reference%0APaper%3A%20Thoueille_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Thoueille2026_reference&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Thoueille2026_reference%0APaper%3A%20Thoueille_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2FSalmeterol_Thoueille2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 14:51 UTC</sub>

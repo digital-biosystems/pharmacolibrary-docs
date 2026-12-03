@@ -22,7 +22,7 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Gouin-Thibault_2024 · CL</text><circle cx="356.2" cy="30.0" r="4" fill="#ef6c00"><title>Gouin-Thibault_2024 · CL: 0.891 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lanoiselée_2026 · CL</text><circle cx="395.8" cy="46.0" r="4" fill="#ef6c00"><title>Lanoiselée_2026 · CL: 1.5 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Salem_2022 · CL</text><circle cx="455.3" cy="62.0" r="4" fill="#ef6c00"><title>Salem_2022 · CL: 3.28 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Gouin-Thibault_2024 · V</text><circle cx="288.6" cy="30.0" r="4" fill="#ef6c00"><title>Gouin-Thibault_2024 · V: 3.661 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lanoiselée_2026 · V</text><circle cx="288.6" cy="46.0" r="4" fill="#ef6c00"><title>Lanoiselée_2026 · V: 3.661 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Salem_2022 · V ·/kg</text><circle cx="381.1" cy="62.0" r="4" fill="#ef6c00"><title>Salem_2022 · V ·/kg: 12.36 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lanoiselée_2026 · CL</text><circle cx="251.6" cy="30.0" r="4" fill="#ef6c00"><title>Lanoiselée_2026 · CL: 1.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Salem_2022 · CL</text><circle cx="370.6" cy="46.0" r="4" fill="#ef6c00"><title>Salem_2022 · CL: 3.28 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -30,9 +30,8 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Gouin-Thibault_2024_reference](drugs/drug_heparin/Heparin_GouinThibault2024_reference.md) | — | 1-compartment (no model) | 3 | Gouin-Thibault I et al., Tinzaparin, an alternative to subcutane…, Journal of thrombosis and h… (2024) | [10.1016/j.jtha.2024.07.006](https://doi.org/10.1016/j.jtha.2024.07.006) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Lanoiselée_2026_reference](drugs/drug_heparin/Heparin_Lanoisele2026_reference.md) | — | 1-compartment (no model) | 4 | Lanoiselée J et al., Optimising protamine dosing for heparin…, British journal of anaesthe… (2026) | [10.1016/j.bja.2025.11.057](https://doi.org/10.1016/j.bja.2025.11.057) |
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Salem_2022_reference](drugs/drug_heparin/Heparin_Salem2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Salem AM et al., Reassessing the Pediatric Dosing Recomm…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2007](https://doi.org/10.1002/jcph.2007) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lanoiselée_2026_reference](drugs/drug_heparin/Heparin_Lanoisele2026_reference.md) | — | 1-compartment (no model) | 2 | Lanoiselée J et al., Optimising protamine dosing for heparin…, British journal of anaesthe… (2026) | [10.1016/j.bja.2025.11.057](https://doi.org/10.1016/j.bja.2025.11.057) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Salem_2022_reference](drugs/drug_heparin/Heparin_Salem2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Salem AM et al., Reassessing the Pediatric Dosing Recomm…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2007](https://doi.org/10.1002/jcph.2007) |
 
 ## Pharmacodynamics (PD)
 
@@ -54,13 +53,13 @@ Heparin is a blood anticoagulant used to treat heart attacks, unstable angina, p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:11 | 2:21 | 3/0/0 | 3/0/0 | 0/0/0 | 126,854/7,016 | einfracz / qwen3.8-27b | 19 | 10/9 | 17/2 | 0 |
+| 2026-10-07 18:11 | 2:21 | 2/0/0 | 3/0/0 | 0/0/0 | 126,854/7,016 | einfracz / qwen3.8-27b | 19 | 10/9 | 17/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 462 matched, 70 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -156,5 +155,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bheparin%5D&body=Drug%3A%20heparin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_heparin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bheparin%5D&amp;body=Drug%3A%20heparin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_heparin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 18:10 UTC</sub>

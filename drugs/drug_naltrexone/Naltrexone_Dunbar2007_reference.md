@@ -22,20 +22,19 @@ Dunbar JL, Turncliff RZ, Hayes SC, Farrell CB. Population pharmacokinetics of ex
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_naltrexone v_naltrexone cl_6beta_naltrexol kabs_naltrexone"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_naltrexone v_naltrexone cl_6beta_naltrexol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Naltrexone CL | CL | 140 | L/h |
 | Naltrexone V | V | 38 | L |
 | 6beta-naltrexol CL | CL | 65.1 | L/h |
-| First-order absorption rate constant k a (1/ min) | kabs | 0.484 | 1/ min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_naltrexone/Naltrexone_Dunbar2007_reference/Naltrexone_Dunbar2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +52,7 @@ Dunbar JL, Turncliff RZ, Hayes SC, Farrell CB. Population pharmacokinetics of ex
 
 **The clearance plausibility check could not be computed.**
 
-The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — naltrexone: CL 140 L/h, V 38 L, kabs 0.484 1/ min; 6beta-naltrexol: CL 65.1 L/h.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — naltrexone: CL 140 L/h, V 38 L; 6beta-naltrexol: CL 65.1 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has naltrexone → 6beta-naltrexol (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | Naltrexone CL | `Q22` · CL | 140 | L/h | 3.889e-05 | m3/s | l/h | llm_confirmed (0.6) | Dunbar_2007:abstract, Dunbar_2007:abstract, Dunbar_2007:abstract |
 | Naltrexone V | `Q61` · V | 38 | L | 0.038 | m3 | L | llm (0.6) | Dunbar_2007:abstract, Dunbar_2007:abstract |
 | 6beta-naltrexol CL | `Q22` · CL | 65.1 | L/h | 1.808e-05 | m3/s | l/h | exact (1) | Dunbar_2007:abstract, Dunbar_2007:abstract, Dunbar_2007:abstract, Dunbar_2007:abstract |
-| First-order absorption rate constant k a (1/ min) | `Q49` · kabs | 0.484 | 1/ min | 0.008067 | 1/s | 1/h | review_gapfill (0.7) | Christie_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,7 +82,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Christie_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Dunbar_2007_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model
@@ -126,7 +123,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Dunbar_2007:abstract', 'Dunbar_2007:abstract', 'Dunbar_2007:abstract'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Dunbar_2007:abstract', 'Dunbar_2007:abstract', 'Dunbar_2007:abstract', 'Dunbar_2007:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Christie_2025:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Dunbar_2007:abstract', 'Dunbar_2007:abstract'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 140 | ['Dunbar_2007:abstract', 'Dunbar_2007:abstract', 'Dunbar_2007:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -165,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnaltrexone%5D%20Naltrexone_Dunbar2007_reference&body=Drug%3A%20naltrexone%0ARecord%3A%20Naltrexone_Dunbar2007_reference%0APaper%3A%20Dunbar_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_naltrexone/Naltrexone_Dunbar2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaltrexone%5D%20Naltrexone_Dunbar2007_reference&amp;body=Drug%3A%20naltrexone%0ARecord%3A%20Naltrexone_Dunbar2007_reference%0APaper%3A%20Dunbar_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naltrexone%2FNaltrexone_Dunbar2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 20:41 UTC</sub>

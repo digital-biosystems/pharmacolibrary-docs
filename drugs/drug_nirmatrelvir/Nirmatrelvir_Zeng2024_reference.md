@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Nirmatrelvir&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/&quot;},{&quot;label&quot;:&quot;Zeng_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhu2023_reference&quot;,&quot;label&quot;:&quot;Zhu_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhu2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Lv2025_reference&quot;,&quot;label&quot;:&quot;Lv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Lv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zaryab2026_reference&quot;,&quot;label&quot;:&quot;Zaryab_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zaryab2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Zeng2024_reference" status="needs_review" stale="false" population="Chinese patients with COVID-19" measured-compound="nirmatrelvir" parameterization="apparent" topology="1C"></div>
 
@@ -22,14 +22,14 @@ Zeng L, Chen R, Jiang X, Li F, Zhu Z, Jiao Z et al. Population pharmacokinetics 
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_nirmatrelvir cl_f_nirmatrelvir cmax_nirmatrelvir ctrough_nirmatrelvir"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_nirmatrelvir cl_f_nirmatrelvir cmax_nirmatrelvir ctrough_nirmatrelvir v_f_nirmatrelvir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Zeng L, Chen R, Jiang X, Li F, Zhu Z, Jiao Z et al. Population pharmacokinetics 
 | apparent clearance | CL/F | 6.83 | L/h |
 | Predicted peak (Cmax) | Cmax | 4004 | ng/mL |
 | trough concentration (Cmin) | Ctrough | 1498 | ng/mL |
+| V/F | V/F | 39.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Zeng2024_reference/Nirmatrelvir_Zeng2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,9 +53,9 @@ Zeng L, Chen R, Jiang X, Li F, Zhu Z, Jiao Z et al. Population pharmacokinetics 
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — nirmatrelvir: kabs 0.253 h-1, CL/F 6.83 L/h, Cmax 4e+03 ng/mL, Ctrough 1.5e+03 ng/mL.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Zhang_2024) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — nirmatrelvir: kabs 0.253 h-1, CL/F 6.83 L/h, Cmax 4e+03 ng/mL, Ctrough 1.5e+03 ng/mL, V/F 39 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent clearance: this record has 6.83, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
@@ -68,6 +69,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | apparent clearance | `Q27` · CL/F | 6.83 | L/h | 1.897e-06 | m3/s | l/h | exact (1) | Zeng_2024:abstract |
 | Predicted peak (Cmax) | `Q32` · Cmax | 4004 | ng/mL | 0.004004 | kg/m3 | ng/ml | llm_confirmed (0.6) | Zeng_2024:abstract |
 | trough concentration (Cmin) | `Q37` · Ctrough | 1498 | ng/mL | 0.001498 | kg/m3 | ng/ml | exact (1) | Zeng_2024:abstract |
+| V/F | `Q76` · V/F | 39.0 | L | 0.039 | m3 | L | review_gapfill (0.7) | Zhang_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +81,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=nirmatrelvir
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q76 (V/F) from Zhang_2024's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Zeng_2024_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -122,9 +128,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Zeng_2024:abstract'] |
 | C5_dimension_Q37 | pass | [mass] / [length] ** 3 |  | ['Zeng_2024:abstract'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Zeng_2024:abstract'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Zhang_2024:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 6.83 L/h | ['Zeng_2024:abstract'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 39 L | ['Zhang_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -157,5 +165,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Zeng2024_reference&body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Zeng2024_reference%0APaper%3A%20Zeng_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nirmatrelvir/Nirmatrelvir_Zeng2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Zeng2024_reference&amp;body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Zeng2024_reference%0APaper%3A%20Zeng_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirmatrelvir%2FNirmatrelvir_Zeng2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 01:47 UTC</sub>

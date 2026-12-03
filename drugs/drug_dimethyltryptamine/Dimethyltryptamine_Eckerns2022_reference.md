@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dimethyltryptamine&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/&quot;},{&quot;label&quot;:&quot;Eckern\u00e4s_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dimethyltryptamine_Jiang2016_reference&quot;,&quot;label&quot;:&quot;Jiang_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/Dimethyltryptamine_Jiang2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_psychedelic_intensity&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022 \u00b7 psychedelic intensity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_psychedelic_intensity.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_LZc&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 LZc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_LZc.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_alpha_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 alpha power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_alpha_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_beta_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 beta power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +24,13 @@ Eckernäs E, Timmermann C, Carhart-Harris R, Röshammar D, Ashton M. Population 
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine q_dimethyltryptamine v1_dimethyltryptamine v2_dimethyltryptamine cl_indole_3_acetic_acid v_indole_3_acetic_acid t1_2_dimethyltryptamine kabs_dimethyltryptamine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine q_dimethyltryptamine v1_dimethyltryptamine v2_dimethyltryptamine cl_indole_3_acetic_acid v_indole_3_acetic_acid t1_2_dimethyltryptamine"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -42,7 +41,6 @@ Eckernäs E, Timmermann C, Carhart-Harris R, Röshammar D, Ashton M. Population 
 | CL(m), L/min | CL | 0.093 | m | 10.6 |
 | V(m), L | V | 9.55 | m | 9.8 |
 | γ | t1/2γ | 2.87 | h | 4.2 |
-| k a-M | kabs | 0.0748 | min − 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2022_reference/Dimethyltryptamine_Eckerns2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +58,7 @@ Eckernäs E, Timmermann C, Carhart-Harris R, Röshammar D, Ashton M. Population 
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q22 unit m ([length]) vs [length] ** 3 / [time]; Q61 unit m ([length]) vs [length] ** 3.**
 
-A reported unit could not be converted (CL and V), so that value has no SI equivalent. Extracted — dimethyltryptamine: CL 26 L/min, Q 2.99 L/min, V1 221 L, V2 59 L, t1/2γ 2.87 h, kabs 0.0748 min − 1; indole 3-acetic acid: CL 0.093 m, V 9.55 m.
+A reported unit could not be converted (CL and V), so that value has no SI equivalent. Extracted — dimethyltryptamine: CL 26 L/min, Q 2.99 L/min, V1 221 L, V2 59 L, t1/2γ 2.87 h; indole 3-acetic acid: CL 0.093 m, V 9.55 m.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has dimethyltryptamine → indole 3-acetic acid (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | CL(m), L/min | `Q22` · CL | 0.093 | m |  |  | m | 10.6 | exact (1) | cts13410-tbl-0001:row5:col1 |
 | V(m), L | `Q61` · V | 9.55 | m |  |  | m | 9.8 | exact (1) | cts13410-tbl-0001:row6:col1 |
 | γ | `Q89` · t1/2γ | 2.87 | h | 1.033e+04 | s | h | 4.2 | llm (0.6) | cts13410-tbl-0001:row14:col1 |
-| k a-M | `Q49` · kabs | 0.0748 | min − 1 | 0.001247 | 1/s | 1/h |  | review_gapfill (0.7) | Jiang_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 17/17 row label(s) assigned, 6 linked by role; re-tagged parent→indole 3-acetic acid ×4
 - molar mass: none found for 'indole 3-acetic acid' — its concentrations stay mass-only
-- gap-filled Q49 (kabs) from Jiang_2016's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 1
@@ -143,7 +139,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['cts13410-tbl-0001:row1:col1'] |
 | C5_dimension_Q22 | fail | [length] ** 3 / [time] | m ([length]) | ['cts13410-tbl-0001:row5:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['cts13410-tbl-0001:row2:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jiang_2016:review'] |
 | C5_dimension_Q61 | fail | [length] ** 3 | m ([length]) | ['cts13410-tbl-0001:row6:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['cts13410-tbl-0001:row3:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['cts13410-tbl-0001:row4:col1'] |
@@ -175,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdimethyltryptamine%5D%20Dimethyltryptamine_Eckerns2022_reference&body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20Dimethyltryptamine_Eckerns2022_reference%0APaper%3A%20Eckern%C3%A4s_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dimethyltryptamine/Dimethyltryptamine_Eckerns2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdimethyltryptamine%5D%20Dimethyltryptamine_Eckerns2022_reference&amp;body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20Dimethyltryptamine_Eckerns2022_reference%0APaper%3A%20Eckern%C3%A4s_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dimethyltryptamine%2FDimethyltryptamine_Eckerns2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 09:04 UTC</sub>

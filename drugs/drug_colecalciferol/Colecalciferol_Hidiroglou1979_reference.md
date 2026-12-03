@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A11C&quot;,&quot;href&quot;:&quot;atc/A11C.md&quot;},{&quot;label&quot;:&quot;colecalciferol&quot;,&quot;href&quot;:&quot;drugs/drug_colecalciferol/&quot;},{&quot;label&quot;:&quot;Hidiroglou_1979 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Colecalciferol_Deb2020_reference&quot;,&quot;label&quot;:&quot;Deb_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_colecalciferol/Colecalciferol_Deb2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Colecalciferol_Jia2026_reference&quot;,&quot;label&quot;:&quot;Jia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_colecalciferol/Colecalciferol_Jia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="colecalciferol" model-id="Colecalciferol_Hidiroglou1979_reference" status="needs_review" stale="false" population="lambs with osteodystrophy" measured-compound="25-hydroxycholecalciferol" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,21 +26,18 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_25_hydroxycholecalciferol t1_2z_25_hydroxycholecalciferol cl_25_hydroxycholecalciferol v_25_hydroxycholecalciferol kabs_25_hydroxycholecalciferol"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_25_hydroxycholecalciferol t1_2z_25_hydroxycholecalciferol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Peak 25-hydroxycholecalciferol | Cmax | 0.6 | ng/mL |
 | half-life | t1/2z | 3.1 | h |
-| total body clearance | CL | 2.61 | L/h |
-| V | V | 0.0636 | L/kg |
-| Ka (1/h) | kabs | 0.14 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_colecalciferol/Colecalciferol_Hidiroglou1979_reference/Colecalciferol_Hidiroglou1979_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +53,9 @@ Hidiroglou M, Williams CJ, Ivan M. Pharmacokinetics and amounts of 25-hydroxycho
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Deb_2020, Hoeben_2026, Jia_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is colecalciferol's own; they describe 25-hydroxycholecalciferol. Extracted — 25-hydroxycholecalciferol: Cmax 0.6 ng/mL, t1/2z 3.1 h, CL 2.61 L/h, V 0.0636 L/kg, kabs 0.14 1/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is colecalciferol's own; they describe 25-hydroxycholecalciferol. Extracted — 25-hydroxycholecalciferol: Cmax 0.6 ng/mL, t1/2z 3.1 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has colecalciferol, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,9 +67,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | Peak 25-hydroxycholecalciferol | `Q32` · Cmax | 0.6 | ng/mL |  |  | ng/mL | llm_confirmed (0.6) | Hidiroglou_1979:abstract |
 | half-life | `Q57` · t1/2z | 3.1 | h | 1.116e+04 | s | h | llm (0.6) | Hidiroglou_1979:abstract |
-| total body clearance | `Q22` · CL | 2.61 | L/h | 7.25e-07 | m3/s | L/h | review_gapfill (0.7) | Deb_2020:review |
-| V | `Q61` · V | 0.0636 | L/kg | 0.004452 | m3 | L | review_gapfill (0.7) | Hoeben_2026:review |
-| Ka (1/h) | `Q49` · kabs | 0.14 | 1/h | 3.889e-05 | 1/s | 1/h | review_gapfill (0.7) | Jia_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -94,11 +87,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - row roles: 2 per-group rows of 25-hydroxycholecalciferol summary_statistic but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=noncompartmental; 4/4 row label(s) assigned, 0 linked by role
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Deb_2020's review values (primary lacked it)
-- gap-filled Q61 (V) from Hoeben_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Jia_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Hidiroglou_1979_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -135,15 +125,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Deb_2020:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Hidiroglou_1979:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jia_2026:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Hidiroglou_1979:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Hoeben_2026:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.61 | ['Deb_2020:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 2.61 L/h | ['Deb_2020:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 4.45 L | ['Hoeben_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcolecalciferol%5D%20Colecalciferol_Hidiroglou1979_reference&body=Drug%3A%20colecalciferol%0ARecord%3A%20Colecalciferol_Hidiroglou1979_reference%0APaper%3A%20Hidiroglou_1979%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_colecalciferol/Colecalciferol_Hidiroglou1979_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcolecalciferol%5D%20Colecalciferol_Hidiroglou1979_reference&amp;body=Drug%3A%20colecalciferol%0ARecord%3A%20Colecalciferol_Hidiroglou1979_reference%0APaper%3A%20Hidiroglou_1979%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_colecalciferol%2FColecalciferol_Hidiroglou1979_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 07:41 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;cycloserine&quot;,&quot;href&quot;:&quot;drugs/drug_cycloserine/&quot;},{&quot;label&quot;:&quot;Alghamdi_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cycloserine_Kengo2024_reference&quot;,&quot;label&quot;:&quot;Kengo_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cycloserine/Cycloserine_Kengo2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cycloserine_Mulubwa2019v2_reference&quot;,&quot;label&quot;:&quot;Mulubwa_2019_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cycloserine/Cycloserine_Mulubwa2019v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cycloserine_Mulubwa2019v2_reference&quot;,&quot;label&quot;:&quot;Mulubwa_2019_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cycloserine/Cycloserine_Mulubwa2019v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -131,21 +131,22 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q22 | fail |  | -0.66 |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['T2:row8:col1', 'T2:row8:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['T2:row5:col1', 'T2:row5:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['T2:row6:col1', 'T2:row6:col2'] |
-| C5_dimension_Q83 | pass | [time] |  | ['T2:row4:col1', 'T2:row4:col2'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | vs HS | ['T2:row9:col2'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 2 L/h | ['T2:row8:col1', 'T2:row8:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 24.9 L | ['T2:row6:col1', 'T2:row6:col2'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 5 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | fail | 16.8 | 8.63 | 0.5137 | 0.25 | reported t½β |
+| C2_base_sign_Q22 | fail |  | -0.66 |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['T2:row8:col1', 'T2:row8:col2'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['T2:row5:col1', 'T2:row5:col2'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['T2:row6:col1', 'T2:row6:col2'] |
+| C5_dimension_Q83 | pass | [time] |  |  |  | ['T2:row4:col1', 'T2:row4:col2'] |
+| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | vs HS |  |  | ['T2:row9:col2'] |
+| C7_apparent_coherence | pass |  |  |  |  |  |
+| C8_topology | pass |  |  |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 2 L/h |  |  | ['T2:row8:col1', 'T2:row8:col2'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 24.9 L |  |  | ['T2:row6:col1', 'T2:row6:col2'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -168,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcycloserine%5D%20Cycloserine_Alghamdi2019_reference&body=Drug%3A%20cycloserine%0ARecord%3A%20Cycloserine_Alghamdi2019_reference%0APaper%3A%20Alghamdi_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cycloserine/Cycloserine_Alghamdi2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcycloserine%5D%20Cycloserine_Alghamdi2019_reference&amp;body=Drug%3A%20cycloserine%0ARecord%3A%20Cycloserine_Alghamdi2019_reference%0APaper%3A%20Alghamdi_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cycloserine%2FCycloserine_Alghamdi2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:31 UTC</sub>

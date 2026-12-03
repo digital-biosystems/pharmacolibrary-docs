@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;lecanemab&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/&quot;},{&quot;label&quot;:&quot;Majid_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lecanemab_Majid2024_reference&quot;,&quot;label&quot;:&quot;Majid_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/Lecanemab_Majid2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Bhagunde_2026_2_GFAP&quot;,&quot;label&quot;:&quot;Bhagunde_2026_2 \u00b7 GFAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Bhagunde_2026_2_GFAP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hayato_2022_SUVr&quot;,&quot;label&quot;:&quot;Hayato_2022 \u00b7 SUVr&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_van_2025_amyloid_PET_plaque&quot;,&quot;label&quot;:&quot;van_2025 \u00b7 amyloid PET plaque&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # lecanemab — `Lecanemab_Majid2024_reference`
 
-> ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_reference" status="simulated" stale="false" population="subjects with early Alzheimer&#39;s disease (MCI or mild dementia)" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
+> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
+
+<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_reference" status="needs_review" stale="false" population="subjects with early Alzheimer&#39;s disease (MCI or mild dementia)" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pharmacokinetics and exposure-response analyses of safety (ARIA-E and isolated ARIA-H) of lecanemab in subjects with early Alzheimer's disease. CPT: pharmacometrics & systems pharmacology 13(12):2111–2123 (2024).
@@ -29,6 +31,8 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 <figure class="pk-models-diagram"><img src="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference.svg" alt="Lecanemab_Majid2024_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
 <div class="pk-prov-rows" hidden data-keys="cl_lecanemab v1_lecanemab v2_lecanemab q_lecanemab frel_lecanemab cl_ratio_lecanemab theta_q319_weight_power_lecanemab theta_q319_albumin_power_lecanemab theta_cl_ratio_ada_power_lecanemab theta_q319_weight_power_lecanemab_2 theta_v1_ethnicity_power_lecanemab theta_v2_ethnicity_power_lecanemab"></div>
 
 | label | parameter | value | unit | IIV |
@@ -54,7 +58,7 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.421). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,13 +68,13 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 
 ### Reviewer guidance
 
-**Simulated; the covariate scenarios were not simulated (advisory).**
+**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CL_ratio), so that value has no SI equivalent.
+The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (CL_ratio), so that value has no SI equivalent. Extracted — lecanemab: CL 1.6 L/h, V1 0.799 L, V2 4.09 L, Q 4.23 L/h, Frel 0.75, CL_ratio 2.17 ratio to males.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 1.60, the second reading 0.0147; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 1.60, the second reading 0.0154; it also differs on 21 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -138,23 +142,34 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.421 (8/19 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.267 (8/30 fields) | 22 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>22 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].value` | 1.60 | 0.0147 | mismatch |
-| `gpt-oss-120b` | `parameters[f (comparability) for process b].value` | 0.750 | 0.890 | mismatch |
-| `gpt-oss-120b` | `parameters[females - cl].value` | 2.17 | 0.758 | mismatch |
-| `gpt-oss-120b` | `parameters[q].value` | 4.23 | 0.00155 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].value` | 0.860 | 1.09 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].value` | 9.71 | -0.372 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].value` | 10.5 | 0.250 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_ethnicity_power].value` | 1.58 | 0.896 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_ethnicity_power].value` | 11.8 | 0.475 | mismatch |
-| `gpt-oss-120b` | `parameters[v 1].value` | 0.799 | 3.18 | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].value` | 4.09 | 1.83 | mismatch |
+| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 1.60 | mismatch |
+| `gpt-oss-120b` | `parameters[cl].value` | 1.60 | 0.0154 | mismatch |
+| `gpt-oss-120b` | `parameters[f (comparability) for process b].rse_percent` |  | 0.750 | mismatch |
+| `gpt-oss-120b` | `parameters[f (comparability) for process b].value` | 0.750 | 0.904 | mismatch |
+| `gpt-oss-120b` | `parameters[females - cl].rse_percent` |  | 2.17 | mismatch |
+| `gpt-oss-120b` | `parameters[females - cl].value` | 2.17 | 0.791 | mismatch |
+| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 4.23 | mismatch |
+| `gpt-oss-120b` | `parameters[q].value` | 4.23 | 0.00718 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].rse_percent` |  | 0.860 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].value` | 0.860 | 1.13 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].rse_percent` |  | 9.71 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].value` | 9.71 | -0.374 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_weight_power].rse_percent` |  | 10.5 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q319_weight_power].value` | 10.5 | 0.353 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_v1_ethnicity_power].rse_percent` |  | 1.58 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_v1_ethnicity_power].value` | 1.58 | 0.920 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_v2_ethnicity_power].rse_percent` |  | 11.8 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_v2_ethnicity_power].value` | 11.8 | 0.671 | mismatch |
+| `gpt-oss-120b` | `parameters[v 1].rse_percent` |  | 0.799 | mismatch |
+| `gpt-oss-120b` | `parameters[v 1].value` | 0.799 | 3.24 | mismatch |
+| `gpt-oss-120b` | `parameters[v 2].rse_percent` |  | 4.09 | mismatch |
+| `gpt-oss-120b` | `parameters[v 2].value` | 4.09 | 2.00 | mismatch |
 
 </details>
 
@@ -184,15 +199,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T2_covariates_not_exercised | (all) | fail |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_output_variable |  | pass | C_central (measured=lecanemab) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_output_variable |  | pass | C_central (measured=lecanemab) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.267 (8 of 30 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.267 | cross-check contradicted by a second reader: verdict disputed; agreement 0.267 (8 of 30 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -210,9 +225,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_modelica.zip" download>Lecanemab_Majid2024_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_fmi.zip" download>Lecanemab_Majid2024_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_matlab.zip" download>Lecanemab_Majid2024_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_matlab.zip" download>Lecanemab_Majid2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_matlab_simbio.zip" download>Lecanemab_Majid2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_sbml.zip" download>Lecanemab_Majid2024_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_sbml.zip" download>Lecanemab_Majid2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lecanemab/Lecanemab_Majid2024_reference/Lecanemab_Majid2024_reference_cellml.zip" download>Lecanemab_Majid2024_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -272,5 +287,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blecanemab%5D%20Lecanemab_Majid2024_reference&body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Majid2024_reference%0APaper%3A%20Majid_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lecanemab/Lecanemab_Majid2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Majid2024_reference&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Majid2024_reference%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Majid2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 02:53 UTC</sub>

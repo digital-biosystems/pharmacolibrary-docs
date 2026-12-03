@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A01A&quot;,&quot;href&quot;:&quot;atc/A01A.md&quot;},{&quot;label&quot;:&quot;prednisolone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Prednisolone_Bouazza2025_reference&quot;,&quot;label&quot;:&quot;Bouazza_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Prednisolone_Tan2024_reference&quot;,&quot;label&quot;:&quot;Tan_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Tan2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Prednisolone_Bouazza2025_reference&quot;,&quot;label&quot;:&quot;Bouazza_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # prednisolone
 
@@ -26,7 +26,7 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 ## Start here
 
-> **Bouazza_2025_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> systemic lupus erythematosus patients. [Run it in the simulator](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md?tab=Simulation) · [record](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md)
+> **Bouazza_2025_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> systemic lupus erythematosus patients. [Run it in the simulator](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md?tab=Simulation) · [record](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -34,10 +34,9 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Bouazza_2025_reference](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Bouazza N et al., Population pharmacokinetic modelling of…, British journal of clinical… (2025) | [10.1002/bcp.70103](https://doi.org/10.1002/bcp.70103) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Bouazza_2025_reference](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Bouazza N et al., Population pharmacokinetic modelling of…, British journal of clinical… (2025) | [10.1002/bcp.70103](https://doi.org/10.1002/bcp.70103) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Magee_2002_reference](drugs/drug_prednisolone/Prednisolone_Magee2002_reference.md) | — | 1-compartment (no model) | 0 | Magee MH et al., Pharmacokinetic/pharmacodynamic model f…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01567.x](https://doi.org/10.1046/j.1365-2125.2002.01567.x) |
-| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Purcell_2025_reference](drugs/drug_prednisolone/Prednisolone_Purcell2025_reference.md) | — | 1-compartment (no model) | 4 | Purcell BL et al., Influence of bodyweight on prednisolone…, PloS one (2025) | [10.1371/journal.pone.0326586](https://doi.org/10.1371/journal.pone.0326586) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Tan_2024_reference](drugs/drug_prednisolone/Prednisolone_Tan2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Tan JM et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of clinical… (2024) | [10.1111/bcp.16158](https://doi.org/10.1111/bcp.16158) |
+| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Purcell_2025_reference](drugs/drug_prednisolone/Prednisolone_Purcell2025_reference.md) | — | 1-compartment (no model) | 1 | Purcell BL et al., Influence of bodyweight on prednisolone…, PloS one (2025) | [10.1371/journal.pone.0326586](https://doi.org/10.1371/journal.pone.0326586) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [de_2023_reference](drugs/drug_prednisolone/Prednisolone_de2023_reference.md) | — | 1-compartment (no model) | 6 | de Truchis C et al., Prednisolone pharmacokinetics after ora…, British journal of clinical… (2023) | [10.1111/bcp.15610](https://doi.org/10.1111/bcp.15610) |
 
 ## Pharmacodynamics (PD)
@@ -175,13 +174,13 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 03:22 | 20:48 | 1/4/0 | 6/0/0 | 1/0/99 | 399,895/59,815 | ollama / qwen3.8:27b-mtp-q8_0 | 29 | 10/19 | 27/2 | 0 |
+| 2026-10-04 03:22 | 20:48 | 1/3/0 | 6/0/0 | 1/0/99 | 399,895/59,815 | ollama / qwen3.8:27b-mtp-q8_0 | 29 | 10/19 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 340 matched, 78 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -282,5 +281,5 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bprednisolone%5D&body=Drug%3A%20prednisolone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_prednisolone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprednisolone%5D&amp;body=Drug%3A%20prednisolone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_prednisolone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 03:04 UTC</sub>

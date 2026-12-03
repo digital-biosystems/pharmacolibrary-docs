@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D06A&quot;,&quot;href&quot;:&quot;atc/D06A.md&quot;},{&quot;label&quot;:&quot;chloramphenicol&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/&quot;},{&quot;label&quot;:&quot;Mayers_1991 \u00b7 aqueous_humor&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloramphenicol_Perucca1982_reference&quot;,&quot;label&quot;:&quot;Perucca_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Perucca1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_30_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_50_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Soback1986_reference&quot;,&quot;label&quot;:&quot;Soback_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Soback1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_30_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_50_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_chloramphenicol t1_2_chloramphenicol auc_chloramphenicol cmax_chloramphenicol tmax_chloramphenicol tlag_chloramphenicol"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_chloramphenicol t1_2_chloramphenicol auc_chloramphenicol cmax_chloramphenicol tmax_chloramphenicol tlag_chloramphenicol v_chloramphenicol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 | Cmax (µg/ml) | Cmax | 8.1645 | µg/ml |
 | Tmax (h) | tmax | 1.548 | h |
 | t lag (h) | tlag | 0.0427 | h |
+| Vdiareal | V | 2.38 | l/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_aqueous_humor/Chloramphenicol_Mayers1991_aqueous_humor_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +61,7 @@ Mayers M, Rush D, Madu A, Motyl M, Miller MH. Pharmacokinetics of amikacin and c
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — chloramphenicol: kel 0.673 h⁻¹, t1/2β 1.03 h, AUC 27.1 mg · h/liter, Cmax 8.16 µg/ml, tmax 1.55 h, tlag 0.0427 h.
+Extracted — chloramphenicol: kel 0.673 h⁻¹, t1/2β 1.03 h, AUC 27.1 mg · h/liter, Cmax 8.16 µg/ml, tmax 1.55 h, tlag 0.0427 h, V 2.38 l/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has chloramphenicol succinate, the second reading unknown; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,6 +77,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Cmax (µg/ml) | `Q32` · Cmax | 8.1645 | µg/ml | 0.008164 | kg/m3 | µg/ml | exact (1) | Mayers_1991_table_1:row1:col6, Mayers_1991_table_1:row3:col6 |
 | Tmax (h) | `Q56` · tmax | 1.548 | h | 5573 | s | h | exact (1) | Mayers_1991_table_1:row1:col7, Mayers_1991_table_1:row3:col7 |
 | t lag (h) | `Q83` · tlag | 0.0427 | h | 153.7 | s | h | space_fold (0.95) | Mayers_1991_table_1:row1:col8, Mayers_1991_table_1:row3:col8 |
+| Vdiareal | `Q61` · V | 2.38 | l/kg | 0.1666 | m3 | L | review_gapfill (0.7) | Anadón_1994:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,6 +99,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - population split: 'aqueous humor' subgroup of Mayers_1991 (paper reports 3 populations: amikacin in: serum, aqueous humor, chloramphenicol in: serum)
+- skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
+- gap-filled Q61 (V) from Anadón_1994's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - transposed table Mayers_1991_table_1: logical view retains original source coordinates
@@ -153,9 +159,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Mayers_1991_table_1:row1:col1', 'Mayers_1991_table_1:row3:col1'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Mayers_1991_table_1:row1:col7', 'Mayers_1991_table_1:row3:col7'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Mayers_1991_table_1:row1:col2', 'Mayers_1991_table_1:row3:col2'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Anadón_1994:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Mayers_1991_table_1:row1:col8', 'Mayers_1991_table_1:row3:col8'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Mayers_1991_table_1:row1:col4', 'Mayers_1991_table_1:row3:col4'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none'] |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 167 L | ['Anadón_1994:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,5 +186,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloramphenicol%5D%20Chloramphenicol_Mayers1991_aqueous_humor&body=Drug%3A%20chloramphenicol%0ARecord%3A%20Chloramphenicol_Mayers1991_aqueous_humor%0APaper%3A%20Mayers_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chloramphenicol/Chloramphenicol_Mayers1991_aqueous_humor%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloramphenicol%5D%20Chloramphenicol_Mayers1991_aqueous_humor&amp;body=Drug%3A%20chloramphenicol%0ARecord%3A%20Chloramphenicol_Mayers1991_aqueous_humor%0APaper%3A%20Mayers_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chloramphenicol%2FChloramphenicol_Mayers1991_aqueous_humor%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 10:59 UTC</sub>

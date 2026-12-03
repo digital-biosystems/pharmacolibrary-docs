@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;potassium salicylate&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/&quot;},{&quot;label&quot;:&quot;Kotschwar_2009 \u00b7 mean_se&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PotassiumSalicylate_Buntenktter2017_reference&quot;,&quot;label&quot;:&quot;Buntenk\u00f6tter_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Buntenktter2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_1&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_2&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_3&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_1&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_2&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_3&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -29,13 +29,13 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate c0_salicylate clb_salicylate v_salicylate mrt_salicylate kabs_salicylate tlag_salicylate"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate c0_salicylate clb_salicylate v_salicylate mrt_salicylate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -46,8 +46,6 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 | CL B (mL/min•kg) | CLb | 4.3 | mL/min•kg |
 | V d (L/kg) | V | 0.2 | L/kg |
 | MRT (min) | MRT | 53.2 | min |
-| ka capsule (h−1) | kabs | 0.22 | h−1 |
-| Lag0 (h) | tlag | 2.81 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_mean_se/PotassiumSalicylate_Kotschwar2009_mean_se_provenance.json" list="off"></dbs-provenance></details>
 
@@ -65,7 +63,7 @@ Kotschwar JL, Coetzee JF, Anderson DE, Gehring R, KuKanich B, Apley MD. Analgesi
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q86 unit mg/L ([mass] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
 
-A reported unit could not be converted (AUC, C0 and CLb), so that value has no SI equivalent. Extracted — potassium salicylate: AUC 1.21e+04 min × mg/L, t1/2z 36.9 min, kel 0.02, C0 227 mg/L, CLb 4.3 mL/min•kg, V 0.2 L/kg, MRT 53.2 min, kabs 0.22 h−1, … (+1).
+A reported unit could not be converted (AUC, C0 and CLb), so that value has no SI equivalent. Extracted — potassium salicylate: AUC 1.21e+04 min × mg/L, t1/2z 36.9 min, kel 0.02, C0 227 mg/L, CLb 4.3 mL/min•kg, V 0.2 L/kg, MRT 53.2 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has salicylate, the second reading sodium salicylate; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -82,8 +80,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 | CL B (mL/min•kg) | `Q23` · CLb | 4.3 | mL/min•kg |  |  | ml/(min·kg) | space_fold (0.95) | Kotschwar_2009_table_2:row4:col1 |
 | V d (L/kg) | `Q61` · V | 0.2 | L/kg | 0.014 | m3 | l/kg | space_fold (0.95) | Kotschwar_2009_table_2:row5:col1 |
 | MRT (min) | `Q53` · MRT | 53.2 | min | 3192 | s | min | exact (1) | Kotschwar_2009_table_2:row6:col1 |
-| ka capsule (h−1) | `Q49` · kabs | 0.22 | h−1 | 6.111e-05 | 1/s | 1/h | review_gapfill (0.7) | Koh_2025:review |
-| Lag0 (h) | `Q83` · tlag | 2.81 | h | 1.012e+04 | s | h | review_gapfill (0.7) | Koh_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,8 +103,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - population split: 'mean ± se' subgroup of Kotschwar_2009 (paper reports 4 populations: mean ± se, period 1, period 2, period 3)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Koh_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Koh_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - companion parameter table 2 transcribed (7 record(s))
@@ -155,11 +149,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Koh_2025:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Kotschwar_2009_table_2:row6:col1'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Kotschwar_2009_table_2:row1:col1'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kotschwar_2009_table_2:row5:col1'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Koh_2025:review'] |
 | C5_dimension_Q86 | fail | [mass] * [time] / [length] ** 3 | mg/L ([mass] / [length] ** 3) | ['Kotschwar_2009_table_2:row3:col1'] |
 | C5_unit_missing_Q23 | fail | [length] ** 3 / [time] | mL/min•kg | ['Kotschwar_2009_table_2:row4:col1'] |
 | C5_unit_missing_Q47 | fail | 1 / [time] |  | ['Kotschwar_2009_table_2:row2:col1'] |
@@ -189,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_salicylate%5D%20PotassiumSalicylate_Kotschwar2009_mean_se&body=Drug%3A%20potassium_salicylate%0ARecord%3A%20PotassiumSalicylate_Kotschwar2009_mean_se%0APaper%3A%20Kotschwar_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_mean_se%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_salicylate%5D%20PotassiumSalicylate_Kotschwar2009_mean_se&amp;body=Drug%3A%20potassium_salicylate%0ARecord%3A%20PotassiumSalicylate_Kotschwar2009_mean_se%0APaper%3A%20Kotschwar_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_potassium_salicylate%2FPotassiumSalicylate_Kotschwar2009_mean_se%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:06 UTC</sub>

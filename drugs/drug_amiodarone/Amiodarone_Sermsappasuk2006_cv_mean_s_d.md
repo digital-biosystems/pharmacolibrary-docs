@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01B&quot;,&quot;href&quot;:&quot;atc/C01B.md&quot;},{&quot;label&quot;:&quot;amiodarone&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/&quot;},{&quot;label&quot;:&quot;Sermsappasuk_2006 \u00b7 cv_mean_s_d&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amiodarone_Gaete1995_reference&quot;,&quot;label&quot;:&quot;Gaete_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Gaete1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Kolowrat2025_reference&quot;,&quot;label&quot;:&quot;Kolowrat_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Kolowrat2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Lesko1989_reference&quot;,&quot;label&quot;:&quot;Lesko_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Lesko1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Morath2025_reference&quot;,&quot;label&quot;:&quot;Morath_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Morath2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Pollak2000_desethylamiodarone_typical_value&quot;,&quot;label&quot;:&quot;Pollak_2000_desethylamiodarone_typical_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Pollak2000_desethylamiodarone_typical_value.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sermsappasuk_2006_E_t&quot;,&quot;label&quot;:&quot;Sermsappasuk_2006 \u00b7 E(t)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/pd_Sermsappasuk_2006_E_t.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amiodarone_Gaete1995_reference&quot;,&quot;label&quot;:&quot;Gaete_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Gaete1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Lesko1989_reference&quot;,&quot;label&quot;:&quot;Lesko_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Lesko1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amiodarone_Pollak2000_desethylamiodarone_typical_value&quot;,&quot;label&quot;:&quot;Pollak_2000_desethylamiodarone_typical_value&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/Amiodarone_Pollak2000_desethylamiodarone_typical_value.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sermsappasuk_2006_E_t&quot;,&quot;label&quot;:&quot;Sermsappasuk_2006 \u00b7 E(t)&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amiodarone/pd_Sermsappasuk_2006_E_t.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="k12_amiodarone k21_amiodarone mrt_amiodarone cl_amiodarone kabs_amiodarone"></div>
+<div class="pk-prov-rows" hidden data-keys="k12_amiodarone k21_amiodarone mrt_amiodarone cl_amiodarone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,7 +41,6 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 | k₂₁ (1/min) | k21 | 17.5 | 1/min |
 | τ (min) | MRT | 4.9 | min |
 | uptake clearance CL D | CL | 31.1 | ml/min |
-| K a (h−1) | kabs | 0.82 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_cv_mean_s_d/Amiodarone_Sermsappasuk2006_cv_mean_s_d_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +58,7 @@ Sermsappasuk P, Baek M, Weiss M. Kinetic analysis of myocardial uptake and negat
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — amiodarone: k12 2.4 1/min, k21 17.5 1/min, MRT 4.9 min, CL 31.1 ml/min, kabs 0.82 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — amiodarone: k12 2.4 1/min, k21 17.5 1/min, MRT 4.9 min, CL 31.1 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl d: this record has none, the second reading 31.1; it also differs on 3 more fields. That field does not shape the model.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | k₂₁ (1/min) | `Q302` · k21 | 17.5 | 1/min | 0.2917 | 1/s | 1/min | exact (1) | Sermsappasuk_2006_table_1:row2:col2 |
 | τ (min) | `Q53` · MRT | 4.9 | min | 294 | s | min | llm (0.6) | Sermsappasuk_2006_table_1:row4:col2 |
 | uptake clearance CL D | `Q22` · CL | 31.1 | ml/min | 5.183e-07 | m3/s | L/h | boundary (0.8) | Sermsappasuk_2006:results_prose |
-| K a (h−1) | `Q49` · kabs | 0.82 | h−1 | 0.0002278 | 1/s | 1/h | review_gapfill (0.7) | Kolowrat_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -94,7 +92,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - population split: 'cvᵃ (mean ± s.d.)' subgroup of Sermsappasuk_2006 (paper reports 2 populations: cvᵃ (mean ± s.d.), estimate (mean ± s.d.))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Kolowrat_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -135,7 +132,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q301 | pass | 1 / [time] |  | ['Sermsappasuk_2006_table_1:row1:col2'] |
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['Sermsappasuk_2006_table_1:row2:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kolowrat_2025:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Sermsappasuk_2006_table_1:row4:col2'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 31.1 | ['Sermsappasuk_2006:results_prose'] |
 | C8_topology | pass |  |  |  |
@@ -172,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamiodarone%5D%20Amiodarone_Sermsappasuk2006_cv_mean_s_d&body=Drug%3A%20amiodarone%0ARecord%3A%20Amiodarone_Sermsappasuk2006_cv_mean_s_d%0APaper%3A%20Sermsappasuk_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_cv_mean_s_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamiodarone%5D%20Amiodarone_Sermsappasuk2006_cv_mean_s_d&amp;body=Drug%3A%20amiodarone%0ARecord%3A%20Amiodarone_Sermsappasuk2006_cv_mean_s_d%0APaper%3A%20Sermsappasuk_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amiodarone%2FAmiodarone_Sermsappasuk2006_cv_mean_s_d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 10:37 UTC</sub>

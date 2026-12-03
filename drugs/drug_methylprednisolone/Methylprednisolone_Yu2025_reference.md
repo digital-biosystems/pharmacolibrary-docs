@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D07A&quot;,&quot;href&quot;:&quot;atc/D07A.md&quot;},{&quot;label&quot;:&quot;methylprednisolone&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/&quot;},{&quot;label&quot;:&quot;Yu_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylprednisolone_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Coll2026_reference&quot;,&quot;label&quot;:&quot;Coll_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Yates2001_reference&quot;,&quot;label&quot;:&quot;Yates_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Yates2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Bai2024_reference&quot;,&quot;label&quot;:&quot;Bai_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Bai2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Dvokov2026_reference&quot;,&quot;label&quot;:&quot;Dvo\u0159\u00e1\u010dkov\u00e1_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Dvokov2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Xie2025_reference&quot;,&quot;label&quot;:&quot;Xie_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Xie2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Zhang2026_reference&quot;,&quot;label&quot;:&quot;Zhang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Zhang2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Methylprednisolone_Coll2026_reference&quot;,&quot;label&quot;:&quot;Coll_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Coll2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_Yates2001_reference&quot;,&quot;label&quot;:&quot;Yates_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_Yates2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Methylprednisolone_van2021_reference&quot;,&quot;label&quot;:&quot;van_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylprednisolone/Methylprednisolone_van2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="methylprednisolone" model-id="Methylprednisolone_Yu2025_reference" status="rejected" stale="false" population="horses" measured-compound="methylprednisolone" parameterization="apparent" topology="general_linear"></div>
 
@@ -26,22 +26,20 @@ Yu R, Jusko WJ. Meta-Analysis and Mechanism-Based Modeling of Synovial and Plasm
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** CL/F, CLm,norm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** CL/F, CLm,norm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clm_norm_f_methylprednisolone fg_methylprednisolone cl_f_methylprednisolone v_f_methylprednisolone kabs_methylprednisolone"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_norm_f_methylprednisolone fg_methylprednisolone cl_f_methylprednisolone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of MPL | CLm,norm/F | 797 | mL/h/kg |
 | MPA to MPL bioavailability | FG | 100 | % |
-| CL/F | CL/F | 38.9 | L.h-1 |
-| V pl /F | V/F | 10.0 | L h−1 |
-| fixed absorption rate constant (Ka) | kabs | 0.35 | 1/h |
+| CL/F | CL/F | 3.8 | L/hour |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylprednisolone/Methylprednisolone_Yu2025_reference/Methylprednisolone_Yu2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +55,9 @@ Yu R, Jusko WJ. Meta-Analysis and Mechanism-Based Modeling of Synovial and Plasm
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methylprednisolone: CLm,norm/F 797 mL/h/kg, FG 100 %, CL/F 38.9 L.h-1, V/F 10 L h−1, kabs 0.35 1/h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methylprednisolone: CLm,norm/F 797 mL/h/kg, FG 100 %, CL/F 3.8 L/hour.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has methylprednisolone acetate, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,9 +69,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | clearance of MPL | `Q375` · CLm,norm/F | 797 | mL/h/kg | 1.55e-05 | m3/s | ml/(h·kg) | llm_confirmed (0.6) | Yu_2025:abstract |
 | MPA to MPL bioavailability | `Q41` · FG | 100 | % |  |  |  | llm_corrected (0.6) | Yu_2025:abstract, Yu_2025:abstract |
-| CL/F | `Q27` · CL/F | 38.9 | L.h-1 | 1.081e-05 | m3/s | L/h | review_gapfill (0.7) | Bai_2024:review |
-| V pl /F | `Q76` · V/F | 10.0 | L h−1 | 2.778e-06 | m3/s | L | review_gapfill (0.7) | Cai_2022:review |
-| fixed absorption rate constant (Ka) | `Q49` · kabs | 0.35 | 1/h | 9.722e-05 | 1/s | 1/h | review_gapfill (0.7) | Bai_2024:review |
+| CL/F | `Q27` · CL/F | 3.8 | L/hour | 1.056e-06 | m3/s | L/h | review_gapfill (0.7) | Hornik_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,11 +87,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 2/2 row label(s) assigned, 1 linked by role; re-tagged methylprednisolone→parent ×3
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q27 (CL/F) from Bai_2024's review values (primary lacked it)
-- gap-filled Q76 (V/F) from Cai_2022's review values (primary lacked it)
+- gap-filled Q27 (CL/F) from Hornik_2019's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bai_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Yu_2025_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -141,14 +135,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Bai_2024:review'] |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Hornik_2019:review'] |
 | C5_dimension_Q375 | pass | [length] ** 3 / [time] |  | ['Yu_2025:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bai_2024:review'] |
-| C5_dimension_Q76 | pass | [length] ** 3 / [time] |  | ['Cai_2022:review'] |
 | C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 38.9 L/h | ['Bai_2024:review'] |
-| C9_phys_window_Q76 | fail | volume within physiological range | 0.00278 L | ['Cai_2022:review'] |
+| C8_topology | fail |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 3.8 L/h | ['Hornik_2019:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -171,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethylprednisolone%5D%20Methylprednisolone_Yu2025_reference&body=Drug%3A%20methylprednisolone%0ARecord%3A%20Methylprednisolone_Yu2025_reference%0APaper%3A%20Yu_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_methylprednisolone/Methylprednisolone_Yu2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylprednisolone%5D%20Methylprednisolone_Yu2025_reference&amp;body=Drug%3A%20methylprednisolone%0ARecord%3A%20Methylprednisolone_Yu2025_reference%0APaper%3A%20Yu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methylprednisolone%2FMethylprednisolone_Yu2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 23:54 UTC</sub>

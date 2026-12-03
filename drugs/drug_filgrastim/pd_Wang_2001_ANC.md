@@ -51,16 +51,17 @@ Wang B et al., Population pharmacokinetic-pharmacodyna…, Journal of pharmacoki
 
 | parameter | value (paper units) | SI |
 |---|---|---|
-| E0 | 0 | — |
+| E0 | 1 | — |
 | Emax | 12.7 | — |
 | EC50 | 4.72 ng/ml | 4.72e-06 kg/m3 |
 | gamma | 1.34 | — |
 
-Closed-form check points (response, SI): `at_0` = 0, `at_EC50` = 0, `at_inf` = 0
+Closed-form check points (response, SI): `at_0` = 1, `at_EC50` = 7.35, `at_inf` = 13.7
 
 Deviations:
 
 - `defaulted_parameters` — E0
+- `pd_binding_e0_relative_baseline` — no drug-free baseline reported; E0 = 1, so the response is a fraction of the baseline
 
 ## Review
 
@@ -71,7 +72,7 @@ Verdict <span class="pk-badge pk-badge--orange">Needs review</span> · route to 
 | `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
 | `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
 | `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
-| `T2_direction` | skipped | effect_direction 'stimulation' |
+| `T2_direction` | pass | the response rises, as IDR-III predicts |
 | `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
 | `T4_defaults` | fail | a core parameter took a library default: E0 |
 
@@ -107,15 +108,16 @@ Primary extraction: `einfracz:qwen3.8-27b`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_modelica.zip" download>Filgrastim_Wang2001_PD_anc_modelica.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_matlab.zip" download>Filgrastim_Wang2001_PD_anc_matlab.zip</a> <span class="pk-size">(3.8 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_sbml.zip" download>Filgrastim_Wang2001_PD_anc_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_cellml.zip" download>Filgrastim_Wang2001_PD_anc_cellml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_modelica.zip" download>Filgrastim_Wang2001_PD_anc_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_matlab.zip" download>Filgrastim_Wang2001_PD_anc_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_sbml.zip" download>Filgrastim_Wang2001_PD_anc_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_filgrastim/Filgrastim_Wang2001_PD_anc/Filgrastim_Wang2001_PD_anc_cellml.zip" download>Filgrastim_Wang2001_PD_anc_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## How to cite
@@ -139,5 +141,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfilgrastim%5D%20pd_Wang_2001_ANC&body=Drug%3A%20filgrastim%0ARecord%3A%20pd_Wang_2001_ANC%0APaper%3A%20Wang_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_filgrastim/pd_Wang_2001_ANC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgrastim%5D%20pd_Wang_2001_ANC&amp;body=Drug%3A%20filgrastim%0ARecord%3A%20pd_Wang_2001_ANC%0APaper%3A%20Wang_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgrastim%2Fpd_Wang_2001_ANC%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [filgrastim](drugs/drug_filgrastim/)</sub>

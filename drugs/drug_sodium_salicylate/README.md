@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;sodium salicylate&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumSalicylate_Kotschwar2009_reference&quot;,&quot;label&quot;:&quot;Kotschwar_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # sodium salicylate
 
@@ -21,19 +22,26 @@ Sodium salicylate is a non-steroidal anti-inflammatory drug and cyclooxygenase i
 |---|---|---|---|---|---|---|
 | salicylic acid (sodium_salicylate) | parent | 160.104 | C7H5NaO3 | PubChem | [16760658](https://pubchem.ncbi.nlm.nih.gov/compound/16760658) | Lowenthal_1974 |
 
+## Start here
+
+> **Kotschwar_2009_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md?tab=Simulation) · [record](drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lowenthal_1974 · V</text><circle cx="434.9" cy="30.0" r="4" fill="#ef6c00"><title>Lowenthal_1974 · V: 5.01 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lowenthal_1974 · V</text><circle cx="447.2" cy="46.0" r="4" fill="#ef6c00"><title>Lowenthal_1974 · V: 5.43 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lowenthal_1974 · V</text><circle cx="312.5" cy="30.0" r="4" fill="#ef6c00"><title>Lowenthal_1974 · V: 5.01 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Lowenthal_1974 · V</text><circle cx="318.6" cy="46.0" r="4" fill="#ef6c00"><title>Lowenthal_1974 · V: 5.43 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kotschwar_2009 · V ·/kg</text><circle cx="390.6" cy="62.0" r="4" fill="#ef6c00"><title>Kotschwar_2009 · V ·/kg: 14 L</title></circle></svg></div>
 
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Lowenthal_1974_four_normal_subjects](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects.md) | held back | 1-compartment, IV | 3 | Lowenthal DT et al., Kinetics of salicylate elimination by a…, The Journal of clinical inv… (1974) | [10.1172/JCI107865](https://doi.org/10.1172/JCI107865) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ six_anephric_patients](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_six_anephric_patients.md) | held back | 1-compartment, IV | 3 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ patients](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_patients.md) | — | 1-compartment (no model) | 9 |  |  |
+| <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Kotschwar_2009_reference](drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Kotschwar JL et al., Analgesic efficacy of sodium salicylate…, Journal of dairy science (2009) | [10.3168/jds.2009-2058](https://doi.org/10.3168/jds.2009-2058) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Lowenthal_1974_four_normal_subjects](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects.md) | held back | 1-compartment, IV | 2 | Lowenthal DT et al., Kinetics of salicylate elimination by a…, The Journal of clinical inv… (1974) | [10.1172/JCI107865](https://doi.org/10.1172/JCI107865) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [↳ six_anephric_patients](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_six_anephric_patients.md) | held back | 1-compartment, IV | 2 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ patients](drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_patients.md) | — | 1-compartment (no model) | 8 |  |  |
 
 ## Pharmacodynamics (PD)
 
@@ -54,13 +62,13 @@ Sodium salicylate is a non-steroidal anti-inflammatory drug and cyclooxygenase i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:17 | 4:32 | 2/1/0 | 1/1/0 | 0/0/0 | 302,600/23,835 | einfracz / qwen3.8-27b | 11 | 7/6 | 10/1 | 0 |
+| 2026-10-07 06:17 | 4:32 | 3/1/0 | 1/1/0 | 0/0/0 | 302,600/23,835 | einfracz / qwen3.8-27b | 11 | 7/6 | 10/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 81 matched, 55 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -148,5 +156,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_salicylate%5D&body=Drug%3A%20sodium_salicylate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_salicylate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_salicylate%5D&amp;body=Drug%3A%20sodium_salicylate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_salicylate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 06:13 UTC</sub>

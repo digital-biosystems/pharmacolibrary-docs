@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;rilpivirine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rilpivirine_Aouri2017_reference&quot;,&quot;label&quot;:&quot;Aouri_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rilpivirine_Thoueille2024_reference&quot;,&quot;label&quot;:&quot;Thoueille_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rilpivirine_Aouri2017_reference&quot;,&quot;label&quot;:&quot;Aouri_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # rilpivirine
 
@@ -25,22 +25,22 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 ## Start here
 
-> **Aouri_2017_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> HIV-1-infected individuals. [Run it in the simulator](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md?tab=Simulation) · [record](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md)
+> **Aouri_2017_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> HIV-1-infected individuals. [Run it in the simulator](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md?tab=Simulation) · [record](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#78909c"><title>Aouri_2017 · CL: 11.7 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · V ·/kg</text><circle cx="215.6" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · V ·/kg: 14 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · V</text><circle cx="470.6" cy="46.0" r="4" fill="#78909c"><title>Aouri_2017 · V: 401 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thoueille_2024 · CL</text><circle cx="335.0" cy="30.0" r="4" fill="#ef6c00"><title>Thoueille_2024 · CL: 6.74 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Aouri_2017 · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#ef6c00"><title>Aouri_2017 · CL: 11.7 L/h</title></circle></svg></div>
 
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Aouri_2017_reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Aouri M et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2017) | [10.1128/AAC.00899-16](https://doi.org/10.1128/AAC.00899-16) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_t_half_terminal</sub><br><sub>blocking: unreported model parameter default(s): F</sub> | [Thoueille_2024_reference](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 7 | Thoueille P et al., Population pharmacokinetics of rilpivir…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1437400](https://doi.org/10.3389/fphar.2024.1437400) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Aouri_2017_reference](drugs/drug_rilpivirine/Rilpivirine_Aouri2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Aouri M et al., Population Pharmacokinetics and Pharmac…, Antimicrobial agents and ch… (2017) | [10.1128/AAC.00899-16](https://doi.org/10.1128/AAC.00899-16) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd</sub> | [Thoueille_2024_reference](drugs/drug_rilpivirine/Rilpivirine_Thoueille2024_reference.md) | held back | 2-compartment, oral | 6 | Thoueille P et al., Population pharmacokinetics of rilpivir…, Frontiers in pharmacology (2024) | [10.3389/fphar.2024.1437400](https://doi.org/10.3389/fphar.2024.1437400) |
 
 ## Pharmacodynamics (PD)
 
@@ -66,7 +66,7 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 - **PubMed hits:** 56 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 3
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -107,5 +107,5 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brilpivirine%5D&body=Drug%3A%20rilpivirine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rilpivirine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brilpivirine%5D&amp;body=Drug%3A%20rilpivirine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rilpivirine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 03:56 UTC</sub>

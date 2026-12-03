@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01G&quot;,&quot;href&quot;:&quot;atc/J01G.md&quot;},{&quot;label&quot;:&quot;tobramycin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tobramycin_Malehorn2026_reference&quot;,&quot;label&quot;:&quot;Malehorn_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # tobramycin
 
@@ -17,7 +17,7 @@ Tobramycin is an aminoglycoside antibiotic prescribed for serious bacterial infe
 
 ## Start here
 
-> **Malehorn_2026_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md?tab=Simulation) · [record](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md)
+> **Malehorn_2026_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md?tab=Simulation) · [record](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -25,7 +25,7 @@ Tobramycin is an aminoglycoside antibiotic prescribed for serious bacterial infe
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Malehorn_2026_reference](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Malehorn EN et al., Pharmacokinetic analysis of conventiona…, Pediatric research (2026) | [10.1038/s41390-026-05158-2](https://doi.org/10.1038/s41390-026-05158-2) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Malehorn_2026_reference](drugs/drug_tobramycin/Tobramycin_Malehorn2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Malehorn EN et al., Pharmacokinetic analysis of conventiona…, Pediatric research (2026) | [10.1038/s41390-026-05158-2](https://doi.org/10.1038/s41390-026-05158-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Aarons_1989_reference](drugs/drug_tobramycin/Tobramycin_Aarons1989_reference.md) | — | 1-compartment (no model) | 0 | Aarons L et al., Population pharmacokinetics of tobramyc…, British journal of clinical… (1989) | [10.1111/j.1365-2125.1989.tb05431.x](https://doi.org/10.1111/j.1365-2125.1989.tb05431.x) |
 
 ## Pharmacodynamics (PD)
@@ -55,7 +55,7 @@ Tobramycin is an aminoglycoside antibiotic prescribed for serious bacterial infe
 
 - **PubMed hits:** 155 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -97,5 +97,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btobramycin%5D&body=Drug%3A%20tobramycin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tobramycin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btobramycin%5D&amp;body=Drug%3A%20tobramycin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tobramycin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 11:42 UTC</sub>

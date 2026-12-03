@@ -25,7 +25,7 @@ Glutamine is a proteinogenic amino acid used to treat short bowel syndrome. It i
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Sadaf_2024_2_reference](drugs/drug_glutamine/Glutamine_Sadaf2024v2_reference.md) | — | 1-compartment (no model) | 3 | Sadaf A et al., A Population Pharmacokinetic Analysis o…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01349-4](https://doi.org/10.1007/s40262-024-01349-4) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Sadaf_2024_2_reference](drugs/drug_glutamine/Glutamine_Sadaf2024v2_reference.md) | — | 1-compartment (no model) | 2 | Sadaf A et al., A Population Pharmacokinetic Analysis o…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01349-4](https://doi.org/10.1007/s40262-024-01349-4) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -39,13 +39,13 @@ Glutamine is a proteinogenic amino acid used to treat short bowel syndrome. It i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:43 | 6:01 | 1/0/0 | 0/0/0 | 0/0/0 | 485,332/23,548 | einfracz / qwen3.8-27b | 35 | 8/29 | 31/4 | 0 |
+| 2026-10-07 17:43 | 6:01 | 0/1/0 | 0/0/0 | 0/0/0 | 485,332/23,548 | einfracz / qwen3.8-27b | 35 | 8/29 | 31/4 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1985 matched, 173 returned
 - **screened:** 14  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -273,5 +273,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglutamine%5D&body=Drug%3A%20glutamine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glutamine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglutamine%5D&amp;body=Drug%3A%20glutamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glutamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 17:39 UTC</sub>

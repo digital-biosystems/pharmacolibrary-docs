@@ -164,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btocopherol_vit_e%5D%20TocopherolVitE_Violet2020_iv_d6_tocopherol&body=Drug%3A%20tocopherol_vit_e%0ARecord%3A%20TocopherolVitE_Violet2020_iv_d6_tocopherol%0APaper%3A%20Violet_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tocopherol_vit_e/TocopherolVitE_Violet2020_iv_d6_tocopherol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btocopherol_vit_e%5D%20TocopherolVitE_Violet2020_iv_d6_tocopherol&amp;body=Drug%3A%20tocopherol_vit_e%0ARecord%3A%20TocopherolVitE_Violet2020_iv_d6_tocopherol%0APaper%3A%20Violet_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tocopherol_vit_e%2FTocopherolVitE_Violet2020_iv_d6_tocopherol%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:04 UTC</sub>

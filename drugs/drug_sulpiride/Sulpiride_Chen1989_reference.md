@@ -22,13 +22,13 @@ Chen IJ, Yang JM, Ding NC, Jang HR, Tsay YS. [Comparative pharmacokinetics of tw
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_sulpiride tmax_sulpiride t1_2z_sulpiride auc_sulpiride auct_sulpiride"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_sulpiride tmax_sulpiride t1_2z_sulpiride auc_sulpiride auct_sulpiride kabs_sulpiride tlag_sulpiride"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,6 +37,8 @@ Chen IJ, Yang JM, Ding NC, Jang HR, Tsay YS. [Comparative pharmacokinetics of tw
 | T 1/2 | t1/2z | 8.369 | hours |
 | AUC0-24 hr | AUC | 11.03 | mcghr/ml |
 | AUC0-hr | AUCt | 13.56 | mcghr/ml |
+| Ka1,sul | kabs | 1.66 | h−1 |
+| Tlag | tlag | 1.5 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Chen1989_reference/Sulpiride_Chen1989_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +56,7 @@ Chen IJ, Yang JM, Ding NC, Jang HR, Tsay YS. [Comparative pharmacokinetics of tw
 
 **Only clearance was extracted — no volume; aUC and AUCt have no unit.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sulpiride: Cmax 1.47 mcg/ml, tmax 1.5 hours, t1/2z 8.37 hours, AUC 11 mcghr/ml, AUCt 13.6 mcghr/ml.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sulpiride: Cmax 1.47 mcg/ml, tmax 1.5 hours, t1/2z 8.37 hours, AUC 11 mcghr/ml, AUCt 13.6 mcghr/ml, kabs 1.66 h−1, tlag 1.5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-24 hr].parameter_id`: this record has Q88, the second reading Q19; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -69,6 +71,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | T 1/2 | `Q57` · t1/2z | 8.369 | hours | 3.013e+04 | s | h | half_life_rule (0.95) | Chen_1989:abstract, Chen_1989:abstract |
 | AUC0-24 hr | `Q88` · AUC | 11.03 | mcghr/ml |  |  | (h·µg)/ml | llm (0.6) | Chen_1989:abstract, Chen_1989:abstract |
 | AUC0-hr | `Q19` · AUCt | 13.56 | mcghr/ml |  |  | (h·µg)/ml | llm (0.6) | Chen_1989:abstract, Chen_1989:abstract |
+| Ka1,sul | `Q49` · kabs | 1.66 | h−1 | 0.0004611 | 1/s | 1/h | review_gapfill (0.7) | Yao_2019:review |
+| Tlag | `Q83` · tlag | 1.5 | h | 5400 | s | h | review_gapfill (0.7) | Yao_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,6 +90,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Yao_2019's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Yao_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Chen_1989_metadata.yaml (12 record(s)); values are summary statistics, not a fitted model
@@ -122,8 +130,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Chen_1989:abstract', 'Chen_1989:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yao_2019:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Chen_1989:abstract', 'Chen_1989:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Chen_1989:abstract', 'Chen_1989:abstract'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Yao_2019:review'] |
 | C5_unit_missing_Q19 | fail | [mass] * [time] / [length] ** 3 | mcghr/ml | ['Chen_1989:abstract', 'Chen_1989:abstract'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | mcghr/ml | ['Chen_1989:abstract', 'Chen_1989:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -159,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsulpiride%5D%20Sulpiride_Chen1989_reference&body=Drug%3A%20sulpiride%0ARecord%3A%20Sulpiride_Chen1989_reference%0APaper%3A%20Chen_1989%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sulpiride/Sulpiride_Chen1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsulpiride%5D%20Sulpiride_Chen1989_reference&amp;body=Drug%3A%20sulpiride%0ARecord%3A%20Sulpiride_Chen1989_reference%0APaper%3A%20Chen_1989%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sulpiride%2FSulpiride_Chen1989_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 06:26 UTC</sub>

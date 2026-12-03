@@ -34,7 +34,7 @@ Formoterol is a long-acting beta-2 agonist used as a bronchodilator for asthma a
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Back_2020_reference](drugs/drug_formoterol/Formoterol_Back2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Back HM et al., Exposure-Response and Clinical Outcome…, Pharmaceutics (2020) | [10.3390/pharmaceutics12040336](https://doi.org/10.3390/pharmaceutics12040336) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_1998_reference](drugs/drug_formoterol/Formoterol_van1998_reference.md) | — | 1-compartment (no model) | 3 | van den Berg BT et al., Pharmacokinetics and effects of formote…, European journal of clinica… (1998) | [10.1007/s002280050494](https://doi.org/10.1007/s002280050494) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [van_1998_reference](drugs/drug_formoterol/Formoterol_van1998_reference.md) | — | 1-compartment (no model) | 4 | van den Berg BT et al., Pharmacokinetics and effects of formote…, European journal of clinica… (1998) | [10.1007/s002280050494](https://doi.org/10.1007/s002280050494) |
 
 ## Pharmacodynamics (PD)
 
@@ -107,5 +107,5 @@ Formoterol is a long-acting beta-2 agonist used as a bronchodilator for asthma a
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bformoterol%5D&body=Drug%3A%20formoterol%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_formoterol/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bformoterol%5D&amp;body=Drug%3A%20formoterol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_formoterol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 22:52 UTC</sub>

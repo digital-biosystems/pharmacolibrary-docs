@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;thiopental&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/&quot;},{&quot;label&quot;:&quot;Baggot_1984 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiopental_Marsot2013_reference&quot;,&quot;label&quot;:&quot;Marsot_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/Thiopental_Marsot2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiopental_Russo1997v3_reference&quot;,&quot;label&quot;:&quot;Russo_1997_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/Thiopental_Russo1997v3_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiopental_SolanaAltabella2025_reference&quot;,&quot;label&quot;:&quot;Solana-Altabella_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/Thiopental_SolanaAltabella2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiopental_Russo1997v3_reference&quot;,&quot;label&quot;:&quot;Russo_1997_3_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/Thiopental_Russo1997v3_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Thiopental_Marsot2013_reference&quot;,&quot;label&quot;:&quot;Marsot_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiopental/Thiopental_Marsot2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,18 +25,17 @@ Baggot JD, Toutain PL, Brandon RA, Alvinerie M. Effect of premedication with ace
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clb_thiopental kabs_thiopental"></div>
+<div class="pk-prov-rows" hidden data-keys="clb_thiopental"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Body clearance of thiopental | CLb | 1.96 | L/h |
-| KA | kabs | 1.68 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_thiopental/Thiopental_Baggot1984_reference/Thiopental_Baggot1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Baggot JD, Toutain PL, Brandon RA, Alvinerie M. Effect of premedication with ace
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — thiopental: CLb 1.96 L/h, kabs 1.68 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — thiopental: CLb 1.96 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of body clearance of thiopental: this record has 1.96, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Body clearance of thiopental | `Q23` · CLb | 1.96 | L/h | 5.444e-07 | m3/s | L/h | llm_corrected (0.6) | Baggot_1984:abstract, Baggot_1984:abstract |
-| KA | `Q49` · kabs | 1.68 | h−1 | 0.0004667 | 1/s | 1/h | review_gapfill (0.7) | Solana-Altabella_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,7 +80,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Solana-Altabella_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Baggot_1984_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -120,7 +117,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q23 | pass | [length] ** 3 / [time] |  | ['Baggot_1984:abstract', 'Baggot_1984:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Solana-Altabella_2025:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.96 | ['Baggot_1984:abstract', 'Baggot_1984:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 1.96 L/h | ['Baggot_1984:abstract', 'Baggot_1984:abstract'] |
@@ -156,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiopental%5D%20Thiopental_Baggot1984_reference&body=Drug%3A%20thiopental%0ARecord%3A%20Thiopental_Baggot1984_reference%0APaper%3A%20Baggot_1984%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_thiopental/Thiopental_Baggot1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiopental%5D%20Thiopental_Baggot1984_reference&amp;body=Drug%3A%20thiopental%0ARecord%3A%20Thiopental_Baggot1984_reference%0APaper%3A%20Baggot_1984%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_thiopental%2FThiopental_Baggot1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:54 UTC</sub>

@@ -87,6 +87,7 @@ Independently confirmed by `gpt-oss-120b`.
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=regorafenib
 - status held at "Needs review" — not promoted
 - population split: 'regorafenib 72 mg/m2 with vi (con; n = 2)' subgroup of Casanova_2023 (paper reports 8 populations: regorafenib 72 mg/m2 concomitant with vi (n=2), regorafenib 72 mg/m2 sequential with vi (n=6), regorafenib 72 mg/m2 with vi (con; n = 2), regorafenib 72 mg/m2 with vi (seq; n = 6), regorafenib 82 mg/m2 sequential with vi (n=13), regorafenib 82 mg/m2 with vi (seq; n = 13), total (n = 21), total (n=21))
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - no LLM table selection; kept 4 deterministically-scored parameter table(s)
@@ -140,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bregorafenib%5D%20Regorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con&body=Drug%3A%20regorafenib%0ARecord%3A%20Regorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con%0APaper%3A%20Casanova_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_regorafenib/Regorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bregorafenib%5D%20Regorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con&amp;body=Drug%3A%20regorafenib%0ARecord%3A%20Regorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con%0APaper%3A%20Casanova_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_regorafenib%2FRegorafenib_Casanova2023_regorafenib_72_mg_m2_with_vi_con%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 16:03 UTC</sub>

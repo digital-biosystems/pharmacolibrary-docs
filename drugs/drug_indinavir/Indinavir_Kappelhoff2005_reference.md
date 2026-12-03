@@ -31,14 +31,14 @@ Kappelhoff BS, Huitema AD, Sankatsing SU, Meenhorst PL, Van Gorp EC, Mulder JW e
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_indinavir v_indinavir kabs_indinavir tlag_indinavir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_indinavir v_indinavir tlag_indinavir kabs_indinavir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance | CL | 10.5 | l h -1 |
 | volume of distribution | V | 96.6 | l |
-| absorption rate constant | kabs | 0.871 | h -1 |
 | absorption lag-time | tlag | 0.485 | h |
+| absorption rate constant | kabs | 0.871 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +56,7 @@ Kappelhoff BS, Huitema AD, Sankatsing SU, Meenhorst PL, Van Gorp EC, Mulder JW e
 
 **F use library defaults, not estimates from this paper; t6_deviations.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — indinavir: CL 10.5 l h -1, V 96.6 l, kabs 0.871 h -1, tlag 0.485 h.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — indinavir: CL 10.5 l h -1, V 96.6 l, tlag 0.485 h, kabs 0.871 h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q312: this record has none, the second reading 38.3. That field does not shape the model.
 
@@ -68,8 +68,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 |---|---|---|---|---|---|---|---|---|
 | Clearance | `Q22` · CL | 10.5 | l h -1 | 2.917e-06 | m3/s | L/h | review (0.7) | Kappelhoff_2005:review |
 | volume of distribution | `Q61` · V | 96.6 | l | 0.0966 | m3 | L | review (0.7) | Kappelhoff_2005:review |
-| absorption rate constant | `Q49` · kabs | 0.871 | h -1 | 0.0002419 | 1/s | 1/h | review (0.7) | Kappelhoff_2005:review |
 | absorption lag-time | `Q83` · tlag | 0.485 | h | 1746 | s | h | review (0.7) | Kappelhoff_2005:review |
+| absorption rate constant | `Q49` · kabs | 0.871 | h -1 | 0.0002419 | 1/s | 1/h | review (0.7) | Kappelhoff_2005:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -126,15 +126,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=indinavir) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | pass |  | verdict partial; agreement 0.889 (8 of 9 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.889 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=indinavir) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -154,7 +154,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_fmi.zip" download>Indinavir_Kappelhoff2005_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_matlab.zip" download>Indinavir_Kappelhoff2005_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_matlab_simbio.zip" download>Indinavir_Kappelhoff2005_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_sbml.zip" download>Indinavir_Kappelhoff2005_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_sbml.zip" download>Indinavir_Kappelhoff2005_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference/Indinavir_Kappelhoff2005_reference_cellml.zip" download>Indinavir_Kappelhoff2005_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -214,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bindinavir%5D%20Indinavir_Kappelhoff2005_reference&body=Drug%3A%20indinavir%0ARecord%3A%20Indinavir_Kappelhoff2005_reference%0APaper%3A%20Kappelhoff_2005%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bindinavir%5D%20Indinavir_Kappelhoff2005_reference&amp;body=Drug%3A%20indinavir%0ARecord%3A%20Indinavir_Kappelhoff2005_reference%0APaper%3A%20Kappelhoff_2005%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_indinavir%2FIndinavir_Kappelhoff2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for vortioxetine's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+3 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+3 more).
 
 <div class="pk-model-meta" hidden drug="vortioxetine" model-id="Vortioxetine_Frederiksen2021v2_reference" status="model_quarantined" stale="false" population="adults" measured-compound="vortioxetine" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -23,7 +23,7 @@ Frederiksen T, Areberg J, Schmidt E, Bjerregaard Stage T, Brøsen K. Quantificat
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 11 extracted, plus 4 covariate effects.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -69,9 +69,9 @@ Frederiksen T, Areberg J, Schmidt E, Bjerregaard Stage T, Brøsen K. Quantificat
 
 ### Reviewer guidance
 
-**No value for vortioxetine's bioavailability, clearance and absorption lag time; the covariate scenarios were not simulated (+3 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+3 more).**
 
-The model was built, but vortioxetine's bioavailability, clearance and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — vortioxetine: kabs 0.16 1/h, V1 1.51e+03 L, Q 21.1 L/h, V2 571 L, tlag 0.966 h; Lu AA34443: kabs 0.281 1/h, fm 0.19, Q 7.69 L/h, V1 155 L, CL 22.5 L/h, V2 211 L.
+The base model was simulated, not the covariate effects the record defines. Extracted — vortioxetine: kabs 0.16 1/h, V1 1.51e+03 L, Q 21.1 L/h, V2 571 L, tlag 0.966 h; Lu AA34443: kabs 0.281 1/h, fm 0.19, Q 7.69 L/h, V1 155 L, CL 22.5 L/h, V2 211 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of lbm on clother: this record has none, the second reading 1.36; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -217,7 +217,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_param_coverage |  | pass | 10 scholar param(s) emitted or defaulted | 10 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | parent_metabolite_hepatic → PK_3M_3C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_topology_template |  | fail | parent_metabolite_hepatic → PK_3M_3C* | PK_3C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.789 (30 of 38 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.789 | cross-check contradicted by a second reader: verdict disputed; agreement 0.789 (30 of 38 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_beta | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
@@ -253,5 +253,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvortioxetine%5D%20Vortioxetine_Frederiksen2021v2_reference&body=Drug%3A%20vortioxetine%0ARecord%3A%20Vortioxetine_Frederiksen2021v2_reference%0APaper%3A%20Frederiksen_2021_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vortioxetine/Vortioxetine_Frederiksen2021v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvortioxetine%5D%20Vortioxetine_Frederiksen2021v2_reference&amp;body=Drug%3A%20vortioxetine%0ARecord%3A%20Vortioxetine_Frederiksen2021v2_reference%0APaper%3A%20Frederiksen_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vortioxetine%2FVortioxetine_Frederiksen2021v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:05 UTC</sub>

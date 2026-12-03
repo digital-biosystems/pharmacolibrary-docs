@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L02B&quot;,&quot;href&quot;:&quot;atc/L02B.md&quot;},{&quot;label&quot;:&quot;tamoxifen&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/&quot;},{&quot;label&quot;:&quot;Dilli_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_Bosch2023_reference&quot;,&quot;label&quot;:&quot;Bosch_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="tamoxifen" model-id="Tamoxifen_Dilli2022_reference" status="needs_review" stale="false" population="breast cancer patients" measured-compound="tamoxifen" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -25,19 +25,17 @@ Dilli Batcha JS, Raju AP, Matcha S, Raj S EA, Udupa KS, Gota V et al. Factors In
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted, plus 1 covariate effect.  
+**Parameters:** 1 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_tamoxifen cl_tamoxifen tlag_tamoxifen"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_tamoxifen"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tamoxifen’s volume of distribution (Vd) during the steady state in the central compartment for the two-compartment model ranged from | V1 | 753 | L |
-| the average edoxaban clearance was | CL | 32.0 | l/h |
-| sediment for | tlag | 50.0 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference/Tamoxifen_Dilli2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Dilli Batcha JS, Raju AP, Matcha S, Raj S EA, Udupa KS, Gota V et al. Factors In
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only volume was extracted — no clearance.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Bosch_2023, Jan_2000) cannot stand in for this paper's evidence. Extracted — tamoxifen: V1 753 L, CL 32 l/h, tlag 50 min.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — tamoxifen: V1 753 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tamoxifen → endoxifen (metabolism); tamoxifen → n-desmethyltamoxifen (metabolism), the second reading tamoxifen → endoxifen (metabolism); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Tamoxifen’s volume of distribution (Vd) during the steady state in the central compartment for the two-compartment model ranged from | `Q63` · V1 | 753 | L | 0.753 | m3 | L | boundary_compartment (0.9) | Dilli_2022:results_prose |
-| the average edoxaban clearance was | `Q22` · CL | 32.0 | l/h | 8.889e-06 | m3/s | L/h | review_gapfill (0.7) | Bosch_2023:review |
-| sediment for | `Q83` · tlag | 50.0 | min | 3000 | s | h | review_gapfill (0.7) | Jan_2000:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,10 +96,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - template fit: PK_3M_9C — formed from central; parent 1, metabolites [0, 0]
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 7/7 row label(s) assigned, 0 linked by role; re-tagged parent→N-desmethyltamoxifen ×2
-- gap-filled Q22 (CL) from Bosch_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Jan_2000's review values (primary lacked it)
 
 **Extraction notes:**
 - table biology-12-00051-t003: ragged_grid
@@ -145,11 +139,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bosch_2023:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Jan_2000:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 32 | ['Bosch_2023:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 32 L/h | ['Bosch_2023:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 753 L | ['Dilli_2022:results_prose'] |
 
 <details class="legend">
@@ -183,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btamoxifen%5D%20Tamoxifen_Dilli2022_reference&body=Drug%3A%20tamoxifen%0ARecord%3A%20Tamoxifen_Dilli2022_reference%0APaper%3A%20Dilli_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btamoxifen%5D%20Tamoxifen_Dilli2022_reference&amp;body=Drug%3A%20tamoxifen%0ARecord%3A%20Tamoxifen_Dilli2022_reference%0APaper%3A%20Dilli_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tamoxifen%2FTamoxifen_Dilli2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 21:48 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;zopiclone&quot;,&quot;href&quot;:&quot;drugs/drug_zopiclone/&quot;},{&quot;label&quot;:&quot;Lloyd_1990 \u00b7 PD 35S-t-butylbicyclophosphorothionate (35S-TBPS) binding&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zopiclone_Han2025_reference&quot;,&quot;label&quot;:&quot;Han_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zopiclone/Zopiclone_Han2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # 35S-t-butylbicyclophosphorothionate (35S-TBPS) binding — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span>
@@ -89,5 +88,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzopiclone%5D%20pd_Lloyd_1990_35S_TBPS_binding&body=Drug%3A%20zopiclone%0ARecord%3A%20pd_Lloyd_1990_35S_TBPS_binding%0APaper%3A%20Lloyd_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zopiclone/pd_Lloyd_1990_35S_TBPS_binding%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzopiclone%5D%20pd_Lloyd_1990_35S_TBPS_binding&amp;body=Drug%3A%20zopiclone%0ARecord%3A%20pd_Lloyd_1990_35S_TBPS_binding%0APaper%3A%20Lloyd_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zopiclone%2Fpd_Lloyd_1990_35S_TBPS_binding%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [zopiclone](drugs/drug_zopiclone/)</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;ampicillin&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/&quot;},{&quot;label&quot;:&quot;Onita_2023 \u00b7 sulbactam&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampicillin_Bardhi2026_reference&quot;,&quot;label&quot;:&quot;Bardhi_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Gastine2022_reference&quot;,&quot;label&quot;:&quot;Gastine_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Gastine2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Judy2024_reference&quot;,&quot;label&quot;:&quot;Judy_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Judy2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Onita2026_reference&quot;,&quot;label&quot;:&quot;Onita_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Onita2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Yin2026_reference&quot;,&quot;label&quot;:&quot;Yin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Yin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hS&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hT&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_rS_T&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 rS\u2192T&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_rS_T.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (100) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecium ATCC 19434&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (37.5) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (3.12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ampicillin_Judy2024_reference&quot;,&quot;label&quot;:&quot;Judy_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Judy2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Bardhi2026_reference&quot;,&quot;label&quot;:&quot;Bardhi_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Bardhi2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ampicillin_Gastine2022_reference&quot;,&quot;label&quot;:&quot;Gastine_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/Ampicillin_Gastine2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hS&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hS.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_hT&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 hT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_hT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abbott_2026_rS_T&quot;,&quot;label&quot;:&quot;Abbott_2026 \u00b7 rS\u2192T&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Abbott_2026_rS_T.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (100) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_100_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (200) vs E. faecium ATCC 19434&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_200_vs_E_faecium_ATCC_19434.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (25) vs E. faecalis ATCC 51299&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_25_vs_E_faecalis_ATCC_51299.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (37.5) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_37_5_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212&quot;,&quot;label&quot;:&quot;Jimenez-Toro_2020 \u00b7 AMP + CRO (3.12) vs E. faecalis ATCC 29212&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ampicillin/pd_Jimenez_Toro_2020_AMP_CRO_3_12_vs_E_faecalis_ATCC_29212.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for ampicillin's bioavailability, clearance, volume of distribution and absorption lag time; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="ampicillin" model-id="Ampicillin_Onita2023_sulbactam" status="model_quarantined" stale="false" population="typical patients with various creatinine clearances" measured-compound="ampicillin" parameterization="mechanistic" topology="2C"></div>
 
@@ -23,15 +23,15 @@ Onita T, Ikawa K, Ishihara N, Tamaki H, Yano T, Naora K et al. Pulmonary Pharmac
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_sulbactam q_sulbactam v_sulbactam kp_sulbactam v2_ampicillin kabs_ampicillin"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_sulbactam q_sulbactam v_sulbactam kp_sulbactam v2_ampicillin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,8 +39,7 @@ Onita T, Ikawa K, Ishihara N, Tamaki H, Yano T, Naora K et al. Pulmonary Pharmac
 | Q (L/h) = θQ a | Q | 7.29 | L/h |
 | Vperipheral (L) = θVperipheral a | V | 4.93 | L |
 | KPlung = θKPlung b | Kp | 0.368 |  |
-| V2 (L) | V2 | 40.94 | L |
-| Ka (absorption rate constant) | kabs | 6.45 | h-1 |
+| Vperipheral (L) = θVperipheral | V2 | 3.98 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ampicillin/Ampicillin_Onita2023_sulbactam/Ampicillin_Onita2023_sulbactam_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +55,9 @@ Onita T, Ikawa K, Ishihara N, Tamaki H, Yano T, Naora K et al. Pulmonary Pharmac
 
 ### Reviewer guidance
 
-**No value for ampicillin's bioavailability, clearance, volume of distribution and absorption lag time; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).**
 
-The model was built, but ampicillin's bioavailability, clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — sulbactam: V1 8.96 L, Q 7.29 L/h, V 4.93 L, Kp 0.368; ampicillin: V2 40.9 L, kabs 6.45 h-1.
+Extracted — sulbactam: V1 8.96 L, Q 7.29 L/h, V 4.93 L, Kp 0.368; ampicillin: V2 3.98 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 6.45, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,8 +71,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q (L/h) = θQ a | `Q30` · Q | 7.29 | L/h | 2.025e-06 | m3/s | L/h | llm (0.6) | antibiotics-12-00303-t004:row7:col2 |
 | Vperipheral (L) = θVperipheral a | `Q61` · V | 4.93 | L | 0.00493 | m3 | L | llm (0.6) | antibiotics-12-00303-t004:row8:col2 |
 | KPlung = θKPlung b | `Q410` · Kp | 0.368 |  |  |  |  | llm (0.6) | antibiotics-12-00303-t004:row9:col2 |
-| V2 (L) | `Q64` · V2 | 40.94 | L | 0.04094 | m3 | L | review_gapfill (0.7) | Fernández_2025:review |
-| Ka (absorption rate constant) | `Q49` · kabs | 6.45 | h-1 | 0.001792 | 1/s | 1/h | review_gapfill (0.7) | Jimenez-Toro_2020:review |
+| Vperipheral (L) = θVperipheral | `Q64` · V2 | 3.98 | L | 0.00398 | m3 | L | review_gapfill (0.7) | Onita_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -105,8 +103,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - bound model equation to Q22 (CL): CL = θCL * (CLcr/68.3)^θCLcr on CL
 - Q22 (CL) is equation-defined: value moved to equation-variable 'CL (L/h) = θCL × (CLcr/68.3)θCLcr on CL'; equation kept verbatim
 - population split: 'sulbactam' subgroup of Onita_2023 (paper reports 2 populations: ampicillin, sulbactam)
-- gap-filled Q64 (V2) from Fernández_2025's review values (primary lacked it)
-- gap-filled Q49 (kabs) from Jimenez-Toro_2020's review values (primary lacked it)
+- gap-filled Q64 (V2) from Onita_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 4
@@ -142,18 +139,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['antibiotics-12-00303-t004:row7:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jimenez-Toro_2020:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['antibiotics-12-00303-t004:row8:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['antibiotics-12-00303-t004:row6:col2'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Fernández_2025:review'] |
+| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Onita_2023:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 4.93 L | ['antibiotics-12-00303-t004:row8:col2'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 8.96 L | ['antibiotics-12-00303-t004:row6:col2'] |
-| C9_phys_window_Q64 | pass | volume within physiological range | 40.9 L | ['Fernández_2025:review'] |
+| C9_phys_window_Q64 | pass | volume within physiological range | 3.98 L | ['Onita_2023:review'] |
 
 **Reviewer per-scenario checks:**
 
@@ -161,8 +157,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.692 (9 of 13 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.692 | cross-check contradicted by a second reader: verdict disputed; agreement 0.692 (9 of 13 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
@@ -197,5 +193,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bampicillin%5D%20Ampicillin_Onita2023_sulbactam&body=Drug%3A%20ampicillin%0ARecord%3A%20Ampicillin_Onita2023_sulbactam%0APaper%3A%20Onita_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ampicillin/Ampicillin_Onita2023_sulbactam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bampicillin%5D%20Ampicillin_Onita2023_sulbactam&amp;body=Drug%3A%20ampicillin%0ARecord%3A%20Ampicillin_Onita2023_sulbactam%0APaper%3A%20Onita_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ampicillin%2FAmpicillin_Onita2023_sulbactam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:20 UTC</sub>

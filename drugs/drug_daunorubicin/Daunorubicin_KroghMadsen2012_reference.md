@@ -60,6 +60,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - table section iiv: 'Vc (L)' routed out of structural estimates ('IIV CV%')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daunorubicin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - table tab_1: unbound_uncertainty
@@ -123,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaunorubicin%5D%20Daunorubicin_KroghMadsen2012_reference&body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_KroghMadsen2012_reference%0APaper%3A%20Krogh-Madsen_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daunorubicin/Daunorubicin_KroghMadsen2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaunorubicin%5D%20Daunorubicin_KroghMadsen2012_reference&amp;body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_KroghMadsen2012_reference%0APaper%3A%20Krogh-Madsen_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daunorubicin%2FDaunorubicin_KroghMadsen2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:53 UTC</sub>

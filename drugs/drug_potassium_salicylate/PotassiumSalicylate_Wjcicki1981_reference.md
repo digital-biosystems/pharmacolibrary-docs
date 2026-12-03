@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;potassium salicylate&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/&quot;},{&quot;label&quot;:&quot;W\u00f3jcicki_1981 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PotassiumSalicylate_Buntenktter2017_reference&quot;,&quot;label&quot;:&quot;Buntenk\u00f6tter_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Buntenktter2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_1&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_2&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_3&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_1&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_2&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;PotassiumSalicylate_Kotschwar2009_period_3&quot;,&quot;label&quot;:&quot;Kotschwar_2009_period_3&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium_salicylate/PotassiumSalicylate_Kotschwar2009_period_3.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -26,22 +26,19 @@ Wójcicki J, Gawrońska-Szklarz B, Kardel-Mizerska T, Kustróm B. Effect of unil
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate v_salicylate kabs_salicylate tlag_salicylate"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_salicylate t1_2z_salicylate kel_salicylate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC | AUC | 131 | % |
 | t0.5 | t1/2z | 4.46 | h |
 | kel | kel | 40 | % |
-| Vd (area), liter/kg | V | 0.168 | liter/kg |
-| ka capsule (h−1) | kabs | 0.22 | h−1 |
-| Lag0 (h) | tlag | 2.81 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium_salicylate/PotassiumSalicylate_Wjcicki1981_reference/PotassiumSalicylate_Wjcicki1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +56,7 @@ Wójcicki J, Gawrońska-Szklarz B, Kardel-Mizerska T, Kustróm B. Effect of unil
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q88 unit % (dimensionless) vs [mass] * [time] / [length] ** 3; Q47 unit % (dimensionless) vs 1 / [time].**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — potassium salicylate: AUC 131 %, t1/2z 4.46 h, kel 40 %, V 0.168 liter/kg, kabs 0.22 h−1, tlag 2.81 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — potassium salicylate: AUC 131 %, t1/2z 4.46 h, kel 40 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of area under the curve: this record has none, the second reading 131; it also differs on 5 more fields. That field does not shape the model.
 
@@ -72,9 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | AUC | `Q88` · AUC | 131 | % |  |  | % | exact (1) | Wójcicki_1981:abstract |
 | t0.5 | `Q57` · t1/2z | 4.46 | h | 1.606e+04 | s | h | llm (0.6) | Wójcicki_1981:abstract, Wójcicki_1981:abstract |
 | kel | `Q47` · kel | 40 | % |  |  | % | exact (1) | Wójcicki_1981:abstract |
-| Vd (area), liter/kg | `Q61` · V | 0.168 | liter/kg | 0.01176 | m3 | L | review_gapfill (0.7) | Lowenthal_1974:review |
-| ka capsule (h−1) | `Q49` · kabs | 0.22 | h−1 | 6.111e-05 | 1/s | 1/h | review_gapfill (0.7) | Koh_2025:review |
-| Lag0 (h) | `Q83` · tlag | 2.81 | h | 1.012e+04 | s | h | review_gapfill (0.7) | Koh_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,11 +85,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Lowenthal_1974's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Koh_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Koh_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wójcicki_1981_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -136,13 +127,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q47 | fail | 1 / [time] | % (dimensionless) | ['Wójcicki_1981:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Koh_2025:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Wójcicki_1981:abstract', 'Wójcicki_1981:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Lowenthal_1974:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Koh_2025:review'] |
 | C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | % (dimensionless) | ['Wójcicki_1981:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 11.8 L | ['Lowenthal_1974:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -165,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium_salicylate%5D%20PotassiumSalicylate_Wjcicki1981_reference&body=Drug%3A%20potassium_salicylate%0ARecord%3A%20PotassiumSalicylate_Wjcicki1981_reference%0APaper%3A%20W%C3%B3jcicki_1981%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_potassium_salicylate/PotassiumSalicylate_Wjcicki1981_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium_salicylate%5D%20PotassiumSalicylate_Wjcicki1981_reference&amp;body=Drug%3A%20potassium_salicylate%0ARecord%3A%20PotassiumSalicylate_Wjcicki1981_reference%0APaper%3A%20W%C3%B3jcicki_1981%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_potassium_salicylate%2FPotassiumSalicylate_Wjcicki1981_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:06 UTC</sub>

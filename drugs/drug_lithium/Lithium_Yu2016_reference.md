@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;lithium&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/&quot;},{&quot;label&quot;:&quot;Yu_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lithium_Jermain1991_reference&quot;,&quot;label&quot;:&quot;Jermain_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Jermain1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Rosenthal1986_reference&quot;,&quot;label&quot;:&quot;Rosenthal_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Rosenthal1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Christie2025_reference&quot;,&quot;label&quot;:&quot;Christie_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Christie2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Dickinson2026_reference&quot;,&quot;label&quot;:&quot;Dickinson_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Dickinson2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Gijsen2021_reference&quot;,&quot;label&quot;:&quot;Gijsen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Gijsen2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Min2025_reference&quot;,&quot;label&quot;:&quot;Min_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Min2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Morse2025_reference&quot;,&quot;label&quot;:&quot;Morse_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Morse2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Silva2023_reference&quot;,&quot;label&quot;:&quot;Silva_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Silva2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lithium_Jermain1991_reference&quot;,&quot;label&quot;:&quot;Jermain_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Jermain1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Rosenthal1986_reference&quot;,&quot;label&quot;:&quot;Rosenthal_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Rosenthal1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for lithium's volume of distribution, absorption rate constant and absorption lag time; t3_param_coverage (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="lithium" model-id="Lithium_Yu2016_reference" status="model_quarantined" stale="false" population="young male healthy Chinese volunteers" measured-compound="lithium" parameterization="apparent" topology="1C"></div>
 
@@ -23,15 +23,15 @@ Yu W, Sun X, Li Y, Li M, Wang K, Li H. Population Pharmacokinetics of Lithium Ca
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_lithium v2_f_lithium q_f_lithium v3_f_lithium"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_lithium v2_f_lithium q_f_lithium v3_f_lithium kabs_lithium tlag_lithium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,6 +39,8 @@ Yu W, Sun X, Li Y, Li M, Wang K, Li H. Population Pharmacokinetics of Lithium Ca
 | apparent distribution volume of the central compartment (V2/F) | V2/F | 10.4 | L |
 | inter-compartmental clearance (Q/F) | Q/F | 22.1 | L/h |
 | apparent distribution volume of the peripheral compartment (V3/F) | V3/F | 216 | L |
+| Ka * (h−1) | kabs | 1.03 | h−1 |
+| Tlag (h) | tlag | 0.186 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +56,9 @@ Yu W, Sun X, Li Y, Li M, Wang K, Li H. Population Pharmacokinetics of Lithium Ca
 
 ### Reviewer guidance
 
-**No value for lithium's volume of distribution, absorption rate constant and absorption lag time; t3_param_coverage (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).**
 
-The model was built, but lithium's volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lithium: CL 9.39 L/h, V2/F 10.4 L, Q/F 22.1 L/h, V3/F 216 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lithium: CL 9.39 L/h, V2/F 10.4 L, Q/F 22.1 L/h, V3/F 216 L, kabs 1.03 h−1, tlag 0.186 h.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -70,6 +72,8 @@ Independently confirmed by `gpt-oss-120b`.
 | apparent distribution volume of the central compartment (V2/F) | `Q82` · V2/F | 10.4 | L | 0.0104 | m3 | l | llm_corrected (0.6) | Yu_2016:abstract |
 | inter-compartmental clearance (Q/F) | `Q69` · Q/F | 22.1 | L/h | 6.139e-06 | m3/s | l/h | llm_corrected (0.6) | Yu_2016:abstract |
 | apparent distribution volume of the peripheral compartment (V3/F) | `Q78` · V3/F | 216 | L | 0.216 | m3 | l | llm_corrected (0.6) | Yu_2016:abstract |
+| Ka * (h−1) | `Q49` · kabs | 1.03 | h−1 | 0.0002861 | 1/s | 1/h | review_gapfill (0.7) | Aurélie_2023:review |
+| Tlag (h) | `Q83` · tlag | 0.186 | h | 669.6 | s | h | review_gapfill (0.7) | Aurélie_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,6 +86,8 @@ Independently confirmed by `gpt-oss-120b`.
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=lithium
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q49 (kabs) from Aurélie_2023's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Aurélie_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Yu_2016_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -111,9 +117,11 @@ _All readers agree on the compared fields of this record._
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Yu_2016:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Aurélie_2023:review'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Yu_2016:abstract'] |
 | C5_dimension_Q78 | pass | [length] ** 3 |  | ['Yu_2016:abstract'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Yu_2016:abstract'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Aurélie_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 9.39 L/h | ['Yu_2016:abstract'] |
@@ -127,9 +135,9 @@ _All readers agree on the compared fields of this record._
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=lithium) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | fail | 3 scholar param(s) emitted or defaulted | 2 covered |  | neither emitted nor in defaulted[]: ['V2/F'] |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | 1C → PK_1C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (8 of 8 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -146,32 +154,15 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_modelica.zip" download>Lithium_Yu2016_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_fmi.zip" download>Lithium_Yu2016_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_matlab.zip" download>Lithium_Yu2016_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_matlab_simbio.zip" download>Lithium_Yu2016_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_sbml.zip" download>Lithium_Yu2016_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lithium/Lithium_Yu2016_reference/Lithium_Yu2016_reference_cellml.zip" download>Lithium_Yu2016_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Yu W, Sun X, Li Y, Li M, Wang K, Li H. Population Pharmacokinetics of Lithium Carbonate in Young Male Healthy Chinese Volunteers. Pharmacopsychiatry 49(5):177–181 (2016). [doi:10.1055/s-0042-103329](https://doi.org/10.1055/s-0042-103329)
-
-**This record:** Pharmacolibrary, model `Lithium_Yu2016_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_lithium/Lithium_Yu2016_reference>
-
-```bibtex
-@misc{pharmacolibrary_LithiumYu2016reference,
-  title  = {{Pharmacolibrary model Lithium_Yu2016_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_lithium/Lithium_Yu2016_reference},
-  note   = {Parameters from doi:10.1055/s-0042-103329},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -180,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blithium%5D%20Lithium_Yu2016_reference&body=Drug%3A%20lithium%0ARecord%3A%20Lithium_Yu2016_reference%0APaper%3A%20Yu_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lithium/Lithium_Yu2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blithium%5D%20Lithium_Yu2016_reference&amp;body=Drug%3A%20lithium%0ARecord%3A%20Lithium_Yu2016_reference%0APaper%3A%20Yu_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lithium%2FLithium_Yu2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 00:50 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefotiam&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefotiam_Shah2019_reference&quot;,&quot;label&quot;:&quot;Shah_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotiam_Burlot2026_reference&quot;,&quot;label&quot;:&quot;Burlot_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotiam/Cefotiam_Burlot2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefotiam_Irby2021_reference&quot;,&quot;label&quot;:&quot;Irby_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotiam/Cefotiam_Irby2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefotiam_Shah2019_reference&quot;,&quot;label&quot;:&quot;Shah_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cefotiam
 
@@ -29,21 +29,13 @@ Cefotiam is a third-generation cephalosporin antibiotic used to treat bacterial 
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Shah_2019 · V</text><circle cx="341.5" cy="30.0" r="4" fill="#ef6c00"><title>Shah_2019 · V: 27.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Konishi_1984 · V</text><circle cx="485.8" cy="46.0" r="4" fill="#ef6c00"><title>Konishi_1984 · V: 70 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Konishi_1984_reference](drugs/drug_cefotiam/Cefotiam_Konishi1984_reference.md) | — | 1-compartment (no model) | 3 | Konishi K et al., Pharmacokinetics of cefotiam in patient…, Antimicrobial agents and ch… (1984) | [10.1128/AAC.26.5.647](https://doi.org/10.1128/AAC.26.5.647) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Konishi_1984_reference](drugs/drug_cefotiam/Cefotiam_Konishi1984_reference.md) | — | 1-compartment (no model) | 1 | Konishi K et al., Pharmacokinetics of cefotiam in patient…, Antimicrobial agents and ch… (1984) | [10.1128/AAC.26.5.647](https://doi.org/10.1128/AAC.26.5.647) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Shah_2019_reference](drugs/drug_cefotiam/Cefotiam_Shah2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 (+1 cov.) | Shah NR et al., Novel Population Pharmacokinetic Approa…, Pharmaceutics (2019) | [10.3390/pharmaceutics11060286](https://doi.org/10.3390/pharmaceutics11060286) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Burlot_2026_reference](drugs/drug_cefotiam/Cefotiam_Burlot2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Burlot C et al., PK and PK/PD Modeling of Bcl2 Inhibitor…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70288](https://doi.org/10.1002/psp4.70288) |
-| <span class="pk-rf" hidden data-species="unknown" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Irby_2021_reference](drugs/drug_cefotiam/Cefotiam_Irby2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Irby DJ et al., Approaches to handling missing or "prob…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12611](https://doi.org/10.1002/psp4.12611) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Momose_1982_reference](drugs/drug_cefotiam/Cefotiam_Momose1982_reference.md) | — | 1-compartment (no model) | 4 | Momose A et al., [The studies on distributions of cefsul…, The Japanese journal of ant… (1982) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Momose_1982_reference](drugs/drug_cefotiam/Cefotiam_Momose1982_reference.md) | — | 1-compartment (no model) | 2 | Momose A et al., [The studies on distributions of cefsul…, The Japanese journal of ant… (1982) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -66,13 +58,13 @@ Cefotiam is a third-generation cephalosporin antibiotic used to treat bacterial 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:42 | 14:15 | 2/3/0 | 4/0/0 | 0/0/0 | 418,371/16,515 | einfracz / qwen3.8-27b | 19 | 1/13 | 19/0 | 0 |
+| 2026-10-07 10:42 | 14:15 | 2/1/0 | 4/0/0 | 0/0/0 | 418,371/16,515 | einfracz / qwen3.8-27b | 19 | 1/13 | 19/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 80 matched, 70 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -131,5 +123,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefotiam%5D&body=Drug%3A%20cefotiam%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefotiam/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefotiam%5D&amp;body=Drug%3A%20cefotiam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefotiam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:36 UTC</sub>

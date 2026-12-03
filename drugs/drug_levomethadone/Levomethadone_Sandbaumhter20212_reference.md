@@ -132,6 +132,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table elps7427-tbl-0001: representations disagree; selected evidence retained, not merged
@@ -211,5 +212,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevomethadone%5D%20Levomethadone_Sandbaumhter20212_reference&body=Drug%3A%20levomethadone%0ARecord%3A%20Levomethadone_Sandbaumhter20212_reference%0APaper%3A%20Sandbaumh%C3%BCter_2021_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levomethadone/Levomethadone_Sandbaumhter20212_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevomethadone%5D%20Levomethadone_Sandbaumhter20212_reference&amp;body=Drug%3A%20levomethadone%0ARecord%3A%20Levomethadone_Sandbaumhter20212_reference%0APaper%3A%20Sandbaumh%C3%BCter_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levomethadone%2FLevomethadone_Sandbaumhter20212_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 13:42 UTC</sub>

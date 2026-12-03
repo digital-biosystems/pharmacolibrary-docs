@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;tildrakizumab&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/&quot;},{&quot;label&quot;:&quot;Jauslin_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tildrakizumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tildrakizumab_Jauslin2019_reference&quot;,&quot;label&quot;:&quot;Jauslin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tildrakizumab_Jauslin2019_reference&quot;,&quot;label&quot;:&quot;Jauslin_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,7 +23,7 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference.svg" alt="Tildrakizumab_Jauslin2019_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -31,7 +31,7 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_tildrakizumab v_tildrakizumab t1_2ka_tildrakizumab t1_2z_tildrakizumab tlag_tildrakizumab kabs_tildrakizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_tildrakizumab v_tildrakizumab t1_2ka_tildrakizumab t1_2z_tildrakizumab tlag_tildrakizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 | absorption half-life | t1/2ka | 1.5 | days |
 | elimination half-life | t1/2z | 23.4 | days |
 | absorption lag time | tlag | 1.2 | h |
-| ka | kabs | 0.908 | day−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Jauslin P, Kulkarni P, Li H, Vatakuti S, Hussain A, Wenning L et al. Population-
 
 **F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tildrakizumab: CL 0.32 L/day, V 10.8 L, t1/2ka 1.5 days, t1/2z 23.4 days, tlag 1.2 h, kabs 0.908 day−1.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — tildrakizumab: CL 0.32 L/day, V 10.8 L, t1/2ka 1.5 days, t1/2z 23.4 days, tlag 1.2 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tildrakizumab, the second reading unknown; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | absorption half-life | `Q95` · t1/2ka | 1.5 | days | 1.296e+05 | s | d | llm_corrected (0.6) | Jauslin_2019:abstract |
 | elimination half-life | `Q57` · t1/2z | 23.4 | days | 2.022e+06 | s | d | llm (0.6) | Jauslin_2019:abstract |
 | absorption lag time | `Q83` · tlag | 1.2 | h | 4320 | s | h | exact (1) | Jauslin_2019:abstract |
-| ka | `Q49` · kabs | 0.908 | day−1 | 1.051e-05 | 1/s | 1/h | review_gapfill (0.7) | Rodríguez-Fernández_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,6 +82,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Deviations:**
 - `defaulted_parameters`: ['F']
+- `ka_from_half_life`: ka = ln2 / t1/2ka = ln2 / 1.296e+05 s = 5.348e-06/s (absorption half-life 1.5 days reported, ka not)
 
 **Interpretation flags:**
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q22 (geometric mean clearance); Q61 (volume of distribution)
@@ -92,7 +91,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Rodríguez-Fernández_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Jauslin_2019_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
@@ -144,7 +142,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Jauslin_2019:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Rodríguez-Fernández_2022:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Jauslin_2019:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Jauslin_2019:abstract'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Jauslin_2019:abstract'] |
@@ -161,7 +158,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=tildrakizumab) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.105 (2 of 19 compared fields agree, 15 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.105 | cross-check contradicted by a second reader: verdict disputed; agreement 0.105 (2 of 19 compared fields agree, 15 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
@@ -181,11 +178,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_modelica.zip" download>Tildrakizumab_Jauslin2019_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_fmi.zip" download>Tildrakizumab_Jauslin2019_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_matlab.zip" download>Tildrakizumab_Jauslin2019_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_matlab_simbio.zip" download>Tildrakizumab_Jauslin2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_sbml.zip" download>Tildrakizumab_Jauslin2019_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_cellml.zip" download>Tildrakizumab_Jauslin2019_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_fmi.zip" download>Tildrakizumab_Jauslin2019_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_matlab.zip" download>Tildrakizumab_Jauslin2019_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_matlab_simbio.zip" download>Tildrakizumab_Jauslin2019_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_sbml.zip" download>Tildrakizumab_Jauslin2019_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_cellml.zip" download>Tildrakizumab_Jauslin2019_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -205,7 +202,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 0.0001 | kg |
 | input | model | `Cl` | 3.704e-09 | m3/s |
 | input | model | `VdPerKg` | 0.0001543 | m3/kg |
-| input | model | `ka` | 1.051e-05 | 1/s |
+| input | model | `ka` | 5.348e-06 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -234,7 +231,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.0378 /h, lag 72 min, F 0.9). _The paper's dose was not captured; the simulator's default is used._
+**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.0193 /h, lag 72 min, F 0.9). _The paper's dose was not captured; the simulator's default is used._
 
 <dbs-fmusim paramsurl="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference/Tildrakizumab_Jauslin2019_reference_sim_controls.json"></dbs-fmusim>
 
@@ -243,5 +240,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btildrakizumab%5D%20Tildrakizumab_Jauslin2019_reference&body=Drug%3A%20tildrakizumab%0ARecord%3A%20Tildrakizumab_Jauslin2019_reference%0APaper%3A%20Jauslin_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tildrakizumab/Tildrakizumab_Jauslin2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btildrakizumab%5D%20Tildrakizumab_Jauslin2019_reference&amp;body=Drug%3A%20tildrakizumab%0ARecord%3A%20Tildrakizumab_Jauslin2019_reference%0APaper%3A%20Jauslin_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tildrakizumab%2FTildrakizumab_Jauslin2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 00:51 UTC</sub>

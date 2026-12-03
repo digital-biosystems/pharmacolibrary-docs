@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;acepromazine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acepromazine_McGree2013_reference&quot;,&quot;label&quot;:&quot;McGree_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acepromazine/Acepromazine_McGree2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Acepromazine_Garbin2022_reference&quot;,&quot;label&quot;:&quot;Garbin_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acepromazine/Acepromazine_Garbin2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Acepromazine_Steagall2026_reference&quot;,&quot;label&quot;:&quot;Steagall_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acepromazine/Acepromazine_Steagall2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Acepromazine_McGree2013_reference&quot;,&quot;label&quot;:&quot;McGree_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acepromazine/Acepromazine_McGree2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # acepromazine
 
@@ -38,8 +38,6 @@ Acepromazine is a phenothiazine antipsychotic derivative that acts as a dopamine
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Hashem_1993_reference](drugs/drug_acepromazine/Acepromazine_Hashem1993_reference.md) | — | 1-compartment (no model) | 4 | Hashem A et al., Disposition, bioavailability and clinic…, Journal of veterinary pharm… (1993) | [10.1111/j.1365-2885.1993.tb00183.x](https://doi.org/10.1111/j.1365-2885.1993.tb00183.x) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Knych_2018_reference](drugs/drug_acepromazine/Acepromazine_Knych2018_reference.md) | — | 1-compartment (no model) | 1 | Knych HK et al., Pharmacokinetics, pharmacodynamics, and…, Journal of veterinary pharm… (2018) | [10.1111/jvp.12494](https://doi.org/10.1111/jvp.12494) |
 | <span class="pk-rf" hidden data-species="horse" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: cross_check_disputed</sub> | [McGree_2013_reference](drugs/drug_acepromazine/Acepromazine_McGree2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | McGree JM et al., A Bayesian approach for estimating dete…, Journal of veterinary pharm… (2013) | [10.1111/j.1365-2885.2013.01389.x](https://doi.org/10.1111/j.1365-2885.2013.01389.x) |
-| <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Garbin_2022_reference](drugs/drug_acepromazine/Acepromazine_Garbin2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Garbin M et al., Pharmacokinetics of Bupivacaine Followi…, Pharmaceutics (2022) | [10.3390/pharmaceutics14081548](https://doi.org/10.3390/pharmaceutics14081548) |
-| <span class="pk-rf" hidden data-species="cat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Steagall_2026_reference](drugs/drug_acepromazine/Acepromazine_Steagall2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Steagall PV et al., Pharmacokinetics of bupivacaine after b…, Journal of feline medicine… (2026) | [10.1177/1098612X251407158](https://doi.org/10.1177/1098612X251407158) |
 
 ## Pharmacodynamics (PD)
 
@@ -75,13 +73,13 @@ Acepromazine is a phenothiazine antipsychotic derivative that acts as a dopamine
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:14 | 0:03 | 4/2/0 | 4/0/0 | 0/0/1 | 3,896/152 | einfracz / qwen3.8-27b | 8 | 1/5 | 8/0 | 0 |
+| 2026-11-23 17:14 | 0:03 | 4/0/0 | 4/0/0 | 0/0/1 | 3,896/152 | einfracz / qwen3.8-27b | 8 | 1/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 42 matched, 42 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -149,5 +147,5 @@ Acepromazine is a phenothiazine antipsychotic derivative that acts as a dopamine
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacepromazine%5D&body=Drug%3A%20acepromazine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_acepromazine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacepromazine%5D&amp;body=Drug%3A%20acepromazine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acepromazine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 17:10 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;tafenoquine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tafenoquine_CherkaouiRbati2023_reference&quot;,&quot;label&quot;:&quot;Cherkaoui-Rbati_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tafenoquine/Tafenoquine_CherkaouiRbati2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # tafenoquine
 
@@ -35,8 +34,7 @@ Tafenoquine is an antimalarial medication used to prevent and treat malaria, inc
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bachhav_2023_reference](drugs/drug_tafenoquine/Tafenoquine_Bachhav2023_reference.md) | — | 1-compartment (no model) | 3 | Bachhav SS et al., A pharmacometrics approach to assess th…, British journal of clinical… (2023) | [10.1111/bcp.15554](https://doi.org/10.1111/bcp.15554) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, ka, Tlag left at base-class defaults</sub> | [Charles_2007_reference](drugs/drug_tafenoquine/Tafenoquine_Charles2007_reference.md) | held back | 1-compartment, oral | 3 (+1 cov.) | Charles BG et al., Population pharmacokinetics of tafenoqu…, Antimicrobial agents and ch… (2007) | [10.1128/AAC.01183-06](https://doi.org/10.1128/AAC.01183-06) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Watson_2022_reference](drugs/drug_tafenoquine/Tafenoquine_Watson2022_reference.md) | — | 2-compartment (no model) | 7 | Watson JA et al., The clinical pharmacology of tafenoquin…, eLife 11 (2022) | [10.7554/eLife.83433](https://doi.org/10.7554/eLife.83433) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Cherkaoui-Rbati_2023_reference](drugs/drug_tafenoquine/Tafenoquine_CherkaouiRbati2023_reference.md) | ▶ model + simulator | 2-compartment, IV | 5 | Cherkaoui-Rbati MH et al., A pharmacokinetic-pharmacodynamic model…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12875](https://doi.org/10.1002/psp4.12875) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Watson_2022_reference](drugs/drug_tafenoquine/Tafenoquine_Watson2022_reference.md) | — | 2-compartment (no model) | 6 | Watson JA et al., The clinical pharmacology of tafenoquin…, eLife 11 (2022) | [10.7554/eLife.83433](https://doi.org/10.7554/eLife.83433) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Edstein_2001_reference](drugs/drug_tafenoquine/Tafenoquine_Edstein2001_reference.md) | — | 1-compartment (no model) | 0 | Edstein MD et al., Population pharmacokinetics of the new…, British journal of clinical… (2001) | [10.1046/j.0306-5251.2001.01482.x](https://doi.org/10.1046/j.0306-5251.2001.01482.x) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.30).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Santos_2024_reference](drugs/drug_tafenoquine/Tafenoquine_Santos2024_reference.md) | — | 1-compartment (no model) | 0 | Santos LO et al., Pharmacokinetic Models of Tafenoquine:…, Pharmaceutics (2024) | [10.3390/pharmaceutics16091124](https://doi.org/10.3390/pharmaceutics16091124) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Thakkar_2018_2_reference](drugs/drug_tafenoquine/Tafenoquine_Thakkar2018v2_reference.md) | — | 1-compartment (no model) | 7 | Thakkar N et al., Population Pharmacokinetics of Tafenoqu…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.00711-18](https://doi.org/10.1128/AAC.00711-18) |
@@ -61,13 +59,13 @@ Tafenoquine is an antimalarial medication used to prevent and treat malaria, inc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:23 | 1:12 | 3/4/0 | 3/0/0 | 0/0/0 | 5,444/172 | einfracz / qwen3.8-27b | 16 | 2/5 | 7/0 | 0 |
+| 2026-11-24 07:23 | 1:12 | 3/3/0 | 3/0/0 | 0/0/0 | 5,444/172 | einfracz / qwen3.8-27b | 16 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 11 matched, 11 returned
 - **screened:** 6  ·  **relevant:** 6
-- **records:** 7  ·  extracted 0  ·  needs review 3  ·  rejected 4  ·  stale 0
+- **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -101,5 +99,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btafenoquine%5D&body=Drug%3A%20tafenoquine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tafenoquine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btafenoquine%5D&amp;body=Drug%3A%20tafenoquine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tafenoquine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 07:21 UTC</sub>

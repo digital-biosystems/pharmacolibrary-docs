@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;amitriptyline&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amitriptyline_Brsen2001_reference&quot;,&quot;label&quot;:&quot;Br\u00f8sen_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Brsen2001_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amitriptyline_Yukawa2002_reference&quot;,&quot;label&quot;:&quot;Yukawa_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/Amitriptyline_Yukawa2002_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Mayer_2016_inhibition_of_3H_QNB_binding&quot;,&quot;label&quot;:&quot;Mayer_2016 \u00b7 % inhibition of 3H-QNB binding&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # amitriptyline
 
@@ -28,21 +27,19 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Brøsen_2001_reference](drugs/drug_amitriptyline/Amitriptyline_Brsen2001_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Brøsen K et al., Review of pharmacokinetic and pharmacod…, European neuropsychopharmac… (2001) | [10.1016/s0924-977x(01)00101-8](https://doi.org/10.1016/s0924-977x(01)00101-8) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Koh_2019_reference](drugs/drug_amitriptyline/Amitriptyline_Koh2019_reference.md) | — | parent + metabolite (no model) | 12 | Koh A et al., Quantitative Modeling Analysis Demonstr…, Journal of clinical pharmac… (2019) | [10.1002/jcph.1344](https://doi.org/10.1002/jcph.1344) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Nielsen-Kudsk_1980_reference](drugs/drug_amitriptyline/Amitriptyline_NielsenKudsk1980_reference.md) | — | 1-compartment (no model) | 3 | Nielsen-Kudsk F et al., Myocardial pharmacokinetics of amitript…, Acta pharmacologica et toxi… (1980) | [10.1111/j.1600-0773.1980.tb02445.x](https://doi.org/10.1111/j.1600-0773.1980.tb02445.x) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">sheep</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Ratajczak-Enselme_2015_epidural_50_mg](drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_epidural_50_mg.md) | — | 1-compartment (no model) | 3 | Ratajczak-Enselme M et al., Population Pharmacokinetics of Amitript…, Regional anesthesia and pai… (2015) | [10.1097/AAP.0000000000000322](https://doi.org/10.1097/AAP.0000000000000322) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">sheep</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ intravenous_10_mg](drugs/drug_amitriptyline/Amitriptyline_RatajczakEnselme2015_intravenous_10_mg.md) | — | 1-compartment (no model) | 4 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Yukawa_2002_reference](drugs/drug_amitriptyline/Amitriptyline_Yukawa2002_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Yukawa E et al., Population pharmacokinetics of haloperi…, Clinical pharmacokinetics (2002) | [10.2165/00003088-200241020-00006](https://doi.org/10.2165/00003088-200241020-00006) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Mayer_2016_inhibition_of_3H_QNB_binding](drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md) | % inhibition of 3H-QNB binding ← amitriptyline · direct sigmoid Emax (Hill) effect | — | Mayer T et al., Limitations of the Anticholinergic Acti…, The American journal of ger… (2016) | [10.1016/j.jagp.2016.07.024](https://doi.org/10.1016/j.jagp.2016.07.024) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Milne_1991_serotonin_5_HT_uptake](drugs/drug_amitriptyline/pd_Milne_1991_serotonin_5_HT_uptake.md) | serotonin (5-HT) uptake ← amitriptyline · inhibition effect | — | RichardJMilne Adis Drug Information Services Auckland New Zealand Adis Drug Information Services Auckland New Zealand et al., A Review of its Pharmacodynamic and Pha… (1991) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Pancrazio_1998_INa](drugs/drug_amitriptyline/pd_Pancrazio_1998_INa.md) | voltage-gated Na+ current ← amitriptyline · direct sigmoid Emax (Hill) effect | — | Pancrazio JJ et al., Inhibition of neuronal Na+ channels by…, The Journal of pharmacology… (1998) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Tylutki_2018_RR](drugs/drug_amitriptyline/pd_Tylutki_2018_RR.md) | RR interval length ← amitriptyline · direct Emax (saturable) effect | — | ZofiaTylutki zofia.tylutki@doctoral.uj.edu.pl Department of Social Pharmacy Faculty of Pharmacy Unit of Pharmacoepidemiology and Pharmacoeconomics Jagiellonian University Medical College Medyczna 9 Str. 30-688 Krakow Poland et al., Physiologically based pharmacokinetic-q… (2018) | [10.1007/s10928-018-9597-6](https://doi.org/10.1007/s10928-018-9597-6) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Mayer_2016_inhibition_of_3H_QNB_binding](drugs/drug_amitriptyline/pd_Mayer_2016_inhibition_of_3H_QNB_binding.md) | % inhibition of 3H-QNB binding ← amitriptyline · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Mayer T et al., Limitations of the Anticholinergic Acti…, The American journal of ger… (2016) | [10.1016/j.jagp.2016.07.024](https://doi.org/10.1016/j.jagp.2016.07.024) |
 
 ## Pharmacogenomics (PGx)
 
@@ -137,13 +134,13 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:52 | 0:05 | 0/6/0 | 4/0/0 | 2/0/67 | 4,944/164 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
+| 2026-11-23 18:52 | 0:05 | 0/4/0 | 4/0/0 | 2/0/67 | 4,944/164 | einfracz / qwen3.8-27b | 24 | 39/0 | 7/17 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 553 matched, 55 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 0  ·  rejected 6  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -242,5 +239,5 @@ Amitriptyline is a tricyclic antidepressant prescribed for major depressive diso
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamitriptyline%5D&body=Drug%3A%20amitriptyline%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amitriptyline/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 10:45 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamitriptyline%5D&amp;body=Drug%3A%20amitriptyline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amitriptyline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-11-23 10:43 UTC</sub>

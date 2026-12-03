@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V08A&quot;,&quot;href&quot;:&quot;atc/V08A.md&quot;},{&quot;label&quot;:&quot;iotalamic acid&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/&quot;},{&quot;label&quot;:&quot;Groth_1978 \u00b7 case_6&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IotalamicAcid_Shin2015_reference&quot;,&quot;label&quot;:&quot;Shin_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/IotalamicAcid_Shin2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit ml/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite (+1 more).
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit ml/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="iotalamic acid" model-id="IotalamicAcid_Groth1978_case_6" status="rejected" stale="false" population="adults with varying renal function" measured-compound="sodium iothalamate" parameterization="mechanistic" topology="2C"></div>
 
@@ -25,13 +24,13 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clr_sodium_iothalamate k21_sodium_iothalamate kel_sodium_iothalamate v1_sodium_iothalamate clint_sodium_iothalamate vss_sodium_iothalamate v_sodium_iothalamate v2_sodium_iothalamate"></div>
+<div class="pk-prov-rows" hidden data-keys="clr_sodium_iothalamate k21_sodium_iothalamate kel_sodium_iothalamate v1_sodium_iothalamate clint_sodium_iothalamate vss_sodium_iothalamate v_sodium_iothalamate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,7 +41,6 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 | Clin (ml/min) | CLint | 103 | ml/min |
 | Total volume of distr. V1.(1+ (k1/k2)) (ml) | Vss | 91 | ml |
 | Extracell. vol. 10% of b.w. (l) | V | 10.9 | l |
-| VPT,bi | V2 | 0.082 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Groth1978_case_6/IotalamicAcid_Groth1978_case_6_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +56,9 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit ml/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; c8 unreachable/orphan compartment or unlinked metabolite (+1 more).**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q3 unit ml/min ([length] ** 3 / [time]) vs [length] ** 3 / [mass] / [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (CLint), so that value has no SI equivalent. None of the extracted parameters is iotalamic acid's own; they describe sodium iothalamate. Extracted — sodium iothalamate: CLR 107 ml/min, k21 0.012 min−1, kel 0.027 min−1, V1 0.011 ml, CLint 103 ml/min, Vss 91 ml, V 10.9 l, V2 0.082 L.
+A reported unit could not be converted (CLint), so that value has no SI equivalent. None of the extracted parameters is iotalamic acid's own; they describe sodium iothalamate. Extracted — sodium iothalamate: CLR 107 ml/min, k21 0.012 min−1, kel 0.027 min−1, V1 0.011 ml, CLint 103 ml/min, Vss 91 ml, V 10.9 l.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clin].parameter_id`: this record has Q3, the second reading Q22; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | Clin (ml/min) | `Q3` · CLint | 103 | ml/min |  |  | ml/min | llm (0.6) | Groth_1978_table_3:row5:col5, Groth_1978_table_3:row5:col6 |
 | Total volume of distr. V1.(1+ (k1/k2)) (ml) | `Q65` · Vss | 91 | ml | 9.1e-05 | m3 | ml | llm_corrected (0.6) | Groth_1978_table_3:row6:col5 |
 | Extracell. vol. 10% of b.w. (l) | `Q61` · V | 10.9 | l | 0.0109 | m3 | l | llm (0.6) | Groth_1978_table_5:row4:col3 |
-| VPT,bi | `Q64` · V2 | 0.082 | L | 8.2e-05 | m3 | L | review_gapfill (0.7) | Takita_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,7 +95,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - population split: 'case 6' subgroup of Groth_1978 (paper reports 6 populations: case 1, case 2, case 3, case 4, case 5, case 6)
-- gap-filled Q64 (V2) from Takita_2020's review values (primary lacked it)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -154,12 +150,10 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Groth_1978_table_3:row2:col5', 'Groth_1978_table_3:row2:col6'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Groth_1978_table_5:row4:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Groth_1978_table_3:row3:col5', 'Groth_1978_table_3:row3:col6'] |
-| C5_dimension_Q64 | pass | [length] ** 3 |  | ['Takita_2020:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Groth_1978_table_3:row6:col5'] |
-| C8_topology | fail |  |  |  |
+| C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 10.9 L | ['Groth_1978_table_5:row4:col3'] |
 | C9_phys_window_Q63 | fail | volume within physiological range | 1.1e-05 L | ['Groth_1978_table_3:row3:col5', 'Groth_1978_table_3:row3:col6'] |
-| C9_phys_window_Q64 | fail | volume within physiological range | 0.082 L | ['Takita_2020:review'] |
 | C9_phys_window_Q65 | fail | volume within physiological range | 0.091 L | ['Groth_1978_table_3:row6:col5'] |
 
 <details class="legend">
@@ -183,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biotalamic_acid%5D%20IotalamicAcid_Groth1978_case_6&body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Groth1978_case_6%0APaper%3A%20Groth_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iotalamic_acid/IotalamicAcid_Groth1978_case_6%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biotalamic_acid%5D%20IotalamicAcid_Groth1978_case_6&amp;body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Groth1978_case_6%0APaper%3A%20Groth_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iotalamic_acid%2FIotalamicAcid_Groth1978_case_6%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 23:14 UTC</sub>

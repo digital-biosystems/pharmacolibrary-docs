@@ -39,7 +39,7 @@ Diep JK, Yu RZ, Viney NJ, Schneider E, Guo S, Henry S et al. Population pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Diep JK, Yu RZ, Viney NJ, Schneider E, Guo S, Henry S et al. Population pharmaco
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — eplontersen: kabs 29.6 1/h, t1/2z 25.5 days.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate: this record has 29.6, the second reading none; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has eplontersen, the second reading eplontersan; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -78,28 +78,33 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=eplontersen
 - molar mass: none found for 'eplontersen' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Diep_2022_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption rate was 29.6% greater with injection into the abdomen versus the arm]` |  | 29.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` |  | 29.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[absorption rate]` | 29.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax ratio abdomen/arm]` |  | 1.18 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ratio abdomen/arm]` |  | 1.18 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[terminal elimination half-life]` |  | 25.5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[terminal elimination half-life]` | 25.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical population terminal elimination half-life]` |  | 25.5 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | eplontersen | eplontersan | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | eplontersen | eplontersan | mismatch |
 
 </details>
 
@@ -151,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Beplontersen%5D%20Eplontersen_Diep2022_reference&body=Drug%3A%20eplontersen%0ARecord%3A%20Eplontersen_Diep2022_reference%0APaper%3A%20Diep_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_eplontersen/Eplontersen_Diep2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beplontersen%5D%20Eplontersen_Diep2022_reference&amp;body=Drug%3A%20eplontersen%0ARecord%3A%20Eplontersen_Diep2022_reference%0APaper%3A%20Diep_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eplontersen%2FEplontersen_Diep2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:55 UTC</sub>

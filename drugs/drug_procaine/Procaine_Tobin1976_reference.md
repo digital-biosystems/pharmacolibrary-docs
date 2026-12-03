@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="procaine" model-id="Procaine_Tobin1976_reference" status="needs_review" stale="false" population="thoroughbred mares" measured-compound="procaine" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,21 +25,19 @@ Tobin T, Blake JW. A review of the pharmacology, pharmacokinetics and behavioral
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_procaine t1_2_procaine_2 t1_2z_procaine cl_procaine v_procaine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_procaine t1_2_procaine_2 t1_2z_procaine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 alpha | t1/2α | 5 | min |
 | t 1/2 beta | t1/2β | 50.2 | min |
 | half-life | t1/2z | 75 | minutes |
-| Cl | CL | 199.9 | mL/h/kg |
-| Vz | V | 0.51 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_procaine/Procaine_Tobin1976_reference/Procaine_Tobin1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,9 +53,9 @@ Tobin T, Blake JW. A review of the pharmacology, pharmacokinetics and behavioral
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Olivarez_2022) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — procaine: t1/2α 5 min, t1/2β 50.2 min, t1/2z 75 minutes, CL 200 mL/h/kg, V 0.51 L/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — procaine: t1/2α 5 min, t1/2β 50.2 min, t1/2z 75 minutes.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 199.9, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -70,8 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | t 1/2 alpha | `Q59` · t1/2α | 5 | min | 300 | s | min | llm_corrected (0.6) | Tobin_1976:abstract |
 | t 1/2 beta | `Q60` · t1/2β | 50.2 | min | 3012 | s | min | llm_corrected (0.6) | Tobin_1976:abstract |
 | half-life | `Q57` · t1/2z | 75 | minutes | 4500 | s | min | llm (0.6) | Tobin_1976:abstract, Tobin_1976:abstract, Tobin_1976:abstract |
-| Cl | `Q22` · CL | 199.9 | mL/h/kg | 3.887e-06 | m3/s | L/h | review_gapfill (0.7) | Olivarez_2022:review |
-| Vz | `Q61` · V | 0.51 | L/kg | 0.0357 | m3 | L | review_gapfill (0.7) | Olivarez_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,8 +80,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=procaine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Olivarez_2022's review values (primary lacked it)
-- gap-filled Q61 (V) from Olivarez_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -126,15 +120,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Olivarez_2022:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tobin_1976:abstract', 'Tobin_1976:abstract', 'Tobin_1976:abstract'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Tobin_1976:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Tobin_1976:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Olivarez_2022:review'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 199.9 | ['Olivarez_2022:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 14 L/h | ['Olivarez_2022:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 35.7 L | ['Olivarez_2022:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bprocaine%5D%20Procaine_Tobin1976_reference&body=Drug%3A%20procaine%0ARecord%3A%20Procaine_Tobin1976_reference%0APaper%3A%20Tobin_1976%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_procaine/Procaine_Tobin1976_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprocaine%5D%20Procaine_Tobin1976_reference&amp;body=Drug%3A%20procaine%0ARecord%3A%20Procaine_Tobin1976_reference%0APaper%3A%20Tobin_1976%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_procaine%2FProcaine_Tobin1976_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:54 UTC</sub>

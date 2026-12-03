@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for flurbiprofen's clearance, volume of distribution and central→peripheral rate constant — all 6 extracted parameters describe S(+)-flurbiprofen, not flurbiprofen; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="flurbiprofen" model-id="Flurbiprofen_Yao2025_reference" status="model_quarantined" stale="false" population="selective joint replacement patients with postoperative pain" measured-compound="S(+)-flurbiprofen, R(-)-flurbiprofen" parameterization="mechanistic" topology="2C"></div>
 
@@ -58,9 +58,9 @@ Yao H, Luo X, Yuan J, Zhang H, An H, Feng Y. Exploring the Population Pharmacoki
 
 ### Reviewer guidance
 
-**No value for flurbiprofen's clearance, volume of distribution and central→peripheral rate constant — all 6 extracted parameters describe S(+)-flurbiprofen, not flurbiprofen; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).**
 
-The model was built, but flurbiprofen's clearance, volume of distribution and central→peripheral rate constant had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — S(+)-flurbiprofen: V1 17 L, CL 11.8 L·h−1, V2 79.1 L, Q 0.45 L·h−1, FG -2.01, allometric_exponent 1.37.
+None of the extracted parameters is flurbiprofen's own; they describe S(+)-flurbiprofen. Extracted — S(+)-flurbiprofen: V1 17 L, CL 11.8 L·h−1, V2 79.1 L, Q 0.45 L·h−1, FG -2.01, allometric_exponent 1.37.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has flurbiprofen, the second reading flurbiprofen (intravenous); it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -198,5 +198,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bflurbiprofen%5D%20Flurbiprofen_Yao2025_reference&body=Drug%3A%20flurbiprofen%0ARecord%3A%20Flurbiprofen_Yao2025_reference%0APaper%3A%20Yao_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_flurbiprofen/Flurbiprofen_Yao2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflurbiprofen%5D%20Flurbiprofen_Yao2025_reference&amp;body=Drug%3A%20flurbiprofen%0ARecord%3A%20Flurbiprofen_Yao2025_reference%0APaper%3A%20Yao_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flurbiprofen%2FFlurbiprofen_Yao2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 14:38 UTC</sub>

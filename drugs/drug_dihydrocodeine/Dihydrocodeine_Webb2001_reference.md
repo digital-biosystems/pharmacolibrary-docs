@@ -24,19 +24,18 @@ Webb JA, Rostami-Hodjegan A, Abdul-Manap R, Hofmann U, Mikus G, Kamali F. Contri
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_dihydrocodeine t1_2z_dihydrocodeine kabs_dihydrocodeine"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_dihydrocodeine t1_2z_dihydrocodeine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CPT time point ( | equation variable | 0.25 | h |
 | half-life of elimination from effect compartment= | t1/2z | 13 | min |
-| first‐order absorption rate constant | kabs | 2.6 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dihydrocodeine/Dihydrocodeine_Webb2001_reference/Dihydrocodeine_Webb2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Webb JA, Rostami-Hodjegan A, Abdul-Manap R, Hofmann U, Mikus G, Kamali F. Contri
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydrocodeine: t1/2z 13 min, kabs 2.6 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dihydrocodeine: t1/2z 13 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dihydrocodeine, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | CPT time point ( | `Q900` · equation variable | 0.25 | h |  |  | h | llm (0.6) | Webb_2001:abstract, Webb_2001:abstract, Webb_2001:abstract, Webb_2001:abstract, Webb_2001:abstract |
 | half-life of elimination from effect compartment= | `Q57` · t1/2z | 13 | min | 780 | s | min | llm (0.6) | Webb_2001:abstract |
-| first‐order absorption rate constant | `Q49` · kabs | 2.6 | h−1 | 0.0007222 | 1/s | 1/h | review_gapfill (0.7) | Rezaee_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,7 +85,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Rezaee_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from cached Webb_2001_extracted.txt (13 record(s)); values are summary statistics, not a fitted model
@@ -135,7 +132,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Rezaee_2025:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Webb_2001:abstract'] |
 | C8_topology | pass |  |  |  |
 
@@ -170,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdihydrocodeine%5D%20Dihydrocodeine_Webb2001_reference&body=Drug%3A%20dihydrocodeine%0ARecord%3A%20Dihydrocodeine_Webb2001_reference%0APaper%3A%20Webb_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dihydrocodeine/Dihydrocodeine_Webb2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdihydrocodeine%5D%20Dihydrocodeine_Webb2001_reference&amp;body=Drug%3A%20dihydrocodeine%0ARecord%3A%20Dihydrocodeine_Webb2001_reference%0APaper%3A%20Webb_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dihydrocodeine%2FDihydrocodeine_Webb2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:55 UTC</sub>

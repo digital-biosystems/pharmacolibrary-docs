@@ -116,20 +116,21 @@ _All readers agree on the compared fields of this record._
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 4 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_base_sign_Q22 | fail |  | -0.269 |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col4'] |
-| C5_dimension_Q49 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['t0002:row2:col1', 't0002:row2:col4'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4'] |
-| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['t0002:row5:col1', 't0002:row5:col2', 't0002:row5:col4'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 28.9 L/h | ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col4'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 310 L | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 4 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | fail | 20 | 7.435 | 0.3717 | 0.25 | reported t½β |
+| C2_base_sign_Q22 | fail |  | -0.269 |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col4'] |
+| C5_dimension_Q49 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) |  |  | ['t0002:row2:col1', 't0002:row2:col4'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4'] |
+| C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  |  |  | ['t0002:row5:col1', 't0002:row5:col2', 't0002:row5:col4'] |
+| C7_apparent_coherence | pass |  |  |  |  |  |
+| C8_topology | pass |  |  |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 28.9 L/h |  |  | ['t0002:row3:col1', 't0002:row3:col2', 't0002:row3:col4'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 310 L |  |  | ['t0002:row4:col1', 't0002:row4:col2', 't0002:row4:col4'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -152,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmirtazapine%5D%20Mirtazapine_Yan2026_reference&body=Drug%3A%20mirtazapine%0ARecord%3A%20Mirtazapine_Yan2026_reference%0APaper%3A%20Yan_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mirtazapine/Mirtazapine_Yan2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirtazapine%5D%20Mirtazapine_Yan2026_reference&amp;body=Drug%3A%20mirtazapine%0ARecord%3A%20Mirtazapine_Yan2026_reference%0APaper%3A%20Yan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mirtazapine%2FMirtazapine_Yan2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:41 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H03A&quot;,&quot;href&quot;:&quot;atc/H03A.md&quot;},{&quot;label&quot;:&quot;Levothyroxine&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/&quot;},{&quot;label&quot;:&quot;Nicoloff_1968 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levothyroxine_Latif2015_reference&quot;,&quot;label&quot;:&quot;Latif_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Latif2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Levothyroxine_Younis2018_reference&quot;,&quot;label&quot;:&quot;Younis_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Younis2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levothyroxine_Younis2018_reference&quot;,&quot;label&quot;:&quot;Younis_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Younis2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,20 +23,19 @@ Nicoloff JT, Dowling JT. Studies of peripheral thyroxine distribution in thyroto
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clint_thyroxine equation_variable_thyroxine cl_thyroxine v_thyroxine"></div>
+<div class="pk-prov-rows" hidden data-keys="clint_thyroxine equation_variable_thyroxine v_thyroxine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | 2.60 | CLint | 33.0 |  |
 | 2.27 | equation variable | 39.5 |  |
-| plasma clearance | CL | 24.13 | mL/min/kg |
-| V* | V | 47.0 | liter |
+| total distribution volume of T3 | V | 46.6 | liters/60 kg body wt |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_Nicoloff1968_reference/Levothyroxine_Nicoloff1968_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Nicoloff JT, Dowling JT. Studies of peripheral thyroxine distribution in thyroto
 
 **This paper's disposition core is incomplete; cLint has no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Inada_1975, Latif_2015) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — levothyroxine: CLint 33, CL 24.1 mL/min/kg, V 47 liter.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Inada_1975) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — levothyroxine: CLint 33, V 46.6 liters/60 kg body wt.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2.27: this record has 39.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -66,8 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | 2.60 | `Q3` · CLint | 33.0 |  |  |  |  | llm (0.6) | Nicoloff_1968_table_2:row35:col1, Nicoloff_1968_table_2:row35:col2, Nicoloff_1968_table_2:row35:col3, Nicoloff_1968_table_2:row35:col4, Nicoloff_1968_table_2:row35:col5 |
 | 2.27 | `Q900` · equation variable | 39.5 |  | 39.5 |  |  | llm (0.6) | Nicoloff_1968_table_4:row7:col1, Nicoloff_1968_table_4:row7:col2, Nicoloff_1968_table_4:row7:col3, Nicoloff_1968_table_4:row7:col4, Nicoloff_1968_table_4:row7:col5 |
-| plasma clearance | `Q22` · CL | 24.13 | mL/min/kg | 2.815e-05 | m3/s | L/h | review_gapfill (0.7) | Latif_2015:review |
-| V* | `Q61` · V | 47.0 | liter | 0.047 | m3 | L | review_gapfill (0.7) | Inada_1975:review |
+| total distribution volume of T3 | `Q61` · V | 46.6 | liters/60 kg body wt | 0.05437 | m3 | L | review_gapfill (0.7) | Inada_1975:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -134,7 +132,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped unlinked row (NIL): '0.47' — extend the ontology if this is a real PK parameter (source ['Nicoloff_1968_table_4:row17:col1', 'Nicoloff_1968_table_4:row17:col2', 'Nicoloff_1968_table_4:row17:col3', 'Nicoloff_1968_table_4:row17:col4', 'Nicoloff_1968_table_4:row17:col5'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=thyroxine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- gap-filled Q22 (CL) from Latif_2015's review values (primary lacked it)
 - gap-filled Q61 (V) from Inada_1975's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -178,13 +175,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Latif_2015:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Inada_1975:review'] |
-| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] |  | ['Nicoloff_1968_table_2:row35:col1', 'Nicoloff_1968_table_2:row35:col2', 'Nicoloff_1968_table_2:row35:col3', 'Nicoloff_1968_table_2:row35:col4', 'Nicoloff_1968_table_2:row35:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 24.13 | ['Latif_2015:review'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [mass] / [time] |  | ['Nicoloff_1968_table_2:row35:col1', 'Nicoloff_1968_table_2:row35:col2', 'Nicoloff_1968_table_2:row35:col3', 'Nicoloff_1968_table_2:row35:col4', 'Nicoloff_1968_table_2:row35:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 101 L/h | ['Latif_2015:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 47 L | ['Inada_1975:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 54.4 L | ['Inada_1975:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -217,5 +211,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevothyroxine%5D%20Levothyroxine_Nicoloff1968_reference&body=Drug%3A%20levothyroxine%0ARecord%3A%20Levothyroxine_Nicoloff1968_reference%0APaper%3A%20Nicoloff_1968%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levothyroxine/Levothyroxine_Nicoloff1968_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevothyroxine%5D%20Levothyroxine_Nicoloff1968_reference&amp;body=Drug%3A%20levothyroxine%0ARecord%3A%20Levothyroxine_Nicoloff1968_reference%0APaper%3A%20Nicoloff_1968%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levothyroxine%2FLevothyroxine_Nicoloff1968_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 01:13 UTC</sub>

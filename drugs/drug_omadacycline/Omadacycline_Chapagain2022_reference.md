@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01A&quot;,&quot;href&quot;:&quot;atc/J01A.md&quot;},{&quot;label&quot;:&quot;omadacycline&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/&quot;},{&quot;label&quot;:&quot;Chapagain_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omadacycline_Chapagain2022_reference&quot;,&quot;label&quot;:&quot;Chapagain_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Singh_2024_CFU_mL&quot;,&quot;label&quot;:&quot;Singh_2024 \u00b7 CFU/mL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/pd_Singh_2024_CFU_mL.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_VanScoy_2020_change_in_the_log10_CFU_ml_from_baseline_at_24_&quot;,&quot;label&quot;:&quot;VanScoy_2020 \u00b7 change in the log10 CFU/ml from baseline at 24 h&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/pd_VanScoy_2020_change_in_the_log10_CFU_ml_from_baseline_at_24_.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Singh_2024_CFU_mL&quot;,&quot;label&quot;:&quot;Singh_2024 \u00b7 CFU/mL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/pd_Singh_2024_CFU_mL.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_VanScoy_2020_change_in_the_log10_CFU_ml_from_baseline_at_24_&quot;,&quot;label&quot;:&quot;VanScoy_2020 \u00b7 change in the log10 CFU/ml from baseline at 24 h&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omadacycline/pd_VanScoy_2020_change_in_the_log10_CFU_ml_from_baseline_at_24_.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # omadacycline — `Omadacycline_Chapagain2022_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> cross_check_disputed; x1_cross_check.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="omadacycline" model-id="Omadacycline_Chapagain2022_reference" status="needs_review" stale="false" population="simulated healthy adults" measured-compound="omadacycline" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="omadacycline" model-id="Omadacycline_Chapagain2022_reference" status="rejected" stale="false" population="simulated healthy adults" measured-compound="omadacycline" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Chapagain M, Pasipanodya JG, Athale S, Bernal C, Trammell R, Howe D et al. Omadacycline efficacy in the hollow fibre system model of pulmonary Mycobacterium avium complex and potency at clinically attainable doses. The Journal of antimicrobial chemotherapy 77(6):1694–1705 (2022).
@@ -23,30 +23,27 @@ Chapagain M, Pasipanodya JG, Athale S, Bernal C, Trammell R, Howe D et al. Omada
 
 ## Model
 
-**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference.svg" alt="Omadacycline_Chapagain2022_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 3 extracted.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_omadacycline v1_omadacycline v2_omadacycline q_omadacycline"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_omadacycline v1_omadacycline v2_omadacycline"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/h) | CL | 10.3 | L/h |
 | Central volume (L) | V1 | 21.1 | L |
 | Peripheral Volume 1 (L) | V2 | 79.9 | L |
-| dilution rate | Q | 0.12 | mL/min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,9 +53,9 @@ Chapagain M, Pasipanodya JG, Athale S, Bernal C, Trammell R, Howe D et al. Omada
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — omadacycline: CL 10.3 L/h, V1 21.1 L, V2 79.9 L, Q 0.12 mL/min.
+Extracted — omadacycline: CL 10.3 L/h, V1 21.1 L, V2 79.9 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[central volume].value`: this record has 21.1, the second reading 95.28; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | Clearance (L/h) | `Q22` · CL | 10.3 | L/h | 2.861e-06 | m3/s | l/h | exact (1) | dkac068-T4:row2:col1, dkac068-T4:row2:col2, dkac068-T4:row2:col3, dkac068-T4:row2:col4 |
 | Central volume (L) | `Q63` · V1 | 21.1 | L | 0.0211 | m3 | l | exact (1) | dkac068-T4:row3:col1, dkac068-T4:row3:col2, dkac068-T4:row3:col3, dkac068-T4:row3:col4 |
 | Peripheral Volume 1 (L) | `Q64` · V2 | 79.9 | L | 0.0799 | m3 | l | llm_confirmed (0.6) | dkac068-T4:row5:col1, dkac068-T4:row5:col2, dkac068-T4:row5:col3, dkac068-T4:row5:col4 |
-| dilution rate | `Q30` · Q | 0.12 | mL/min | 2e-09 | m3/s | L/h | review_gapfill (0.7) | Singh_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,7 +81,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - dropped duplicate Q22 ('Distributional clearance P2 (L/h)', value '21.3') — already have one for this compound
 - dropped duplicate Q64 ('Peripheral Volume 2 (L)', value '129.0') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=omadacycline
-- gap-filled Q30 (Q) from Singh_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell dkac068-T4:row6:col2 = '40 [fixed]'
@@ -125,26 +120,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['dkac068-T4:row2:col1', 'dkac068-T4:row2:col2', 'dkac068-T4:row2:col3', 'dkac068-T4:row2:col4'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Singh_2026:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['dkac068-T4:row3:col1', 'dkac068-T4:row3:col2', 'dkac068-T4:row3:col3', 'dkac068-T4:row3:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['dkac068-T4:row5:col1', 'dkac068-T4:row5:col2', 'dkac068-T4:row5:col3', 'dkac068-T4:row5:col4'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10.3 | ['dkac068-T4:row2:col1', 'dkac068-T4:row2:col2', 'dkac068-T4:row2:col3', 'dkac068-T4:row2:col4'] |
-| C8_topology | pass |  |  |  |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 10.3 L/h | ['dkac068-T4:row2:col1', 'dkac068-T4:row2:col2', 'dkac068-T4:row2:col3', 'dkac068-T4:row2:col4'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 21.1 L | ['dkac068-T4:row3:col1', 'dkac068-T4:row3:col2', 'dkac068-T4:row3:col3', 'dkac068-T4:row3:col4'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 79.9 L | ['dkac068-T4:row5:col1', 'dkac068-T4:row5:col2', 'dkac068-T4:row5:col3', 'dkac068-T4:row5:col4'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=omadacycline) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.5 (4 of 8 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (4 of 8 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -156,74 +138,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_modelica.zip" download>Omadacycline_Chapagain2022_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_fmi.zip" download>Omadacycline_Chapagain2022_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_matlab.zip" download>Omadacycline_Chapagain2022_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_matlab_simbio.zip" download>Omadacycline_Chapagain2022_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_sbml.zip" download>Omadacycline_Chapagain2022_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_cellml.zip" download>Omadacycline_Chapagain2022_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.5567 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0003 | kg |
-| input | model | `Cl` | 2.861e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0003014 | m3/kg |
-| input | model | `VdpPerKg` | 0.001141 | m3/kg |
-| input | model | `k12` | 2e-09 | m3/s |
-| input | model | `k21` | 2e-09 | m3/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Chapagain M, Pasipanodya JG, Athale S, Bernal C, Trammell R, Howe D et al. Omadacycline efficacy in the hollow fibre system model of pulmonary Mycobacterium avium complex and potency at clinically attainable doses. The Journal of antimicrobial chemotherapy 77(6):1694–1705 (2022). [doi:10.1093/jac/dkac068](https://doi.org/10.1093/jac/dkac068)
-
-**This record:** Pharmacolibrary, model `Omadacycline_Chapagain2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference>
-
-```bibtex
-@misc{pharmacolibrary_OmadacyclineChapagain2022reference,
-  title  = {{Pharmacolibrary model Omadacycline_Chapagain2022_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference},
-  note   = {Parameters from doi:10.1093/jac/dkac068},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: intravenous** — 300 mg infusion over 10 min, single dose. Doses in the paper: 300, 450 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference/Omadacycline_Chapagain2022_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Omadacycline_Chapagain2022_reference_params.json` · controls `Omadacycline_Chapagain2022_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bomadacycline%5D%20Omadacycline_Chapagain2022_reference&body=Drug%3A%20omadacycline%0ARecord%3A%20Omadacycline_Chapagain2022_reference%0APaper%3A%20Chapagain_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_omadacycline/Omadacycline_Chapagain2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bomadacycline%5D%20Omadacycline_Chapagain2022_reference&amp;body=Drug%3A%20omadacycline%0ARecord%3A%20Omadacycline_Chapagain2022_reference%0APaper%3A%20Chapagain_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_omadacycline%2FOmadacycline_Chapagain2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:01 UTC</sub>

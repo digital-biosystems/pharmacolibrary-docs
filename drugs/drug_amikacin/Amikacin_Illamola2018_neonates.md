@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only volume was extracted — no clearance.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="amikacin" model-id="Amikacin_Illamola2018_neonates" status="needs_review" stale="false" population="pediatric patients" measured-compound="amikacin" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,18 +23,19 @@ Illamola SM, Sherwin CM, van Hasselt JGC. Clinical Pharmacokinetics of Amikacin 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_amikacin q_amikacin"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_amikacin q_amikacin v_amikacin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vp (L) | V2 | 0.833 | L |
 | Q (L/h) | Q | 0.415 | L/h |
+| V (L) | V | 4.99 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Illamola2018_neonates/Amikacin_Illamola2018_neonates_provenance.json" list="off"></dbs-provenance></details>
 
@@ -44,15 +45,15 @@ Illamola SM, Sherwin CM, van Hasselt JGC. Clinical Pharmacokinetics of Amikacin 
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
 ### Reviewer guidance
 
-**Only volume was extracted — no clearance.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — amikacin: V2 0.833 L, Q 0.415 L/h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Alqahtani_2018) cannot stand in for this paper's evidence. Extracted — amikacin: V2 0.833 L, Q 0.415 L/h, V 4.99 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has amikacin, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -64,6 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | Vp (L) | `Q64` · V2 | 0.833 | L | 0.000833 | m3 | l | exact (1) | Illamola_2018_table_4:row0:col6, Illamola_2018_table_4:row0:col7, Illamola_2018_table_4:row5:col7 |
 | Q (L/h) | `Q30` · Q | 0.415 | L/h | 1.153e-07 | m3/s | l/h | exact (1) | Illamola_2018_table_4:row0:col9, Illamola_2018_table_4:row5:col8 |
+| V (L) | `Q61` · V | 4.99 | L | 0.00499 | m3 | L | review_gapfill (0.7) | Alqahtani_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,6 +85,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=amikacin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'neonates' subgroup of Illamola_2018 (paper reports 4 populations: children (burns), children/adolescents, infants/children/adolescents, neonates)
+- gap-filled Q61 (V) from Alqahtani_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - transposed table Illamola_2018_table_4: logical view retains original source coordinates
@@ -122,9 +125,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Illamola_2018_table_4:row0:col2', 'Illamola_2018_table_4:row1:col2', 'Illamola_2018_table_4:row2:col2', 'Illamola_2018_table_4:row3:col2', 'Illamola_2018_table_4:row5:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Illamola_2018_table_4:row0:col9', 'Illamola_2018_table_4:row5:col8'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Alqahtani_2018:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Illamola_2018_table_4:row0:col6', 'Illamola_2018_table_4:row0:col7', 'Illamola_2018_table_4:row5:col7'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Illamola_2018_table_4:row0:col4', 'Illamola_2018_table_4:row1:col4', 'Illamola_2018_table_4:row2:col4', 'Illamola_2018_table_4:row3:col4', 'Illamola_2018_table_4:row5:col4'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 4.99 L | ['Alqahtani_2018:review'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 0.833 L | ['Illamola_2018_table_4:row0:col6', 'Illamola_2018_table_4:row0:col7', 'Illamola_2018_table_4:row5:col7'] |
 
 <details class="legend">
@@ -158,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamikacin%5D%20Amikacin_Illamola2018_neonates&body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Illamola2018_neonates%0APaper%3A%20Illamola_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amikacin/Amikacin_Illamola2018_neonates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamikacin%5D%20Amikacin_Illamola2018_neonates&amp;body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Illamola2018_neonates%0APaper%3A%20Illamola_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amikacin%2FAmikacin_Illamola2018_neonates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 10:37 UTC</sub>

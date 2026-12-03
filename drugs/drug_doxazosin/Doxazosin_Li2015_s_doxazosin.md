@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02C&quot;,&quot;href&quot;:&quot;atc/C02C.md&quot;},{&quot;label&quot;:&quot;doxazosin&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/&quot;},{&quot;label&quot;:&quot;Li_2015 \u00b7 s_doxazosin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxazosin_Kaye1986_man&quot;,&quot;label&quot;:&quot;Kaye_1986_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_man.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Kaye1986_rat&quot;,&quot;label&quot;:&quot;Kaye_1986_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_rat.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Young1988_reference&quot;,&quot;label&quot;:&quot;Young_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Young1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_unknown2023_reference&quot;,&quot;label&quot;:&quot;unknown_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_unknown2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vincent_1983_SBP&quot;,&quot;label&quot;:&quot;Vincent_1983 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Vincent_1983_SBP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Meredith_1988_SBP&quot;,&quot;label&quot;:&quot;Meredith_1988 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Meredith_1988_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Reid_1990_SBP&quot;,&quot;label&quot;:&quot;Reid_1990 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Reid_1990_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxazosin_Kaye1986_man&quot;,&quot;label&quot;:&quot;Kaye_1986_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_man.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Kaye1986_rat&quot;,&quot;label&quot;:&quot;Kaye_1986_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_rat.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Young1988_reference&quot;,&quot;label&quot;:&quot;Young_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Young1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vincent_1983_SBP&quot;,&quot;label&quot;:&quot;Vincent_1983 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Vincent_1983_SBP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Meredith_1988_SBP&quot;,&quot;label&quot;:&quot;Meredith_1988 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Meredith_1988_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Reid_1990_SBP&quot;,&quot;label&quot;:&quot;Reid_1990 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Reid_1990_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> No value for doxazosin's clearance, volume of distribution and absorption lag time — all 13 extracted parameters describe (+)-(S)-doxazosin and doxazosin enantiomers, not doxazosin; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="doxazosin" model-id="Doxazosin_Li2015_s_doxazosin" status="model_quarantined" stale="false" population="rats" measured-compound="doxazosin enantiomers" parameterization="apparent" topology="1C"></div>
 
@@ -27,13 +27,13 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 13 extracted.  
+**Parameters:** 12 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_s_doxazosin t1_2z_s_doxazosin tmax_s_doxazosin cmax_s_doxazosin auct_s_doxazosin auc_s_doxazosin mrt_s_doxazosin v_f_s_doxazosin cl_f_s_doxazosin fab_s_doxazosin cl_s_doxazosin vss_s_doxazosin kabs_doxazosin_enantiomers"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_s_doxazosin t1_2z_s_doxazosin tmax_s_doxazosin cmax_s_doxazosin auct_s_doxazosin auc_s_doxazosin mrt_s_doxazosin v_f_s_doxazosin cl_f_s_doxazosin fab_s_doxazosin cl_s_doxazosin vss_s_doxazosin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -49,13 +49,12 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 | F | Fab | 60.9 |  |
 | Cl (mL/min/kg) | CL | 14.8 | mL/min/kg |
 | Vss (mL/kg) | Vss | 2214 | mL/kg |
-| ka | kabs | 0.077 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Li2015_s_doxazosin/Doxazosin_Li2015_s_doxazosin_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.882). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.941). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,11 +64,11 @@ Li Q, Kong D, Du Q, Zhao J, Zhen Y, Li T et al. Enantioselective pharmacokinetic
 
 ### Reviewer guidance
 
-**No value for doxazosin's clearance, volume of distribution and absorption lag time — all 13 extracted parameters describe (+)-(S)-doxazosin and doxazosin enantiomers, not doxazosin; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations (+1 more).**
 
-The model was built, but doxazosin's clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — (+)-(S)-doxazosin: kel 0.006 1/min, t1/2z 120 min, tmax 125 min, Cmax 236 ng/mL, AUCt 9.03e+04 min×ng/mL, AUC∞ 9.16e+04 min×ng/mL, MRT 272 min, V/F 6.17e+03 mL/kg, … (+4); doxazosin enantiomers: kabs 0.077 h-1.
+None of the extracted parameters is doxazosin's own; they describe (+)-(S)-doxazosin. Extracted — (+)-(S)-doxazosin: kel 0.006 1/min, t1/2z 120 min, tmax 125 min, Cmax 236 ng/mL, AUCt 9.03e+04 min×ng/mL, AUC∞ 9.16e+04 min×ng/mL, MRT 272 min, V/F 6.17e+03 mL/kg, … (+4).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has doxazosin enantiomers, the second reading doxazosin; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has doxazosin enantiomers, the second reading doxazosin. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -89,7 +88,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | F | `Q40` · Fab | 60.9 |  |  |  |  | exact (1) | Li_2015_table_1:row10:col4 |
 | Cl (mL/min/kg) | `Q22` · CL | 14.8 | mL/min/kg | 1.727e-05 | m3/s | ml/(min·kg) | exact (1) | Li_2015_table_3:row7:col2, Li_2015_table_3:row7:col4 |
 | Vss (mL/kg) | `Q65` · Vss | 2214 | mL/kg | 0.155 | m3 | ml/kg | exact (1) | Li_2015_table_3:row8:col2, Li_2015_table_3:row8:col4 |
-| ka | `Q49` · kabs | 0.077 | h-1 | 2.139e-05 | 1/s | 1/h | review_gapfill (0.7) | unknown_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -112,7 +110,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'doxazosin enantiomers' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from unknown_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - table tab_1: unparsed_numeric_cell
@@ -129,14 +126,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.882 (15/17 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.941 (16/17 fields) | 1 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `screen.dose_compound` | doxazosin enantiomers | doxazosin | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | doxazosin enantiomers | doxazosin | mismatch |
 
 </details>
 
@@ -157,7 +153,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Li_2015_table_1:row9:col2', 'Li_2015_table_1:row9:col4'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Li_2015_table_1:row3:col2', 'Li_2015_table_1:row3:col4', 'Li_2015_table_3:row2:col2', 'Li_2015_table_3:row2:col4'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Li_2015_table_1:row0:col2', 'Li_2015_table_1:row0:col4', 'Li_2015_table_3:row0:col2', 'Li_2015_table_3:row0:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['unknown_2023:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Li_2015_table_1:row6:col2', 'Li_2015_table_1:row6:col4', 'Li_2015_table_3:row5:col2', 'Li_2015_table_3:row5:col4'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Li_2015_table_1:row2:col2', 'Li_2015_table_1:row2:col4'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Li_2015_table_1:row1:col2', 'Li_2015_table_3:row1:col2', 'Li_2015_table_3:row1:col4'] |
@@ -172,19 +167,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 53.2 |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 110.5 |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.941 (16 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.941 | cross-check contradicted by a second reader: verdict disputed; agreement 0.941 (16 of 17 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 53.2 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped | 110.5 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -217,5 +212,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdoxazosin%5D%20Doxazosin_Li2015_s_doxazosin&body=Drug%3A%20doxazosin%0ARecord%3A%20Doxazosin_Li2015_s_doxazosin%0APaper%3A%20Li_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_doxazosin/Doxazosin_Li2015_s_doxazosin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxazosin%5D%20Doxazosin_Li2015_s_doxazosin&amp;body=Drug%3A%20doxazosin%0ARecord%3A%20Doxazosin_Li2015_s_doxazosin%0APaper%3A%20Li_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxazosin%2FDoxazosin_Li2015_s_doxazosin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 10:28 UTC</sub>

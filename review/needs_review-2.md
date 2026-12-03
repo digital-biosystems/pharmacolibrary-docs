@@ -1,32 +1,20 @@
 <div class="pk-crumbs" data-crumbs='[{"label":"Curator queue","href":"review/README.md"},{"label":"Needs review"}]'></div>
 
 
-## Needs review (3120) · rows 1201–2400 of 3120
+## Needs review (3150) · rows 1201–2400 of 3150
 
 Incomplete, inconsistent or implausible extraction, or a failed replication.
 
 | Drug | Record | Status | Second reading |
 |---|---|---|---|
-| [fexofenadine](/drugs/drug_fexofenadine/) | [Olsén_2006 · reference](/drugs/drug_fexofenadine/Fexofenadine_Olsn2006_reference.md) | needs_review | partial |
-| [Fexofenadine](/drugs/toxin_fexofenadine/) | [Batool_2025 · reference](/drugs/toxin_fexofenadine/Fexofenadine_Batool2025_reference.md) | needs_review | partial |
-| [Fexofenadine](/drugs/toxin_fexofenadine/) | [Kaur_2020 · reference](/drugs/toxin_fexofenadine/Fexofenadine_Kaur2020_reference.md) | needs_review | partial |
-| [Fexofenadine](/drugs/toxin_fexofenadine/) | [Molimard_2004 · reference](/drugs/toxin_fexofenadine/Fexofenadine_Molimard2004_reference.md) | needs_review | partial |
-| [Fexofenadine](/drugs/toxin_fexofenadine/) | [Pego_2026 · reference](/drugs/toxin_fexofenadine/Fexofenadine_Pego2026_reference.md) | needs_review | confirmed |
-| [Fexofenadine](/drugs/toxin_fexofenadine/) | [Wilson_2017 · reference](/drugs/toxin_fexofenadine/Fexofenadine_Wilson2017_reference.md) | needs_review | partial |
-| [fibrinogen, human](/drugs/drug_fibrinogen_human/) | [Khayat_2023 · reference](/drugs/drug_fibrinogen_human/FibrinogenHuman_Khayat2023_reference.md) | needs_review | partial |
-| [fibrinogen, human](/drugs/drug_fibrinogen_human/) | [van_2026 · reference](/drugs/drug_fibrinogen_human/FibrinogenHuman_van2026_reference.md) | needs_review | partial |
-| [fimasartan](/drugs/drug_fimasartan/) | [Kim_2014_2 · estimate](/drugs/drug_fimasartan/Fimasartan_Kim2014v2_estimate.md) | needs_review | confirmed |
-| [Finasteride](/drugs/toxin_finasteride/) | [Mady_2017 · fin](/drugs/toxin_finasteride/Finasteride_Mady2017_fin.md) | needs_review | confirmed |
-| [Finasteride](/drugs/toxin_finasteride/) | [Mady_2017 · fin_dm_cyd](/drugs/toxin_finasteride/Finasteride_Mady2017_fin_dm_cyd.md) | needs_review | confirmed |
-| [Finasteride](/drugs/toxin_finasteride/) | [Steiner_1996 · reference](/drugs/toxin_finasteride/Finasteride_Steiner1996_reference.md) | needs_review | partial |
-| [flecainide](/drugs/drug_flecainide/) | [Doki_2006 · reference](/drugs/drug_flecainide/Flecainide_Doki2006_reference.md) | needs_review | partial |
-| [flecainide](/drugs/drug_flecainide/) | [Sällström_2014 · reference](/drugs/drug_flecainide/Flecainide_Sllstrm2014_reference.md) | needs_review | confirmed |
 | [Flecainide](/drugs/toxin_flecainide/) | [Dimas_2005 · reference](/drugs/toxin_flecainide/Flecainide_Dimas2005_reference.md) | needs_review | unchecked |
 | [Flecainide](/drugs/toxin_flecainide/) | [Ohmura_2001 · dose_mg_kg_4](/drugs/toxin_flecainide/Flecainide_Ohmura2001_dose_mg_kg_4.md) | needs_review | unchecked |
 | [Flecainide](/drugs/toxin_flecainide/) | [Ohmura_2001 · dose_mg_kg_6](/drugs/toxin_flecainide/Flecainide_Ohmura2001_dose_mg_kg_6.md) | needs_review | unchecked |
 | [Flecainide](/drugs/toxin_flecainide/) | [Otani_2024 · reference](/drugs/toxin_flecainide/Flecainide_Otani2024_reference.md) | needs_review | unchecked |
 | [flomoxef](/drugs/drug_flomoxef/) | [Darlow_2022_2 · reference](/drugs/drug_flomoxef/Flomoxef_Darlow2022v2_reference.md) | needs_review | partial |
+| [flomoxef](/drugs/drug_flomoxef/) | [Kusumoto_2024 · reference](/drugs/drug_flomoxef/Flomoxef_Kusumoto2024_reference.md) | needs_review | partial |
 | [flomoxef](/drugs/drug_flomoxef/) | [Obata_1987 · reference](/drugs/drug_flomoxef/Flomoxef_Obata1987_reference.md) | needs_review | partial |
+| [fluconazole](/drugs/drug_fluconazole/) | [Matsuno_2024 · reference](/drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md) | needs_review | partial |
 | [fluconazole](/drugs/drug_fluconazole/) | [Vuong_2026 · reference](/drugs/drug_fluconazole/Fluconazole_Vuong2026_reference.md) | needs_review | partial |
 | [Fluconazole](/drugs/toxin_fluconazole/) | [Adamiszak_2025 · reference](/drugs/toxin_fluconazole/Fluconazole_Adamiszak2025_reference.md) | needs_review | unchecked |
 | [Fluconazole](/drugs/toxin_fluconazole/) | [Bury_2021 · reference](/drugs/toxin_fluconazole/Fluconazole_Bury2021_reference.md) | needs_review | unchecked |
@@ -48,6 +36,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Flucytosine](/drugs/toxin_flucytosine/) | [Rault_1975 · reference](/drugs/toxin_flucytosine/Flucytosine_Rault1975_reference.md) | needs_review | unchecked |
 | [Flucytosine](/drugs/toxin_flucytosine/) | [Stott_2023 · reference](/drugs/toxin_flucytosine/Flucytosine_Stott2023_reference.md) | needs_review | unchecked |
 | [Fludarabine](/drugs/toxin_fludarabine/) | [Varela-González-Aller_2025 · reference](/drugs/toxin_fludarabine/Fludarabine_VarelaGonzlezAller2025_reference.md) | needs_review | partial |
+| [fludrocortisone](/drugs/drug_fludrocortisone/) | [Hamitouche_2017 · reference](/drugs/drug_fludrocortisone/Fludrocortisone_Hamitouche2017_reference.md) | needs_review | confirmed |
 | [flumequine](/drugs/drug_flumequine/) | [Anadón_2008 · reference](/drugs/drug_flumequine/Flumequine_Anadn2008_reference.md) | needs_review | partial |
 | [flunitrazepam](/drugs/drug_flunitrazepam/) | [Kangas_1982 · reference](/drugs/drug_flunitrazepam/Flunitrazepam_Kangas1982_reference.md) | needs_review | partial |
 | [Flunitrazepam](/drugs/toxin_flunitrazepam/) | [Boxenbaum_1978 · reference](/drugs/toxin_flunitrazepam/Flunitrazepam_Boxenbaum1978_reference.md) | needs_review | confirmed |
@@ -82,8 +71,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Flutamide](/drugs/toxin_flutamide/) | [Xu_1999 · reference](/drugs/toxin_flutamide/Flutamide_Xu1999_reference.md) | needs_review | confirmed |
 | [fluticasone](/drugs/drug_fluticasone/) | [Mehta_2020 · reference](/drugs/drug_fluticasone/Fluticasone_Mehta2020_reference.md) | needs_review | partial |
 | [fluticasone](/drugs/drug_fluticasone/) | [Möllmann_1998 · reference](/drugs/drug_fluticasone/Fluticasone_Mllmann1998_reference.md) | needs_review | partial |
-| [fluticasone](/drugs/drug_fluticasone/) | [Rebello_2026 · reference](/drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md) | needs_review | partial |
-| [fluvoxamine](/drugs/drug_fluvoxamine/) | [Yan_2026 · reference](/drugs/drug_fluvoxamine/Fluvoxamine_Yan2026_reference.md) | needs_review | partial |
 | [Fluvoxamine](/drugs/toxin_fluvoxamine/) | [Burhanuddin_2022 · gestational_week_gw](/drugs/toxin_fluvoxamine/Fluvoxamine_Burhanuddin2022_gestational_week_gw.md) | needs_review | partial |
 | [Fluvoxamine](/drugs/toxin_fluvoxamine/) | [Yan_2026_2 · reference](/drugs/toxin_fluvoxamine/Fluvoxamine_Yan2026v2_reference.md) | needs_review | confirmed |
 | [fomepizole](/drugs/drug_fomepizole/) | [Wallemacq_2004 · reference](/drugs/drug_fomepizole/Fomepizole_Wallemacq2004_reference.md) | needs_review | partial |
@@ -123,6 +110,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Furan](/drugs/toxin_furan/) | [Thuita_2015 · reference](/drugs/toxin_furan/Furan_Thuita2015_reference.md) | needs_review | unchecked |
 | [furosemide](/drugs/drug_furosemide/) | [El-Sayed_1981 · reference](/drugs/drug_furosemide/Furosemide_ElSayed1981_reference.md) | needs_review | partial |
 | [furosemide](/drugs/drug_furosemide/) | [Hornik_2025 · reference](/drugs/drug_furosemide/Furosemide_Hornik2025_reference.md) | needs_review | partial |
+| [furosemide](/drugs/drug_furosemide/) | [Kodati_2017 · reference](/drugs/drug_furosemide/Furosemide_Kodati2017_reference.md) | needs_review | partial |
 | [furosemide](/drugs/drug_furosemide/) | [Randell_2026 · reference](/drugs/drug_furosemide/Furosemide_Randell2026_reference.md) | needs_review | confirmed |
 | [furosemide](/drugs/drug_furosemide/) | [Vert_1982 · reference](/drugs/drug_furosemide/Furosemide_Vert1982_reference.md) | needs_review | partial |
 | [Fusaric Acid](/drugs/toxin_fusaric_acid/) | [Stack_2014 · reference](/drugs/toxin_fusaric_acid/FusaricAcid_Stack2014_reference.md) | needs_review | unchecked |
@@ -169,8 +157,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Gemfibrozil](/drugs/toxin_gemfibrozil/) | [Jeong_2015 · reference](/drugs/toxin_gemfibrozil/Gemfibrozil_Jeong2015_reference.md) | needs_review | partial |
 | [Gemfibrozil](/drugs/toxin_gemfibrozil/) | [Tran_2020 · reference](/drugs/toxin_gemfibrozil/Gemfibrozil_Tran2020_reference.md) | needs_review | partial |
 | [Gemfibrozil](/drugs/toxin_gemfibrozil/) | [Zahir_2025 · reference](/drugs/toxin_gemfibrozil/Gemfibrozil_Zahir2025_reference.md) | needs_review | unchecked |
-| [Ginkgo folium](/drugs/drug_ginkgo_folium/) | [Chen_2007 · reference](/drugs/drug_ginkgo_folium/GinkgoFolium_Chen2007_reference.md) | needs_review | partial |
 | [glasdegib](/drugs/drug_glasdegib/) | [Shaik_2021 · reference](/drugs/drug_glasdegib/Glasdegib_Shaik2021_reference.md) | needs_review | partial |
+| [glibenclamide](/drugs/drug_glibenclamide/) | [Rambiritch_2016_2 · final_final_two_compartment_model_estimate](/drugs/drug_glibenclamide/Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m.md) | needs_review | confirmed |
 | [glimepiride](/drugs/drug_glimepiride/) | [Yoo_2020_2 · reference](/drugs/drug_glimepiride/Glimepiride_Yoo2020v2_reference.md) | needs_review | partial |
 | [Glipizide](/drugs/toxin_glipizide/) | [Badran_2022 · glp_cs_dl1_tdf](/drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl1_tdf.md) | needs_review | partial |
 | [Glipizide](/drugs/toxin_glipizide/) | [Badran_2022 · glp_cs_dl3_tdf](/drugs/toxin_glipizide/Glipizide_Badran2022_glp_cs_dl3_tdf.md) | needs_review | partial |
@@ -178,8 +166,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Glipizide](/drugs/toxin_glipizide/) | [Badran_2022 · oral_glp](/drugs/toxin_glipizide/Glipizide_Badran2022_oral_glp.md) | needs_review | unchecked |
 | [Glipizide](/drugs/toxin_glipizide/) | [Balant_1973 · reference](/drugs/toxin_glipizide/Glipizide_Balant1973_reference.md) | needs_review | partial |
 | [Glipizide](/drugs/toxin_glipizide/) | [Niemi_2001 · reference](/drugs/toxin_glipizide/Glipizide_Niemi2001_reference.md) | needs_review | partial |
-| [glucose](/drugs/drug_glucose/) | [Hwang_2020 · reference](/drugs/drug_glucose/Glucose_Hwang2020_reference.md) | needs_review | partial |
-| [glucose](/drugs/drug_glucose/) | [Janus_2025 · reference](/drugs/drug_glucose/Glucose_Janus2025_reference.md) | needs_review | partial |
 | [Glutathione](/drugs/toxin_glutathione/) | [Coradduzza_2026 · reference](/drugs/toxin_glutathione/Glutathione_Coradduzza2026_reference.md) | needs_review | unchecked |
 | [Glycolic acid](/drugs/toxin_glycolic_acid/) | [Gabow_1986 · reference](/drugs/toxin_glycolic_acid/GlycolicAcid_Gabow1986_reference.md) | needs_review | unchecked |
 | [Glycolic acid](/drugs/toxin_glycolic_acid/) | [Ingabire_2024 · reference](/drugs/toxin_glycolic_acid/GlycolicAcid_Ingabire2024_reference.md) | needs_review | unchecked |
@@ -193,6 +179,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Griseofulvin](/drugs/toxin_griseofulvin/) | [Wei_2008 · reference](/drugs/toxin_griseofulvin/Griseofulvin_Wei2008_reference.md) | needs_review | partial |
 | [Guaifenesin](/drugs/toxin_guaifenesin/) | [Thompson_2016 · reference](/drugs/toxin_guaifenesin/Guaifenesin_Thompson2016_reference.md) | needs_review | unchecked |
 | [guselkumab](/drugs/drug_guselkumab/) | [Chen_2022 · reference](/drugs/drug_guselkumab/Guselkumab_Chen2022_reference.md) | needs_review | partial |
+| [guselkumab](/drugs/drug_guselkumab/) | [Rodríguez-Fernández_2022 · reference](/drugs/drug_guselkumab/Guselkumab_RodrguezFernndez2022_reference.md) | needs_review | confirmed |
 | [haloperidol](/drugs/drug_haloperidol/) | [Yukawa_2002 · reference](/drugs/drug_haloperidol/Haloperidol_Yukawa2002_reference.md) | needs_review | partial |
 | [Haloperidol](/drugs/toxin_haloperidol/) | [Alasmari_2022 · value](/drugs/toxin_haloperidol/Haloperidol_Alasmari2022_value.md) | needs_review | partial |
 | [Haloperidol](/drugs/toxin_haloperidol/) | [Holley_1983 · reference](/drugs/toxin_haloperidol/Haloperidol_Holley1983_reference.md) | needs_review | partial |
@@ -200,7 +187,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Haloperidol](/drugs/toxin_haloperidol/) | [Li_2022 · final](/drugs/toxin_haloperidol/Haloperidol_Li2022_final.md) | needs_review | confirmed |
 | [Haloperidol](/drugs/toxin_haloperidol/) | [Li_2022 · reference](/drugs/toxin_haloperidol/Haloperidol_Li2022_reference.md) | needs_review | unchecked |
 | [Halothane](/drugs/toxin_halothane/) | [Yu_2001 · reference](/drugs/toxin_halothane/Halothane_Yu2001_reference.md) | needs_review | partial |
-| [heparin](/drugs/drug_heparin/) | [Gouin-Thibault_2024 · reference](/drugs/drug_heparin/Heparin_GouinThibault2024_reference.md) | needs_review | unchecked |
 | [Heparin](/drugs/toxin_heparin/) | [Diepstraten_2023 · reference](/drugs/toxin_heparin/Heparin_Diepstraten2023_reference.md) | needs_review | unchecked |
 | [Heparin](/drugs/toxin_heparin/) | [Edrich_2015 · female_only_subgroup_f](/drugs/toxin_heparin/Heparin_Edrich2015_female_only_subgroup_f.md) | needs_review | unchecked |
 | [Heparin](/drugs/toxin_heparin/) | [Edrich_2015 · male_only_subgroup_m](/drugs/toxin_heparin/Heparin_Edrich2015_male_only_subgroup_m.md) | needs_review | unchecked |
@@ -214,9 +200,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Hexobarbital](/drugs/toxin_hexobarbital/) | [Svendsen_1976 · hexobarbital](/drugs/toxin_hexobarbital/Hexobarbital_Svendsen1976_hexobarbital.md) | needs_review | partial |
 | [Hexobarbital](/drugs/toxin_hexobarbital/) | [Svendsen_1976 · plasma_half_life_sulphadimidine](/drugs/toxin_hexobarbital/Hexobarbital_Svendsen1976_plasma_half_life_sulphadimidine.md) | needs_review | partial |
 | [hyaluronic acid](/drugs/drug_hyaluronic_acid/) | [Lebel_1989 · reference](/drugs/drug_hyaluronic_acid/HyaluronicAcid_Lebel1989_reference.md) | needs_review | partial |
-| [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Beermann_1977 · 50_mg_hct](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1977_50_mg_hct.md) | needs_review | partial |
-| [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Beermann_1977 · 75_mg_hct](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1977_75_mg_hct.md) | needs_review | partial |
-| [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Beermann_1977 · t2_5_mg_hct_25_mg_hct](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Beermann1977_t2_5_mg_hct_25_mg_hct.md) | needs_review | partial |
+| [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Prichard_1985 · reference](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Prichard1985_reference.md) | needs_review | confirmed |
 | [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Yu_2015 · hctz_30_mg_kg_mean](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Yu2015_hctz_30_mg_kg_mean.md) | needs_review | partial |
 | [hydrochlorothiazide](/drugs/drug_hydrochlorothiazide/) | [Yu_2015 · tel_4_mg_kg_mean](/drugs/drug_hydrochlorothiazide/Hydrochlorothiazide_Yu2015_tel_4_mg_kg_mean.md) | needs_review | partial |
 | [Hydrochlorothiazide](/drugs/toxin_hydrochlorothiazide/) | [Chen_2024 · reference](/drugs/toxin_hydrochlorothiazide/Hydrochlorothiazide_Chen2024_reference.md) | needs_review | unchecked |
@@ -239,12 +223,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Balevic_2022 · second](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Balevic2022_second.md) | needs_review | partial |
 | [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Balevic_2022 · third](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Balevic2022_third.md) | needs_review | partial |
 | [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Shimizu_2023 · reference](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Shimizu2023_reference.md) | needs_review | confirmed |
-| [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Yang_2025 · reference](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Yang2025_reference.md) | needs_review | confirmed |
-| [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Zahr_2021 · covid_19f](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Zahr2021_covid_19f.md) | needs_review | confirmed |
 | [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Zahr_2021 · estimate](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Zahr2021_estimate.md) | needs_review | partial |
-| [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Zahr_2021 · healthy](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Zahr2021_healthy.md) | needs_review | confirmed |
-| [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Zahr_2021 · lupusa](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Zahr2021_lupusa.md) | needs_review | confirmed |
-| [hydroxychloroquine](/drugs/drug_hydroxychloroquine/) | [Zahr_2021 · malariad](/drugs/drug_hydroxychloroquine/Hydroxychloroquine_Zahr2021_malariad.md) | needs_review | confirmed |
 | [Hydroxychloroquine](/drugs/toxin_hydroxychloroquine/) | [Alqahtani_2023 · 1988_vol_1_wk_1](/drugs/toxin_hydroxychloroquine/Hydroxychloroquine_Alqahtani2023_1988_vol_1_wk_1.md) | needs_review | confirmed |
 | [Hydroxychloroquine](/drugs/toxin_hydroxychloroquine/) | [Alqahtani_2023 · 1988_vol_1_wk_4](/drugs/toxin_hydroxychloroquine/Hydroxychloroquine_Alqahtani2023_1988_vol_1_wk_4.md) | needs_review | confirmed |
 | [Hydroxychloroquine](/drugs/toxin_hydroxychloroquine/) | [Alqahtani_2023 · 1988_vol_2_wk_1](/drugs/toxin_hydroxychloroquine/Hydroxychloroquine_Alqahtani2023_1988_vol_2_wk_1.md) | needs_review | confirmed |
@@ -291,8 +270,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Ibuprofen](/drugs/toxin_ibuprofen/) | [Yang_2019 · reference](/drugs/toxin_ibuprofen/Ibuprofen_Yang2019_reference.md) | needs_review | unchecked |
 | [Ibuprofen](/drugs/toxin_ibuprofen/) | [Zhou_2014 · reference](/drugs/toxin_ibuprofen/Ibuprofen_Zhou2014_reference.md) | needs_review | unchecked |
 | [idarubicin](/drugs/drug_idarubicin/) | [Looby_1997 · reference](/drugs/drug_idarubicin/Idarubicin_Looby1997_reference.md) | needs_review | partial |
+| [ifosfamide](/drugs/drug_ifosfamide/) | [Valentin_2023 · reference](/drugs/drug_ifosfamide/Ifosfamide_Valentin2023_reference.md) | needs_review | partial |
 | [Ifosfamide](/drugs/toxin_ifosfamide/) | [Madrigal-Bujaidar_2019 · reference](/drugs/toxin_ifosfamide/Ifosfamide_MadrigalBujaidar2019_reference.md) | needs_review | unchecked |
-| [imatinib](/drugs/drug_imatinib/) | [Garrett_2023 · reference](/drugs/drug_imatinib/Imatinib_Garrett2023_reference.md) | needs_review | confirmed |
 | [Imipenem](/drugs/toxin_imipenem/) | [Feng_2026 · initial_value](/drugs/toxin_imipenem/Imipenem_Feng2026_initial_value.md) | needs_review | unchecked |
 | [Imipenem](/drugs/toxin_imipenem/) | [Feng_2026 · mild_ri](/drugs/toxin_imipenem/Imipenem_Feng2026_mild_ri.md) | needs_review | unchecked |
 | [Imipenem](/drugs/toxin_imipenem/) | [Feng_2026 · moderate_ri](/drugs/toxin_imipenem/Imipenem_Feng2026_moderate_ri.md) | needs_review | unchecked |
@@ -309,9 +288,9 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Imipramine](/drugs/toxin_imipramine/) | [Bergstrom_1992 · reference](/drugs/toxin_imipramine/Imipramine_Bergstrom1992_reference.md) | needs_review | unchecked |
 | [indacaterol](/drugs/drug_indacaterol/) | [Jiang_2015 · reference](/drugs/drug_indacaterol/Indacaterol_Jiang2015_reference.md) | needs_review | partial |
 | [indinavir](/drugs/drug_indinavir/) | [Kappelhoff_2005 · reference](/drugs/drug_indinavir/Indinavir_Kappelhoff2005_reference.md) | needs_review | partial |
-| [indocyanine green](/drugs/drug_indocyanine_green/) | [Middleton_1989 · reference](/drugs/drug_indocyanine_green/IndocyanineGreen_Middleton1989_reference.md) | needs_review | partial |
 | [indometacin](/drugs/drug_indometacin/) | [Smyth_2004 · original_dataset](/drugs/drug_indometacin/Indometacin_Smyth2004_original_dataset.md) | needs_review | partial |
 | [indometacin](/drugs/drug_indometacin/) | [Smyth_2004_2 · original_dataset](/drugs/drug_indometacin/Indometacin_Smyth2004v2_original_dataset.md) | needs_review | confirmed |
+| [infliximab](/drugs/drug_infliximab/) | [Little_2022 · reference](/drugs/drug_infliximab/Infliximab_Little2022_reference.md) | needs_review | partial |
 | [Infliximab](/drugs/toxin_infliximab/) | [Clemente-Bautista_2024 · reference](/drugs/toxin_infliximab/Infliximab_ClementeBautista2024_reference.md) | needs_review | unchecked |
 | [Infliximab](/drugs/toxin_infliximab/) | [Hemperly_2025 · reference](/drugs/toxin_infliximab/Infliximab_Hemperly2025_reference.md) | needs_review | unchecked |
 | [Infliximab](/drugs/toxin_infliximab/) | [Homšek_2026 · reference](/drugs/toxin_infliximab/Infliximab_Homek2026_reference.md) | needs_review | unchecked |
@@ -353,6 +332,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Iron](/drugs/toxin_iron/) | [Fan_2025 · reference](/drugs/toxin_iron/Iron_Fan2025_reference.md) | needs_review | unchecked |
 | [Iron](/drugs/toxin_iron/) | [Landschulz_1985 · reference](/drugs/toxin_iron/Iron_Landschulz1985_reference.md) | needs_review | unchecked |
 | [Iron](/drugs/toxin_iron/) | [Zhang_2022 · reference](/drugs/toxin_iron/Iron_Zhang2022_reference.md) | needs_review | unchecked |
+| [isatuximab](/drugs/drug_isatuximab/) | [Fau_2020 · reference](/drugs/drug_isatuximab/Isatuximab_Fau2020_reference.md) | needs_review | partial |
+| [isatuximab](/drugs/drug_isatuximab/) | [Koiwai_2021 · reference](/drugs/drug_isatuximab/Isatuximab_Koiwai2021_reference.md) | needs_review | unchecked |
 | [isavuconazole](/drugs/drug_isavuconazole/) | [Kovanda_2016 · dimorphic_fungi](/drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_dimorphic_fungi.md) | needs_review | confirmed |
 | [isavuconazole](/drugs/drug_isavuconazole/) | [Kovanda_2016 · ia_with_renal_impairment](/drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_ia_with_renal_impairment.md) | needs_review | confirmed |
 | [isavuconazole](/drugs/drug_isavuconazole/) | [Kovanda_2016 · im](/drugs/drug_isavuconazole/Isavuconazole_Kovanda2016_im.md) | needs_review | confirmed |
@@ -373,12 +354,11 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Isoniazid](/drugs/toxin_isoniazid/) | [Yunivita_2024 · no_delayed_culture_conversion](/drugs/toxin_isoniazid/Isoniazid_Yunivita2024_no_delayed_culture_conversion.md) | needs_review | unchecked |
 | [Isoprenaline](/drugs/toxin_isoprenaline/) | [Dejgaard_1986 · reference](/drugs/toxin_isoprenaline/Isoprenaline_Dejgaard1986_reference.md) | needs_review | unchecked |
 | [Isoprenaline](/drugs/toxin_isoprenaline/) | [Leuenberger_1992 · reference](/drugs/toxin_isoprenaline/Isoprenaline_Leuenberger1992_reference.md) | needs_review | unchecked |
-| [isosorbide dinitrate](/drugs/drug_isosorbide_dinitrate/) | [Sponer_1984 · reference](/drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Sponer1984_reference.md) | needs_review | partial |
 | [isotretinoin](/drugs/drug_isotretinoin/) | [Nulman_1998 · reference](/drugs/drug_isotretinoin/Isotretinoin_Nulman1998_reference.md) | needs_review | confirmed |
+| [istradefylline](/drugs/drug_istradefylline/) | [Knebel_2011 · reference](/drugs/drug_istradefylline/Istradefylline_Knebel2011_reference.md) | needs_review | confirmed |
+| [itraconazole](/drugs/drug_itraconazole/) | [Comisar_2025 · reference](/drugs/drug_itraconazole/Itraconazole_Comisar2025_reference.md) | needs_review | partial |
 | [ivermectin](/drugs/drug_ivermectin/) | [Kobylinski_2017 · reference](/drugs/drug_ivermectin/Ivermectin_Kobylinski2017_reference.md) | needs_review | confirmed |
 | [ixazomib](/drugs/drug_ixazomib/) | [Gupta_2015 · reference](/drugs/drug_ixazomib/Ixazomib_Gupta2015_reference.md) | needs_review | partial |
-| [ketamine](/drugs/drug_ketamine/) | [Hornik_2018 · reference](/drugs/drug_ketamine/Ketamine_Hornik2018_reference.md) | needs_review | partial |
-| [ketamine](/drugs/drug_ketamine/) | [Sukhram_2026 · reference](/drugs/drug_ketamine/Ketamine_Sukhram2026_reference.md) | needs_review | partial |
 | [Ketamine](/drugs/toxin_ketamine/) | [Davidsen_2020 · reference](/drugs/toxin_ketamine/Ketamine_Davidsen2020_reference.md) | needs_review | unchecked |
 | [Ketamine](/drugs/toxin_ketamine/) | [Wang_2025 · 10_mg_kg](/drugs/toxin_ketamine/Ketamine_Wang2025_10_mg_kg.md) | needs_review | unchecked |
 | [Ketamine](/drugs/toxin_ketamine/) | [Wang_2025 · 3_mg_kg](/drugs/toxin_ketamine/Ketamine_Wang2025_3_mg_kg.md) | needs_review | unchecked |
@@ -391,6 +371,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Ketamine](/drugs/toxin_ketamine/) | [Wang_2025 · rats](/drugs/toxin_ketamine/Ketamine_Wang2025_rats.md) | needs_review | unchecked |
 | [ketanserin](/drugs/drug_ketanserin/) | [Michiels_1988 · reference](/drugs/drug_ketanserin/Ketanserin_Michiels1988_reference.md) | needs_review | partial |
 | [Ketoconazole](/drugs/toxin_ketoconazole/) | [Johnson_2018 · reference](/drugs/toxin_ketoconazole/Ketoconazole_Johnson2018_reference.md) | needs_review | unchecked |
+| [ketoprofen](/drugs/drug_ketoprofen/) | [Nixon_2022 · reference](/drugs/drug_ketoprofen/Ketoprofen_Nixon2022_reference.md) | needs_review | partial |
 | [ketorolac](/drugs/drug_ketorolac/) | [Cerreta_2019 · reference](/drugs/drug_ketorolac/Ketorolac_Cerreta2019_reference.md) | needs_review | partial |
 | [ketorolac](/drugs/drug_ketorolac/) | [Gregory_2021 · reference](/drugs/drug_ketorolac/Ketorolac_Gregory2021_reference.md) | needs_review | partial |
 | [L-Alanine](/drugs/toxin_l_alanine/) | [Kimura_2024 · reference](/drugs/toxin_l_alanine/LAlanine_Kimura2024_reference.md) | needs_review | unchecked |
@@ -478,6 +459,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [lanadelumab](/drugs/drug_lanadelumab/) | [Wang_2020 · final](/drugs/drug_lanadelumab/Lanadelumab_Wang2020_final.md) | needs_review | partial |
 | [lanreotide](/drugs/drug_lanreotide/) | [Buil-Bruna_2016_2 · reference](/drugs/drug_lanreotide/Lanreotide_BuilBruna2016v2_reference.md) | needs_review | confirmed |
 | [lansoprazole](/drugs/drug_lansoprazole/) | [Katashima_1995 · reference](/drugs/drug_lansoprazole/Lansoprazole_Katashima1995_reference.md) | needs_review | partial |
+| [lansoprazole](/drugs/drug_lansoprazole/) | [Wu_2019 · reference](/drugs/drug_lansoprazole/Lansoprazole_Wu2019_reference.md) | needs_review | confirmed |
 | [lapatinib](/drugs/drug_lapatinib/) | [Qi_2023 · reference](/drugs/drug_lapatinib/Lapatinib_Qi2023_reference.md) | needs_review | confirmed |
 | [Lead](/drugs/toxin_lead/) | [Dede_2017 · exposure](/drugs/toxin_lead/Lead_Dede2017_exposure.md) | needs_review | unchecked |
 | [Lead](/drugs/toxin_lead/) | [Dede_2017 · optimal](/drugs/toxin_lead/Lead_Dede2017_optimal.md) | needs_review | unchecked |
@@ -505,7 +487,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [levamisole](/drugs/drug_levamisole/) | [El-Kholy_2006 · reference](/drugs/drug_levamisole/Levamisole_ElKholy2006_reference.md) | needs_review | partial |
 | [levamisole](/drugs/drug_levamisole/) | [García_1992 · reference](/drugs/drug_levamisole/Levamisole_Garca1992_reference.md) | needs_review | confirmed |
 | [levamisole](/drugs/drug_levamisole/) | [Kreeftmeijer-Vegter_2015 · reference](/drugs/drug_levamisole/Levamisole_KreeftmeijerVegter2015_reference.md) | needs_review | partial |
-| [levamisole](/drugs/drug_levamisole/) | [Veltkamp_2024 · reference](/drugs/drug_levamisole/Levamisole_Veltkamp2024_reference.md) | needs_review | partial |
 | [levetiracetam](/drugs/drug_levetiracetam/) | [Sharpe_2024 · reference](/drugs/drug_levetiracetam/Levetiracetam_Sharpe2024_reference.md) | needs_review | partial |
 | [Levetiracetam](/drugs/toxin_levetiracetam/) | [Bilbao-Meseguer_2021 · reference](/drugs/toxin_levetiracetam/Levetiracetam_BilbaoMeseguer2021_reference.md) | needs_review | unchecked |
 | [Levetiracetam](/drugs/toxin_levetiracetam/) | [Birbeck_2019 · estimate](/drugs/toxin_levetiracetam/Levetiracetam_Birbeck2019_estimate.md) | needs_review | unchecked |
@@ -603,10 +584,11 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Linezolid](/drugs/toxin_linezolid/) | [Wu_2026 · base](/drugs/toxin_linezolid/Linezolid_Wu2026_base.md) | needs_review | unchecked |
 | [Linezolid](/drugs/toxin_linezolid/) | [Wu_2026 · final](/drugs/toxin_linezolid/Linezolid_Wu2026_final.md) | needs_review | unchecked |
 | [Linezolid](/drugs/toxin_linezolid/) | [Zavřelová_2025 · reference](/drugs/toxin_linezolid/Linezolid_Zavelov2025_reference.md) | needs_review | unchecked |
+| [liraglutide](/drugs/drug_liraglutide/) | [Woodward_2014 · reference](/drugs/drug_liraglutide/Liraglutide_Woodward2014_reference.md) | needs_review | partial |
 | [lisocabtagene maraleucel](/drugs/drug_lisocabtagene_maraleucel/) | [Ogasawara_2021 · reference](/drugs/drug_lisocabtagene_maraleucel/LisocabtageneMaraleucel_Ogasawara2021_reference.md) | needs_review | confirmed |
+| [lithium](/drugs/drug_lithium/) | [Jermain_1991 · reference](/drugs/drug_lithium/Lithium_Jermain1991_reference.md) | needs_review | confirmed |
 | [lithium](/drugs/drug_lithium/) | [Kersten_1979 · reference](/drugs/drug_lithium/Lithium_Kersten1979_reference.md) | needs_review | confirmed |
 | [lithium](/drugs/drug_lithium/) | [Yoshida_2018 · reference](/drugs/drug_lithium/Lithium_Yoshida2018_reference.md) | needs_review | partial |
-| [lithium](/drugs/drug_lithium/) | [van_2026 · reference](/drugs/drug_lithium/Lithium_van2026_reference.md) | needs_review | partial |
 | [Lithium nitrate](/drugs/toxin_lithium_nitrate/) | [Yuan_2021 · reference](/drugs/toxin_lithium_nitrate/LithiumNitrate_Yuan2021_reference.md) | needs_review | unchecked |
 | [Lomustine](/drugs/toxin_lomustine/) | [Lee_1983 · trans_4](/drugs/toxin_lomustine/Lomustine_Lee1983_trans_4.md) | needs_review | unchecked |
 | [lonafarnib](/drugs/drug_lonafarnib/) | [Canini_2017 · reference](/drugs/drug_lonafarnib/Lonafarnib_Canini2017_reference.md) | needs_review | confirmed |
@@ -645,9 +627,9 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Loxapine](/drugs/toxin_loxapine/) | [Spyker_2015 · reference](/drugs/toxin_loxapine/Loxapine_Spyker2015_reference.md) | needs_review | unchecked |
 | [Loxapine](/drugs/toxin_loxapine/) | [Takahashi_2014 · reference](/drugs/toxin_loxapine/Loxapine_Takahashi2014_reference.md) | needs_review | unchecked |
 | [lurasidone](/drugs/drug_lurasidone/) | [Dai_2026 · reference](/drugs/drug_lurasidone/Lurasidone_Dai2026_reference.md) | needs_review | partial |
+| [lurbinectedin](/drugs/drug_lurbinectedin/) | [Fudio_2021 · reference](/drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md) | needs_review | partial |
 | [m-Xylene](/drugs/toxin_m_xylene/) | [Tardif_1993 · reference](/drugs/toxin_m_xylene/MXylene_Tardif1993_reference.md) | needs_review | unchecked |
 | [m-Xylene](/drugs/toxin_m_xylene/) | [Tardif_1993_2 · reference](/drugs/toxin_m_xylene/MXylene_Tardif1993v2_reference.md) | needs_review | unchecked |
-| [macrogol](/drugs/drug_macrogol/) | [Jian_2025 · reference](/drugs/drug_macrogol/Macrogol_Jian2025_reference.md) | needs_review | partial |
 | [magnesium (different salts in combination)](/drugs/drug_magnesium_different_salts_in_combination/) | [Rower_2017 · reference](/drugs/drug_magnesium_different_salts_in_combination/MagnesiumDifferentSaltsInCombination_Rower2017_reference.md) | needs_review | confirmed |
 | [Magnesium Sulfate](/drugs/toxin_magnesium_sulfate/) | [Brookfield_2016 · reference](/drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Brookfield2016_reference.md) | needs_review | unchecked |
 | [Magnesium Sulfate](/drugs/toxin_magnesium_sulfate/) | [Brookfield_2021 · reference](/drugs/toxin_magnesium_sulfate/MagnesiumSulfate_Brookfield2021_reference.md) | needs_review | unchecked |
@@ -674,6 +656,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Meclizine](/drugs/toxin_meclizine/) | [Kitoh_2020 · reference](/drugs/toxin_meclizine/Meclizine_Kitoh2020_reference.md) | needs_review | unchecked |
 | [mefloquine](/drugs/drug_mefloquine/) | [Rufener_2018 · reference](/drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md) | needs_review | confirmed |
 | [mefloquine](/drugs/drug_mefloquine/) | [Simpson_1999 · reference](/drugs/drug_mefloquine/Mefloquine_Simpson1999_reference.md) | needs_review | partial |
+| [meloxicam](/drugs/drug_meloxicam/) | [Jeunesse_2011 · reference](/drugs/drug_meloxicam/Meloxicam_Jeunesse2011_reference.md) | needs_review | unchecked |
 | [meloxicam](/drugs/drug_meloxicam/) | [Lehr_2010 · reference](/drugs/drug_meloxicam/Meloxicam_Lehr2010_reference.md) | needs_review | partial |
 | [Meloxicam](/drugs/toxin_meloxicam/) | [Busch_1995 · reference](/drugs/toxin_meloxicam/Meloxicam_Busch1995_reference.md) | needs_review | unchecked |
 | [Meloxicam](/drugs/toxin_meloxicam/) | [Cetin_2022 · reference](/drugs/toxin_meloxicam/Meloxicam_Cetin2022_reference.md) | needs_review | unchecked |
@@ -710,14 +693,34 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Mercuric chloride](/drugs/toxin_mercuric_chloride/) | [Sauder_1988 · reference](/drugs/toxin_mercuric_chloride/MercuricChloride_Sauder1988_reference.md) | needs_review | unchecked |
 | [Mercury(I) chloride](/drugs/toxin_mercuryi_chloride/) | [Vahter_1995 · reference](/drugs/toxin_mercuryi_chloride/MercuryIChloride_Vahter1995_reference.md) | needs_review | unchecked |
 | [Mercury(II) sulfate](/drugs/toxin_mercuryii_sulfate/) | [Dargan_2003 · reference](/drugs/toxin_mercuryii_sulfate/MercuryiiSulfate_Dargan2003_reference.md) | needs_review | unchecked |
+| [meropenem](/drugs/drug_meropenem/) | [Bilal_2021 · reference](/drugs/drug_meropenem/Meropenem_Bilal2021_reference.md) | needs_review | partial |
+| [meropenem](/drugs/drug_meropenem/) | [Liu_2025 · reference](/drugs/drug_meropenem/Meropenem_Liu2025_reference.md) | needs_review | partial |
 | [mesna](/drugs/drug_mesna/) | [Smith_2003 · reference](/drugs/drug_mesna/Mesna_Smith2003_reference.md) | needs_review | partial |
 | [metformin](/drugs/drug_metformin/) | [Ailabouni_2026 · reference](/drugs/drug_metformin/Metformin_Ailabouni2026_reference.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Cantor_2026 · reference](/drugs/drug_metformin/Metformin_Cantor2026_reference.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Chae_2012 · reference](/drugs/drug_metformin/Metformin_Chae2012_reference.md) | needs_review | majority |
+| [metformin](/drugs/drug_metformin/) | [Junien_1979 · reference](/drugs/drug_metformin/Metformin_Junien1979_reference.md) | needs_review | partial |
 | [metformin](/drugs/drug_metformin/) | [Liang_2017 · reference](/drugs/drug_metformin/Metformin_Liang2017_reference.md) | needs_review | partial |
 | [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · reference](/drugs/drug_metformin/Metformin_Pentikinen1979_reference.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · subject_k_l_2](/drugs/drug_metformin/Metformin_Pentikinen1979_subject_k_l_2.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · subject_p_p_2](/drugs/drug_metformin/Metformin_Pentikinen1979_subject_p_p_2.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · subject_r_l](/drugs/drug_metformin/Metformin_Pentikinen1979_subject_r_l.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · subject_s_r_2](/drugs/drug_metformin/Metformin_Pentikinen1979_subject_s_r_2.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Pentikäinen_1979 · subject_t_k](/drugs/drug_metformin/Metformin_Pentikinen1979_subject_t_k.md) | needs_review | partial |
 | [metformin](/drugs/drug_metformin/) | [Sinnappah_2020 · parameter_estimates_rse](/drugs/drug_metformin/Metformin_Sinnappah2020_parameter_estimates_rse.md) | needs_review | confirmed |
-| [metformin](/drugs/drug_metformin/) | [Stage_2019 · reference](/drugs/drug_metformin/Metformin_Stage2019_reference.md) | needs_review | partial |
-| [metformin](/drugs/drug_metformin/) | [Stanisławiak-Rudowicz_2024 · reference](/drugs/drug_metformin/Metformin_StanisawiakRudowicz2024_reference.md) | needs_review | confirmed |
-| [metformin](/drugs/drug_metformin/) | [Stepensky_2002 · pk_parameters_estimate](/drugs/drug_metformin/Metformin_Stepensky2002_pk_parameters_estimate.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Stage_2019 · all_studies](/drugs/drug_metformin/Metformin_Stage2019_all_studies.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Stage_2019 · study_1](/drugs/drug_metformin/Metformin_Stage2019_study_1.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Stage_2019 · study_2](/drugs/drug_metformin/Metformin_Stage2019_study_2.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Stage_2019 · study_3](/drugs/drug_metformin/Metformin_Stage2019_study_3.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Stepensky_2002 · pd_parameters_estimate](/drugs/drug_metformin/Metformin_Stepensky2002_pd_parameters_estimate.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Tiley_2026 · approach_4_permeability_limited_model_with_clearance](/drugs/drug_metformin/Metformin_Tiley2026_approach_4_permeability_limited_model_wi.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Tiley_2026 · reference](/drugs/drug_metformin/Metformin_Tiley2026_reference.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [Wang_2022 · 2013_duong_19](/drugs/drug_metformin/Metformin_Wang2022_2013_duong_19.md) | needs_review | confirmed |
+| [metformin](/drugs/drug_metformin/) | [Wang_2022 · 2013_yoon_22](/drugs/drug_metformin/Metformin_Wang2022_2013_yoon_22.md) | needs_review | confirmed |
+| [metformin](/drugs/drug_metformin/) | [Wang_2022 · 2014_goswami_20](/drugs/drug_metformin/Metformin_Wang2022_2014_goswami_20.md) | needs_review | confirmed |
+| [metformin](/drugs/drug_metformin/) | [Yoon_2013 · estimate_rse](/drugs/drug_metformin/Metformin_Yoon2013_estimate_rse.md) | needs_review | partial |
+| [metformin](/drugs/drug_metformin/) | [de_2011 · reference](/drugs/drug_metformin/Metformin_de2011_reference.md) | needs_review | partial |
+| [methadone](/drugs/drug_methadone/) | [Ward_2014 · reference](/drugs/drug_methadone/Methadone_Ward2014_reference.md) | needs_review | partial |
 | [Methadone](/drugs/toxin_methadone/) | [Ortega_2007 · reference](/drugs/toxin_methadone/Methadone_Ortega2007_reference.md) | needs_review | unchecked |
 | [Methadone](/drugs/toxin_methadone/) | [Rodriguez_2002 · reference](/drugs/toxin_methadone/Methadone_Rodriguez2002_reference.md) | needs_review | unchecked |
 | [Methadone](/drugs/toxin_methadone/) | [Wang_2022 · reference](/drugs/toxin_methadone/Methadone_Wang2022_reference.md) | needs_review | unchecked |
@@ -730,14 +733,14 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Methanol](/drugs/toxin_methanol/) | [Jacobsen_1983 · reference](/drugs/toxin_methanol/Methanol_Jacobsen1983_reference.md) | needs_review | unchecked |
 | [Methanol](/drugs/toxin_methanol/) | [Shen_2020 · reference](/drugs/toxin_methanol/Methanol_Shen2020_reference.md) | needs_review | unchecked |
 | [methionine](/drugs/drug_methionine/) | [Giulidori_1984 · reference](/drugs/drug_methionine/Methionine_Giulidori1984_reference.md) | needs_review | partial |
-| [methionine](/drugs/drug_methionine/) | [Kim_2025 · reference](/drugs/drug_methionine/Methionine_Kim2025_reference.md) | needs_review | partial |
 | [Methohexital](/drugs/toxin_methohexital/) | [Bally_1992 · reference](/drugs/toxin_methohexital/Methohexital_Bally1992_reference.md) | needs_review | unchecked |
 | [Methohexital](/drugs/toxin_methohexital/) | [Duvaldestin_1991 · reference](/drugs/toxin_methohexital/Methohexital_Duvaldestin1991_reference.md) | needs_review | unchecked |
 | [Methohexital](/drugs/toxin_methohexital/) | [Redke_1994 · reference](/drugs/toxin_methohexital/Methohexital_Redke1994_reference.md) | needs_review | unchecked |
-| [methotrexate](/drugs/drug_methotrexate/) | [Blackman_2026 · base](/drugs/drug_methotrexate/Methotrexate_Blackman2026_base.md) | needs_review | confirmed |
+| [methotrexate](/drugs/drug_methotrexate/) | [Bischoff_1971 · 17_kg_dog](/drugs/drug_methotrexate/Methotrexate_Bischoff1971_17_kg_dog.md) | needs_review | partial |
+| [methotrexate](/drugs/drug_methotrexate/) | [Bischoff_1971 · man](/drugs/drug_methotrexate/Methotrexate_Bischoff1971_man.md) | needs_review | partial |
+| [methotrexate](/drugs/drug_methotrexate/) | [Blackman_2026 · base](/drugs/drug_methotrexate/Methotrexate_Blackman2026_base.md) | needs_review | partial |
 | [methotrexate](/drugs/drug_methotrexate/) | [Blackman_2026 · final](/drugs/drug_methotrexate/Methotrexate_Blackman2026_final.md) | needs_review | partial |
-| [methotrexate](/drugs/drug_methotrexate/) | [Gao_2021 · reference](/drugs/drug_methotrexate/Methotrexate_Gao2021_reference.md) | needs_review | confirmed |
-| [methotrexate](/drugs/drug_methotrexate/) | [van_2024 · reference](/drugs/drug_methotrexate/Methotrexate_van2024_reference.md) | needs_review | partial |
+| [methotrexate](/drugs/drug_methotrexate/) | [Gao_2021 · reference](/drugs/drug_methotrexate/Methotrexate_Gao2021_reference.md) | needs_review | partial |
 | [Methotrexate](/drugs/toxin_methotrexate/) | [Hebing_2023 · reference](/drugs/toxin_methotrexate/Methotrexate_Hebing2023_reference.md) | needs_review | unchecked |
 | [Methotrexate](/drugs/toxin_methotrexate/) | [JUNG_2023 · reference](/drugs/toxin_methotrexate/Methotrexate_JUNG2023_reference.md) | needs_review | unchecked |
 | [Methotrexate](/drugs/toxin_methotrexate/) | [Jung_2024 · reference](/drugs/toxin_methotrexate/Methotrexate_Jung2024_reference.md) | needs_review | unchecked |
@@ -771,6 +774,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Methylphenidate](/drugs/toxin_methylphenidate/) | [Incledon_2022 · modeled_oros_mph_54_mg](/drugs/toxin_methylphenidate/Methylphenidate_Incledon2022_modeled_oros_mph_54_mg.md) | needs_review | unchecked |
 | [Methylphenidate](/drugs/toxin_methylphenidate/) | [Incledon_2022 · modeled_small_intestine_formulation_100_mg](/drugs/toxin_methylphenidate/Methylphenidate_Incledon2022_modeled_small_intestine_formula.md) | needs_review | unchecked |
 | [Methylphenidate](/drugs/toxin_methylphenidate/) | [Incledon_2022 · modeled_small_intestine_formulation_54_mg](/drugs/toxin_methylphenidate/Methylphenidate_Incledon2022_modeled_small_intestine_formula.md) | needs_review | unchecked |
+| [methylprednisolone](/drugs/drug_methylprednisolone/) | [Rantanen_2026 · reference](/drugs/drug_methylprednisolone/Methylprednisolone_Rantanen2026_reference.md) | needs_review | partial |
+| [methylprednisolone](/drugs/drug_methylprednisolone/) | [van_2021 · reference](/drugs/drug_methylprednisolone/Methylprednisolone_van2021_reference.md) | needs_review | unchecked |
 | [methyprylon](/drugs/drug_methyprylon/) | [Gwilt_1985 · reference](/drugs/drug_methyprylon/Methyprylon_Gwilt1985_reference.md) | needs_review | confirmed |
 | [Methyprylon](/drugs/toxin_methyprylon/) | [Gwilt_1985 · reference](/drugs/toxin_methyprylon/Methyprylon_Gwilt1985_reference.md) | needs_review | unchecked |
 | [Methysergide](/drugs/toxin_methysergide/) | [Bredberg_1990 · reference](/drugs/toxin_methysergide/Methysergide_Bredberg1990_reference.md) | needs_review | unchecked |
@@ -807,11 +812,19 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Metronidazole](/drugs/toxin_metronidazole/) | [Randell_2025 · total](/drugs/toxin_metronidazole/Metronidazole_Randell2025_total.md) | needs_review | unchecked |
 | [miconazole](/drugs/drug_miconazole/) | [Mikamo_1997 · reference](/drugs/drug_miconazole/Miconazole_Mikamo1997_reference.md) | needs_review | confirmed |
 | [Microcystin-LR](/drugs/toxin_microcystin_lr/) | [Yokoyama_2003 · reference](/drugs/toxin_microcystin_lr/MicrocystinLr_Yokoyama2003_reference.md) | needs_review | partial |
-| [midazolam](/drugs/drug_midazolam/) | [Burtin_1994 · mean_estimate_se_index_data_set](/drugs/drug_midazolam/Midazolam_Burtin1994_mean_estimate_se_index_data_set.md) | needs_review | confirmed |
-| [midazolam](/drugs/drug_midazolam/) | [Dholakia_2020 · reference](/drugs/drug_midazolam/Midazolam_Dholakia2020_reference.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Briassoulis_1998 · reference](/drugs/drug_midazolam/Midazolam_Briassoulis1998_reference.md) | needs_review | confirmed |
+| [midazolam](/drugs/drug_midazolam/) | [Burtin_1994 · mean_estimate_se_index_data_set](/drugs/drug_midazolam/Midazolam_Burtin1994_mean_estimate_se_index_data_set.md) | needs_review | partial |
 | [midazolam](/drugs/drug_midazolam/) | [Gade_2020 · reference](/drugs/drug_midazolam/Midazolam_Gade2020_reference.md) | needs_review | partial |
 | [midazolam](/drugs/drug_midazolam/) | [Hall_1988 · reference](/drugs/drug_midazolam/Midazolam_Hall1988_reference.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Kim_2026 · final_on_ecmo_support_final_model_estimate_rse_or_cv](/drugs/drug_midazolam/Midazolam_Kim2026_final_on_ecmo_support_final_model_estimate.md) | needs_review | partial |
 | [midazolam](/drugs/drug_midazolam/) | [McCann_2025 · reference](/drugs/drug_midazolam/Midazolam_McCann2025_reference.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Sathe_2021 · reference](/drugs/drug_midazolam/Midazolam_Sathe2021_reference.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Tolia_1991 · clausen_et_al_9](/drugs/drug_midazolam/Midazolam_Tolia1991_clausen_et_al_9.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Tolia_1991 · payne_et_al_6](/drugs/drug_midazolam/Midazolam_Tolia1991_payne_et_al_6.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Tolia_1991 · present_study](/drugs/drug_midazolam/Midazolam_Tolia1991_present_study.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Tolia_1991 · salonen_et_al_5](/drugs/drug_midazolam/Midazolam_Tolia1991_salonen_et_al_5.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Xie_2025 · base](/drugs/drug_midazolam/Midazolam_Xie2025_base.md) | needs_review | partial |
+| [midazolam](/drugs/drug_midazolam/) | [Xie_2025 · final](/drugs/drug_midazolam/Midazolam_Xie2025_final.md) | needs_review | partial |
 | [midazolam](/drugs/drug_midazolam/) | [van_2015_2 · reference](/drugs/drug_midazolam/Midazolam_van2015v2_reference.md) | needs_review | partial |
 | [Midazolam](/drugs/toxin_midazolam/) | [Bardol_2025 · reference](/drugs/toxin_midazolam/Midazolam_Bardol2025_reference.md) | needs_review | unchecked |
 | [Midazolam](/drugs/toxin_midazolam/) | [Kim_2026 · final](/drugs/toxin_midazolam/Midazolam_Kim2026_final.md) | needs_review | unchecked |
@@ -833,8 +846,10 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Mifepristone](/drugs/toxin_mifepristone/) | [Földesi_1996 · reference](/drugs/toxin_mifepristone/Mifepristone_Fldesi1996_reference.md) | needs_review | unchecked |
 | [Mifepristone](/drugs/toxin_mifepristone/) | [He_1989 · reference](/drugs/toxin_mifepristone/Mifepristone_He1989_reference.md) | needs_review | unchecked |
 | [Mifepristone](/drugs/toxin_mifepristone/) | [Ocaña-Arakachi_2023 · reference](/drugs/toxin_mifepristone/Mifepristone_OcaaArakachi2023_reference.md) | needs_review | unchecked |
-| [milrinone](/drugs/drug_milrinone/) | [Gist_2015 · reference](/drugs/drug_milrinone/Milrinone_Gist2015_reference.md) | needs_review | confirmed |
-| [milrinone](/drugs/drug_milrinone/) | [Taniguchi_2000 · reference](/drugs/drug_milrinone/Milrinone_Taniguchi2000_reference.md) | needs_review | confirmed |
+| [milrinone](/drugs/drug_milrinone/) | [Butterworth_1995 · reference](/drugs/drug_milrinone/Milrinone_Butterworth1995_reference.md) | needs_review | partial |
+| [milrinone](/drugs/drug_milrinone/) | [Gist_2015 · reference](/drugs/drug_milrinone/Milrinone_Gist2015_reference.md) | needs_review | partial |
+| [milrinone](/drugs/drug_milrinone/) | [Taniguchi_2000 · reference](/drugs/drug_milrinone/Milrinone_Taniguchi2000_reference.md) | needs_review | partial |
+| [milrinone](/drugs/drug_milrinone/) | [Zuppa_2006 · reference](/drugs/drug_milrinone/Milrinone_Zuppa2006_reference.md) | needs_review | confirmed |
 | [miltefosine](/drugs/drug_miltefosine/) | [Madu_2023 · initial_value](/drugs/drug_miltefosine/Miltefosine_Madu2023_initial_value.md) | needs_review | partial |
 | [miltefosine](/drugs/drug_miltefosine/) | [Madu_2023 · optimised_final_value_for_adults_children](/drugs/drug_miltefosine/Miltefosine_Madu2023_optimised_final_value_for_adults_childr.md) | needs_review | partial |
 | [mirikizumab](/drugs/drug_mirikizumab/) | [Chua_2023 · reference](/drugs/drug_mirikizumab/Mirikizumab_Chua2023_reference.md) | needs_review | partial |
@@ -882,7 +897,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [morphine](/drugs/drug_morphine/) | [Dohoo_1994 · 30_osr](/drugs/drug_morphine/Morphine_Dohoo1994_30_osr.md) | needs_review | partial |
 | [morphine](/drugs/drug_morphine/) | [Ekblom_1993 · reference](/drugs/drug_morphine/Morphine_Ekblom1993_reference.md) | needs_review | partial |
 | [morphine](/drugs/drug_morphine/) | [Juul_2016 · reference](/drugs/drug_morphine/Morphine_Juul2016_reference.md) | needs_review | partial |
-| [morphine](/drugs/drug_morphine/) | [Ouellet_1995 · reference](/drugs/drug_morphine/Morphine_Ouellet1995_reference.md) | needs_review | partial |
 | [Morphine](/drugs/toxin_morphine/) | [Euteneuer_2020 · reference](/drugs/toxin_morphine/Morphine_Euteneuer2020_reference.md) | needs_review | partial |
 | [Morphine](/drugs/toxin_morphine/) | [Got_1994 · reference](/drugs/toxin_morphine/Morphine_Got1994_reference.md) | needs_review | partial |
 | [Morphine](/drugs/toxin_morphine/) | [Gülave_2023 · m6g](/drugs/toxin_morphine/Morphine_Glave2023_m6g.md) | needs_review | partial |
@@ -919,6 +933,7 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Naftidrofuryl](/drugs/toxin_naftidrofuryl/) | [Hulot_1998 · reference](/drugs/toxin_naftidrofuryl/Naftidrofuryl_Hulot1998_reference.md) | needs_review | confirmed |
 | [nalbuphine](/drugs/drug_nalbuphine/) | [Bressolle_2011 · basic_model](/drugs/drug_nalbuphine/Nalbuphine_Bressolle2011_basic_model.md) | needs_review | partial |
 | [nalbuphine](/drugs/drug_nalbuphine/) | [Bressolle_2011 · final](/drugs/drug_nalbuphine/Nalbuphine_Bressolle2011_final.md) | needs_review | partial |
+| [nalbuphine](/drugs/drug_nalbuphine/) | [Gao_2022 · reference](/drugs/drug_nalbuphine/Nalbuphine_Gao2022_reference.md) | needs_review | partial |
 | [nalbuphine](/drugs/drug_nalbuphine/) | [Nie_2023 · estimates](/drugs/drug_nalbuphine/Nalbuphine_Nie2023_estimates.md) | needs_review | partial |
 | [nalbuphine](/drugs/drug_nalbuphine/) | [Nie_2023 · final_model](/drugs/drug_nalbuphine/Nalbuphine_Nie2023_final_model.md) | needs_review | partial |
 | [Nalbuphine](/drugs/toxin_nalbuphine/) | [Gao_2022 · estimate](/drugs/toxin_nalbuphine/Nalbuphine_Gao2022_estimate.md) | needs_review | partial |
@@ -964,16 +979,16 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Nicotinic acid](/drugs/toxin_nicotinic_acid/) | [Garrett_1985 · reference](/drugs/toxin_nicotinic_acid/NicotinicAcid_Garrett1985_reference.md) | needs_review | unchecked |
 | [nifedipine](/drugs/drug_nifedipine/) | [Blea_1997 · reference](/drugs/drug_nifedipine/Nifedipine_Blea1997_reference.md) | needs_review | partial |
 | [nifedipine](/drugs/drug_nifedipine/) | [ter_2015 · reference](/drugs/drug_nifedipine/Nifedipine_ter2015_reference.md) | needs_review | partial |
+| [niraparib](/drugs/drug_niraparib/) | [Quesada_2025 · reference](/drugs/drug_niraparib/Niraparib_Quesada2025_reference.md) | needs_review | partial |
 | [Nirmatrelvir](/drugs/drug_nirmatrelvir/) | [Qu_2023 · reference](/drugs/drug_nirmatrelvir/Nirmatrelvir_Qu2023_reference.md) | needs_review | partial |
-| [Nirmatrelvir](/drugs/drug_nirmatrelvir/) | [Yang_2024 · reference](/drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md) | needs_review | partial |
 | [Nirmatrelvir](/drugs/drug_nirmatrelvir/) | [Zeng_2024 · reference](/drugs/drug_nirmatrelvir/Nirmatrelvir_Zeng2024_reference.md) | needs_review | partial |
 | [Nitrazepam](/drugs/toxin_nitrazepam/) | [Abernethy_1986 · reference](/drugs/toxin_nitrazepam/Nitrazepam_Abernethy1986_reference.md) | needs_review | partial |
 | [Nitrazepam](/drugs/toxin_nitrazepam/) | [Jochemsen_1982_2 · reference](/drugs/toxin_nitrazepam/Nitrazepam_Jochemsen1982v2_reference.md) | needs_review | partial |
 | [Nitrazepam](/drugs/toxin_nitrazepam/) | [Ochs_1983 · reference](/drugs/toxin_nitrazepam/Nitrazepam_Ochs1983_reference.md) | needs_review | partial |
 | [Nitrazepam](/drugs/toxin_nitrazepam/) | [van_1998 · reference](/drugs/toxin_nitrazepam/Nitrazepam_van1998_reference.md) | needs_review | confirmed |
 | [Nitrofurantoin](/drugs/toxin_nitrofurantoin/) | [Sharma_2023 · reference](/drugs/toxin_nitrofurantoin/Nitrofurantoin_Sharma2023_reference.md) | needs_review | partial |
+| [nivolumab](/drugs/drug_nivolumab/) | [van_2019 · reference](/drugs/drug_nivolumab/Nivolumab_van2019_reference.md) | needs_review | partial |
 | [Nordiazepam](/drugs/toxin_nordiazepam/) | [Wilensky_1978 · reference](/drugs/toxin_nordiazepam/Nordiazepam_Wilensky1978_reference.md) | needs_review | partial |
-| [norepinephrine](/drugs/drug_norepinephrine/) | [Li_2024 · reference](/drugs/drug_norepinephrine/Norepinephrine_Li2024_reference.md) | needs_review | partial |
 | [Norethindrone](/drugs/toxin_norethindrone/) | [Lukes_2023 · net](/drugs/toxin_norethindrone/Norethindrone_Lukes2023_net.md) | needs_review | partial |
 | [norfloxacin](/drugs/drug_norfloxacin/) | [Anadón_1995 · reference](/drugs/drug_norfloxacin/Norfloxacin_Anadn1995_reference.md) | needs_review | partial |
 | [norfloxacin](/drugs/drug_norfloxacin/) | [Xu_2015 · reference](/drugs/drug_norfloxacin/Norfloxacin_Xu2015_reference.md) | needs_review | partial |
@@ -1015,13 +1030,12 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_olopatadine_0_77](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_olopatadine_0_77.md) | needs_review | confirmed |
 | [Olopatadine](/drugs/toxin_olopatadine/) | [Meier_2017 · single_dose_olopatadine_0_77_2](/drugs/toxin_olopatadine/Olopatadine_Meier2017_single_dose_olopatadine_0_77_2.md) | needs_review | unchecked |
 | [omadacycline](/drugs/drug_omadacycline/) | [Yang_2022 · intravenous_administration](/drugs/drug_omadacycline/Omadacycline_Yang2022_intravenous_administration.md) | needs_review | confirmed |
-| [omeprazole](/drugs/drug_omeprazole/) | [Andersson_1990 · 10_mg_oral_mean](/drugs/drug_omeprazole/Omeprazole_Andersson1990_10_mg_oral_mean.md) | needs_review | confirmed |
+| [omeprazole](/drugs/drug_omeprazole/) | [Andersson_1990 · 10_mg_oral_mean](/drugs/drug_omeprazole/Omeprazole_Andersson1990_10_mg_oral_mean.md) | needs_review | partial |
 | [omeprazole](/drugs/drug_omeprazole/) | [Andersson_1990 · 40_mg_iv_mean](/drugs/drug_omeprazole/Omeprazole_Andersson1990_40_mg_iv_mean.md) | needs_review | partial |
 | [omeprazole](/drugs/drug_omeprazole/) | [Andersson_1990 · 40_mg_oral_mean](/drugs/drug_omeprazole/Omeprazole_Andersson1990_40_mg_oral_mean.md) | needs_review | partial |
 | [omeprazole](/drugs/drug_omeprazole/) | [Chen_2022_2 · reference](/drugs/drug_omeprazole/Omeprazole_Chen2022v2_reference.md) | needs_review | partial |
-| [omeprazole](/drugs/drug_omeprazole/) | [Jacqz-Aigrain_1994 · reference](/drugs/drug_omeprazole/Omeprazole_JacqzAigrain1994_reference.md) | needs_review | partial |
-| [omeprazole](/drugs/drug_omeprazole/) | [Li_2022 · reference](/drugs/drug_omeprazole/Omeprazole_Li2022_reference.md) | needs_review | partial |
-| [omeprazole](/drugs/drug_omeprazole/) | [Lin_2018 · reference](/drugs/drug_omeprazole/Omeprazole_Lin2018_reference.md) | needs_review | confirmed |
+| [omeprazole](/drugs/drug_omeprazole/) | [Katashima_1995 · reference](/drugs/drug_omeprazole/Omeprazole_Katashima1995_reference.md) | needs_review | partial |
+| [omeprazole](/drugs/drug_omeprazole/) | [Lin_2018 · reference](/drugs/drug_omeprazole/Omeprazole_Lin2018_reference.md) | needs_review | partial |
 | [omeprazole](/drugs/drug_omeprazole/) | [Mu_2025 · i_v_8_mg_62](/drugs/drug_omeprazole/Omeprazole_Mu2025_i_v_8_mg_62.md) | needs_review | partial |
 | [Omeprazole](/drugs/toxin_omeprazole/) | [Chen_2022 · reference](/drugs/toxin_omeprazole/Omeprazole_Chen2022_reference.md) | needs_review | unchecked |
 | [Omeprazole](/drugs/toxin_omeprazole/) | [Lin_2018 · reference](/drugs/toxin_omeprazole/Omeprazole_Lin2018_reference.md) | needs_review | unchecked |
@@ -1031,17 +1045,14 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Omeprazole](/drugs/toxin_omeprazole/) | [Ozbey_2023 · child_pugh_c_pbpk](/drugs/toxin_omeprazole/Omeprazole_Ozbey2023_child_pugh_c_pbpk.md) | needs_review | unchecked |
 | [Omeprazole](/drugs/toxin_omeprazole/) | [Ozbey_2023 · con_pbpk](/drugs/toxin_omeprazole/Omeprazole_Ozbey2023_con_pbpk.md) | needs_review | unchecked |
 | [Omeprazole](/drugs/toxin_omeprazole/) | [Soliman_2025 · reference](/drugs/toxin_omeprazole/Omeprazole_Soliman2025_reference.md) | needs_review | unchecked |
-| [ondansetron](/drugs/drug_ondansetron/) | [Chiang_2021 · estimate](/drugs/drug_ondansetron/Ondansetron_Chiang2021_estimate.md) | needs_review | partial |
 | [ondansetron](/drugs/drug_ondansetron/) | [Landau_2026 · reference](/drugs/drug_ondansetron/Ondansetron_Landau2026_reference.md) | needs_review | partial |
 | [Ondansetron](/drugs/toxin_ondansetron/) | [Alqahtani_2023 · reference](/drugs/toxin_ondansetron/Ondansetron_Alqahtani2023_reference.md) | needs_review | unchecked |
 | [Ondansetron](/drugs/toxin_ondansetron/) | [Ezuruike_2022 · 47_b](/drugs/toxin_ondansetron/Ondansetron_Ezuruike2022_47_b.md) | needs_review | unchecked |
 | [Ondansetron](/drugs/toxin_ondansetron/) | [Job_2022 · reference](/drugs/toxin_ondansetron/Ondansetron_Job2022_reference.md) | needs_review | unchecked |
 | [Ondansetron](/drugs/toxin_ondansetron/) | [Tenjarla_1998 · reference](/drugs/toxin_ondansetron/Ondansetron_Tenjarla1998_reference.md) | needs_review | unchecked |
-| [oprelvekin](/drugs/drug_oprelvekin/) | [Kheifetz_2014 · 1_comp_pe_model](/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_1_comp_pe_model.md) | needs_review | partial |
-| [oprelvekin](/drugs/drug_oprelvekin/) | [Kheifetz_2014 · 2_comp_ce_model](/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model.md) | needs_review | partial |
 | [orciprenaline](/drugs/drug_orciprenaline/) | [Dengler_1976 · reference](/drugs/drug_orciprenaline/Orciprenaline_Dengler1976_reference.md) | needs_review | confirmed |
-| [ornithine oxoglurate](/drugs/drug_ornithine_oxoglurate/) | [Wang_2022 · reference](/drugs/drug_ornithine_oxoglurate/OrnithineOxoglurate_Wang2022_reference.md) | needs_review | partial |
 | [Orotic acid](/drugs/toxin_orotic_acid/) | [Fork_2011 · reference](/drugs/toxin_orotic_acid/OroticAcid_Fork2011_reference.md) | needs_review | confirmed |
+| [oseltamivir](/drugs/drug_oseltamivir/) | [Lin_2012 · reference](/drugs/drug_oseltamivir/Oseltamivir_Lin2012_reference.md) | needs_review | partial |
 | [Ouabain](/drugs/toxin_ouabain/) | [Al-Abdulraheem_2026 · reference](/drugs/toxin_ouabain/Ouabain_AlAbdulraheem2026_reference.md) | needs_review | confirmed |
 | [oxacillin](/drugs/drug_oxacillin/) | [Murínová_2022 · reference](/drugs/drug_oxacillin/Oxacillin_Murnov2022_reference.md) | needs_review | confirmed |
 | [oxaliplatin](/drugs/drug_oxaliplatin/) | [Ferron_2008 · reference](/drugs/drug_oxaliplatin/Oxaliplatin_Ferron2008_reference.md) | needs_review | partial |
@@ -1091,6 +1102,8 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Pamidronate](/drugs/toxin_pamidronate/) | [Acott_2006 · reference](/drugs/toxin_pamidronate/Pamidronate_Acott2006_reference.md) | needs_review | partial |
 | [pantoprazole](/drugs/drug_pantoprazole/) | [Grafeneder_2024 · hdp](/drugs/drug_pantoprazole/Pantoprazole_Grafeneder2024_hdp.md) | needs_review | unchecked |
 | [pantoprazole](/drugs/drug_pantoprazole/) | [Grafeneder_2024 · hv](/drugs/drug_pantoprazole/Pantoprazole_Grafeneder2024_hv.md) | needs_review | unchecked |
+| [pantoprazole](/drugs/drug_pantoprazole/) | [Olivarez_2020 · reference](/drugs/drug_pantoprazole/Pantoprazole_Olivarez2020_reference.md) | needs_review | confirmed |
+| [pantoprazole](/drugs/drug_pantoprazole/) | [Olivarez_2022_2 · reference](/drugs/drug_pantoprazole/Pantoprazole_Olivarez2022v2_reference.md) | needs_review | partial |
 | [paracetamol](/drugs/drug_paracetamol/) | [Allegaert_2015 · mean_cv_at_delivery](/drugs/drug_paracetamol/Paracetamol_Allegaert2015_mean_cv_at_delivery.md) | needs_review | partial |
 | [paracetamol](/drugs/drug_paracetamol/) | [Allegaert_2015 · postpartum_early_10_weeks_later](/drugs/drug_paracetamol/Paracetamol_Allegaert2015_postpartum_early_10_weeks_later.md) | needs_review | confirmed |
 | [paracetamol](/drugs/drug_paracetamol/) | [Allegaert_2015 · postpartum_late_healthy_volunteers](/drugs/drug_paracetamol/Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers.md) | needs_review | confirmed |
@@ -1100,7 +1113,6 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [paracetamol](/drugs/drug_paracetamol/) | [Mian_2019 · reference](/drugs/drug_paracetamol/Paracetamol_Mian2019_reference.md) | needs_review | confirmed |
 | [paracetamol](/drugs/drug_paracetamol/) | [Sikina_2018 · reference](/drugs/drug_paracetamol/Paracetamol_Sikina2018_reference.md) | needs_review | confirmed |
 | [paracetamol](/drugs/drug_paracetamol/) | [Sridharan_2021_2 · reference](/drugs/drug_paracetamol/Paracetamol_Sridharan2021v2_reference.md) | needs_review | confirmed |
-| [paroxetine](/drugs/drug_paroxetine/) | [Yan_2026 · reference](/drugs/drug_paroxetine/Paroxetine_Yan2026_reference.md) | needs_review | confirmed |
 | [Paroxetine](/drugs/toxin_paroxetine/) | [Becker_2025 · reference](/drugs/toxin_paroxetine/Paroxetine_Becker2025_reference.md) | needs_review | partial |
 | [pazopanib](/drugs/drug_pazopanib/) | [Bins_2019 · parameter_estimate_rse](/drugs/drug_pazopanib/Pazopanib_Bins2019_parameter_estimate_rse.md) | needs_review | partial |
 | [pazopanib](/drugs/drug_pazopanib/) | [Tan_2025 · reference](/drugs/drug_pazopanib/Pazopanib_Tan2025_reference.md) | needs_review | partial |
@@ -1195,17 +1207,5 @@ Incomplete, inconsistent or implausible extraction, or a failed replication.
 | [Posaconazole](/drugs/toxin_posaconazole/) | [Ding_2022 · m728](/drugs/toxin_posaconazole/Posaconazole_Ding2022_m728.md) | needs_review | unchecked |
 | [Posaconazole](/drugs/toxin_posaconazole/) | [Ding_2022 · m829](/drugs/toxin_posaconazole/Posaconazole_Ding2022_m829.md) | needs_review | unchecked |
 | [Posaconazole](/drugs/toxin_posaconazole/) | [Ding_2022 · m930](/drugs/toxin_posaconazole/Posaconazole_Ding2022_m930.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Hong_2021 · reference](/drugs/toxin_posaconazole/Posaconazole_Hong2021_reference.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Kane_2023 · reference](/drugs/toxin_posaconazole/Posaconazole_Kane2023_reference.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [McCann_2023 · base](/drugs/toxin_posaconazole/Posaconazole_McCann2023_base.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [McCann_2023 · final](/drugs/toxin_posaconazole/Posaconazole_McCann2023_final.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [McCann_2023 · reference](/drugs/toxin_posaconazole/Posaconazole_McCann2023_reference.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Shu_2024 · final_model_estimates](/drugs/toxin_posaconazole/Posaconazole_Shu2024_final_model_estimates.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Shu_2024 · median_by_1000_bootstraps](/drugs/toxin_posaconazole/Posaconazole_Shu2024_median_by_1000_bootstraps.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Shu_2024 · reference](/drugs/toxin_posaconazole/Posaconazole_Shu2024_reference.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Wasmann_2020 · reference](/drugs/toxin_posaconazole/Posaconazole_Wasmann2020_reference.md) | needs_review | unchecked |
-| [Posaconazole](/drugs/toxin_posaconazole/) | [Winchell_2024 · reference](/drugs/toxin_posaconazole/Posaconazole_Winchell2024_reference.md) | needs_review | unchecked |
-| [potassium canrenoate](/drugs/drug_potassium_canrenoate/) | [Suyagh_2012 · median](/drugs/drug_potassium_canrenoate/PotassiumCanrenoate_Suyagh2012_median.md) | needs_review | partial |
-| [Potassium cyanide](/drugs/toxin_potassium_cyanide/) | [Devlin_1989 · reference](/drugs/toxin_potassium_cyanide/PotassiumCyanide_Devlin1989_reference.md) | needs_review | unchecked |
 
 <p class="pnote">Continued on <a href="#/review/needs_review-3">needs_review-3</a></p>

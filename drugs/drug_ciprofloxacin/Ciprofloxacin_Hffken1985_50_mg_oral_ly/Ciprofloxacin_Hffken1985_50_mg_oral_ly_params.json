@@ -23,14 +23,14 @@
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 5e-05,
-  "ka": 0.0002777777777777778,
+  "ka": 0.000625,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 12293.38677354709
+  "central.C": 7445.290581162325
  },
  "reference_peaks": {
-  "central.C": 0.0001509721943373104
+  "central.C": 0.0001636641038480497
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

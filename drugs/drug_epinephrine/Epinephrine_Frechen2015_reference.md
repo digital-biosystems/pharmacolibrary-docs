@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="epinephrine" model-id="Epinephrine_Frechen2015_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="epinephrine" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,22 +22,18 @@ Frechen S, Suleiman AA, Mohammad Nejad Sigaroudi A, Wachall B, Fuhr U. Populatio
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_epinephrine fab_epinephrine cl_epinephrine v_epinephrine kabs_epinephrine tlag_epinephrine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_epinephrine fab_epinephrine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 4.1 | min |
 | Bioavailability after inhalation | Fab | 4.7 | % |
-| tvCl (mL/min) | CL | 15.0 | mL/min |
-| tvV (L) | V | 410.4 | L |
-| tvKa (1/h) | kabs | 1.92 | 1/h |
-| ALAG (h) | tlag | 0.0428 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +49,9 @@ Frechen S, Suleiman AA, Mohammad Nejad Sigaroudi A, Wachall B, Fuhr U. Populatio
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Knych_2023, Yoo_2015) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — epinephrine: t1/2z 4.1 min, Fab 4.7 %, CL 15 mL/min, V 410 L, kabs 1.92 1/h, tlag 0.0428 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — epinephrine: t1/2z 4.1 min, Fab 4.7 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of alag: this record has 0.0428, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -67,10 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | elimination half-life | `Q57` · t1/2z | 4.1 | min | 246 | s | min | llm (0.6) | Frechen_2015:abstract |
 | Bioavailability after inhalation | `Q40` · Fab | 4.7 | % |  |  |  | llm_confirmed (0.6) | Frechen_2015:abstract |
-| tvCl (mL/min) | `Q22` · CL | 15.0 | mL/min | 2.5e-07 | m3/s | L/h | review_gapfill (0.7) | Knych_2023:review |
-| tvV (L) | `Q61` · V | 410.4 | L | 0.4104 | m3 | L | review_gapfill (0.7) | Knych_2023:review |
-| tvKa (1/h) | `Q49` · kabs | 1.92 | 1/h | 0.0005333 | 1/s | 1/h | review_gapfill (0.7) | Knych_2023:review |
-| ALAG (h) | `Q83` · tlag | 0.0428 | h | 154.1 | s | h | review_gapfill (0.7) | Yoo_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,12 +76,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Knych_2023's review values (primary lacked it)
-- gap-filled Q61 (V) from Knych_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Knych_2023's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Yoo_2015's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Frechen_2015_metadata.yaml (2 record(s)); values are summary statistics, not a fitted model
@@ -127,15 +115,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Knych_2023:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Knych_2023:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Frechen_2015:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Knych_2023:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Yoo_2015:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 15 | ['Knych_2023:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.9 L/h | ['Knych_2023:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 410 L | ['Knych_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -151,32 +132,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_modelica.zip" download>Epinephrine_Frechen2015_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_fmi.zip" download>Epinephrine_Frechen2015_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_matlab.zip" download>Epinephrine_Frechen2015_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_matlab_simbio.zip" download>Epinephrine_Frechen2015_reference_matlab_simbio.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_sbml.zip" download>Epinephrine_Frechen2015_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_epinephrine/Epinephrine_Frechen2015_reference/Epinephrine_Frechen2015_reference_cellml.zip" download>Epinephrine_Frechen2015_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Frechen S, Suleiman AA, Mohammad Nejad Sigaroudi A, Wachall B, Fuhr U. Population pharmacokinetic and pharmacodynamic modeling of epinephrine administered using a mobile inhaler. Drug metabolism and pharmacokinetics 30(6):391–399 (2015). [doi:10.1016/j.dmpk.2015.08.002](https://doi.org/10.1016/j.dmpk.2015.08.002)
-
-**This record:** Pharmacolibrary, model `Epinephrine_Frechen2015_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_epinephrine/Epinephrine_Frechen2015_reference>
-
-```bibtex
-@misc{pharmacolibrary_EpinephrineFrechen2015reference,
-  title  = {{Pharmacolibrary model Epinephrine_Frechen2015_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_epinephrine/Epinephrine_Frechen2015_reference},
-  note   = {Parameters from doi:10.1016/j.dmpk.2015.08.002},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -185,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bepinephrine%5D%20Epinephrine_Frechen2015_reference&body=Drug%3A%20epinephrine%0ARecord%3A%20Epinephrine_Frechen2015_reference%0APaper%3A%20Frechen_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_epinephrine/Epinephrine_Frechen2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepinephrine%5D%20Epinephrine_Frechen2015_reference&amp;body=Drug%3A%20epinephrine%0ARecord%3A%20Epinephrine_Frechen2015_reference%0APaper%3A%20Frechen_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epinephrine%2FEpinephrine_Frechen2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 01:09 UTC</sub>

@@ -4,9 +4,11 @@
 
 # elinzanetant — `Elinzanetant_Willmann2024_reference`
 
-> ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="elinzanetant" model-id="Elinzanetant_Willmann2024_reference" status="not_simulated" stale="false" population="healthy adults and women with vasomotor symptoms" measured-compound="elinzanetant" parameterization="mechanistic" topology="general_linear"></div>
+> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+3 more).
+
+<div class="pk-model-meta" hidden drug="elinzanetant" model-id="Elinzanetant_Willmann2024_reference" status="needs_review" stale="false" population="healthy adults and women with vasomotor symptoms" measured-compound="elinzanetant" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population pharmacokinetic-pharmacodynamic model of elinzanetant based on integrated clinical phase I and II data. CPT: pharmacometrics & systems pharmacology 13(12):2137–2149 (2024).
@@ -26,7 +28,7 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 **Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_elinzanetant v_elinzanetant v2_elinzanetant q_elinzanetant kabs_elinzanetant tlag_elinzanetant fe_elinzanetant equation_variable_elinzanetant cl_m30_34 v1_m30_34 v2_m30_34 q_m30_34 equation_variable_m30_34 cl_m27 v1_m27 v2_m27 q_m27 equation_variable_m27 km_m27 cl_m18_21 v_m18_21 km_m18_21 kel_elinzanetant shift_elinzanetant"></div>
 
@@ -65,7 +67,7 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.227). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.227). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -75,9 +77,9 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet; the covariate scenarios were not simulated (+2 more).**
+**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+3 more).**
 
-The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (fe, equation variable, equation variable and equation variable), so that value has no SI equivalent. Extracted — elinzanetant: CL 7.26 L/h, V 23.7 L, V2 168 L, Q 6.57 L/h, kabs 2.37 1/h, tlag 0.292 h, fe 0.367 THETA, kel 2.07 1/h; M30/34: CL 4.14 L/h, V1 3.58 L, V2 15.6 L, Q 3.65 L/h; M27: CL 4.11 L/h, V1 1.85 L, V2 40.4 L, Q 4.45 L/h, Km 17.7 ng/mL; M18/21: CL 9.1 L/h, V 0.636 L, Km 45.8 ng/mL.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (fe, equation variable, equation variable and equation variable), so that value has no SI equivalent. Extracted — elinzanetant: CL 7.26 L/h, V 23.7 L, V2 168 L, Q 6.57 L/h, kabs 2.37 1/h, tlag 0.292 h, fe 0.367 THETA, kel 2.07 1/h; M30/34: CL 4.14 L/h, V1 3.58 L, V2 15.6 L, Q 3.65 L/h; M27: CL 4.11 L/h, V1 1.85 L, V2 40.4 L, Q 4.45 L/h, Km 17.7 ng/mL; M18/21: CL 9.1 L/h, V 0.636 L, Km 45.8 ng/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has elinzanetant → m27 (metabolism); elinzanetant → m30/34 (metabolism); m27 → m18/21 (metabolism) …, the second reading none; it also differs on 33 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -118,6 +120,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
 - table section residual_error: 'EPS(1,1) σ2' routed out of structural estimates ('Residual error (SIGMA)')
@@ -307,11 +312,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_param_coverage |  | fail | 17 scholar param(s) emitted or defaulted | 9 covered |  | neither emitted nor in defaulted[]: ['V2', 'kabs', 'tlag', 'V1', 'V2', 'V1', 'V2', 'kel'] |
+| T3_output_variable |  | pass | C_central (measured=elinzanetant) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | fail | 17 scholar param(s) emitted or defaulted | 11 covered |  | neither emitted nor in defaulted[]: ['V2', 'V1', 'V2', 'V1', 'V2', 'kel'] |
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.227 (10 of 44 compared fields agree, 21 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.227 | cross-check contradicted by a second reader: verdict disputed; agreement 0.227 (10 of 44 compared fields agree, 21 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | skipped |  | 0.0008354 |  | the transcribed record carries no number for this value |
 | T1_cmin_ss | reference | skipped |  |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_cmin_ss | reference | skipped | 9 |  |  | no simulated metric for this quantity (single reference sim) |
 
@@ -328,15 +334,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_modelica.zip" download>Elinzanetant_Willmann2024_reference_modelica.zip</a> <span class="pk-size">(5.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_matlab.zip" download>Elinzanetant_Willmann2024_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_matlab_simbio.zip" download>Elinzanetant_Willmann2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_sbml.zip" download>Elinzanetant_Willmann2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_cellml.zip" download>Elinzanetant_Willmann2024_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_modelica.zip" download>Elinzanetant_Willmann2024_reference_modelica.zip</a> <span class="pk-size">(6.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_matlab.zip" download>Elinzanetant_Willmann2024_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_matlab_simbio.zip" download>Elinzanetant_Willmann2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_sbml.zip" download>Elinzanetant_Willmann2024_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference/Elinzanetant_Willmann2024_reference_cellml.zip" download>Elinzanetant_Willmann2024_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## How to cite
@@ -363,5 +370,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Belinzanetant%5D%20Elinzanetant_Willmann2024_reference&body=Drug%3A%20elinzanetant%0ARecord%3A%20Elinzanetant_Willmann2024_reference%0APaper%3A%20Willmann_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_elinzanetant/Elinzanetant_Willmann2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belinzanetant%5D%20Elinzanetant_Willmann2024_reference&amp;body=Drug%3A%20elinzanetant%0ARecord%3A%20Elinzanetant_Willmann2024_reference%0APaper%3A%20Willmann_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elinzanetant%2FElinzanetant_Willmann2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 08:15 UTC</sub>

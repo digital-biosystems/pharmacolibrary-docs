@@ -1,13 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J06B&quot;,&quot;href&quot;:&quot;atc/J06B.md&quot;},{&quot;label&quot;:&quot;Cilgavimab&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/&quot;},{&quot;label&quot;:&quot;Bender_2025 \u00b7 tixagevimab_cilgavimab_im_placebo&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cilgavimab_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cilgavimab_Li2023_reference&quot;,&quot;label&quot;:&quot;Li_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Li2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cilgavimab_Li2025_reference&quot;,&quot;label&quot;:&quot;Li_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cilgavimab/Cilgavimab_Li2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Cilgavimab — `Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo`
 
-> ## <span class="pk-badge pk-badge--neutral">not_reviewed</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-<div class="pk-model-meta" hidden drug="Cilgavimab" model-id="Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo" status="not_reviewed" stale="false" population="adults with mild-moderate COVID-19" measured-compound="tixagevimab, cilgavimab" parameterization="mechanistic" topology="general_linear"></div>
+> C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+
+<div class="pk-model-meta" hidden drug="Cilgavimab" model-id="Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo" status="rejected" stale="false" population="adults with mild-moderate COVID-19" measured-compound="tixagevimab, cilgavimab" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Bender Ignacio RA, Chew KW, Moser C, Currier JS, Eron JJ, Javan AC et al. Tixagevimab/cilgavimab or placebo for COVID-19 in ACTIV-2: Safety, pharmacokinetics and neutralizing and anti-drug antibodies. iScience 28(3):111938 (2025).
@@ -25,23 +27,25 @@ Bender Ignacio RA, Chew KW, Moser C, Currier JS, Eron JJ, Javan AC et al. Tixage
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "not_reviewed": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_tixagevimab_cilgavimab"></div>
+<div class="pk-prov-rows" hidden data-keys="v_tixagevimab_cilgavimab cl_tixagevimab_cilgavimab kabs_tixagevimab_cilgavimab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | mAb injection volume | V | 3 | mL |
+| Clearance (CL) | CL | 0.0504 | L/day |
+| First-order absorption rate (ka) | kabs | 0.11 | 1/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral">not_reviewed</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,19 +55,21 @@ Bender Ignacio RA, Chew KW, Moser C, Currier JS, Eron JJ, Javan AC et al. Tixage
 
 ### Reviewer guidance
 
-**not_reviewed: every check that could be run on this record passed.**
+**C8 unreachable/orphan compartment or unlinked metabolite; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-None of the extracted parameters is cilgavimab's own; they describe tixagevimab, cilgavimab.
+None of the extracted parameters is cilgavimab's own; they describe tixagevimab, cilgavimab. Extracted — tixagevimab, cilgavimab: V 3 mL, CL 0.0504 L/day, kabs 0.11 1/day.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tixagevimab/cilgavimab, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | mAb injection volume | `Q61` · V | 3 | mL | 3e-06 | m3 | L | boundary (0.8) | Bender_2025:discussion_prose |
+| Clearance (CL) | `Q22` · CL | 0.0504 | L/day | 5.833e-10 | m3/s | L/h | review_gapfill (0.7) | Clegg_2024:review |
+| First-order absorption rate (ka) | `Q49` · kabs | 0.11 | 1/day | 1.273e-06 | 1/s | 1/h | review_gapfill (0.7) | Clegg_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,6 +105,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - population split: 'tixagevimab/cilgavimab im / placebo (n = 111)' subgroup of Bender_2025 (paper reports 6 populations: tixagevimab/cilgavimab im / placebo (n = 111), tixagevimab/cilgavimab im / t/c im (n = 103), tixagevimab/cilgavimab im / total (n = 214), tixagevimab/cilgavimab iv / placebo (n = 51), tixagevimab/cilgavimab iv / t/c iv (n = 55), tixagevimab/cilgavimab iv / total (n = 106))
 - molar mass: none found for 'cilgavimab' — its concentrations stay mass-only
 - molar mass: none found for 'tixagevimab, cilgavimab' — its concentrations stay mass-only
+- gap-filled Q22 (CL) from Clegg_2024's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Clegg_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - table Bender_2025_table_1: unparsed_numeric_cell
@@ -130,6 +140,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 </details>
 
 
+**Scholar closed-form checks:**
+
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Clegg_2024:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Clegg_2024:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0504 | ['Clegg_2024:review'] |
+| C8_topology | fail | ontology-linked transfer parameter on every edge | ['none'] |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0021 L/h | ['Clegg_2024:review'] |
+| C9_phys_window_Q61 | fail | volume within physiological range | 0.003 L | ['Bender_2025:discussion_prose'] |
+
 <details class="legend">
 <summary>Validation definitions</summary>
 <table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
@@ -140,19 +164,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -161,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcilgavimab%5D%20Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo&body=Drug%3A%20cilgavimab%0ARecord%3A%20Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo%0APaper%3A%20Bender_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cilgavimab/Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcilgavimab%5D%20Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo&amp;body=Drug%3A%20cilgavimab%0ARecord%3A%20Cilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo%0APaper%3A%20Bender_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cilgavimab%2FCilgavimab_Bender2025_tixagevimab_cilgavimab_im_placebo%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:08 UTC</sub>

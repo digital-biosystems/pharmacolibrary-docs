@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;ofloxacin&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/&quot;},{&quot;label&quot;:&quot;Zhuo_1994 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ofloxacin_AlShaer2019_reference&quot;,&quot;label&quot;:&quot;Al-Shaer_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_AlShaer2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ofloxacin_Zhuo1994_reference&quot;,&quot;label&quot;:&quot;Zhuo_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ofloxacin_Zhuo1994_reference&quot;,&quot;label&quot;:&quot;Zhuo_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="ofloxacin" model-id="Ofloxacin_Zhuo1994_reference" status="needs_review" stale="false" population="patients with respiratory tract infections" measured-compound="ofloxacin" parameterization="mechanistic" topology="1C"></div>
 
@@ -20,9 +20,9 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference.svg" alt="Ofloxacin_Zhuo1994_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -30,7 +30,7 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_ofloxacin v_ofloxacin cmax_ofloxacin auc_ofloxacin cl_ofloxacin kabs_ofloxacin"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_ofloxacin v_ofloxacin cmax_ofloxacin auc_ofloxacin cl_ofloxacin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,7 +39,6 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 | Cmax | Cmax | 3.9 | micrograms.ml-1 |
 | AUC | AUC | 16 | h.micrograms.ml-1 |
 | Cl | CL | 13 | L.h-1 |
-| Ka (h−1) | kabs | 2.95 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,9 +54,9 @@ Zhuo HT, Lu JZ, Xia XR, Ling SS. Pharmacokinetics of ofloxacin through three adm
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+**cross_check_disputed; x1_cross_check.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ofloxacin: t1/2β 6 h, V 58 L, Cmax 3.9 micrograms.ml-1, AUC 16 h.micrograms.ml-1, CL 13 L.h-1, kabs 2.95 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ofloxacin: t1/2β 6 h, V 58 L, Cmax 3.9 micrograms.ml-1, AUC 16 h.micrograms.ml-1, CL 13 L.h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ofloxacin, the second reading unknown; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,7 +71,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Cmax | `Q32` · Cmax | 3.9 | micrograms.ml-1 |  |  | µg/ml | exact (1) | Zhuo_1994:abstract, Zhuo_1994:abstract, Zhuo_1994:abstract |
 | AUC | `Q88` · AUC | 16 | h.micrograms.ml-1 |  |  | (h·µg)/ml | exact (1) | Zhuo_1994:abstract, Zhuo_1994:abstract, Zhuo_1994:abstract |
 | Cl | `Q22` · CL | 13 | L.h-1 | 3.611e-06 | m3/s | l/h | exact (1) | Zhuo_1994:abstract, Zhuo_1994:abstract, Zhuo_1994:abstract |
-| Ka (h−1) | `Q49` · kabs | 2.95 | h−1 | 0.0008194 | 1/s | 1/h | review_gapfill (0.7) | Al-Shaer_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,16 +79,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
-
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ofloxacin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Al-Shaer_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Zhuo_1994_metadata.yaml (15 record(s)); values are summary statistics, not a fitted model
@@ -139,7 +133,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Zhuo_1994:abstract', 'Zhuo_1994:abstract', 'Zhuo_1994:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Zhuo_1994:abstract', 'Zhuo_1994:abstract', 'Zhuo_1994:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Al-Shaer_2019:review'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Zhuo_1994:abstract', 'Zhuo_1994:abstract', 'Zhuo_1994:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Zhuo_1994:abstract', 'Zhuo_1994:abstract', 'Zhuo_1994:abstract'] |
 | C5_dimension_Q88 | pass | [time] * [mass] / [length] ** 3 |  | ['Zhuo_1994:abstract', 'Zhuo_1994:abstract', 'Zhuo_1994:abstract'] |
@@ -155,9 +148,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=ofloxacin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.133 | cross-check contradicted by a second reader: verdict disputed; agreement 0.133 (2 of 15 compared fields agree, 11 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
@@ -174,15 +167,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_modelica.zip" download>Ofloxacin_Zhuo1994_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_fmi.zip" download>Ofloxacin_Zhuo1994_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_matlab.zip" download>Ofloxacin_Zhuo1994_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_matlab_simbio.zip" download>Ofloxacin_Zhuo1994_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_sbml.zip" download>Ofloxacin_Zhuo1994_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_cellml.zip" download>Ofloxacin_Zhuo1994_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_modelica.zip" download>Ofloxacin_Zhuo1994_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_fmi.zip" download>Ofloxacin_Zhuo1994_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_matlab.zip" download>Ofloxacin_Zhuo1994_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_matlab_simbio.zip" download>Ofloxacin_Zhuo1994_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_sbml.zip" download>Ofloxacin_Zhuo1994_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_cellml.zip" download>Ofloxacin_Zhuo1994_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -193,20 +186,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3614 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0004 | kg |
 | input | model | `Cl` | 3.611e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0008286 | m3/kg |
-| input | model | `ka` | 0.0008194 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -228,14 +219,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 400 mg, single dose, first-order absorption (ka 2.95 /h, F 0.9). _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg oral (J01MA01) (defined daily dose)._
+**Administration: intravenous** — 400 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg parenteral (J01MA01) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference/Ofloxacin_Zhuo1994_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Ofloxacin_Zhuo1994_reference_params.json` · controls `Ofloxacin_Zhuo1994_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Ofloxacin_Zhuo1994_reference_params.json` · controls `Ofloxacin_Zhuo1994_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bofloxacin%5D%20Ofloxacin_Zhuo1994_reference&body=Drug%3A%20ofloxacin%0ARecord%3A%20Ofloxacin_Zhuo1994_reference%0APaper%3A%20Zhuo_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ofloxacin/Ofloxacin_Zhuo1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofloxacin%5D%20Ofloxacin_Zhuo1994_reference&amp;body=Drug%3A%20ofloxacin%0ARecord%3A%20Ofloxacin_Zhuo1994_reference%0APaper%3A%20Zhuo_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofloxacin%2FOfloxacin_Zhuo1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:38 UTC</sub>

@@ -77,6 +77,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=oxazepam
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Sonne_1991_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -121,7 +123,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
 | C5_dimension_Q24 | pass | [length] ** 3 / [time] |  | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.24 | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 13.8 | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 5.21 L/h | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
 | C9_phys_window_Q24 | pass | clearance within physiological range | 58 L/h | ['Sonne_1991:abstract', 'Sonne_1991:abstract'] |
@@ -157,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxazepam%5D%20Oxazepam_Sonne1991_reference&body=Drug%3A%20oxazepam%0ARecord%3A%20Oxazepam_Sonne1991_reference%0APaper%3A%20Sonne_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxazepam/Oxazepam_Sonne1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxazepam%5D%20Oxazepam_Sonne1991_reference&amp;body=Drug%3A%20oxazepam%0ARecord%3A%20Oxazepam_Sonne1991_reference%0APaper%3A%20Sonne_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxazepam%2FOxazepam_Sonne1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 01:58 UTC</sub>

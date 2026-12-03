@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07A&quot;,&quot;href&quot;:&quot;atc/N07A.md&quot;},{&quot;label&quot;:&quot;pyridostigmine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pyridostigmine_Seng2009_reference&quot;,&quot;label&quot;:&quot;Seng_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyridostigmine/Pyridostigmine_Seng2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pyridostigmine_Hosseini2018_reference&quot;,&quot;label&quot;:&quot;Hosseini_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyridostigmine/Pyridostigmine_Hosseini2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Seng_2009_RBC_AChE&quot;,&quot;label&quot;:&quot;Seng_2009 \u00b7 RBC AChE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pyridostigmine/pd_Seng_2009_RBC_AChE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pyridostigmine_Seng2009_reference&quot;,&quot;label&quot;:&quot;Seng_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pyridostigmine/Pyridostigmine_Seng2009_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Seng_2009_RBC_AChE&quot;,&quot;label&quot;:&quot;Seng_2009 \u00b7 RBC AChE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pyridostigmine/pd_Seng_2009_RBC_AChE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # pyridostigmine
 
@@ -34,9 +34,7 @@ Pyridostigmine is an acetylcholinesterase inhibitor used primarily for myastheni
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Seng_2009_reference](drugs/drug_pyridostigmine/Pyridostigmine_Seng2009_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Seng KY et al., Retrospective population pharmacokineti…, The Journal of pharmacy and… (2009) | [10.1211/jpp/61.09.0008](https://doi.org/10.1211/jpp/61.09.0008) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Hosseini_2018_reference](drugs/drug_pyridostigmine/Pyridostigmine_Hosseini2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Hosseini I et al., gPKPDSim: a SimBiology&lt;sup&gt;®&lt;/sup&gt;-base…, Journal of pharmacokinetics… (2018) | [10.1007/s10928-017-9562-9](https://doi.org/10.1007/s10928-017-9562-9) |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Tan_2012_reference](drugs/drug_pyridostigmine/Pyridostigmine_Tan2012_reference.md) | — | 1-compartment (no model) | 3 | Tan QY et al., Role of a novel pyridostigmine bromide-…, Archives of pharmacal resea… (2012) | [10.1007/s12272-012-0313-6](https://doi.org/10.1007/s12272-012-0313-6) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Thakkar_2017_reference](drugs/drug_pyridostigmine/Pyridostigmine_Thakkar2017_reference.md) | held back | 2-compartment, oral | 4 | Thakkar N et al., Population Pharmacokinetics/Pharmacodyn…, CPT: pharmacometrics & syst… (2017) | [10.1002/psp4.12218](https://doi.org/10.1002/psp4.12218) |
 
 ## Pharmacodynamics (PD)
 
@@ -74,13 +72,13 @@ Pyridostigmine is an acetylcholinesterase inhibitor used primarily for myastheni
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:14 | 0:03 | 1/3/0 | 6/0/0 | 0/0/1 | 196/63 | einfracz / qwen3.8-27b | 15 | 5/10 | 14/1 | 0 |
+| 2026-11-24 05:14 | 0:03 | 1/1/0 | 6/0/0 | 0/0/1 | 196/63 | einfracz / qwen3.8-27b | 15 | 5/10 | 14/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 110 matched, 73 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 4  ·  extracted 1  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -194,5 +192,5 @@ Pyridostigmine is an acetylcholinesterase inhibitor used primarily for myastheni
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyridostigmine%5D&body=Drug%3A%20pyridostigmine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pyridostigmine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyridostigmine%5D&amp;body=Drug%3A%20pyridostigmine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pyridostigmine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 05:12 UTC</sub>

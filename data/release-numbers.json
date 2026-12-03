@@ -1,29 +1,29 @@
 {
- "git_commit": "d8a75fbc689753273d58802033ccf4488b8d4f7f",
- "git_tag": "v26.11-rc19",
+ "git_commit": "be4eb15ba525bb63a18bf22c0c3e66d10e55177c",
+ "git_tag": "v26.11-rc22",
  "numbers": {
-  "drugs": 1784,
-  "drugs_with_record_rows": 2182,
+  "drugs": 1773,
+  "drugs_with_record_rows": 2185,
   "models": {
    "by_kind": {
-    "pd": 781,
-    "pgx": 9,
-    "pk": 2074,
-    "quarantined": 362
+    "pd": 722,
+    "pgx": 6,
+    "pk": 1523,
+    "quarantined": 351
    },
-   "drugs_with_models": 874,
-   "generated_modelica": 3226
+   "drugs_with_models": 767,
+   "generated_modelica": 2602
   },
-  "papers": 5505,
+  "papers": 5407,
   "parameters": {
-   "counted": 26213,
-   "counted_by_website": 26213,
-   "rows": 39757
+   "counted": 25504,
+   "counted_by_website": 25504,
+   "rows": 37243
   },
   "pd": {
-   "counted": 5297,
+   "counted": 5319,
    "other": 0,
-   "rejected": 965
+   "rejected": 959
   },
   "pgx": {
    "counted": 569,
@@ -31,20 +31,20 @@
    "rejected": 15
   },
   "pk": {
-   "counted": 3613,
-   "other": 14,
-   "rejected": 3214
+   "counted": 3448,
+   "other": 22,
+   "rejected": 2720
   },
   "record_rows": {
-   "pd": 6262,
+   "pd": 6278,
    "pgx": 3375,
-   "pk": 6841
+   "pk": 6173
   },
   "record_rows_by_kind": {
    "pd": {
-    "counted": 5297,
+    "counted": 5319,
     "other": 0,
-    "rejected": 965,
+    "rejected": 959,
     "unlisted": 0
    },
    "pgx": {
@@ -54,14 +54,14 @@
     "unlisted": 0
    },
    "pk": {
-    "counted": 3613,
-    "other": 11,
-    "rejected": 3214,
+    "counted": 3448,
+    "other": 2,
+    "rejected": 2720,
     "unlisted": 3
    }
   },
   "scope": "drugs"
  },
- "snapshot_date": "2026-11-30",
+ "snapshot_date": "2026-12-03",
  "version": "26.11"
 }

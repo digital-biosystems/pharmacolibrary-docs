@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;isoniazid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoniazid_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Deshpande2018_reference&quot;,&quot;label&quot;:&quot;Deshpande_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Deshpande2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Tikiso2022_reference&quot;,&quot;label&quot;:&quot;Tikiso_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Tikiso2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_AlShaer2019_reference&quot;,&quot;label&quot;:&quot;Al-Shaer_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_AlShaer2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoniazid_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # isoniazid
 
@@ -30,21 +30,12 @@ Isoniazid is an antituberculous antibiotic used mainly to treat tuberculosis, in
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Deshpande_2018 · V1 ·/kg</text><circle cx="330.5" cy="30.0" r="4" fill="#ef6c00"><title>Deshpande_2018 · V1 ·/kg: 25.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Tikiso_2022 · V1</text><circle cx="416.2" cy="46.0" r="4" fill="#ef6c00"><title>Tikiso_2022 · V1: 44.3 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Calderin_2025_reference](drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Calderin JM et al., Population pharmacokinetics of pyrazina…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00099-25](https://doi.org/10.1128/aac.00099-25) |
-| <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: cross_check_disputed</sub> | [Deshpande_2018_reference](drugs/drug_isoniazid/Isoniazid_Deshpande2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Deshpande D et al., Antibacterial and Sterilizing Effect of…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.02232-17](https://doi.org/10.1128/AAC.02232-17) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Calderin_2025_reference](drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Calderin JM et al., Population pharmacokinetics of pyrazina…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00099-25](https://doi.org/10.1128/aac.00099-25) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ju_2024_reference](drugs/drug_isoniazid/Isoniazid_Ju2024_reference.md) | — | 1-compartment (no model) | 0 | Ju G et al., Model-Informed Precision Dosing of Ison…, Drug design, development an… (2024) | [10.2147/DDDT.S434919](https://doi.org/10.2147/DDDT.S434919) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Tikiso_2022_reference](drugs/drug_isoniazid/Isoniazid_Tikiso2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Tikiso T et al., Population pharmacokinetics of ethambut…, The Journal of antimicrobia… (2022) | [10.1093/jac/dkac127](https://doi.org/10.1093/jac/dkac127) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Al-Shaer_2019_reference](drugs/drug_isoniazid/Isoniazid_AlShaer2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Al-Shaer MH et al., Fluoroquinolones in Drug-Resistant Tube…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.00279-19](https://doi.org/10.1128/AAC.00279-19) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Soedarsono_2022_reference](drugs/drug_isoniazid/Isoniazid_Soedarsono2022_reference.md) | — | 1-compartment (no model) | 0 | Soedarsono S et al., Development of population pharmacokinet…, International journal of in… (2022) | [10.1016/j.ijid.2022.01.003](https://doi.org/10.1016/j.ijid.2022.01.003) |
 
 <details class="legend">
@@ -59,13 +50,13 @@ Isoniazid is an antituberculous antibiotic used mainly to treat tuberculosis, in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:20 | 3:24 | 4/2/0 | 0/0/0 | 0/0/0 | 287,795/14,752 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-10-07 13:20 | 3:24 | 2/1/0 | 0/0/0 | 0/0/0 | 287,795/14,752 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 210 matched, 20 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -101,5 +92,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisoniazid%5D&body=Drug%3A%20isoniazid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_isoniazid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoniazid%5D&amp;body=Drug%3A%20isoniazid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isoniazid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 13:18 UTC</sub>

@@ -25,7 +25,7 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference.svg" alt="Azithromycin_Benn2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,7 +33,7 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_azithromycin v1_azithromycin q_azithromycin v2_azithromycin t1_2_azithromycin t1_2z_azithromycin auc_azithromycin kabs_azithromycin tlag_azithromycin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_azithromycin v1_azithromycin q_azithromycin v2_azithromycin t1_2_azithromycin t1_2z_azithromycin auc_azithromycin kabs_azithromycin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,8 +44,7 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 | Distribution half-life (h) | t1/2α | 2.4 | h |
 | Terminal elimination half-life (h) | t1/2z | 33 | h |
 | Total area under the curve to infinity (μg.h/L) | AUC∞ | 18.785 | μg.h/L |
-| Ka | kabs | 0.71 | 1/h |
-| Tlag | tlag | 0.75 | h |
+| ka (h−1) The absorption rate constant of azithromycin | kabs | 0.78 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +54,7 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -63,7 +62,7 @@ Benn K, Salman S, Page-Sharp M, Davis TME, Buttery JP. Bradycardia and Hypotherm
 
 **F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — azithromycin: CL 18.1 L/h, V1 305 L, Q 46.2 L/h, V2 451 L, t1/2α 2.4 h, t1/2z 33 h, AUC∞ 18.8 μg.h/L, kabs 0.71 1/h, … (+1).
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUC∞), so that value has no SI equivalent. Extracted — azithromycin: CL 18.1 L/h, V1 305 L, Q 46.2 L/h, V2 451 L, t1/2α 2.4 h, t1/2z 33 h, AUC∞ 18.8 μg.h/L, kabs 0.78 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has azithromycin, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,8 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Distribution half-life (h) | `Q59` · t1/2α | 2.4 | h | 8640 | s | h | llm (0.6) | t1-amjcaserep-18-883:row9:col1 |
 | Terminal elimination half-life (h) | `Q57` · t1/2z | 33 | h | 1.188e+05 | s | h | llm (0.6) | t1-amjcaserep-18-883:row10:col1 |
 | Total area under the curve to infinity (μg.h/L) | `Q17` · AUC∞ | 18.785 | μg.h/L |  |  | (h·µg)/l | llm_corrected (0.6) | t1-amjcaserep-18-883:row15:col1 |
-| Ka | `Q49` · kabs | 0.71 | 1/h | 0.0001972 | 1/s | 1/h | review_gapfill (0.7) | Alshehri_2023:review |
-| Tlag | `Q83` · tlag | 0.75 | h | 2700 | s | h | review_gapfill (0.7) | Alshehri_2023:review |
+| ka (h−1) The absorption rate constant of azithromycin | `Q49` · kabs | 0.78 | h−1 | 0.0002167 | 1/s | 1/h | review_gapfill (0.7) | Hao_2013:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,7 +89,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Deviations:**
-- `defaulted_parameters`: ['F']
+- `defaulted_parameters`: ['F', 'Tlag']
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'First dose' — extend the ontology if this is a real PK parameter (source ['t1-amjcaserep-18-883:row12:col1'])
@@ -102,8 +100,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped PD-category row 'Maximal effect (Emax) (beats/min)' → Q320 (Emax, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['t1-amjcaserep-18-883:row19:col1'])
 - dropped PD-category row 'Hill coefficient' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['t1-amjcaserep-18-883:row20:col1'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=azithromycin
-- gap-filled Q49 (kabs) from Alshehri_2023's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Alshehri_2023's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Hao_2013's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell t1-amjcaserep-18-883:row10:col2 = '31.6±6.6*'
@@ -149,12 +146,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['t1-amjcaserep-18-883:row15:col1'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['t1-amjcaserep-18-883:row2:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['t1-amjcaserep-18-883:row4:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Alshehri_2023:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Hao_2013:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['t1-amjcaserep-18-883:row10:col1'] |
 | C5_dimension_Q59 | pass | [time] |  | ['t1-amjcaserep-18-883:row9:col1'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['t1-amjcaserep-18-883:row3:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['t1-amjcaserep-18-883:row5:col1'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Alshehri_2023:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 18.1 | ['t1-amjcaserep-18-883:row2:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 18.1 L/h | ['t1-amjcaserep-18-883:row2:col1'] |
@@ -168,7 +164,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=azithromycin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.6 (9 of 15 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.6 | cross-check contradicted by a second reader: verdict disputed; agreement 0.6 (9 of 15 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
@@ -191,7 +187,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_fmi.zip" download>Azithromycin_Benn2017_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_matlab.zip" download>Azithromycin_Benn2017_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_matlab_simbio.zip" download>Azithromycin_Benn2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_sbml.zip" download>Azithromycin_Benn2017_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_sbml.zip" download>Azithromycin_Benn2017_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_cellml.zip" download>Azithromycin_Benn2017_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -207,7 +203,7 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.749 | kg/mol |
 | input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 2700 | s |
+| input | dosing | `Tlag` | 0 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 8.5e-05 | kg |
@@ -216,7 +212,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | model | `VdpPerKg` | 0.006443 | m3/kg |
 | input | model | `k12` | 1.283e-05 | m3/s |
 | input | model | `k21` | 1.283e-05 | m3/s |
-| input | model | `ka` | 0.0001972 | 1/s |
+| input | model | `ka` | 0.0002167 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -245,7 +241,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 85 mg, single dose, first-order absorption (ka 0.71 /h, lag 45 min, F 0.9). Doses in the paper: 85, 170 mg.
+**Administration: oral** — 85 mg, single dose, first-order absorption (ka 0.78 /h, F 0.9). Doses in the paper: 85, 170 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_azithromycin/Azithromycin_Benn2017_reference/Azithromycin_Benn2017_reference_sim_controls.json"></dbs-fmusim>
 
@@ -254,5 +250,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bazithromycin%5D%20Azithromycin_Benn2017_reference&body=Drug%3A%20azithromycin%0ARecord%3A%20Azithromycin_Benn2017_reference%0APaper%3A%20Benn_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_azithromycin/Azithromycin_Benn2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bazithromycin%5D%20Azithromycin_Benn2017_reference&amp;body=Drug%3A%20azithromycin%0ARecord%3A%20Azithromycin_Benn2017_reference%0APaper%3A%20Benn_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_azithromycin%2FAzithromycin_Benn2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:33 UTC</sub>

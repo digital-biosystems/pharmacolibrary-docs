@@ -39,7 +39,7 @@ Belle DJ, Ring BJ, Allerheiligen SR, Heathman MA, O'Brien LM, Sinha V et al. A p
 |---|---|---|---|
 | K M1 (M) | Km | 6.9 | M |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
-| V | V | 6.35 | liters |
+| distribution volume | V | 0.6 | l.kg-1 |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
 
@@ -59,7 +59,7 @@ Belle DJ, Ring BJ, Allerheiligen SR, Heathman MA, O'Brien LM, Sinha V et al. A p
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit M ([length]) vs [mass] / [length] ** 3.**
 
-A reported unit could not be converted (Km), so that value has no SI equivalent. Extracted — paracetamol: Km 6.9 M, CL 0.035 l.min−1, V 6.35 liters, kabs 9.76 h -1, tlag 4.2 min.
+A reported unit could not be converted (Km), so that value has no SI equivalent. Extracted — paracetamol: Km 6.9 M, CL 0.035 l.min−1, V 0.6 l.kg-1, kabs 9.76 h -1, tlag 4.2 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 1 a: this record has none, the second reading 19.8; it also differs on 3 more fields. That field does not shape the model.
 
@@ -71,7 +71,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | K M1 (M) | `Q1` · Km | 6.9 | M |  |  | m | llm (0.6) | tab_1:row5:col1, tab_1:row5:col3, tab_1:row5:col4 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | `Q22` · CL | 0.035 | l.min−1 | 5.833e-07 | m3/s | L/h | review_gapfill (0.7) | Allegaert_2014:review |
-| V | `Q61` · V | 6.35 | liters | 0.00635 | m3 | L | review_gapfill (0.7) | Albert_1984:review |
+| distribution volume | `Q61` · V | 0.6 | l.kg-1 | 0.042 | m3 | L | review_gapfill (0.7) | Allegaert_2014:review |
 | ka | `Q49` · kabs | 9.76 | h -1 | 0.002711 | 1/s | 1/h | review_gapfill (0.7) | Anderson_1998:review |
 | Tlag | `Q83` · tlag | 4.2 | min | 252 | s | h | review_gapfill (0.7) | Gibb_2008:review |
 
@@ -95,7 +95,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - model-stage split: 'base model' is the base model of Belle_2000 (paper reports 2 stages: base model, final model); same population, different model-building step
 - gap-filled Q22 (CL) from Allegaert_2014's review values (primary lacked it)
-- gap-filled Q61 (V) from Albert_1984's review values (primary lacked it)
+- gap-filled Q61 (V) from Allegaert_2014's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Anderson_1998's review values (primary lacked it)
@@ -139,12 +139,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q1 | fail | [mass] / [length] ** 3 | M ([length]) | ['tab_1:row5:col1', 'tab_1:row5:col3', 'tab_1:row5:col4'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Allegaert_2014:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Anderson_1998:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Albert_1984:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Allegaert_2014:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Gibb_2008:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.035 | ['Allegaert_2014:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.1 L/h | ['Allegaert_2014:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.35 L | ['Albert_1984:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Allegaert_2014:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Belle2000_base&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Belle2000_base%0APaper%3A%20Belle_2000%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Belle2000_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Belle2000_base&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Belle2000_base%0APaper%3A%20Belle_2000%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Belle2000_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-09-27 13:32 UTC</sub>

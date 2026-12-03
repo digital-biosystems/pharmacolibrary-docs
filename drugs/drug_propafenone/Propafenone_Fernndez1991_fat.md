@@ -96,6 +96,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - 1C volume normalization: Q290→Q76 (single-compartment model has no central/peripheral split; 'The apparent volume of distribution of the central compartment (Vc)' is the general volume)
 - status held at "Needs review" — not promoted
 - population split: 'fat' subgroup of Fernández_1991 (paper reports 8 populations: brain, fat, heart, kidney, liver, lung, muscle, plasma)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 ## Validation
 
@@ -170,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropafenone%5D%20Propafenone_Fernndez1991_fat&body=Drug%3A%20propafenone%0ARecord%3A%20Propafenone_Fernndez1991_fat%0APaper%3A%20Fern%C3%A1ndez_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_propafenone/Propafenone_Fernndez1991_fat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropafenone%5D%20Propafenone_Fernndez1991_fat&amp;body=Drug%3A%20propafenone%0ARecord%3A%20Propafenone_Fernndez1991_fat%0APaper%3A%20Fern%C3%A1ndez_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propafenone%2FPropafenone_Fernndez1991_fat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-08 20:59 UTC</sub>

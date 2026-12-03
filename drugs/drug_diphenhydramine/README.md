@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D04A&quot;,&quot;href&quot;:&quot;atc/D04A.md&quot;},{&quot;label&quot;:&quot;diphenhydramine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diphenhydramine_Wasfi2003_reference&quot;,&quot;label&quot;:&quot;Wasfi_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Diphenhydramine_Wasfi2003_reference&quot;,&quot;label&quot;:&quot;Wasfi_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # diphenhydramine
 
@@ -25,7 +25,7 @@ Diphenhydramine is a first-generation antihistamine with sedative properties, pr
 
 ## Start here
 
-> **Wasfi_2003_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> camels and horses. [Run it in the simulator](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md?tab=Simulation) · [record](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md)
+> **Wasfi_2003_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> camels and horses. [Run it in the simulator](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md?tab=Simulation) · [record](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
@@ -33,7 +33,7 @@ Diphenhydramine is a first-generation antihistamine with sedative properties, pr
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span> | [Wasfi_2003_reference](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Wasfi IA et al., Comparative pharmacokinetics of diphenh…, Veterinary research communi… (2003) | [10.1023/a:1025789607863](https://doi.org/10.1023/a:1025789607863) |
+| <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span><br><sub>blocking: cross_check_disputed</sub> | [Wasfi_2003_reference](drugs/drug_diphenhydramine/Diphenhydramine_Wasfi2003_reference.md) | ▶ model + simulator | 1-compartment, IV | 4 | Wasfi IA et al., Comparative pharmacokinetics of diphenh…, Veterinary research communi… (2003) | [10.1023/a:1025789607863](https://doi.org/10.1023/a:1025789607863) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Yoo_1993_reference](drugs/drug_diphenhydramine/Diphenhydramine_Yoo1993_reference.md) | — | 1-compartment (no model) | 2 | Yoo SD et al., Transplacental and nonplacental clearan…, Journal of pharmaceutical s… (1993) | [10.1002/jps.2600820206](https://doi.org/10.1002/jps.2600820206) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kumar_1997_reference](drugs/drug_diphenhydramine/Diphenhydramine_Kumar1997_reference.md) | — | parent + metabolite (no model) | 0 | Kumar S et al., Estimation of transplacental and nonpla…, The Journal of pharmacology… (1997) | — |
 
@@ -64,7 +64,7 @@ Diphenhydramine is a first-generation antihistamine with sedative properties, pr
 
 - **PubMed hits:** 298 matched, 133 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -255,5 +255,5 @@ Diphenhydramine is a first-generation antihistamine with sedative properties, pr
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiphenhydramine%5D&body=Drug%3A%20diphenhydramine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_diphenhydramine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiphenhydramine%5D&amp;body=Drug%3A%20diphenhydramine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_diphenhydramine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 21:22 UTC</sub>

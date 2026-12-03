@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;ketamine&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/&quot;},{&quot;label&quot;:&quot;Kaka_1980 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ketamine_Sukhram2026_reference&quot;,&quot;label&quot;:&quot;Sukhram_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Sukhram2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ketamine_Boulanger2025_reference&quot;,&quot;label&quot;:&quot;Boulanger_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Boulanger2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ketamine_Eaton2026_reference&quot;,&quot;label&quot;:&quot;Eaton_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Eaton2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ketamine_Herd2007_reference&quot;,&quot;label&quot;:&quot;Herd_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Herd2007_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ketamine_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Douglas_2025_PAIN_SCORE&quot;,&quot;label&quot;:&quot;Douglas_2025 \u00b7 PAIN SCORE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/pd_Douglas_2025_PAIN_SCORE.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ketamine_Herd2007_reference&quot;,&quot;label&quot;:&quot;Herd_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/Ketamine_Herd2007_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Douglas_2025_PAIN_SCORE&quot;,&quot;label&quot;:&quot;Douglas_2025 \u00b7 PAIN SCORE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ketamine/pd_Douglas_2025_PAIN_SCORE.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Kaka JS, Hayton WL. Pharmacokinetics of ketamine and two metabolites in the dog.
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_ketamine t1_2_ketamine_2 cl_ketamine fu_ketamine v_ketamine kabs_ketamine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_ketamine t1_2_ketamine_2 cl_ketamine fu_ketamine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,8 +39,6 @@ Kaka JS, Hayton WL. Pharmacokinetics of ketamine and two metabolites in the dog.
 | t 1/2)beta | t1/2β | 61 | min |
 | total body clearances (plasma) of ketamine | CL | 32.2 | ml/min/kg |
 | Plasma protein binding | fu | 53.5 | % |
-| V (idarucizumab) | V | 6.47 | L |
-| MET absorption rate in rats (ka) | kabs | 0.66 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ketamine/Ketamine_Kaka1980_reference/Ketamine_Kaka1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +56,7 @@ Kaka JS, Hayton WL. Pharmacokinetics of ketamine and two metabolites in the dog.
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ketamine: t1/2α 1.95 min, t1/2β 61 min, CL 32.2 ml/min/kg, fu 53.5 %, V 6.47 L, kabs 0.66 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ketamine: t1/2α 1.95 min, t1/2β 61 min, CL 32.2 ml/min/kg, fu 53.5 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ketamine, the second reading unknown; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,8 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | t 1/2)beta | `Q60` · t1/2β | 61 | min | 3660 | s | min | llm_corrected (0.6) | Kaka_1980:abstract |
 | total body clearances (plasma) of ketamine | `Q22` · CL | 32.2 | ml/min/kg | 3.757e-05 | m3/s | ml/(min·kg) | llm (0.6) | Kaka_1980:abstract, Kaka_1980:abstract, Kaka_1980:abstract |
 | Plasma protein binding | `Q46` · fu | 53.5 | % |  |  | % | llm_confirmed (0.6) | Kaka_1980:abstract, Kaka_1980:abstract, Kaka_1980:abstract |
-| V (idarucizumab) | `Q61` · V | 6.47 | L | 0.00647 | m3 | L | review_gapfill (0.7) | Eaton_2026:review |
-| MET absorption rate in rats (ka) | `Q49` · kabs | 0.66 | h−1 | 0.0001833 | 1/s | 1/h | review_gapfill (0.7) | Kir_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,10 +88,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: no plausible PubChem entry for 'cyclohexene metabolite' ('cyclohexene metabolite') — left in mass units
 - molar mass: none found for 'cyclohexene metabolite' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Eaton_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Kir_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Kaka_1980_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -147,14 +141,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kaka_1980:abstract', 'Kaka_1980:abstract', 'Kaka_1980:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kir_2025:review'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Kaka_1980:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Kaka_1980:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Eaton_2026:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 32.2 | ['Kaka_1980:abstract', 'Kaka_1980:abstract', 'Kaka_1980:abstract'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 135 L/h | ['Kaka_1980:abstract', 'Kaka_1980:abstract', 'Kaka_1980:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.47 L | ['Eaton_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -177,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketamine%5D%20Ketamine_Kaka1980_reference&body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Kaka1980_reference%0APaper%3A%20Kaka_1980%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ketamine/Ketamine_Kaka1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketamine%5D%20Ketamine_Kaka1980_reference&amp;body=Drug%3A%20ketamine%0ARecord%3A%20Ketamine_Kaka1980_reference%0APaper%3A%20Kaka_1980%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ketamine%2FKetamine_Kaka1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 05:51 UTC</sub>

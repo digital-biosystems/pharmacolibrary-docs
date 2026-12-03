@@ -85,6 +85,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'central volume of distribution' is the general volume)
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Hu_2015_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -154,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bicotinib%5D%20Icotinib_Hu2015_reference&body=Drug%3A%20icotinib%0ARecord%3A%20Icotinib_Hu2015_reference%0APaper%3A%20Hu_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_icotinib/Icotinib_Hu2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bicotinib%5D%20Icotinib_Hu2015_reference&amp;body=Drug%3A%20icotinib%0ARecord%3A%20Icotinib_Hu2015_reference%0APaper%3A%20Hu_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_icotinib%2FIcotinib_Hu2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:42 UTC</sub>

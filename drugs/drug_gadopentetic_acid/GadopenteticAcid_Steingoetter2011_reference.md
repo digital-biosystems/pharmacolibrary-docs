@@ -4,11 +4,11 @@
 
 # gadopentetic acid — `GadopenteticAcid_Steingoetter2011_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="gadopentetic acid" model-id="GadopenteticAcid_Steingoetter2011_reference" status="rejected" stale="false" population="male buffalo rats with implanted hepatocellular carcinoma" measured-compound="Gd-DTPA (gadopentetic acid)" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="gadopentetic acid" model-id="GadopenteticAcid_Steingoetter2011_reference" status="needs_review" stale="false" population="male buffalo rats with implanted hepatocellular carcinoma" measured-compound="Gd-DTPA (gadopentetic acid)" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by DCE-MRI: development of a physiology driven multi-compartment model using population pharmacometrics. PloS one 6(10):e26366 (2011).
@@ -26,13 +26,13 @@ Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_gd_dtpa_gadopentetic_acid k12_gd_dtpa_gadopentetic_acid k21_gd_dtpa_gadopentetic_acid kcomp_gd_dtpa_gadopentetic_acid equation_variable_gd_dtpa_gadopentetic_acid cl_gd_dtpa_gadopentetic_acid v_gd_dtpa_gadopentetic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_gd_dtpa_gadopentetic_acid k12_gd_dtpa_gadopentetic_acid k21_gd_dtpa_gadopentetic_acid kcomp_gd_dtpa_gadopentetic_acid equation_variable_gd_dtpa_gadopentetic_acid cl_gd_dtpa_gadopentetic_acid"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -42,13 +42,12 @@ Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by
 | k M2M3 | kcomp | 0.24 | 1/s | 4.3 |
 | k T2T3 | equation variable | 3.7 |  | 4.3 |
 | Cl | CL | 0.04 | ml s−1 |  |
-| V d per catheter | V | 0.5 | mL |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gadopentetic_acid/GadopenteticAcid_Steingoetter2011_reference/GadopenteticAcid_Steingoetter2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.353). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.353). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,13 +57,13 @@ Steingoetter A, Menne D, Braren RF. Assessing antiangiogenic therapy response by
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Only clearance was extracted — no volume.**
 
-None of the extracted parameters is gadopentetic acid's own; they describe Gd-DTPA (gadopentetic acid). Extracted — Gd-DTPA (gadopentetic acid): kel 0.013 1/s, k12 0.3 1/s, k21 0.012 1/s, kcomp 0.24 1/s, CL 0.04 ml s−1, V 0.5 mL.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. None of the extracted parameters is gadopentetic acid's own; they describe Gd-DTPA (gadopentetic acid). Extracted — Gd-DTPA (gadopentetic acid): kel 0.013 1/s, k12 0.3 1/s, k21 0.012 1/s, kcomp 0.24 1/s, CL 0.04 ml s−1.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has Gd-DTPA (gadopentetic acid), the second reading Gd-DTPA; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -76,7 +75,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 | k M2M3 | `Q48` · kcomp | 0.24 | 1/s | 0.24 | 1/s | 1/h | 4.3 | llm (0.6) | pone-0026366-t002:row6:col1, pone-0026366-t002:row6:col2, pone-0026366-t002:row6:col3, pone-0026366-t002:row6:col4, pone-0026366-t002:row6:col5, pone-0026366-t002:row6:col6, pone-0026366-t002:row6:col7 |
 | k T2T3 | `Q900` · equation variable | 3.7 |  |  |  |  | 4.3 | llm (0.6) | pone-0026366-t002:row12:col1, pone-0026366-t002:row12:col2, pone-0026366-t002:row12:col3, pone-0026366-t002:row12:col4, pone-0026366-t002:row12:col5, pone-0026366-t002:row12:col6, pone-0026366-t002:row12:col7 |
 | Cl | `Q22` · CL | 0.04 | ml s−1 | 4e-08 | m3/s | L/h |  | exact (1) | Steingoetter_2011:discussion_prose |
-| V d per catheter | `Q61` · V | 0.5 | mL | 5e-07 | m3 | L |  | review_gapfill (0.7) | Belova_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,7 +105,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
-- gap-filled Q61 (V) from Belova_2017's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -161,11 +158,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['pone-0026366-t002:row3:col1', 'pone-0026366-t002:row3:col2', 'pone-0026366-t002:row3:col3', 'pone-0026366-t002:row3:col4', 'pone-0026366-t002:row3:col5', 'pone-0026366-t002:row3:col6', 'pone-0026366-t002:row3:col7'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['pone-0026366-t002:row1:col1', 'pone-0026366-t002:row1:col2', 'pone-0026366-t002:row1:col3', 'pone-0026366-t002:row1:col4', 'pone-0026366-t002:row1:col5', 'pone-0026366-t002:row1:col6', 'pone-0026366-t002:row1:col7'] |
 | C5_dimension_Q48 | pass | 1 / [time] |  | ['pone-0026366-t002:row6:col1', 'pone-0026366-t002:row6:col2', 'pone-0026366-t002:row6:col3', 'pone-0026366-t002:row6:col4', 'pone-0026366-t002:row6:col5', 'pone-0026366-t002:row6:col6', 'pone-0026366-t002:row6:col7'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Belova_2017:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.04 | ['Steingoetter_2011:discussion_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.144 L/h | ['Steingoetter_2011:discussion_prose'] |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.0005 L | ['Belova_2017:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -177,9 +172,19 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -188,5 +193,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgadopentetic_acid%5D%20GadopenteticAcid_Steingoetter2011_reference&body=Drug%3A%20gadopentetic_acid%0ARecord%3A%20GadopenteticAcid_Steingoetter2011_reference%0APaper%3A%20Steingoetter_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gadopentetic_acid/GadopenteticAcid_Steingoetter2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgadopentetic_acid%5D%20GadopenteticAcid_Steingoetter2011_reference&amp;body=Drug%3A%20gadopentetic_acid%0ARecord%3A%20GadopenteticAcid_Steingoetter2011_reference%0APaper%3A%20Steingoetter_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gadopentetic_acid%2FGadopenteticAcid_Steingoetter2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 18:01 UTC</sub>

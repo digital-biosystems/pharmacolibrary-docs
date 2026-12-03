@@ -26,17 +26,18 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent_wrt_Fm, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 1 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_vilanterol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_vilanterol kabs_vilanterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 5.43 | L/h |
+| KA | kabs | -2.94 | h‐1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vilanterol/Vilanterol_Mehta2018_reference/Vilanterol_Mehta2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — vilanterol: ? 5.44, ? 5.59, ? 4.71, ? -2.95, ? 8.72, ? -0.211, ? -0.0602, ? -0.265, … (+1).
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — vilanterol: ? 5.44, ? 5.59, ? 4.71, ? -2.95, ? 8.72, ? -0.211, ? -0.0602, ? -0.265, … (+2).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluticasone furoate/umeclidinium/vilanterol, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,6 +66,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | CL/F | `Q27` · CL/F | 5.43 | L/h | 1.508e-06 | m3/s | L/h | review_gapfill (0.7) | Mehta_2018:review |
+| KA | `Q49` · kabs | -2.94 | h‐1 | -0.0008167 | 1/s | 1/h | review_gapfill (0.7) | Mehta_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -117,6 +119,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - gap-filled Q27 (CL/F) from Mehta_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Mehta_2018's review values (primary lacked it)
 
 ## Validation
 
@@ -147,10 +150,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 1 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Mehta_2018:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Mehta_2018:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 5.43 L/h | ['Mehta_2018:review'] |
@@ -186,5 +190,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvilanterol%5D%20Vilanterol_Mehta2018_reference&body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2018_reference%0APaper%3A%20Mehta_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vilanterol/Vilanterol_Mehta2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilanterol%5D%20Vilanterol_Mehta2018_reference&amp;body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2018_reference%0APaper%3A%20Mehta_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilanterol%2FVilanterol_Mehta2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:32 UTC</sub>

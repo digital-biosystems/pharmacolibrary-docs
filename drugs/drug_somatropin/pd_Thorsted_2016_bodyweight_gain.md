@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H01A&quot;,&quot;href&quot;:&quot;atc/H01A.md&quot;},{&quot;label&quot;:&quot;somatropin&quot;,&quot;href&quot;:&quot;drugs/drug_somatropin/&quot;},{&quot;label&quot;:&quot;Thorsted_2016 \u00b7 PD bodyweight gain&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Somatropin_van2021_reference&quot;,&quot;label&quot;:&quot;van_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_somatropin/Somatropin_van2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # bodyweight gain — PD  <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by glm-5.3-flash (not confirmed, agreement 0.25), gpt-oss-120b (?, agreement 0.0). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
@@ -75,5 +74,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsomatropin%5D%20pd_Thorsted_2016_bodyweight_gain&body=Drug%3A%20somatropin%0ARecord%3A%20pd_Thorsted_2016_bodyweight_gain%0APaper%3A%20Thorsted_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_somatropin/pd_Thorsted_2016_bodyweight_gain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsomatropin%5D%20pd_Thorsted_2016_bodyweight_gain&amp;body=Drug%3A%20somatropin%0ARecord%3A%20pd_Thorsted_2016_bodyweight_gain%0APaper%3A%20Thorsted_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_somatropin%2Fpd_Thorsted_2016_bodyweight_gain%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [somatropin](drugs/drug_somatropin/)</sub>

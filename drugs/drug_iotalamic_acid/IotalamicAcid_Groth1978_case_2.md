@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V08A&quot;,&quot;href&quot;:&quot;atc/V08A.md&quot;},{&quot;label&quot;:&quot;iotalamic acid&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/&quot;},{&quot;label&quot;:&quot;Groth_1978 \u00b7 case_2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IotalamicAcid_Shin2015_reference&quot;,&quot;label&quot;:&quot;Shin_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/IotalamicAcid_Shin2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="iotalamic acid" model-id="IotalamicAcid_Groth1978_case_2" status="needs_review" stale="false" population="adults with varying renal function" measured-compound="sodium iothalamate" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,13 +24,13 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_sodium_iothalamate k21_sodium_iothalamate k13_sodium_iothalamate q3_sodium_iothalamate v_sodium_iothalamate"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_sodium_iothalamate k21_sodium_iothalamate k13_sodium_iothalamate q3_sodium_iothalamate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,7 +38,6 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 | k₂(min⁻¹) | k21 | 0.024 | min⁻¹ |
 | k₃(min⁻¹) | k13 | 0.0086 | min⁻¹ |
 | Clearance k₃·V₁ (ml/min) | Q3 | 63 | ml/min |
-| volume of distribution | V | 0.21 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Groth1978_case_2/IotalamicAcid_Groth1978_case_2_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,9 +53,9 @@ Groth T, Tengström B. The usefulness of 125I-sodium lothalamate as a GFR-indica
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Shin_2015) cannot stand in for this paper's evidence. None of the extracted parameters is iotalamic acid's own; they describe sodium iothalamate. Extracted — sodium iothalamate: kel 0.011 min⁻¹, k21 0.024 min⁻¹, k13 0.0086 min⁻¹, Q3 63 ml/min, V 0.21 L/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. None of the extracted parameters is iotalamic acid's own; they describe sodium iothalamate. Extracted — sodium iothalamate: kel 0.011 min⁻¹, k21 0.024 min⁻¹, k13 0.0086 min⁻¹, Q3 63 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clearance k3 v1].parameter_id`: this record has Q308, the second reading Q22; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | k₂(min⁻¹) | `Q302` · k21 | 0.024 | min⁻¹ | 0.0004 | 1/s | 1/min | llm (0.6) | Groth_1978_table_1:row1:col2 |
 | k₃(min⁻¹) | `Q303` · k13 | 0.0086 | min⁻¹ | 0.0001433 | 1/s | 1/min | llm (0.6) | Groth_1978_table_1:row2:col2 |
 | Clearance k₃·V₁ (ml/min) | `Q308` · Q3 | 63 | ml/min | 1.05e-06 | m3/s | ml/min | llm_corrected (0.6) | Groth_1978_table_1:row5:col2 |
-| volume of distribution | `Q61` · V | 0.21 | L/kg | 0.0147 | m3 | L | review_gapfill (0.7) | Shin_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,7 +87,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - population split: 'case 2' subgroup of Groth_1978 (paper reports 6 populations: case 1, case 2, case 3, case 4, case 5, case 6)
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Shin_2015's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -143,9 +139,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q303 | pass | 1 / [time] |  | ['Groth_1978_table_1:row2:col2'] |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['Groth_1978_table_1:row5:col2'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Groth_1978_table_1:row0:col2'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Shin_2015:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 14.7 L | ['Shin_2015:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biotalamic_acid%5D%20IotalamicAcid_Groth1978_case_2&body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Groth1978_case_2%0APaper%3A%20Groth_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iotalamic_acid/IotalamicAcid_Groth1978_case_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biotalamic_acid%5D%20IotalamicAcid_Groth1978_case_2&amp;body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Groth1978_case_2%0APaper%3A%20Groth_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iotalamic_acid%2FIotalamicAcid_Groth1978_case_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 23:14 UTC</sub>

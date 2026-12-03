@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;methylene blue&quot;,&quot;href&quot;:&quot;drugs/drug_methylene_blue/&quot;},{&quot;label&quot;:&quot;Milani_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethyleneBlue_Bonak2026_reference&quot;,&quot;label&quot;:&quot;Bo\u015fnak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylene_blue/MethyleneBlue_Bonak2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="methylene blue" model-id="MethyleneBlue_Milani1992_reference" status="needs_review" stale="false" population="adults with cirrhosis and ascites" measured-compound="methylene blue" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,19 +22,18 @@ Milani A, Ciammella AM, Degen C, Siciliano M, Rossi L. Ascites dynamics in cirrh
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_methylene_blue cl_pd_methylene_blue cl_methylene_blue"></div>
+<div class="pk-prov-rows" hidden data-keys="v_methylene_blue cl_pd_methylene_blue"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | dye distribution volume | V | 7.1 | L |
 | peritoneal clearance | CL_PD | 87.6 | ml/min |
-| total body CL value calculated from Dose/AUC | CL | 12.8 | ml min–1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylene_blue/MethyleneBlue_Milani1992_reference/MethyleneBlue_Milani1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +49,9 @@ Milani A, Ciammella AM, Degen C, Siciliano M, Rossi L. Ascites dynamics in cirrh
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only volume was extracted — no clearance.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Zuna_2017) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methylene blue: V 7.1 L, CL_PD 87.6 ml/min, CL 12.8 ml min–1.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — methylene blue: V 7.1 L, CL_PD 87.6 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of total body cl value calculated from dose/auc: this record has 12.8, the second reading none. That field does not shape the model.
 
@@ -65,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | dye distribution volume | `Q61` · V | 7.1 | L | 0.0071 | m3 | L | llm_confirmed (0.6) | Milani_1992:abstract |
 | peritoneal clearance | `Q358` · CL_PD | 87.6 | ml/min | 1.46e-06 | m3/s | ml/min | exact (1) | Milani_1992:abstract |
-| total body CL value calculated from Dose/AUC | `Q22` · CL | 12.8 | ml min–1 | 2.133e-07 | m3/s | L/h | review_gapfill (0.7) | Zuna_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'dye distribution volume' → L (from the popPK convention: 'Distribution volumes (Vd) are standardly reported in liters (L) in population pharmacokinetics. The value 7.1 is consist')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=methylene blue
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Zuna_2017's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -115,12 +111,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Zuna_2017:review'] |
 | C5_dimension_Q358 | pass | [length] ** 3 / [time] |  | ['Milani_1992:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Milani_1992:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 12.8 | ['Zuna_2017:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.768 L/h | ['Zuna_2017:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 7.1 L | ['Milani_1992:abstract'] |
 
 <details class="legend">
@@ -154,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethylene_blue%5D%20MethyleneBlue_Milani1992_reference&body=Drug%3A%20methylene_blue%0ARecord%3A%20MethyleneBlue_Milani1992_reference%0APaper%3A%20Milani_1992%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_methylene_blue/MethyleneBlue_Milani1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylene_blue%5D%20MethyleneBlue_Milani1992_reference&amp;body=Drug%3A%20methylene_blue%0ARecord%3A%20MethyleneBlue_Milani1992_reference%0APaper%3A%20Milani_1992%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methylene_blue%2FMethyleneBlue_Milani1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 10:04 UTC</sub>

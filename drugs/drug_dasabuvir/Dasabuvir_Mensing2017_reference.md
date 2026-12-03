@@ -107,5 +107,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdasabuvir%5D%20Dasabuvir_Mensing2017_reference&body=Drug%3A%20dasabuvir%0ARecord%3A%20Dasabuvir_Mensing2017_reference%0APaper%3A%20Mensing_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dasabuvir/Dasabuvir_Mensing2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdasabuvir%5D%20Dasabuvir_Mensing2017_reference&amp;body=Drug%3A%20dasabuvir%0ARecord%3A%20Dasabuvir_Mensing2017_reference%0APaper%3A%20Mensing_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dasabuvir%2FDasabuvir_Mensing2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 21:24 UTC</sub>

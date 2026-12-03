@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;zopiclone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zopiclone_Han2025_reference&quot;,&quot;label&quot;:&quot;Han_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zopiclone/Zopiclone_Han2025_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # zopiclone
 
@@ -23,17 +22,10 @@ Zopiclone is a sedative drug from the benzodiazepine-related group used to treat
 |---|---|---|---|---|---|---|
 | zopiclone | parent | 388.808 | C17H17ClN6O3 | DrugBank | [5735](https://pubchem.ncbi.nlm.nih.gov/compound/5735) | Luurila_1996 |
 
-## Start here
-
-> **Han_2025_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_zopiclone/Zopiclone_Han2025_reference.md?tab=Simulation) · [record](drugs/drug_zopiclone/Zopiclone_Han2025_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Han_2025_reference](drugs/drug_zopiclone/Zopiclone_Han2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Han HH et al., Population pharmacokinetics modelling t…, Frontiers in psychiatry (2025) | [10.3389/fpsyt.2025.1664678](https://doi.org/10.3389/fpsyt.2025.1664678) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Luurila_1996_reference](drugs/drug_zopiclone/Zopiclone_Luurila1996_reference.md) | — | 1-compartment (no model) | 0 | Luurila H et al., Pharmacokinetic-pharmacodynamic modelli…, Pharmacology & toxicology (1996) | [10.1111/j.1600-0773.1996.tb01387.x](https://doi.org/10.1111/j.1600-0773.1996.tb01387.x) |
 
 ## Pharmacodynamics (PD)
@@ -58,13 +50,13 @@ Zopiclone is a sedative drug from the benzodiazepine-related group used to treat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:12 | 0:04 | 1/1/0 | 5/0/0 | 0/0/0 | 3,833/159 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-11-24 06:12 | 0:04 | 0/1/0 | 5/0/0 | 0/0/0 | 3,833/159 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
 - **screened:** 3  ·  **relevant:** 1
-- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -98,5 +90,5 @@ Zopiclone is a sedative drug from the benzodiazepine-related group used to treat
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzopiclone%5D&body=Drug%3A%20zopiclone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zopiclone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzopiclone%5D&amp;body=Drug%3A%20zopiclone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zopiclone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 06:11 UTC</sub>

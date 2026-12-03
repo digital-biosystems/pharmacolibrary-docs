@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;methylene blue&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MethyleneBlue_Bonak2026_reference&quot;,&quot;label&quot;:&quot;Bo\u015fnak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_methylene_blue/MethyleneBlue_Bonak2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # methylene blue
 
@@ -33,9 +32,7 @@ Other clinical applications of methylene blue include improvement of hypotension
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — volume from this paper; review-gap-filled from other p…</sub> | [Milani_1992_reference](drugs/drug_methylene_blue/MethyleneBlue_Milani1992_reference.md) | — | 1-compartment (no model) | 3 | Milani A et al., Ascites dynamics in cirrhosis. Proposal…, Journal of hepatology (1992) | [10.1016/s0168-8278(05)80672-5](https://doi.org/10.1016/s0168-8278(05)80672-5) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Boşnak_2026_reference](drugs/drug_methylene_blue/MethyleneBlue_Bonak2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Boşnak C et al., Determinants of levofloxacin prophylaxi…, The Journal of antimicrobia… (2026) | [10.1093/jac/dkag284](https://doi.org/10.1093/jac/dkag284) |
-| <span class="pk-rf" hidden data-species="other animal" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (other animal), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">other animal</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Zuna_2017_reference](drugs/drug_methylene_blue/MethyleneBlue_Zuna2017_reference.md) | — | 1-compartment (no model) | 2 | Zuna I et al., ADAM, a hands-on patient simulator for…, British journal of clinical… (2017) | [10.1111/bcp.13357](https://doi.org/10.1111/bcp.13357) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Milani_1992_reference](drugs/drug_methylene_blue/MethyleneBlue_Milani1992_reference.md) | — | 1-compartment (no model) | 2 | Milani A et al., Ascites dynamics in cirrhosis. Proposal…, Journal of hepatology (1992) | [10.1016/s0168-8278(05)80672-5](https://doi.org/10.1016/s0168-8278(05)80672-5) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +46,13 @@ Other clinical applications of methylene blue include improvement of hypotension
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:17 | 26:39 | 1/2/0 | 0/0/0 | 0/0/0 | 697,432/37,556 | einfracz / qwen3.8-27b | 52 | 13/31 | 43/0 | 0 |
+| 2026-10-22 10:17 | 26:39 | 1/0/0 | 0/0/0 | 0/0/0 | 697,432/37,556 | einfracz / qwen3.8-27b | 52 | 13/31 | 43/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1000 matched, 207 returned
 - **screened:** 17  ·  **relevant:** 1
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -227,5 +224,5 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmethylene_blue%5D&body=Drug%3A%20methylene_blue%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_methylene_blue/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylene_blue%5D&amp;body=Drug%3A%20methylene_blue%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methylene_blue%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-22 10:04 UTC</sub>

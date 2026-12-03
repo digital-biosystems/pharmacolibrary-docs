@@ -105,6 +105,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped unlinked row (NIL): 'RV, SD' — extend the ontology if this is a real PK parameter (source ['cpdd1038-tbl-0004:row13:col1'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=pemigatinib
 - model-stage split: 'final parameter estimate / population mean' is the final model of Ji_2022 (paper reports 2 stages: final parameter estimate / population mean, magnitude of interindividual variability (%cv) / final estimate); same population, different model-building step
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table cpdd1038-tbl-0004: unparsed_numeric_cell
@@ -188,11 +189,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_modelica.zip" download>Pemigatinib_Ji2022_final_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_modelica.zip" download>Pemigatinib_Ji2022_final_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_fmi.zip" download>Pemigatinib_Ji2022_final_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_matlab.zip" download>Pemigatinib_Ji2022_final_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_matlab.zip" download>Pemigatinib_Ji2022_final_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_matlab_simbio.zip" download>Pemigatinib_Ji2022_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_sbml.zip" download>Pemigatinib_Ji2022_final_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_sbml.zip" download>Pemigatinib_Ji2022_final_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pemigatinib/Pemigatinib_Ji2022_final/Pemigatinib_Ji2022_final_cellml.zip" download>Pemigatinib_Ji2022_final_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -255,5 +256,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpemigatinib%5D%20Pemigatinib_Ji2022_final&body=Drug%3A%20pemigatinib%0ARecord%3A%20Pemigatinib_Ji2022_final%0APaper%3A%20Ji_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pemigatinib/Pemigatinib_Ji2022_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpemigatinib%5D%20Pemigatinib_Ji2022_final&amp;body=Drug%3A%20pemigatinib%0ARecord%3A%20Pemigatinib_Ji2022_final%0APaper%3A%20Ji_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pemigatinib%2FPemigatinib_Ji2022_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 14:38 UTC</sub>

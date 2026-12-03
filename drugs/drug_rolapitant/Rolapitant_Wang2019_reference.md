@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Ka use library defaults, not estimates from this paper; t3_output_variable (+4 more).
+> Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).
 
 <div class="pk-model-meta" hidden drug="rolapitant" model-id="Rolapitant_Wang2019_reference" status="rejected" stale="false" population="patients with chemotherapy-induced nausea and vomiting" measured-compound="rolapitant" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -21,7 +21,7 @@ Wang X, Wang J, Zhang ZY, Kansra V. Population Pharmacokinetics of Rolapitant in
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
@@ -55,7 +55,7 @@ Wang X, Wang J, Zhang ZY, Kansra V. Population Pharmacokinetics of Rolapitant in
 
 ### Reviewer guidance
 
-**Ka use library defaults, not estimates from this paper; t3_output_variable (+4 more).**
+**Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rolapitant: CL/F 0.962 L/h, V1 214 L, Q 2.79 L/h, V2 164 L; M19: CL/F 1.83 L/h.
 
@@ -85,6 +85,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 - `invented_absorption`: ka defaulted — not reported in source
 - `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
 
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=rolapitant
@@ -149,8 +150,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable | fail | Metabolite_C (measured=rolapitant) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | fail | 5 scholar param(s) emitted or defaulted | 4 covered |  | neither emitted nor in defaulted[]: ['V2'] |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | cross-check contradicted by a second reader: verdict disputed; agreement 0.778 (7 of 9 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
@@ -172,12 +173,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Administration: oral** — 180 mg, single dose, first-order absorption (ka 0.5 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 180 mg oral (A04AD14) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_rolapitant/Rolapitant_Wang2019_reference/Rolapitant_Wang2019_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_rolapitant/Rolapitant_Wang2019_reference/Rolapitant_Wang2019_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_rolapitant/Rolapitant_Wang2019_reference/Rolapitant_Wang2019_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_rolapitant/Rolapitant_Wang2019_reference/Rolapitant_Wang2019_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Rolapitant_Wang2019_reference_params.json` · controls `Rolapitant_Wang2019_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Rolapitant_Wang2019_reference_params.json` · controls `Rolapitant_Wang2019_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brolapitant%5D%20Rolapitant_Wang2019_reference&body=Drug%3A%20rolapitant%0ARecord%3A%20Rolapitant_Wang2019_reference%0APaper%3A%20Wang_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rolapitant/Rolapitant_Wang2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brolapitant%5D%20Rolapitant_Wang2019_reference&amp;body=Drug%3A%20rolapitant%0ARecord%3A%20Rolapitant_Wang2019_reference%0APaper%3A%20Wang_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rolapitant%2FRolapitant_Wang2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 14:36 UTC</sub>

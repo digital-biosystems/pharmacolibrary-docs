@@ -27,7 +27,6 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jonkman_2017_reference](drugs/drug_esketamine/Esketamine_Jonkman2017_reference.md) | — | parent + metabolite (no model) | 0 | Jonkman K et al., Pharmacokinetics and Bioavailability of…, Anesthesiology (2017) | [10.1097/ALN.0000000000001798](https://doi.org/10.1097/ALN.0000000000001798) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Kamp_2021_reference](drugs/drug_esketamine/Esketamine_Kamp2021_reference.md) | — | 1-compartment (no model) | 2 | Kamp J et al., Stereoselective ketamine effect on card…, British journal of anaesthe… (2021) | [10.1016/j.bja.2021.02.034](https://doi.org/10.1016/j.bja.2021.02.034) |
 
 ## Pharmacodynamics (PD)
 
@@ -53,13 +52,13 @@ Esketamine is a general anesthetic and antidepressant indicated for treatment-re
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:39 | 25:14 | 0/2/0 | 4/3/0 | 0/0/0 | 543,617/26,388 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
+| 2026-10-07 04:39 | 25:14 | 0/1/0 | 4/3/0 | 0/0/0 | 543,617/26,388 | einfracz / qwen3.8-27b | 29 | 5/14 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1245 matched, 186 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -213,5 +212,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Besketamine%5D&body=Drug%3A%20esketamine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_esketamine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Besketamine%5D&amp;body=Drug%3A%20esketamine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_esketamine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 04:36 UTC</sub>

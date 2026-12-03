@@ -81,5 +81,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglycerol%5D%20pd_Huber_1990_haemodynamic_effects&body=Drug%3A%20glycerol%0ARecord%3A%20pd_Huber_1990_haemodynamic_effects%0APaper%3A%20Huber_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glycerol/pd_Huber_1990_haemodynamic_effects%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglycerol%5D%20pd_Huber_1990_haemodynamic_effects&amp;body=Drug%3A%20glycerol%0ARecord%3A%20pd_Huber_1990_haemodynamic_effects%0APaper%3A%20Huber_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glycerol%2Fpd_Huber_1990_haemodynamic_effects%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [glycerol](drugs/drug_glycerol/)</sub>

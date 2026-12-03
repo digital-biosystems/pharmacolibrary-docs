@@ -38,7 +38,7 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 | CLPG (L/h) | CLfm | 7.33 | L/h |
 | Q1 (L/h) | Q2 | 61.1 | L/h |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
-| V | V | 6.35 | liters |
+| distribution volume | V | 0.6 | l.kg-1 |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
 
@@ -58,7 +58,7 @@ Allegaert K, Peeters MY, Beleyn B, Smits A, Kulo A, van Calsteren K et al. Parac
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Albert_1984, Allegaert_2014, Anderson_1998, Gibb_2008) cannot stand in for this paper's evidence. Extracted — paracetamol-glucuronide: CLfm 7.33 L/h; paracetamol: Q2 61.1 L/h, CL 0.035 l.min−1, V 6.35 liters, kabs 9.76 h -1, tlag 4.2 min.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Allegaert_2014, Anderson_1998, Gibb_2008) cannot stand in for this paper's evidence. Extracted — paracetamol-glucuronide: CLfm 7.33 L/h; paracetamol: Q2 61.1 L/h, CL 0.035 l.min−1, V 0.6 l.kg-1, kabs 9.76 h -1, tlag 4.2 min.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -71,7 +71,7 @@ Independently confirmed by `gpt-oss-120b`.
 | CLPG (L/h) | `Q370` · CLfm | 7.33 | L/h | 2.036e-06 | m3/s | l/h | exact (1) | Allegaert_2015_table_p5_1:row0:col3 |
 | Q1 (L/h) | `Q99` · Q2 | 61.1 | L/h | 1.697e-05 | m3/s | l/h | exact (1) | Allegaert_2015_table_p5_1:row13:col3 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | `Q22` · CL | 0.035 | l.min−1 | 5.833e-07 | m3/s | L/h | review_gapfill (0.7) | Allegaert_2014:review |
-| V | `Q61` · V | 6.35 | liters | 0.00635 | m3 | L | review_gapfill (0.7) | Albert_1984:review |
+| distribution volume | `Q61` · V | 0.6 | l.kg-1 | 0.042 | m3 | L | review_gapfill (0.7) | Allegaert_2014:review |
 | ka | `Q49` · kabs | 9.76 | h -1 | 0.002711 | 1/s | 1/h | review_gapfill (0.7) | Anderson_1998:review |
 | Tlag | `Q83` · tlag | 4.2 | min | 252 | s | h | review_gapfill (0.7) | Gibb_2008:review |
 
@@ -89,7 +89,7 @@ Independently confirmed by `gpt-oss-120b`.
 - population split: 'postpartum, late + healthy volunteers' subgroup of Allegaert_2015 (paper reports 3 populations: mean (cv%) at delivery, postpartum, early 10 weeks later, postpartum, late + healthy volunteers)
 - row roles (LLM): model_class=compartmental; 18/18 row label(s) assigned, 11 linked by role; re-tagged parent→paracetamol-glucuronide ×3, parent→paracetamol-sulphate ×3
 - gap-filled Q22 (CL) from Allegaert_2014's review values (primary lacked it)
-- gap-filled Q61 (V) from Albert_1984's review values (primary lacked it)
+- gap-filled Q61 (V) from Allegaert_2014's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Anderson_1998's review values (primary lacked it)
@@ -126,13 +126,13 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Allegaert_2014:review'] |
 | C5_dimension_Q370 | pass | [length] ** 3 / [time] |  | ['Allegaert_2015_table_p5_1:row0:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Anderson_1998:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Albert_1984:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Allegaert_2014:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Gibb_2008:review'] |
 | C5_dimension_Q99 | pass | [length] ** 3 / [time] |  | ['Allegaert_2015_table_p5_1:row13:col3'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.035 | ['Allegaert_2014:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.1 L/h | ['Allegaert_2014:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.35 L | ['Albert_1984:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Allegaert_2014:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -165,5 +165,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers%0APaper%3A%20Allegaert_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Allegaert2015_postpartum_late_healthy_volunteers%0APaper%3A%20Allegaert_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Allegaert2015_postpartum_late_healthy_volunteers%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:56 UTC</sub>

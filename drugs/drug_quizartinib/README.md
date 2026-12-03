@@ -38,8 +38,8 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
-| <span class="pk-badge pk-badge--blue">Simulated</span> | [Kang_2021_QTcF](drugs/drug_quizartinib/pd_Kang_2021_QTcF.md) | QTcF ← quizartinib and AC886 · direct sigmoid Emax (Hill) effect | — | Kang D et al., Concentration-QTc analysis of quizartin…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04204-y](https://doi.org/10.1007/s00280-020-04204-y) |
-| <span class="pk-badge pk-badge--blue">Simulated</span> | [Vaddady_2024_2_QTcF](drugs/drug_quizartinib/pd_Vaddady_2024_2_QTcF.md) | Fridericia‐corrected QT interval (QTcF) ← quizartinib · direct sigmoid Emax (Hill) effect | — | Vaddady P et al., Concentration-QTcF analysis of quizarti…, Clinical and translational… (2024) | [10.1111/cts.70065](https://doi.org/10.1111/cts.70065) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kang_2021_QTcF](drugs/drug_quizartinib/pd_Kang_2021_QTcF.md) | QTcF ← quizartinib and AC886 · direct sigmoid Emax (Hill) effect | — | Kang D et al., Concentration-QTc analysis of quizartin…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-020-04204-y](https://doi.org/10.1007/s00280-020-04204-y) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vaddady_2024_2_QTcF](drugs/drug_quizartinib/pd_Vaddady_2024_2_QTcF.md) | Fridericia‐corrected QT interval (QTcF) ← quizartinib · direct sigmoid Emax (Hill) effect | — | Vaddady P et al., Concentration-QTcF analysis of quizarti…, Clinical and translational… (2024) | [10.1111/cts.70065](https://doi.org/10.1111/cts.70065) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -78,5 +78,5 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquizartinib%5D&body=Drug%3A%20quizartinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_quizartinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquizartinib%5D&amp;body=Drug%3A%20quizartinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quizartinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 15:10 UTC</sub>

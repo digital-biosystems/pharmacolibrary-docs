@@ -163,7 +163,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['Hooper_2025_table_S27:row6:col4', 'Hooper_2025_table_S27:row6:col5'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['jcph70046-tbl-0003:row5:col3', 'Hooper_2025_table_2:row4:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['jcph70046-tbl-0003:row8:col3', 'Hooper_2025_table_2:row7:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 61.73 | ['jcph70046-tbl-0003:row1:col3', 'Hooper_2025_table_2:row0:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.59 | ['jcph70046-tbl-0003:row4:col3', 'jcph70046-tbl-0003:row6:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 3.7 L/h | ['jcph70046-tbl-0003:row1:col3', 'Hooper_2025_table_2:row0:col3'] |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 0.0354 L/h | ['jcph70046-tbl-0003:row4:col3', 'jcph70046-tbl-0003:row6:col3'] |
@@ -200,7 +200,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_fmi.zip" download>Iopamidol_Hooper2025_final_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_matlab.zip" download>Iopamidol_Hooper2025_final_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_matlab_simbio.zip" download>Iopamidol_Hooper2025_final_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_sbml.zip" download>Iopamidol_Hooper2025_final_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_sbml.zip" download>Iopamidol_Hooper2025_final_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_iopamidol/Iopamidol_Hooper2025_final/Iopamidol_Hooper2025_final_cellml.zip" download>Iopamidol_Hooper2025_final_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -261,5 +261,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biopamidol%5D%20Iopamidol_Hooper2025_final&body=Drug%3A%20iopamidol%0ARecord%3A%20Iopamidol_Hooper2025_final%0APaper%3A%20Hooper_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iopamidol/Iopamidol_Hooper2025_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biopamidol%5D%20Iopamidol_Hooper2025_final&amp;body=Drug%3A%20iopamidol%0ARecord%3A%20Iopamidol_Hooper2025_final%0APaper%3A%20Hooper_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iopamidol%2FIopamidol_Hooper2025_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:41 UTC</sub>

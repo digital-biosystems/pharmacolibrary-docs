@@ -79,7 +79,7 @@ Verdict <span class="pk-badge pk-badge--blue">Simulated</span>
 |---|---|---|
 | `T0_driver` | pass | driver is the drug, a synonym or one of its metabolites (or unnamed) |
 | `T1_closed_form` | pass | engineer's check points reproduced from the bound parameters |
-| `T1b_fmu` | skipped | template FMU / fmpy not available — advisory only |
+| `T1b_fmu` | pass | shared PD_IndirectTurnoverSweep FMU reproduces the reference points (worst 0.01%) |
 | `T2_direction` | pass | the response falls, as IDR-IV predicts |
 | `T3_plausibility` | pass | EC50, gamma, Imax and baseline in range |
 | `T4_defaults` | advisory | only convention defaults (gamma = 1) |
@@ -122,7 +122,7 @@ Primary extraction: `ollama:qwen3.8:27b-mtp-q8_0`; retained regardless of cross-
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_modelica.zip" download>Nifedipine_Kiriyama2024_PD_bp_modelica.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_fmi.zip" download>Nifedipine_Kiriyama2024_PD_bp_fmi.zip</a> <span class="pk-size">(4.6 kB)</span><br><a href="models/fmu/PD_IndirectTurnoverSweep.fmu" download>PD_IndirectTurnoverSweep.fmu</a> <span class="pk-size">(1.2 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_matlab.zip" download>Nifedipine_Kiriyama2024_PD_bp_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_matlab.zip" download>Nifedipine_Kiriyama2024_PD_bp_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_sbml.zip" download>Nifedipine_Kiriyama2024_PD_bp_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_nifedipine/Nifedipine_Kiriyama2024_PD_bp/Nifedipine_Kiriyama2024_PD_bp_cellml.zip" download>Nifedipine_Kiriyama2024_PD_bp_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
@@ -173,5 +173,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnifedipine%5D%20pd_Kiriyama_2024_BP&body=Drug%3A%20nifedipine%0ARecord%3A%20pd_Kiriyama_2024_BP%0APaper%3A%20Kiriyama_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nifedipine/pd_Kiriyama_2024_BP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnifedipine%5D%20pd_Kiriyama_2024_BP&amp;body=Drug%3A%20nifedipine%0ARecord%3A%20pd_Kiriyama_2024_BP%0APaper%3A%20Kiriyama_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nifedipine%2Fpd_Kiriyama_2024_BP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [nifedipine](drugs/drug_nifedipine/)</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01C&quot;,&quot;href&quot;:&quot;atc/C01C.md&quot;},{&quot;label&quot;:&quot;cafedrine&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/&quot;},{&quot;label&quot;:&quot;Dings_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cafedrine_Dings2026_reference&quot;,&quot;label&quot;:&quot;Dings_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/Cafedrine_Dings2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2024_DBP&quot;,&quot;label&quot;:&quot;Dings_2024 \u00b7 DBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2024_DBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2024_HR&quot;,&quot;label&quot;:&quot;Dings_2024 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2024_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2024_SBP&quot;,&quot;label&quot;:&quot;Dings_2024 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2024_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2026_HR&quot;,&quot;label&quot;:&quot;Dings_2026 \u00b7 HR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2026_HR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2026_MAP&quot;,&quot;label&quot;:&quot;Dings_2026 \u00b7 MAP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2026_MAP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Dings_2026_SBP&quot;,&quot;label&quot;:&quot;Dings_2026 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cafedrine/pd_Dings_2026_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,24 +24,17 @@ Dings C, Lehr T, Vojnar B, Gaik C, Koch T, Eberhart LHJ et al. Population kineti
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 0 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_cafedrine v_cafedrine"></div>
-
-| label | parameter | value | unit |
-|---|---|---|---|
-| Clearance Cl | CL | 0.0971 | L/min |
-| Volume of distribution V | V | 1.0 | L |
-
-<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cafedrine/Cafedrine_Dings2024_reference/Cafedrine_Dings2024_reference_provenance.json" list="off"></dbs-provenance></details>
+_No resolved parameters._
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.273). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,32 +46,17 @@ Dings C, Lehr T, Vojnar B, Gaik C, Koch T, Eberhart LHJ et al. Population kineti
 
 **The paper reports none of the model's key parameters.**
 
-The values on this record come from other papers. Extracted — cafedrine: CL 0.0971 L/min, V 1 L.
+No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clearance cl: this record has 0.0971, the second reading none; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cafedrine, the second reading unknown; it also differs on 7 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
-
-### All parameter columns
-
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| Clearance Cl | `Q22` · CL | 0.0971 | L/min | 1.618e-06 | m3/s | L/h | review_gapfill (0.7) | Dings_2026:review |
-| Volume of distribution V | `Q61` · V | 1.0 | L | 0.001 | m3 | L | review_gapfill (0.7) | Dings_2026:review |
-
-<details class="legend">
-<summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
-</details>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cafedrine
-- gap-filled Q22 (CL) from Dings_2026's review values (primary lacked it)
-- gap-filled Q61 (V) from Dings_2026's review values (primary lacked it)
-- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -93,14 +70,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (4/6 fields) | 2 |
+| `gpt-oss-120b` | primary re-run | 0.273 (3/11 fields) | 8 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clearance cl]` | 0.0971 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of distribution v]` | 1.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k12]` |  | 8.94 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k21]` |  | 0.051 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ktr]` |  | 0.495 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_k12_age_k12]` |  | -2.77 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_k21_bmi_k21]` |  | -1.21 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_k21_sex_k21]` |  | 0.469 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution]` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | cafedrine | unknown | mismatch |
 
 </details>
 
@@ -112,16 +95,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | fail |  | 0 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Dings_2026:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Dings_2026:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0971 | ['Dings_2026:review'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 5.83 L/h | ['Dings_2026:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 1 L | ['Dings_2026:review'] |
+| check | status | obtained |
+|---|---|---|
+| C0_has_structural_params | fail | 0 |
+| C0b_disposition_core | fail |  |
+| C8_topology | pass |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -144,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcafedrine%5D%20Cafedrine_Dings2024_reference&body=Drug%3A%20cafedrine%0ARecord%3A%20Cafedrine_Dings2024_reference%0APaper%3A%20Dings_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cafedrine/Cafedrine_Dings2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcafedrine%5D%20Cafedrine_Dings2024_reference&amp;body=Drug%3A%20cafedrine%0ARecord%3A%20Cafedrine_Dings2024_reference%0APaper%3A%20Dings_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cafedrine%2FCafedrine_Dings2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 04:29 UTC</sub>

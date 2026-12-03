@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for nicorandil's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21; t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="nicorandil" model-id="Nicorandil_Iida2008v2_reference" status="model_quarantined" stale="false" population="healthy subjects and acute heart failure patients" measured-compound="nicorandil" parameterization="apparent" topology="1C"></div>
 
@@ -23,7 +23,7 @@ Iida S, Kinoshita H, Holford NH. Population pharmacokinetic and pharmacodynamic 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 2 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -52,9 +52,9 @@ Iida S, Kinoshita H, Holford NH. Population pharmacokinetic and pharmacodynamic 
 
 ### Reviewer guidance
 
-**No value for nicorandil's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; peripheral parameter(s) of a multi-compartment model left to base-class default: k12, k21; t3_topology_template (+1 more).**
 
-The model was built, but nicorandil's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — nicorandil: V3/F 0.257 L, t1/2γ 0.957 h.
+Extracted — nicorandil: V3/F 0.257 L, t1/2γ 0.957 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 14: this record has none, the second reading 6.6; it also differs on 4 more fields. That field does not shape the model.
 
@@ -159,7 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_param_coverage |  | skipped |  |  |  | no structural disposition parameters in record |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.5 (5 of 10 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | a second reader did not contradict the extraction |
 | T1_t_half_terminal | reference | skipped | 5.3 |  |  | no simulated metric for this quantity (single reference sim) |
@@ -196,5 +196,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnicorandil%5D%20Nicorandil_Iida2008v2_reference&body=Drug%3A%20nicorandil%0ARecord%3A%20Nicorandil_Iida2008v2_reference%0APaper%3A%20Iida_2008_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nicorandil/Nicorandil_Iida2008v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicorandil%5D%20Nicorandil_Iida2008v2_reference&amp;body=Drug%3A%20nicorandil%0ARecord%3A%20Nicorandil_Iida2008v2_reference%0APaper%3A%20Iida_2008_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicorandil%2FNicorandil_Iida2008v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 10:59 UTC</sub>

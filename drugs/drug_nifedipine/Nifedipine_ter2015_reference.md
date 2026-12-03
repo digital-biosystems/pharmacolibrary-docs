@@ -35,7 +35,7 @@ ter Laak MA, Roos C, Touw DJ, van Hattum PR, Kwee A, Lotgering FK et al. Pharmac
 |---|---|---|---|
 | mean distribution volume | V | 6.2 | L/kg |
 | biological availability | fe | 0.45 | fixed |
-| median creatinine clearance | CL | 48.7 | ml min-1 |
+| CLtot (mL/min) | CL | 1.35 | mL/min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nifedipine/Nifedipine_ter2015_reference/Nifedipine_ter2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +53,7 @@ ter Laak MA, Roos C, Touw DJ, van Hattum PR, Kwee A, Lotgering FK et al. Pharmac
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Fattinger_1991) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — nifedipine: V 6.2 L/kg, fe 0.45 fixed, CL 48.7 ml min-1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kiriyama_2024) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — nifedipine: V 6.2 L/kg, fe 0.45 fixed, CL 1.35 mL/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of biological availability: this record has 0.45, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -65,7 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | mean distribution volume | `Q61` · V | 6.2 | L/kg | 0.434 | m3 | l/kg | llm_confirmed (0.6) | ter_2015:abstract |
 | biological availability | `Q44` · fe | 0.45 | fixed |  |  | fixed | llm (0.6) | ter_2015:abstract |
-| median creatinine clearance | `Q22` · CL | 48.7 | ml min-1 | 8.117e-07 | m3/s | L/h | review_gapfill (0.7) | Fattinger_1991:review |
+| CLtot (mL/min) | `Q22` · CL | 1.35 | mL/min | 2.25e-08 | m3/s | L/h | review_gapfill (0.7) | Kiriyama_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,7 +87,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Fattinger_1991's review values (primary lacked it)
+- gap-filled Q22 (CL) from Kiriyama_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -125,12 +125,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fattinger_1991:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kiriyama_2024:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['ter_2015:abstract', 'ter_2015:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['ter_2015:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 48.7 | ['Fattinger_1991:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.35 | ['Kiriyama_2024:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 2.92 L/h | ['Fattinger_1991:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.081 L/h | ['Kiriyama_2024:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 434 L | ['ter_2015:abstract'] |
 
 <details class="legend">
@@ -164,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnifedipine%5D%20Nifedipine_ter2015_reference&body=Drug%3A%20nifedipine%0ARecord%3A%20Nifedipine_ter2015_reference%0APaper%3A%20ter_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nifedipine/Nifedipine_ter2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnifedipine%5D%20Nifedipine_ter2015_reference&amp;body=Drug%3A%20nifedipine%0ARecord%3A%20Nifedipine_ter2015_reference%0APaper%3A%20ter_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nifedipine%2FNifedipine_ter2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 03:44 UTC</sub>

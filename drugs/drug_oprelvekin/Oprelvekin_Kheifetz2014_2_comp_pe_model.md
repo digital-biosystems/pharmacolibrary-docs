@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;oprelvekin&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/&quot;},{&quot;label&quot;:&quot;Kheifetz_2014 \u00b7 2_comp_pe_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_1_comp_pe_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_1_comp_pe_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_1_comp_pe_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_2_comp_ce_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_2_comp_ce_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_1_comp_pe_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_1_comp_pe_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_1_comp_pe_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_2_comp_ce_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_2_comp_ce_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin equation_variable_oprelvekin kabs_oprelvekin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin equation_variable_oprelvekin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 | Q, l·h⁻¹ | Q | 0.003 | l·h⁻¹ |
 | V₂, l | V2 | 0.34 | l |
 | b | equation variable | 0.012 |  |
-| ka (1/h) | kabs | 0.152 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_pe_model/Oprelvekin_Kheifetz2014_2_comp_pe_model_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Extracted — oprelvekin: CL 0.21 l·h⁻¹, V1 0.11 l, Q 0.003 l·h⁻¹, V2 0.34 l, kabs 0.152 1/h.
+Extracted — oprelvekin: CL 0.21 l·h⁻¹, V1 0.11 l, Q 0.003 l·h⁻¹, V2 0.34 l.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has 0.012, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q, l·h⁻¹ | `Q30` · Q | 0.003 | l·h⁻¹ | 8.333e-10 | m3/s | l/h | exact (1) | Kheifetz_2014_table_p3_1:row4:col1, Kheifetz_2014_table_p3_1:row4:col2, Kheifetz_2014_table_p3_1:row4:col3, Kheifetz_2014_table_p3_1:row4:col4, Kheifetz_2014_table_p3_1:row4:col5, Kheifetz_2014_table_p3_1:row4:col6, Kheifetz_2014_table_p3_1:row4:col7, Kheifetz_2014_table_p3_1:row4:col8 |
 | V₂, l | `Q64` · V2 | 0.34 | l | 0.00034 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row5:col1, Kheifetz_2014_table_p3_1:row5:col2, Kheifetz_2014_table_p3_1:row5:col3, Kheifetz_2014_table_p3_1:row5:col4, Kheifetz_2014_table_p3_1:row5:col5, Kheifetz_2014_table_p3_1:row5:col6, Kheifetz_2014_table_p3_1:row5:col7, Kheifetz_2014_table_p3_1:row5:col8 |
 | b | `Q900` · equation variable | 0.012 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col1, Kheifetz_2014_table_p3_1:row9:col2, Kheifetz_2014_table_p3_1:row9:col3, Kheifetz_2014_table_p3_1:row9:col4, Kheifetz_2014_table_p3_1:row9:col5, Kheifetz_2014_table_p3_1:row9:col6, Kheifetz_2014_table_p3_1:row9:col7, Kheifetz_2014_table_p3_1:row9:col8 |
-| ka (1/h) | `Q49` · kabs | 0.152 | 1/h | 4.222e-05 | 1/s | 1/h | review_gapfill (0.7) | Myzithras_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,7 +88,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=oprelvekin
 - population split: '2 comp. pe model' subgroup of Kheifetz_2014 (paper reports 4 populations: 1 comp. pe model, 2 comp. ce model, 2 comp. pe model, 3 comp. pe model)
 - molar mass: none found for 'oprelvekin' — its concentrations stay mass-only
-- gap-filled Q49 (kabs) from Myzithras_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -133,7 +130,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row4:col1', 'Kheifetz_2014_table_p3_1:row4:col2', 'Kheifetz_2014_table_p3_1:row4:col3', 'Kheifetz_2014_table_p3_1:row4:col4', 'Kheifetz_2014_table_p3_1:row4:col5', 'Kheifetz_2014_table_p3_1:row4:col6', 'Kheifetz_2014_table_p3_1:row4:col7', 'Kheifetz_2014_table_p3_1:row4:col8'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Myzithras_2022:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row3:col1', 'Kheifetz_2014_table_p3_1:row3:col2', 'Kheifetz_2014_table_p3_1:row3:col3', 'Kheifetz_2014_table_p3_1:row3:col4', 'Kheifetz_2014_table_p3_1:row3:col5', 'Kheifetz_2014_table_p3_1:row3:col6', 'Kheifetz_2014_table_p3_1:row3:col7', 'Kheifetz_2014_table_p3_1:row3:col8'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row5:col1', 'Kheifetz_2014_table_p3_1:row5:col2', 'Kheifetz_2014_table_p3_1:row5:col3', 'Kheifetz_2014_table_p3_1:row5:col4', 'Kheifetz_2014_table_p3_1:row5:col5', 'Kheifetz_2014_table_p3_1:row5:col6', 'Kheifetz_2014_table_p3_1:row5:col7', 'Kheifetz_2014_table_p3_1:row5:col8'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.21 | ['Kheifetz_2014_table_p3_1:row2:col1', 'Kheifetz_2014_table_p3_1:row2:col2', 'Kheifetz_2014_table_p3_1:row2:col3', 'Kheifetz_2014_table_p3_1:row2:col4', 'Kheifetz_2014_table_p3_1:row2:col5', 'Kheifetz_2014_table_p3_1:row2:col6', 'Kheifetz_2014_table_p3_1:row2:col7', 'Kheifetz_2014_table_p3_1:row2:col8'] |
@@ -163,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boprelvekin%5D%20Oprelvekin_Kheifetz2014_2_comp_pe_model&body=Drug%3A%20oprelvekin%0ARecord%3A%20Oprelvekin_Kheifetz2014_2_comp_pe_model%0APaper%3A%20Kheifetz_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_pe_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boprelvekin%5D%20Oprelvekin_Kheifetz2014_2_comp_pe_model&amp;body=Drug%3A%20oprelvekin%0ARecord%3A%20Oprelvekin_Kheifetz2014_2_comp_pe_model%0APaper%3A%20Kheifetz_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oprelvekin%2FOprelvekin_Kheifetz2014_2_comp_pe_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:05 UTC</sub>

@@ -20,7 +20,7 @@ Pentamidine is an antimicrobial agent used to treat leishmaniasis, trypanosomias
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| pentamidine_isethionate (pentamidine) | metabolite | 340.42 | C19H24N4O2 | DrugBank | [4735](https://pubchem.ncbi.nlm.nih.gov/compound/4735) | Conte_1991 |
+| pentamidine (pentamidine_isethionate) | parent | 340.42 | C19H24N4O2 | DrugBank | [4735](https://pubchem.ncbi.nlm.nih.gov/compound/4735) | Conte_1991 |
 
 ## popPK records
 
@@ -230,5 +230,5 @@ Pentamidine is an antimicrobial agent used to treat leishmaniasis, trypanosomias
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpentamidine_isethionate%5D&body=Drug%3A%20pentamidine_isethionate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pentamidine_isethionate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpentamidine_isethionate%5D&amp;body=Drug%3A%20pentamidine_isethionate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pentamidine_isethionate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 02:15 UTC</sub>

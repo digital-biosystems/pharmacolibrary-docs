@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;morphine&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/&quot;},{&quot;label&quot;:&quot;Cai_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Morphine_Bragg1995_reference&quot;,&quot;label&quot;:&quot;Bragg_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bragg1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Juul2016_reference&quot;,&quot;label&quot;:&quot;Juul_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Juul2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Romberg2004_reference&quot;,&quot;label&quot;:&quot;Romberg_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Romberg2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Venkatasubramanian2014_reference&quot;,&quot;label&quot;:&quot;Venkatasubramanian_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Venkatasubramanian2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Bardol2025_reference&quot;,&quot;label&quot;:&quot;Bardol_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bardol2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Morphine_Bragg1995_reference&quot;,&quot;label&quot;:&quot;Bragg_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bragg1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Juul2016_reference&quot;,&quot;label&quot;:&quot;Juul_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Juul2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Romberg2004_reference&quot;,&quot;label&quot;:&quot;Romberg_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Romberg2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Venkatasubramanian2014_reference&quot;,&quot;label&quot;:&quot;Venkatasubramanian_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Venkatasubramanian2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -50,7 +50,7 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.316). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Cai L, Zhai J, Ji B, Han F, Niu T, Wang L et al. Intranasal diamorphine populati
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — morphine: kabs 3.7 1/h, V1 9.43 L, V2 34.3 L, Q 102 L/h, k31 100 1/h, CL 139 L/h; 6-monoacetylmorphine: kel 23.9 1/h, CLfm 3.07 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has diamorphine → 6-monoacetylmorphine (metabolism); 6-monoacetylmorphine → morphine (metabolism), the second reading diamorphine → 6-monoacetylmorphine (hydrolysis); 6-monoacetylmorphine → morphine (hydrolysis); it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has morphine, the second reading diamorphine; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -129,25 +129,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.316 (6/19 fields) | 13 |
+| `gpt-oss-120b` | not confirmed | 0.444 (8/18 fields) | 10 |
 
-<details><summary>13 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['diamorphine', '6-monoacetylmorphine', 'metabolism'], ['6-monoacetylmorphine', 'morphine', 'metabolism']] | [['diamorphine', '6-monoacetylmorphine', 'hydrolysis'], ['6-monoacetylmorphine', 'morphine', 'hydrolysis']] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
 | `gpt-oss-120b` | `parameters[cl [l/h/per 70 kg]]` |  | 139 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl [l/h/per 70 kg]]` | 139 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f% [per 70 kg]]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[f_ig [per 70 kg]]` |  | 0.532 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k_23 [h-/per 70 kg]]` | 100 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k_23 [h-/per 70 kg]]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k_3p [h-/per 70 kg]].parameter_id` | Q47 | Q30 | mismatch |
+| `gpt-oss-120b` | `parameters[k_12 [h-/per 70 kg]].parameter_id` | Q30 | Q301 | mismatch |
+| `gpt-oss-120b` | `parameters[k_23 [h-/per 70 kg]].parameter_id` | Q304 | Q48 | mismatch |
+| `gpt-oss-120b` | `parameters[k_3p [h-/per 70 kg]]` |  | 23.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_3p [h-/per 70 kg]]` | 23.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_p3 [h-/per 70 kg]]` |  | 3.07 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k_p3 [h-/per 70 kg]]` | 3.07 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v3 [l/per 70 kg]]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v_3 [l/per 70 kg]]` | 34.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v_3 [l/per 70 kg]]` |  | 34.3 | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | morphine | diamorphine | mismatch |
 
 </details>
 
@@ -209,5 +206,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmorphine%5D%20Morphine_Cai2025_reference&body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Cai2025_reference%0APaper%3A%20Cai_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_morphine/Morphine_Cai2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Cai2025_reference&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Cai2025_reference%0APaper%3A%20Cai_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Cai2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 07:12 UTC</sub>

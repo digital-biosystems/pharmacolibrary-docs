@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;fedratinib&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fedratinib_Ogasawara2019_reference&quot;,&quot;label&quot;:&quot;Ogasawara_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # fedratinib
 
@@ -22,11 +23,17 @@ Fedratinib is a Janus kinase inhibitor used to treat myeloproliferative diseases
 |---|---|---|---|---|---|---|
 | fedratinib | parent | 524.678 | C27H36N6O3S | DrugBank | [16722836](https://pubchem.ncbi.nlm.nih.gov/compound/16722836) | Ogasawara_2019 |
 
+## Start here
+
+> **Ogasawara_2019_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults with myelofibrosis, polycythemia vera, or essential thrombocythemia, n = 452. [Run it in the simulator](drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md?tab=Simulation) · [record](drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Vd left at base-class defaults</sub> | [Ogasawara_2019_reference](drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md) | held back | 1-compartment, oral | 6 (+1 cov.) | Ogasawara K et al., Population pharmacokinetics of fedratin…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03929-9](https://doi.org/10.1007/s00280-019-03929-9) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_topology_template</sub> | [Ogasawara_2019_reference](drugs/drug_fedratinib/Fedratinib_Ogasawara2019_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 (+1 cov.) | Ogasawara K et al., Population pharmacokinetics of fedratin…, Cancer chemotherapy and pha… (2019) | [10.1007/s00280-019-03929-9](https://doi.org/10.1007/s00280-019-03929-9) |
 
 ## Pharmacodynamics (PD)
 
@@ -87,5 +94,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfedratinib%5D&body=Drug%3A%20fedratinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fedratinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfedratinib%5D&amp;body=Drug%3A%20fedratinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fedratinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 00:40 UTC</sub>

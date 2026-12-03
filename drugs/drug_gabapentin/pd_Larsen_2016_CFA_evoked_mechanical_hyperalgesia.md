@@ -92,5 +92,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia&body=Drug%3A%20gabapentin%0ARecord%3A%20pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia%0APaper%3A%20Larsen_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gabapentin/pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20pd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia%0APaper%3A%20Larsen_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gabapentin%2Fpd_Larsen_2016_CFA_evoked_mechanical_hyperalgesia%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [gabapentin](drugs/drug_gabapentin/)</sub>

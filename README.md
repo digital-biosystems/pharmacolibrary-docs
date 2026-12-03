@@ -69,26 +69,26 @@ Built for model-informed drug development, precision dosing research and teachin
 
 
 <div class="pklg">
-<div class="tiles"><div class="tile"><i>Drugs and toxins with records</i><b>2,614</b><em>1,784 drugs · 830 toxins with at least one record that was not rejected</em></div>
-<div class="tile"><i>popPK · PD · PGx records</i><b>8,014 · 7,045 · 829</b><em>population pharmacokinetics · pharmacodynamics · pharmacogenomics records after validation and review, rejected ones not counted; PD per response, PGx per paper and gene</em></div>
-<div class="tile"><i>Papers behind the records</i><b>8,998</b><em>distinct papers (by DOI) with at least one such record</em></div><div class="tile"><i>Parameter values</i><b>46,056</b><em>values with units of the counted records (rejected ones not counted)</em></div></div>
+<div class="tiles"><div class="tile"><i>Drugs and toxins with records</i><b>2,603</b><em>1,773 drugs · 830 toxins with at least one record that was not rejected</em></div>
+<div class="tile"><i>popPK · PD · PGx records</i><b>7,849 · 7,067 · 829</b><em>population pharmacokinetics · pharmacodynamics · pharmacogenomics records after validation and review, rejected ones not counted; PD per response, PGx per paper and gene</em></div>
+<div class="tile"><i>Papers behind the records</i><b>8,929</b><em>distinct papers (by DOI) with at least one such record</em></div><div class="tile"><i>Parameter values</i><b>45,347</b><em>values with units of the counted records (rejected ones not counted)</em></div></div>
 
-| Counted records (live, 01 Dec 2026) | Drugs | Toxins | Total |
+| Counted records (live, 03 Dec 2026) | Drugs | Toxins | Total |
 |---|---:|---:|---:|
-| Drugs with a counted record | 1,784 | 830 | 2,614 |
-| popPK records | 3,613 | 4,401 | 8,014 |
-| PD records | 5,297 | 1,748 | 7,045 |
+| Drugs with a counted record | 1,773 | 830 | 2,603 |
+| popPK records | 3,448 | 4,401 | 7,849 |
+| PD records | 5,319 | 1,748 | 7,067 |
 | PGx records | 569 | 260 | 829 |
-| Papers behind them (distinct DOI) | 5,505 | 3,972 | 8,998 |
-| Parameter values of these records | 26,213 | 19,843 | 46,056 |
-| popPK records rejected | 3,214 | 3,383 | 6,597 |
-| PD records rejected | 965 | 338 | 1,303 |
+| Papers behind them (distinct DOI) | 5,407 | 3,972 | 8,929 |
+| Parameter values of these records | 25,504 | 19,843 | 45,347 |
+| popPK records rejected | 2,720 | 3,383 | 6,103 |
+| PD records rejected | 959 | 338 | 1,297 |
 | PGx records rejected | 15 | 9 | 24 |
-| Generated models (Modelica) | 3,226 | 4,632 | 7,858 |
-| Drugs with a generated model | 874 | 721 | 1,595 |
+| Generated models (Modelica) | 2,602 | 4,632 | 7,234 |
+| Drugs with a generated model | 767 | 721 | 1,488 |
 
 <p class="pnote">What each row counts, and how it relates to the Zenodo research dataset: <a href="#/pipeline">About</a>.</p>
 </div>
 
-<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 01/12/2026 13:30:41 UTC</p>
+<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 03/12/2026 12:04:00 UTC</p>
 <!-- AUTOGEN:intro END -->

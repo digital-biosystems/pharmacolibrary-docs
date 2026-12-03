@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D07A&quot;,&quot;href&quot;:&quot;atc/D07A.md&quot;},{&quot;label&quot;:&quot;fluticasone&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/&quot;},{&quot;label&quot;:&quot;Rebello_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluticasone_Rebello2026_reference&quot;,&quot;label&quot;:&quot;Rebello_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/Fluticasone_Rebello2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Mackie_2000_cortisol&quot;,&quot;label&quot;:&quot;Mackie_2000 \u00b7 cortisol&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/pd_Mackie_2000_cortisol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Mackie_2000_cortisol&quot;,&quot;label&quot;:&quot;Mackie_2000 \u00b7 cortisol&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fluticasone/pd_Mackie_2000_cortisol.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 1.4e-07, model 0); the model does not reproduce the paper's time of the peak (tmax) (paper 1.84, model 0).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 1.4e-07, model 0); the model does not reproduce the paper's time of the peak (tmax) (paper 1.84, model 0) (+3 more).
 
-<div class="pk-model-meta" hidden drug="fluticasone" model-id="Fluticasone_Rebello2026_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="fluticasone propionate" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="fluticasone" model-id="Fluticasone_Rebello2026_reference" status="model_quarantined" stale="false" population="healthy volunteers" measured-compound="fluticasone propionate" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmonary and Systemic Pharmacokinetics of Inhaled Fluticasone Propionate in Healthy Subjects Using Population PK Analysis. European journal of drug metabolism and pharmacokinetics (2026).
@@ -23,12 +23,10 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 8 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference.svg" alt="Fluticasone_Rebello2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -60,13 +58,13 @@ Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmo
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 1.4e-07, model 0); the model does not reproduce the paper's time of the peak (tmax) (paper 1.84, model 0).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 1.4e-07, model 0); the model does not reproduce the paper's time of the peak (tmax) (paper 1.84, model 0) (+3 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. None of the extracted parameters is fluticasone's own; they describe fluticasone propionate. Extracted — fluticasone propionate: V1/F 70.3 L, V2/F 84.4 L, V3/F 46.2 L, CL/F 27 L/h, Q/F 60.2 L/h, kabs 46.8 1/h, tlag 31.6 h, Frel 34.2.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of % systemic exposure due to central lung absorption: this record has none, the second reading 34.5; it also differs on 1 more field. That field does not shape the model.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -87,9 +85,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 </details>
 
 ## Departures & gaps
-
-**Deviations:**
-- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
 - column 'units' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
@@ -180,8 +175,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=fluticasone propionate) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.867 (13 of 15 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.867 | a second reader did not contradict the extraction |
 | T1_cmax | reference | fail | 1.403e-07 | 0 | 0 | reported 140.28 pg/ml→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 1.557e-07 | 0 | 0 | reported 155.69 pg/ml→SI vs simulated kg/m3 |
@@ -208,72 +203,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_modelica.zip" download>Fluticasone_Rebello2026_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_fmi.zip" download>Fluticasone_Rebello2026_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_matlab.zip" download>Fluticasone_Rebello2026_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_matlab_simbio.zip" download>Fluticasone_Rebello2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_sbml.zip" download>Fluticasone_Rebello2026_reference_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_cellml.zip" download>Fluticasone_Rebello2026_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.5006 | kg/mol |
-| input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 1.138e+05 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 1e-06 | kg |
-| input | model | `Cl` | 7.5e-06 | m3/s |
-| input | model | `VdPerKg` | 0.001004 | m3/kg |
-| input | model | `VdpPerKg` | 0.001206 | m3/kg |
-| input | model | `k12` | 1.672e-05 | m3/s |
-| input | model | `k21` | 1.672e-05 | m3/s |
-| input | model | `ka` | 0.013 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Rebello J, Shukla S, Naidu K, Patil J, Morde N, Ducharme MP. Understanding Pulmonary and Systemic Pharmacokinetics of Inhaled Fluticasone Propionate in Healthy Subjects Using Population PK Analysis. European journal of drug metabolism and pharmacokinetics (2026). [doi:10.1007/s13318-026-00989-0](https://doi.org/10.1007/s13318-026-00989-0)
-
-**This record:** Pharmacolibrary, model `Fluticasone_Rebello2026_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_fluticasone/Fluticasone_Rebello2026_reference>
-
-```bibtex
-@misc{pharmacolibrary_FluticasoneRebello2026reference,
-  title  = {{Pharmacolibrary model Fluticasone_Rebello2026_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_fluticasone/Fluticasone_Rebello2026_reference},
-  note   = {Parameters from doi:10.1007/s13318-026-00989-0},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 1 mg, single dose, first-order absorption (ka 46.8 /h, lag 1.9e+03 min, F 1). Dose in the paper: 1 mg.
-
-<dbs-fmusim paramsurl="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_fluticasone/Fluticasone_Rebello2026_reference/Fluticasone_Rebello2026_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Fluticasone_Rebello2026_reference_params.json` · controls `Fluticasone_Rebello2026_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluticasone%5D%20Fluticasone_Rebello2026_reference&body=Drug%3A%20fluticasone%0ARecord%3A%20Fluticasone_Rebello2026_reference%0APaper%3A%20Rebello_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fluticasone/Fluticasone_Rebello2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluticasone%5D%20Fluticasone_Rebello2026_reference&amp;body=Drug%3A%20fluticasone%0ARecord%3A%20Fluticasone_Rebello2026_reference%0APaper%3A%20Rebello_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluticasone%2FFluticasone_Rebello2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 23:06 UTC</sub>

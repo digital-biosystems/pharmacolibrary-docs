@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01C&quot;,&quot;href&quot;:&quot;atc/C01C.md&quot;},{&quot;label&quot;:&quot;milrinone&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/&quot;},{&quot;label&quot;:&quot;Ramamoorthy_1998 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Milrinone_OHanlon2024_reference&quot;,&quot;label&quot;:&quot;OHanlon_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_OHanlon2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Milrinone_Paradisis2007_reference&quot;,&quot;label&quot;:&quot;Paradisis_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_Paradisis2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Milrinone_Foucher2025_reference&quot;,&quot;label&quot;:&quot;Foucher_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_Foucher2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Milrinone_Oualha2014_reference&quot;,&quot;label&quot;:&quot;Oualha_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_Oualha2014_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Milrinone_Panel2026_reference&quot;,&quot;label&quot;:&quot;Panel_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_Panel2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Milrinone_Paradisis2007_reference&quot;,&quot;label&quot;:&quot;Paradisis_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_Paradisis2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Milrinone_OHanlon2024_reference&quot;,&quot;label&quot;:&quot;OHanlon_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_milrinone/Milrinone_OHanlon2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,25 +23,24 @@ Ramamoorthy C, Anderson GD, Williams GD, Lynn AM. Pharmacokinetics and side effe
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_milrinone cl_milrinone v_milrinone"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_milrinone cl_milrinone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | volumes of distribution (Vbeta) in infants | V2 | 0.9 | L/kg |
 | milrinone clearance in infants | CL | 3.8 | L/h |
-| Volume of distribution (L) | V | 314.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_milrinone/Milrinone_Ramamoorthy1998_reference/Milrinone_Ramamoorthy1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +52,9 @@ Ramamoorthy C, Anderson GD, Williams GD, Lynn AM. Pharmacokinetics and side effe
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — milrinone: V2 0.9 L/kg, CL 3.8 L/h, V 314 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — milrinone: V2 0.9 L/kg, CL 3.8 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has milrinone, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of milrinone clearance: this record has none, the second reading 3.8; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | volumes of distribution (Vbeta) in infants | `Q64` · V2 | 0.9 | L/kg | 0.063 | m3 | l/kg | llm (0.6) | Ramamoorthy_1998:abstract |
 | milrinone clearance in infants | `Q22` · CL | 3.8 | L/h | 1.056e-06 | m3/s | L/h | llm_confirmed (0.6) | Ramamoorthy_1998:abstract |
-| Volume of distribution (L) | `Q61` · V | 314.0 | L | 0.314 | m3 | L | review_gapfill (0.7) | Foucher_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,7 +79,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - implicit units: 'milrinone clearance in infants' → L/h (from the popPK convention: 'No unit is stated in the provided text or table captions. For a total clearance parameter in a population PK model, part')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=milrinone
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Foucher_2025's review values (primary lacked it)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
@@ -89,14 +86,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.5 (4/8 fields) | 4 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -104,8 +101,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[milrinone clearance]` |  | 3.8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vbeta]` |  | 0.9 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[volumes of distribution (vbeta) in infants]` | 0.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | milrinone | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | milrinone | unknown | mismatch |
 
 </details>
 
@@ -123,12 +118,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ramamoorthy_1998:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Foucher_2025:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Ramamoorthy_1998:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.8 | ['Ramamoorthy_1998:abstract'] |
 | C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 3.8 L/h | ['Ramamoorthy_1998:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 314 L | ['Foucher_2025:review'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 63 L | ['Ramamoorthy_1998:abstract'] |
 
 <details class="legend">
@@ -152,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmilrinone%5D%20Milrinone_Ramamoorthy1998_reference&body=Drug%3A%20milrinone%0ARecord%3A%20Milrinone_Ramamoorthy1998_reference%0APaper%3A%20Ramamoorthy_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_milrinone/Milrinone_Ramamoorthy1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmilrinone%5D%20Milrinone_Ramamoorthy1998_reference&amp;body=Drug%3A%20milrinone%0ARecord%3A%20Milrinone_Ramamoorthy1998_reference%0APaper%3A%20Ramamoorthy_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_milrinone%2FMilrinone_Ramamoorthy1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 08:57 UTC</sub>

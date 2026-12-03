@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;clopidogrel&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/&quot;},{&quot;label&quot;:&quot;Jung_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024&quot;,&quot;label&quot;:&quot;Jung_2024_EM&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked) \u00b7 stale&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Yousef2013_reference&quot;,&quot;label&quot;:&quot;Yousef_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Yousef2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Henrich2021_reference&quot;,&quot;label&quot;:&quot;Henrich_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Henrich2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Clopidogrel_Jung2024&quot;,&quot;label&quot;:&quot;Jung_2024_EM&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Clopidogrel_Jung2024_reference&quot;,&quot;label&quot;:&quot;Jung_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference.md&quot;,&quot;status&quot;:&quot;Curated (human-checked)&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Clopidogrel_Ma2014_reference&quot;,&quot;label&quot;:&quot;Ma_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/Clopidogrel_Ma2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Jung_2024_PRU&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Jung_2024_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ernest_2008_MPA&quot;,&quot;label&quot;:&quot;Ernest_2008 \u00b7 MPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Ernest_2008_MPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pgx_Jung_2024_CYP2C19_Q45&quot;,&quot;label&quot;:&quot;Jung_2024 \u00b7 CYP2C19&quot;,&quot;group&quot;:&quot;PGx&quot;,&quot;href&quot;:&quot;drugs/drug_clopidogrel/pgx_Jung_2024_CYP2C19_Q45.md&quot;,&quot;status&quot;:&quot;Simulated \u00b7 quantitative&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # clopidogrel — `Clopidogrel_Jung2024_reference`
 
-> ## <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--stale">stale</span>
+> ## <span class="pk-badge pk-badge--green">Curated (human-checked)</span>
 
-> This record was reviewed on 2026-11-29 13:23 UTC (Simulated), but the paper was screened again on 2026-11-20 05:52 UTC, so that review may no longer match the record. Until it is reviewed again, the status shown comes from the automatic checks.
-
-<div class="pk-model-meta" hidden drug="clopidogrel" model-id="Clopidogrel_Jung2024_reference" status="curated" stale="true" population="healthy male participants" measured-compound="clopidogrel" parameterization="mechanistic" topology="general_linear"></div>
+<div class="pk-model-meta" hidden drug="clopidogrel" model-id="Clopidogrel_Jung2024_reference" status="curated" stale="false" population="healthy male participants" measured-compound="clopidogrel" parameterization="mechanistic" topology="general_linear"></div>
 
 ## Citation
 Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodynamic modeling of clopidogrel for dose regimen optimization based on CYP2C19 phenotypes: A proof of concept study. CPT: pharmacometrics & systems pharmacology 13(1):29–40 (2024).
@@ -68,17 +66,14 @@ The paper gives these values for each phenotype group of this model.
 | fmH4 | 0.120 | 0.071 | 0.034 |
 | fmcarbo | 0.840 | 0.781 | 0.644 |
 | fmothers | 0.040 | 0.148 | 0.322 |
-| CL (L/h) | 8.51 L/h | 8.51 L/h | 8.51 L/h |
-| Vcent (L) | 0.307 L | 0.307 L | 0.307 L |
-| ka (1/h) | 5.95 1/h | 5.95 1/h | 5.95 1/h |
 
 ## Curated through the ground truth
 
-A person extracted this paper's parameters by hand for the benchmark ground truth, and this record's values agree with it (17 of 17 parameters within 0.25), so it is shown as Curated (human-checked). The automatic reviewer's verdict was Not simulated (extracted).
+A person extracted this paper's parameters by hand for the benchmark ground truth, and this record's values agree with it (17 of 17 parameters within 0.25), so it is shown as Curated (human-checked). The automatic reviewer's verdict was Needs review (needs_review).
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--stale">stale</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.281). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.281). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -88,11 +83,13 @@ A person extracted this paper's parameters by hand for the benchmark ground trut
 
 ### Reviewer guidance
 
-**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
+**cross_check_disputed; x1_cross_check.**
+
+Extracted — clopidogrel: V1 1.46e+03 L, V2 2.82e+03 L, CL 9.26e+03 L/h, QH 846 L/h, Q 588 L/h, kabs 19.6 h−1, tlag 0.196 h; clopidogrel H4: fm 0.125, V 51.5 L, CL 74.2 L/h; clopidogrel carboxylic acid: fm 0.96, V1 17.3 L, V2 51.9 L, CL 7.25 L/h, Q 4.48 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has clopidogrel → clopidogrel h4 (metabolism); clopidogrel → clopidogrel carboxylic acid (metabolism), the second reading none; it also differs on 22 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -198,7 +195,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - row roles: 1 row(s) kept on the molecule their table section names, against the LLM's assignment
 - row roles (LLM): model_class=compartmental; 31/31 row label(s) assigned, 28 linked by role; re-tagged parent→clopidogrel H4 ×12, parent→clopidogrel carboxylic acid ×14, parent→PRU ×6
 - fm scheme: clopidogrel H4 = 0.120 = 0.12 of CL, clopidogrel carboxylic acid = 0.84 = 0.84 of CL
-- covariate level 'fm1~PM' → Q900:fm1_pm = -0.996 (power on Q22)
 
 **Extraction notes:**
 - table psp413053-tbl-0002: unbound_uncertainty
@@ -223,7 +219,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['clopidogrel', 'clopidogrel h4', 'metabolism'], ['clopidogrel', 'clopidogrel carboxylic acid', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[clc].covariate_forms` | ['power'] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[clm1]` | 74.25 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clm2]` | 7.248 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fm1]` |  | 0.125 | only_one_extracted |
@@ -238,6 +233,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[fm2_pm]` |  | -2.432 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fm2_pm]` | -2.432 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q c].parameter_id` | Q369 | Q30 | mismatch |
+| `gpt-oss-120b` | `parameters[q m2]` |  | 4.476 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q m2]` | 4.476 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q p]` | 587.93 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v m1]` |  | 51.45 | only_one_extracted |
@@ -313,23 +309,23 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T3_metabolite_built[clopidogrel H4] |  | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.05145, 'CL': 2.0625e-05, 'formation': 0.0003085760000000001} | clopidogrel H4 = compartment M1 with its own numbers |
-| T3_metabolite_built[clopidogrel carboxylic acid] |  | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.01734, 'CL': 2.0133333333333333e-06, 'formation': 0.0021600320000000005} | clopidogrel carboxylic acid = compartment M2 with its own numbers |
-| T3_metabolite_output[clopidogrel H4] |  | pass |  | 0.0001146 | C_M1 (clopidogrel H4) must rise above 0 when the parent is dosed |
-| T3_metabolite_output[clopidogrel carboxylic acid] |  | pass |  | 0.002463 | C_M2 (clopidogrel carboxylic acid) must rise above 0 when the parent is dosed |
-| T3_molar_mass[clopidogrel H4] |  | pass |  | {'MW': 0.321822, 'MW_m1': 0.35583} | formation is molecule-for-molecule |
-| T3_molar_mass[clopidogrel carboxylic acid] |  | pass |  | {'MW': 0.321822, 'MW_m2': 0.3078} | formation is molecule-for-molecule |
-| T3_output_variable |  | pass | C_central (measured=clopidogrel) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 12 scholar param(s) emitted or defaulted | 12 covered | all structural parameters accounted for |
-| T3_shared_parameters |  | skipped |  |  | parent–metabolite template: every compound has its own slot |
-| T3_topology_template |  | pass | parent_metabolite_hepatic → PK_3M_3C* | PK_3M_3C | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T2_pgx_Intermediate | pgx:Intermediate | pass |  |  | Intermediate vs Normal: C_M1 auc -41 %, C_M1 cmax -41 %, C_M2 auc -7 % (PK_3M_3C.fmu, 3 phenotypes) |
-| T2_pgx_Poor | pgx:Poor | pass |  |  | Poor vs Normal: C_M1 auc +91 %, C_M2 cmax -29 %, C_M2 auc -29 % (PK_3M_3C.fmu, 3 phenotypes) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_metabolite_built[clopidogrel H4] |  | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.05145, 'CL': 2.0625e-05, 'formation': 0.0003085760000000001} |  | clopidogrel H4 = compartment M1 with its own numbers |
+| T3_metabolite_built[clopidogrel carboxylic acid] |  | pass | own V, CL and formation clearance &gt; 0 | {'V': 0.01734, 'CL': 2.0133333333333333e-06, 'formation': 0.0021600320000000005} |  | clopidogrel carboxylic acid = compartment M2 with its own numbers |
+| T3_metabolite_output[clopidogrel H4] |  | pass |  | 0.0001146 |  | C_M1 (clopidogrel H4) must rise above 0 when the parent is dosed |
+| T3_metabolite_output[clopidogrel carboxylic acid] |  | pass |  | 0.002463 |  | C_M2 (clopidogrel carboxylic acid) must rise above 0 when the parent is dosed |
+| T3_molar_mass[clopidogrel H4] |  | pass |  | {'MW': 0.321822, 'MW_m1': 0.35583} |  | formation is molecule-for-molecule |
+| T3_molar_mass[clopidogrel carboxylic acid] |  | pass |  | {'MW': 0.321822, 'MW_m2': 0.3078} |  | formation is molecule-for-molecule |
+| T3_output_variable |  | pass | C_central (measured=clopidogrel) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 12 scholar param(s) emitted or defaulted | 12 covered |  | all structural parameters accounted for |
+| T3_shared_parameters |  | skipped |  |  |  | parent–metabolite template: every compound has its own slot |
+| T3_topology_template |  | pass | parent_metabolite_hepatic → PK_3M_3C* | PK_3M_3C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.281 (9 of 32 compared fields agree, 21 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.281 | cross-check contradicted by a second reader: verdict disputed; agreement 0.281 (9 of 32 compared fields agree, 21 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T2_pgx_Intermediate | pgx:Intermediate | pass |  |  |  | Intermediate vs Normal: C_M1 auc -41 %, C_M1 cmax -41 %, C_M2 auc -7 % (PK_3M_3C.fmu, 3 phenotypes) |
+| T2_pgx_Poor | pgx:Poor | pass |  |  |  | Poor vs Normal: C_M1 cmax -72 %, C_M1 auc -72 %, C_M2 auc -23 % (PK_3M_3C.fmu, 3 phenotypes) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -345,7 +341,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference_modelica.zip" download>Clopidogrel_Jung2024_reference_modelica.zip</a> <span class="pk-size">(5.7 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference_modelica.zip" download>Clopidogrel_Jung2024_reference_modelica.zip</a> <span class="pk-size">(5.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference_fmi.zip" download>Clopidogrel_Jung2024_reference_fmi.zip</a> <span class="pk-size">(5.0 kB)</span><br><a href="models/fmu/PK_3M_3C.fmu" download>PK_3M_3C.fmu</a> <span class="pk-size">(1.4 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_clopidogrel/Clopidogrel_Jung2024_reference/Clopidogrel_Jung2024_reference_matlab.zip" download>Clopidogrel_Jung2024_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>

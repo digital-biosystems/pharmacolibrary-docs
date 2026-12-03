@@ -82,6 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - unit re-normalised: CL 'ml/minute/kg' now converts (value unchanged)
 - unit re-normalised: kel 'MINUTE-1' now converts (value unchanged)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Levin_1978_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -155,11 +157,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_modelica.zip" download>Carmustine_Levin1978_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_modelica.zip" download>Carmustine_Levin1978_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_fmi.zip" download>Carmustine_Levin1978_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_matlab.zip" download>Carmustine_Levin1978_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_matlab.zip" download>Carmustine_Levin1978_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_matlab_simbio.zip" download>Carmustine_Levin1978_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_sbml.zip" download>Carmustine_Levin1978_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_sbml.zip" download>Carmustine_Levin1978_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_carmustine/Carmustine_Levin1978_reference/Carmustine_Levin1978_reference_cellml.zip" download>Carmustine_Levin1978_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -216,5 +218,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcarmustine%5D%20Carmustine_Levin1978_reference&body=Drug%3A%20carmustine%0ARecord%3A%20Carmustine_Levin1978_reference%0APaper%3A%20Levin_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_carmustine/Carmustine_Levin1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarmustine%5D%20Carmustine_Levin1978_reference&amp;body=Drug%3A%20carmustine%0ARecord%3A%20Carmustine_Levin1978_reference%0APaper%3A%20Levin_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_carmustine%2FCarmustine_Levin1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:21 UTC</sub>

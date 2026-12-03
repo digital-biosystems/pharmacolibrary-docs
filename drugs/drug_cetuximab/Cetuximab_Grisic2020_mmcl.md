@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;cetuximab&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/&quot;},{&quot;label&quot;:&quot;Grisic_2020 \u00b7 mmcl&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cetuximab_Azzopardi2011_reference&quot;,&quot;label&quot;:&quot;Azzopardi_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Azzopardi2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Cognetti2026_reference&quot;,&quot;label&quot;:&quot;Cognetti_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Cognetti2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Grisic2020_tvarcl&quot;,&quot;label&quot;:&quot;Grisic_2020_tvarcl&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Grisic2020_tvarcl.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Pointreau2016_reference&quot;,&quot;label&quot;:&quot;Pointreau_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Pointreau2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Yang2026_reference&quot;,&quot;label&quot;:&quot;Yang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Yang2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cetuximab_Azzopardi2011_reference&quot;,&quot;label&quot;:&quot;Azzopardi_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Azzopardi2011_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Grisic2020_tvarcl&quot;,&quot;label&quot;:&quot;Grisic_2020_tvarcl&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Grisic2020_tvarcl.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cetuximab_Pointreau2016_reference&quot;,&quot;label&quot;:&quot;Pointreau_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cetuximab/Cetuximab_Pointreau2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Vmax has no unit; the clearance plausibility check could not be computed.
+> Vmax has no unit.
 
 <div class="pk-model-meta" hidden drug="cetuximab" model-id="Cetuximab_Grisic2020_mmcl" status="needs_review" stale="false" population="adults with metastatic colorectal cancer" measured-compound="cetuximab" parameterization="mechanistic" topology="2C"></div>
 
@@ -25,13 +25,13 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_cetuximab q_cetuximab v2_cetuximab km_cetuximab vmax_cetuximab cl_cetuximab"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_cetuximab q_cetuximab v2_cetuximab km_cetuximab vmax_cetuximab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 | V 2, L (RSE%) | V2 | 2.67 | L |
 | K M, mg/L (RSE%) | Km | 283 | mg/L |
 | V max, mg/h (RSE%) | Vmax | 9.48 | RSE% |
-| CL | CL | 350.0 | mL/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cetuximab/Cetuximab_Grisic2020_mmcl/Cetuximab_Grisic2020_mmcl_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +55,9 @@ Grisic AM, Khandelwal A, Bertolino M, Huisinga W, Girard P, Kloft C. Semimechani
 
 ### Reviewer guidance
 
-**Vmax has no unit; the clearance plausibility check could not be computed.**
+**Vmax has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — cetuximab: V1 3.75 L, Q 0.0332 L/h, V2 2.67 L, Km 283 mg/L, Vmax 9.48 RSE%, CL 350 mL/day.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Km and Vmax), so that value has no SI equivalent. Extracted — cetuximab: V1 3.75 L, Q 0.0332 L/h, V2 2.67 L, Km 283 mg/L, Vmax 9.48 RSE%.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of cl: this record has 350.0, the second reading none. That field does not shape the model.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | V 2, L (RSE%) | `Q64` · V2 | 2.67 | L | 0.00267 | m3 | L | space_fold (0.95) | psp412558-tbl-0002:row4:col3 |
 | K M, mg/L (RSE%) | `Q1` · Km | 283 | mg/L |  |  | mg/L | space_fold (0.95) | psp412558-tbl-0002:row5:col3 |
 | V max, mg/h (RSE%) | `Q66` · Vmax | 9.48 | RSE% |  |  | rse% | special_case (0.95) | psp412558-tbl-0002:row6:col3 |
-| CL | `Q22` · CL | 350.0 | mL/day | 4.051e-09 | m3/s | L/h | review_gapfill (0.7) | Augustin_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +97,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - status held at "Needs review" — not promoted
 - population split: 'mmcl' subgroup of Grisic_2020 (paper reports 5 populations: lcl, mmcl, mmcl + lcl, mmcl + tvarcl, tvarcl)
 - molar mass: none found for 'cetuximab' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Augustin_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell psp412558-tbl-0002:row1:col6 = '0.0206 (‐)'
@@ -141,14 +138,11 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['psp412558-tbl-0002:row5:col3'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Augustin_2026:review'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp412558-tbl-0002:row3:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp412558-tbl-0002:row2:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp412558-tbl-0002:row4:col3'] |
 | C5_unit_missing_Q66 | fail | [mass] / [time] | RSE% | ['psp412558-tbl-0002:row6:col3'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 350 | ['Augustin_2026:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0146 L/h | ['Augustin_2026:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 3.75 L | ['psp412558-tbl-0002:row2:col3'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.67 L | ['psp412558-tbl-0002:row4:col3'] |
 
@@ -183,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcetuximab%5D%20Cetuximab_Grisic2020_mmcl&body=Drug%3A%20cetuximab%0ARecord%3A%20Cetuximab_Grisic2020_mmcl%0APaper%3A%20Grisic_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cetuximab/Cetuximab_Grisic2020_mmcl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcetuximab%5D%20Cetuximab_Grisic2020_mmcl&amp;body=Drug%3A%20cetuximab%0ARecord%3A%20Cetuximab_Grisic2020_mmcl%0APaper%3A%20Grisic_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cetuximab%2FCetuximab_Grisic2020_mmcl%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:25 UTC</sub>

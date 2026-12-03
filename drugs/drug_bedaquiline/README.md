@@ -39,7 +39,7 @@ Bedaquiline is a diarylquinoline antimycobacterial used to treat multidrug-resis
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Shao_2023_reference](drugs/drug_bedaquiline/Bedaquiline_Shao2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Shao G et al., Population pharmacokinetics and model-b…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1022090](https://doi.org/10.3389/fphar.2023.1022090) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Shao_2023_reference](drugs/drug_bedaquiline/Bedaquiline_Shao2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Shao G et al., Population pharmacokinetics and model-b…, Frontiers in pharmacology (2023) | [10.3389/fphar.2023.1022090](https://doi.org/10.3389/fphar.2023.1022090) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub> | [Zou_2022_reference](drugs/drug_bedaquiline/Bedaquiline_Zou2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zou J et al., Population Pharmacokinetic Modeling of…, Antimicrobial agents and ch… (2022) | [10.1128/aac.00811-22](https://doi.org/10.1128/aac.00811-22) |
 
 ## Pharmacodynamics (PD)
@@ -106,5 +106,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbedaquiline%5D&body=Drug%3A%20bedaquiline%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_bedaquiline/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D&amp;body=Drug%3A%20bedaquiline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 12:01 UTC</sub>

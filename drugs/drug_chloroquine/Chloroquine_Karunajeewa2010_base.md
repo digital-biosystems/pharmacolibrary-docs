@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;chloroquine&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/&quot;},{&quot;label&quot;:&quot;Karunajeewa_2010 \u00b7 base&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Chairat2018_reference&quot;,&quot;label&quot;:&quot;Chairat_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Chairat2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloroquine_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloroquine_Yao2021_reference&quot;,&quot;label&quot;:&quot;Yao_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloroquine/Chloroquine_Yao2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for chloroquine's clearance, volume of distribution and absorption lag time; t3_param_coverage (+3 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="chloroquine" model-id="Chloroquine_Karunajeewa2010_base" status="model_quarantined" stale="false" population="pregnant and nonpregnant women" measured-compound="chloroquine" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -23,7 +23,7 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 6 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -56,9 +56,9 @@ Karunajeewa HA, Salman S, Mueller I, Baiwog F, Gomorrai S, Law I et al. Pharmaco
 
 ### Reviewer guidance
 
-**No value for chloroquine's clearance, volume of distribution and absorption lag time; t3_param_coverage (+3 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t3_topology_template (+2 more).**
 
-The model was built, but chloroquine's clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — chloroquine: kabs 1.4 h–1, Q/F 34.1 liters/h; desethylchloroquine: CL/F 9.2 liters/h, V1/F 39.9 liters, Q/F 3.6 liters/h, V2/F 812 liters.
+Extracted — chloroquine: kabs 1.4 h–1, Q/F 34.1 liters/h; desethylchloroquine: CL/F 9.2 liters/h, V1/F 39.9 liters, Q/F 3.6 liters/h, V2/F 812 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clcq/f].parameter_id`: this record has Q69, the second reading Q27; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -100,6 +100,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - molar mass: PubChem entry choice failed (JSONDecodeError)
 - molar mass: none of 3 PubChem candidate(s) is 'desethylchloroquine' (LLM) — left in mass units
 - molar mass: none found for 'desethylchloroquine' — its concentrations stay mass-only
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table Karunajeewa_2010_table_p3_1: ambiguous_numeric_format
@@ -155,9 +156,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_param_coverage |  | fail | 6 scholar param(s) emitted or defaulted | 5 covered |  | neither emitted nor in defaulted[]: ['V2/F'] |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_shared_parameters |  | pass | 4 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.833 (10 of 12 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | cross-check contradicted by a second reader: verdict disputed; agreement 0.833 (10 of 12 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | skipped | 12.1 |  |  | no simulated metric for this quantity (single reference sim) |
@@ -196,5 +197,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloroquine%5D%20Chloroquine_Karunajeewa2010_base&body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Karunajeewa2010_base%0APaper%3A%20Karunajeewa_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chloroquine/Chloroquine_Karunajeewa2010_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloroquine%5D%20Chloroquine_Karunajeewa2010_base&amp;body=Drug%3A%20chloroquine%0ARecord%3A%20Chloroquine_Karunajeewa2010_base%0APaper%3A%20Karunajeewa_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chloroquine%2FChloroquine_Karunajeewa2010_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:01 UTC</sub>

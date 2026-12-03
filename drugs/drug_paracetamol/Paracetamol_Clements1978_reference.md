@@ -39,7 +39,7 @@ Clements JA, Heading RC, Nimmo WS, Prescott LF. Kinetics of acetaminophen absorp
 | Time of peak (min) | tmax | 15 | min |
 | Apparent absorption rate constant* (KA), min−1 | kabs | 0.054 | min−1 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
-| V | V | 6.35 | liters |
+| distribution volume | V | 0.6 | l.kg-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paracetamol/Paracetamol_Clements1978_reference/Paracetamol_Clements1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,7 +57,7 @@ Clements JA, Heading RC, Nimmo WS, Prescott LF. Kinetics of acetaminophen absorp
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Albert_1984, Allegaert_2014) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — paracetamol: Cmax 27.9 μg/ml, tmax 15 min, kabs 0.054 min−1, CL 0.035 l.min−1, V 6.35 liters.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Allegaert_2014) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — paracetamol: Cmax 27.9 μg/ml, tmax 15 min, kabs 0.054 min−1, CL 0.035 l.min−1, V 0.6 l.kg-1.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -71,7 +71,7 @@ Independently confirmed by `gpt-oss-120b`.
 | Time of peak (min) | `Q56` · tmax | 15 | min | 900 | s | min | llm_corrected (0.6) | Clements_1978_table_5:row0:col3, Clements_1978_table_5:row1:col3, Clements_1978_table_5:row3:col3, Clements_1978_table_5:row4:col3, Clements_1978_table_5:row5:col3, Clements_1978_table_5:row6:col3, Clements_1978_table_5:row7:col3, Clements_1978_table_5:row8:col3, Clements_1978_table_5:row9:col3, Clements_1978_table_5:row10:col3, Clements_1978_table_5:row11:col3, Clements_1978_table_5:row12:col3, Clements_1978_table_5:row13:col3, Clements_1978_table_5:row14:col3, Clements_1978_table_5:row15:col3, Clements_1978_table_5:row16:col3, Clements_1978_table_5:row17:col3, Clements_1978_table_5:row18:col3 |
 | Apparent absorption rate constant* (KA), min−1 | `Q49` · kabs | 0.054 | min−1 | 0.0009 | 1/s | 1/min | llm_confirmed (0.6) | Clements_1978_table_5:row0:col4, Clements_1978_table_5:row1:col4, Clements_1978_table_5:row3:col4, Clements_1978_table_5:row4:col4, Clements_1978_table_5:row5:col4, Clements_1978_table_5:row6:col4, Clements_1978_table_5:row7:col4, Clements_1978_table_5:row8:col4, Clements_1978_table_5:row9:col4, Clements_1978_table_5:row10:col4, Clements_1978_table_5:row11:col4, Clements_1978_table_5:row12:col4, Clements_1978_table_5:row13:col4, Clements_1978_table_5:row14:col4, Clements_1978_table_5:row15:col4, Clements_1978_table_5:row16:col4, Clements_1978_table_5:row17:col4, Clements_1978_table_5:row18:col4 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | `Q22` · CL | 0.035 | l.min−1 | 5.833e-07 | m3/s | L/h | review_gapfill (0.7) | Allegaert_2014:review |
-| V | `Q61` · V | 6.35 | liters | 0.00635 | m3 | L | review_gapfill (0.7) | Albert_1984:review |
+| distribution volume | `Q61` · V | 0.6 | l.kg-1 | 0.042 | m3 | L | review_gapfill (0.7) | Allegaert_2014:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,7 +93,7 @@ Independently confirmed by `gpt-oss-120b`.
 - implicit units: 'Peak plasma concentration μg ml−1' → μg/ml (from the paper text: 'Table IV caption states "Mean plasma concentrations (μg ml−1)" and text refers to peak plasma concentrations in μg/ml (e')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=acetaminophen
 - gap-filled Q22 (CL) from Allegaert_2014's review values (primary lacked it)
-- gap-filled Q61 (V) from Albert_1984's review values (primary lacked it)
+- gap-filled Q61 (V) from Allegaert_2014's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -130,11 +130,11 @@ _All readers agree on the compared fields of this record._
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Clements_1978_table_5:row0:col2', 'Clements_1978_table_5:row1:col2', 'Clements_1978_table_5:row3:col2', 'Clements_1978_table_5:row4:col2', 'Clements_1978_table_5:row5:col2', 'Clements_1978_table_5:row6:col2', 'Clements_1978_table_5:row7:col2', 'Clements_1978_table_5:row8:col2', 'Clements_1978_table_5:row9:col2', 'Clements_1978_table_5:row10:col2', 'Clements_1978_table_5:row11:col2', 'Clements_1978_table_5:row12:col2', 'Clements_1978_table_5:row13:col2', 'Clements_1978_table_5:row14:col2', 'Clements_1978_table_5:row15:col2', 'Clements_1978_table_5:row16:col2', 'Clements_1978_table_5:row17:col2', 'Clements_1978_table_5:row18:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Clements_1978_table_5:row0:col4', 'Clements_1978_table_5:row1:col4', 'Clements_1978_table_5:row3:col4', 'Clements_1978_table_5:row4:col4', 'Clements_1978_table_5:row5:col4', 'Clements_1978_table_5:row6:col4', 'Clements_1978_table_5:row7:col4', 'Clements_1978_table_5:row8:col4', 'Clements_1978_table_5:row9:col4', 'Clements_1978_table_5:row10:col4', 'Clements_1978_table_5:row11:col4', 'Clements_1978_table_5:row12:col4', 'Clements_1978_table_5:row13:col4', 'Clements_1978_table_5:row14:col4', 'Clements_1978_table_5:row15:col4', 'Clements_1978_table_5:row16:col4', 'Clements_1978_table_5:row17:col4', 'Clements_1978_table_5:row18:col4'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Clements_1978_table_5:row0:col3', 'Clements_1978_table_5:row1:col3', 'Clements_1978_table_5:row3:col3', 'Clements_1978_table_5:row4:col3', 'Clements_1978_table_5:row5:col3', 'Clements_1978_table_5:row6:col3', 'Clements_1978_table_5:row7:col3', 'Clements_1978_table_5:row8:col3', 'Clements_1978_table_5:row9:col3', 'Clements_1978_table_5:row10:col3', 'Clements_1978_table_5:row11:col3', 'Clements_1978_table_5:row12:col3', 'Clements_1978_table_5:row13:col3', 'Clements_1978_table_5:row14:col3', 'Clements_1978_table_5:row15:col3', 'Clements_1978_table_5:row16:col3', 'Clements_1978_table_5:row17:col3', 'Clements_1978_table_5:row18:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Albert_1984:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Allegaert_2014:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.035 | ['Allegaert_2014:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.1 L/h | ['Allegaert_2014:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.35 L | ['Albert_1984:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Allegaert_2014:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Clements1978_reference&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Clements1978_reference%0APaper%3A%20Clements_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Clements1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Clements1978_reference&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Clements1978_reference%0APaper%3A%20Clements_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Clements1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:56 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefuroxime&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/&quot;},{&quot;label&quot;:&quot;Albarellos_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefuroxime_Gertler2018_reference&quot;,&quot;label&quot;:&quot;Gertler_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Viberg2006_reference&quot;,&quot;label&quot;:&quot;Viberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Viberg2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Cao2025_reference&quot;,&quot;label&quot;:&quot;Cao_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Cao2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Hartman2020_reference&quot;,&quot;label&quot;:&quot;Hartman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Hartman2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Thorsted_2020_bacterial_killing&quot;,&quot;label&quot;:&quot;Thorsted_2020 \u00b7 bacterial killing&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/pd_Thorsted_2020_bacterial_killing.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefuroxime_Gertler2018_reference&quot;,&quot;label&quot;:&quot;Gertler_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Viberg2006_reference&quot;,&quot;label&quot;:&quot;Viberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Viberg2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Thorsted_2020_bacterial_killing&quot;,&quot;label&quot;:&quot;Thorsted_2020 \u00b7 bacterial killing&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/pd_Thorsted_2020_bacterial_killing.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Albarellos GA, Montoya L, Lorenzini PM, Passini SM, Lupi MP, Landoni MF. Pharmac
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 10 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime tmax_cefuroxime fab_cefuroxime fe_cefuroxime t1_2z_cefuroxime mrt_cefuroxime ct_cefuroxime cl_cefuroxime v_cefuroxime kabs_cefuroxime"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime tmax_cefuroxime fab_cefuroxime fe_cefuroxime t1_2z_cefuroxime mrt_cefuroxime ct_cefuroxime cl_cefuroxime"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,9 +42,7 @@ Albarellos GA, Montoya L, Lorenzini PM, Passini SM, Lupi MP, Landoni MF. Pharmac
 | Elimination half-lives (intravenous) | t1/2z | 1.12 | h |
 | mean residence time (intravenous) | MRT | 1.49 | h |
 | T &gt; MIC = 50% (subcutaneous) | Ct | 12 | h |
-| CL (L/h/kg) Mean (SD) 0.12 mg/kg | CL | 0.011 | L/h/kg |
-| Vz (L/kg) Mean (SD) 0.12 mg/kg | V | 0.065 | L/kg |
-| Ka (h−1) | kabs | 9.78 | h−1 |
+| MDRD absolute, mL/min | CL | 90.0 | mL/min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Albarellos2016_reference/Cefuroxime_Albarellos2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +60,7 @@ Albarellos GA, Montoya L, Lorenzini PM, Passini SM, Lupi MP, Landoni MF. Pharmac
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q75 unit h ([time]) vs [mass] / [length] ** 3.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cefuroxime: Cmax 23 μg/mL, tmax 0.43 h, Fab 79.7 %, fe 77.2 %, t1/2z 1.12 h, MRT 1.49 h, Ct 12 h, CL 0.011 L/h/kg, … (+2).
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cefuroxime: Cmax 23 μg/mL, tmax 0.43 h, Fab 79.7 %, fe 77.2 %, t1/2z 1.12 h, MRT 1.49 h, Ct 12 h, CL 90 mL/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of bioavailability: this record has none, the second reading 79.70; it also differs on 9 more fields. That field does not shape the model.
 
@@ -79,9 +77,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Elimination half-lives (intravenous) | `Q57` · t1/2z | 1.12 | h | 4032 | s | h | llm (0.6) | Albarellos_2016:abstract |
 | mean residence time (intravenous) | `Q53` · MRT | 1.49 | h | 5364 | s | h | exact (1) | Albarellos_2016:abstract |
 | T &gt; MIC = 50% (subcutaneous) | `Q75` · Ct | 12 | h |  |  | h | llm (0.6) | Albarellos_2016:abstract |
-| CL (L/h/kg) Mean (SD) 0.12 mg/kg | `Q22` · CL | 0.011 | L/h/kg | 2.139e-07 | m3/s | L/h | review_gapfill (0.7) | Cao_2025:review |
-| Vz (L/kg) Mean (SD) 0.12 mg/kg | `Q61` · V | 0.065 | L/kg | 0.00455 | m3 | L | review_gapfill (0.7) | Cao_2025:review |
-| Ka (h−1) | `Q49` · kabs | 9.78 | h−1 | 0.002717 | 1/s | 1/h | review_gapfill (0.7) | Roelofsen_2022:review |
+| MDRD absolute, mL/min | `Q22` · CL | 90.0 | mL/min | 1.5e-06 | m3/s | L/h | review_gapfill (0.7) | Mouton_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -104,11 +100,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Cao_2025's review values (primary lacked it)
-- gap-filled Q61 (V) from Cao_2025's review values (primary lacked it)
+- gap-filled Q22 (CL) from Mouton_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Roelofsen_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Albarellos_2016_metadata.yaml (15 record(s)); values are summary statistics, not a fitted model
@@ -152,18 +146,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Cao_2025:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Mouton_2025:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Albarellos_2016:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Roelofsen_2022:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Albarellos_2016:abstract'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Albarellos_2016:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Albarellos_2016:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Cao_2025:review'] |
 | C5_dimension_Q75 | fail | [mass] / [length] ** 3 | h ([time]) | ['Albarellos_2016:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.011 | ['Cao_2025:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 90 | ['Mouton_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.77 L/h | ['Cao_2025:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 4.55 L | ['Cao_2025:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 5.4 L/h | ['Mouton_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -186,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefuroxime%5D%20Cefuroxime_Albarellos2016_reference&body=Drug%3A%20cefuroxime%0ARecord%3A%20Cefuroxime_Albarellos2016_reference%0APaper%3A%20Albarellos_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefuroxime/Cefuroxime_Albarellos2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefuroxime%5D%20Cefuroxime_Albarellos2016_reference&amp;body=Drug%3A%20cefuroxime%0ARecord%3A%20Cefuroxime_Albarellos2016_reference%0APaper%3A%20Albarellos_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefuroxime%2FCefuroxime_Albarellos2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:04 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;ticarcillin&quot;,&quot;href&quot;:&quot;drugs/drug_ticarcillin/&quot;},{&quot;label&quot;:&quot;Zobell_2011 \u00b7 PD Bacteriostatic effect&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ticarcillin_Economou2019_reference&quot;,&quot;label&quot;:&quot;Economou_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticarcillin/Ticarcillin_Economou2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Bacteriostatic effect — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--neutral" title="glm-5.3-flash, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span>
@@ -75,5 +74,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bticarcillin%5D%20pd_Zobell_2011_Bacteriostatic_effect&body=Drug%3A%20ticarcillin%0ARecord%3A%20pd_Zobell_2011_Bacteriostatic_effect%0APaper%3A%20Zobell_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ticarcillin/pd_Zobell_2011_Bacteriostatic_effect%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticarcillin%5D%20pd_Zobell_2011_Bacteriostatic_effect&amp;body=Drug%3A%20ticarcillin%0ARecord%3A%20pd_Zobell_2011_Bacteriostatic_effect%0APaper%3A%20Zobell_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticarcillin%2Fpd_Zobell_2011_Bacteriostatic_effect%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [ticarcillin](drugs/drug_ticarcillin/)</sub>

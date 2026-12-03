@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;G03A&quot;,&quot;href&quot;:&quot;atc/G03A.md&quot;},{&quot;label&quot;:&quot;norethisterone&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/&quot;},{&quot;label&quot;:&quot;Li_1991 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norethisterone_Clements2026_reference&quot;,&quot;label&quot;:&quot;Clements_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/Norethisterone_Clements2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethisterone_Jia2026_reference&quot;,&quot;label&quot;:&quot;Jia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/Norethisterone_Jia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethisterone_Kwack2026_reference&quot;,&quot;label&quot;:&quot;Kwack_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/Norethisterone_Kwack2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethisterone_Nayak2026_reference&quot;,&quot;label&quot;:&quot;Nayak_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/Norethisterone_Nayak2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Norethisterone_Serkland2026_reference&quot;,&quot;label&quot;:&quot;Serkland_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norethisterone/Norethisterone_Serkland2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,20 +26,19 @@ Li DZ, Fu GM, Zuo MD, Zhou MY, Zhao XL, Wang GP et al. Pharmacokinetic studies o
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_norethisterone_3_oxime_acetate t1_2_norethisterone_3_oxime_acetate kel_norethisterone_3_oxime_acetate v_norethisterone_norethisterone_3_oxime"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_norethisterone_3_oxime_acetate t1_2_norethisterone_3_oxime_acetate kel_norethisterone_3_oxime_acetate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | t 1/2 ka | kabs | 0.21 | h |
 | t 1/2 alpha | t1/2α | 1.28 | h |
 | t 1/2 beta | kel | 10.01 | h |
-| V | V | 0.0636 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norethisterone/Norethisterone_Li1991_reference/Norethisterone_Li1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +56,7 @@ Li DZ, Fu GM, Zuo MD, Zhou MY, Zhao XL, Wang GP et al. Pharmacokinetic studies o
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit h ([time]) vs 1 / [time]; Q47 unit h ([time]) vs 1 / [time]; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is norethisterone's own; they describe norethisterone-3-oxime acetate and norethisterone, norethisterone-3-oxime. Extracted — norethisterone-3-oxime acetate: kabs 0.21 h, t1/2α 1.28 h, kel 10 h; norethisterone, norethisterone-3-oxime: V 0.0636 L/kg.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is norethisterone's own; they describe norethisterone-3-oxime acetate. Extracted — norethisterone-3-oxime acetate: kabs 0.21 h, t1/2α 1.28 h, kel 10 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has norethisterone-3-oxime, norethisterone-3-oxime acetate, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | t 1/2 ka | `Q49` · kabs | 0.21 | h |  |  | h | exact (1) | Li_1991:abstract, Li_1991:abstract |
 | t 1/2 alpha | `Q59` · t1/2α | 1.28 | h | 4608 | s | h | llm_corrected (0.6) | Li_1991:abstract, Li_1991:abstract |
 | t 1/2 beta | `Q47` · kel | 10.01 | h |  |  | h | exact (1) | Li_1991:abstract, Li_1991:abstract |
-| V | `Q61` · V | 0.0636 | L/kg | 0.004452 | m3 | L | review_gapfill (0.7) | Hoeben_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,7 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'norethisterone, norethisterone-3-oxime' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Hoeben_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -143,9 +139,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q47 | fail | 1 / [time] | h ([time]) | ['Li_1991:abstract', 'Li_1991:abstract'] |
 | C5_dimension_Q49 | fail | 1 / [time] | h ([time]) | ['Li_1991:abstract', 'Li_1991:abstract'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Li_1991:abstract', 'Li_1991:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Hoeben_2026:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none', 'none', 'none'] |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 4.45 L | ['Hoeben_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -168,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnorethisterone%5D%20Norethisterone_Li1991_reference&body=Drug%3A%20norethisterone%0ARecord%3A%20Norethisterone_Li1991_reference%0APaper%3A%20Li_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_norethisterone/Norethisterone_Li1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnorethisterone%5D%20Norethisterone_Li1991_reference&amp;body=Drug%3A%20norethisterone%0ARecord%3A%20Norethisterone_Li1991_reference%0APaper%3A%20Li_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_norethisterone%2FNorethisterone_Li1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 08:40 UTC</sub>

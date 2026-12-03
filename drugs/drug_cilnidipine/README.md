@@ -26,7 +26,7 @@ Cilnidipine is a dihydropyridine calcium channel blocker used to treat high bloo
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Suryawanshi_2026_reference](drugs/drug_cilnidipine/Cilnidipine_Suryawanshi2026_reference.md) | — | 1-compartment (no model) | 5 | Suryawanshi A et al., Preclinical evaluation of cilnidipine n…, Annales pharmaceutiques fra… (2026) | [10.1016/j.pharma.2026.05.010](https://doi.org/10.1016/j.pharma.2026.05.010) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Suryawanshi_2026_reference](drugs/drug_cilnidipine/Cilnidipine_Suryawanshi2026_reference.md) | — | 1-compartment (no model) | 4 | Suryawanshi A et al., Preclinical evaluation of cilnidipine n…, Annales pharmaceutiques fra… (2026) | [10.1016/j.pharma.2026.05.010](https://doi.org/10.1016/j.pharma.2026.05.010) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -114,5 +114,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcilnidipine%5D&body=Drug%3A%20cilnidipine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cilnidipine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcilnidipine%5D&amp;body=Drug%3A%20cilnidipine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cilnidipine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-09-29 07:38 UTC</sub>

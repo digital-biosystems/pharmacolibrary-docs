@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;valproic acid&quot;,&quot;href&quot;:&quot;drugs/drug_valproic_acid/&quot;},{&quot;label&quot;:&quot;Teixeira-da-Silva_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ValproicAcid_Zang2022_reference&quot;,&quot;label&quot;:&quot;Zang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_valproic_acid/ValproicAcid_Zang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ValproicAcid_Huo2025_reference&quot;,&quot;label&quot;:&quot;Huo_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_valproic_acid/ValproicAcid_Huo2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ValproicAcid_Zang2022_reference&quot;,&quot;label&quot;:&quot;Zang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_valproic_acid/ValproicAcid_Zang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="valproic acid" model-id="ValproicAcid_TeixeiradaSilva2022_reference" status="needs_review" stale="false" population="pediatric and adult Caucasian patients" measured-compound="valproic acid" parameterization="apparent" topology="1C"></div>
 
@@ -24,20 +24,18 @@ Teixeira-da-Silva P, Pérez-Blanco JS, Santos-Buelga D, Otero MJ, García MJ. Po
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_valproic_acid v_f_valproic_acid kabs_valproic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_valproic_acid"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL/F | CL/F | 0.646 | L/h | 26.8 (None% RSE) |
-| V/F | V/F | 68.8 | L |  |
-| Ka | kabs | 1.93 | h−1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_valproic_acid/ValproicAcid_TeixeiradaSilva2022_reference/ValproicAcid_TeixeiradaSilva2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Teixeira-da-Silva P, Pérez-Blanco JS, Santos-Buelga D, Otero MJ, García MJ. Po
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Huo_2025) cannot stand in for this paper's evidence. Extracted — valproic acid: CL/F 0.646 L/h, V/F 68.8 L, kabs 1.93 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — valproic acid: CL/F 0.646 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has valproic acid, the second reading valproic_acid; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source | IIV |
 |---|---|---|---|---|---|---|---|---|---|
 | CL/F | `Q27` · CL/F | 0.646 | L/h | 1.794e-07 | m3/s | L/h | exact (1) | pharmaceutics-14-00811-t002:row3:col1, pharmaceutics-14-00811-t002:row3:col2, pharmaceutics-14-00811-t002:row3:col4, pharmaceutics-14-00811-t002:row3:col5, pharmaceutics-14-00811-t002:row3:col7, pharmaceutics-14-00811-t002:row3:col8 | 26.8 (None% RSE) |
-| V/F | `Q76` · V/F | 68.8 | L | 0.0688 | m3 | L | review_gapfill (0.7) | Huo_2025:review |  |
-| Ka | `Q49` · kabs | 1.93 | h−1 | 0.0005361 | 1/s | 1/h | review_gapfill (0.7) | Huo_2025:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,10 +84,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - implicit units: 'CL/F' → L/h (from the paper text: 'The paper text explicitly states: "The estimated CL/F of VPA for a typical patient with a median TBW of 70 kg and absenc')
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=valproic acid
 - status held at "Needs review" — not promoted
-- gap-filled Q76 (V/F) from Huo_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Huo_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -134,12 +128,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |  |  |
 | C2_base_Q27 | pass | 0.646 | 0.646 | 1 | 0.05 | footnote reference category |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['pharmaceutics-14-00811-t002:row3:col1', 'pharmaceutics-14-00811-t002:row3:col2', 'pharmaceutics-14-00811-t002:row3:col4', 'pharmaceutics-14-00811-t002:row3:col5', 'pharmaceutics-14-00811-t002:row3:col7', 'pharmaceutics-14-00811-t002:row3:col8'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Huo_2025:review'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Huo_2025:review'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 0.646 L/h |  |  | ['pharmaceutics-14-00811-t002:row3:col1', 'pharmaceutics-14-00811-t002:row3:col2', 'pharmaceutics-14-00811-t002:row3:col4', 'pharmaceutics-14-00811-t002:row3:col5', 'pharmaceutics-14-00811-t002:row3:col7', 'pharmaceutics-14-00811-t002:row3:col8'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 68.8 L |  |  | ['Huo_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -172,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalproic_acid%5D%20ValproicAcid_TeixeiradaSilva2022_reference&body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_TeixeiradaSilva2022_reference%0APaper%3A%20Teixeira-da-Silva_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_valproic_acid/ValproicAcid_TeixeiradaSilva2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalproic_acid%5D%20ValproicAcid_TeixeiradaSilva2022_reference&amp;body=Drug%3A%20valproic_acid%0ARecord%3A%20ValproicAcid_TeixeiradaSilva2022_reference%0APaper%3A%20Teixeira-da-Silva_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_valproic_acid%2FValproicAcid_TeixeiradaSilva2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:54 UTC</sub>

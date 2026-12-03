@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03A&quot;,&quot;href&quot;:&quot;atc/R03A.md&quot;},{&quot;label&quot;:&quot;salmeterol&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/&quot;},{&quot;label&quot;:&quot;Himstedt_2020 \u00b7 fluticasone_propionate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Berkhout2025_reference&quot;,&quot;label&quot;:&quot;Berkhout_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Berkhout2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Salmeterol_Himstedt2020_salmeterol&quot;,&quot;label&quot;:&quot;Himstedt_2020_salmeterol&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Himstedt2020_salmeterol.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Salmeterol_Thoueille2026_reference&quot;,&quot;label&quot;:&quot;Thoueille_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/Salmeterol_Thoueille2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons&quot;,&quot;label&quot;:&quot;Himstedt_2020 \u00b7 inhibition of methacholine-induced bronchoconstriction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_salmeterol/pd_Himstedt_2020_inhibition_of_methacholine_induced_bronchocons.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> No value for salmeterol's bioavailability, clearance and volume of distribution; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Himstedt2020_fluticasone_propionate" status="model_quarantined" stale="false" population="rats after intravenous administration" measured-compound="salmeterol" parameterization="mechanistic" topology="2C"></div>
 
@@ -23,15 +23,15 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_fluticasone_propionate v1_fluticasone_propionate q_fluticasone_propionate v2_fluticasone_propionate kp_fluticasone_propionate qb_fluticasone_propionate kabs_salmeterol tlag_salmeterol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_fluticasone_propionate v1_fluticasone_propionate q_fluticasone_propionate v2_fluticasone_propionate kp_fluticasone_propionate qb_fluticasone_propionate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,8 +41,6 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 | VP | V2 | 2.41 | L/kg |
 | Kp,T | Kp | 5.21 |  |
 | QB 1 | Qb | 0.777 | L/h/kg |
-| KA | kabs | -0.89 | h−1 |
-| Absorption lag gut | tlag | 1.5 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_salmeterol/Salmeterol_Himstedt2020_fluticasone_propionate/Salmeterol_Himstedt2020_fluticasone_propionate_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +56,9 @@ Himstedt A, Braun C, Wicha SG, Borghardt JM. Towards a Quantitative Mechanistic 
 
 ### Reviewer guidance
 
-**No value for salmeterol's bioavailability, clearance and volume of distribution; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.**
 
-The model was built, but salmeterol's bioavailability, clearance and volume of distribution had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — fluticasone propionate: CL 3.37 L/h/kg, V1 0.223 L/kg, Q 4.72 L/h/kg, V2 2.41 L/kg, Kp 5.21, Qb 0.777 L/h/kg; salmeterol: kabs -0.89 h−1, tlag 1.5 h.
+None of the extracted parameters is salmeterol's own; they describe fluticasone propionate. Extracted — fluticasone propionate: CL 3.37 L/h/kg, V1 0.223 L/kg, Q 4.72 L/h/kg, V2 2.41 L/kg, Kp 5.21, Qb 0.777 L/h/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption lag gut: this record has 1.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -76,8 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | VP | `Q64` · V2 | 2.41 | L/kg | 0.1687 | m3 | L | exact (1) | pharmaceutics-12-00408-t001:row4:col3 |
 | Kp,T | `Q410` · Kp | 5.21 |  |  |  |  | llm_confirmed (0.6) | pharmaceutics-12-00408-t001:row5:col3 |
 | QB 1 | `Q54` · Qb | 0.777 | L/h/kg | 1.511e-05 | m3/s | L/h | llm_confirmed (0.6) | pharmaceutics-12-00408-t001:row9:col3 |
-| KA | `Q49` · kabs | -0.89 | h−1 | -0.0002472 | 1/s | 1/h | review_gapfill (0.7) | Ambery_2015:review |
-| Absorption lag gut | `Q83` · tlag | 1.5 | h | 5400 | s | h | review_gapfill (0.7) | Heuberger_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,8 +94,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'QB 1' → L/h/kg (from the paper text: "Text states: 'The bronchial blood flow amounted to 0.777 L/h/kg (21.5% CV)', matching QB = 0.777.")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=salmeterol
 - population split: 'fluticasone propionate' subgroup of Himstedt_2020 (paper reports 4 populations: fluticasone propionate, salmeterol, t½ (human) 2, t½ (rat))
-- gap-filled Q49 (kabs) from Ambery_2015's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Heuberger_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-12-00408-t001:row1:col1 = 'L·h−1·kg−1'
@@ -146,11 +140,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row1:col3'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row3:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ambery_2015:review'] |
 | C5_dimension_Q54 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-12-00408-t001:row9:col3'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['pharmaceutics-12-00408-t001:row2:col3'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-12-00408-t001:row4:col3'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Heuberger_2018:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.37 | ['pharmaceutics-12-00408-t001:row1:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 236 L/h | ['pharmaceutics-12-00408-t001:row1:col3'] |
@@ -163,8 +155,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 |---|---|---|---|---|---|
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict partial; agreement 0.833 (10 of 12 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.833 | a second reader did not contradict the extraction |
 
@@ -199,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsalmeterol%5D%20Salmeterol_Himstedt2020_fluticasone_propionate&body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Himstedt2020_fluticasone_propionate%0APaper%3A%20Himstedt_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_salmeterol/Salmeterol_Himstedt2020_fluticasone_propionate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Himstedt2020_fluticasone_propionate&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Himstedt2020_fluticasone_propionate%0APaper%3A%20Himstedt_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2FSalmeterol_Himstedt2020_fluticasone_propionate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 14:51 UTC</sub>

@@ -40,7 +40,7 @@ Borghardt JM, Weber B, Staab A, Kunz C, Kloft C. Model-based evaluation of pulmo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.455). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Borghardt JM, Weber B, Staab A, Kunz C, Kloft C. Model-based evaluation of pulmo
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — olodaterol: Fab 48.7, t1/2ka 87.2 h, t1/2z 37.8 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption half-life (slow) in asthma: this record has none, the second reading 18.5; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption half‐life: this record has none, the second reading 18.5; it also differs on 5 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -82,6 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'In asthma ... of PBIO was slowly absorbed' → h (from the popPK convention: 'The parameter is the half-life of the absorption phase (t1/2ka). Half-lives and first-order rate constants are standardl')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=olodaterol
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Borghardt_2016_2_metadata.yaml (8 record(s)); values are summary statistics, not a fitted model
@@ -93,16 +95,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.5 (5/10 fields) | 5 |
+| `gpt-oss-120b` | partly confirmed | 0.455 (5/11 fields) | 6 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption half-life (slow) in asthma]` |  | 18.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption half‐life]` |  | 18.5 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-life]` | 37.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[in asthma ... of pbio was slowly absorbed]` | 87.2 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[pulmonary bioavailable fraction]` |  | 48.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[slowly absorbed fraction of pbio]` |  | 87.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the pulmonary bioavailable fraction (pbio) ... in asthma]` | 48.7 |  | only_one_extracted |
 
 </details>
@@ -155,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolodaterol%5D%20Olodaterol_Borghardt2016v2_reference&body=Drug%3A%20olodaterol%0ARecord%3A%20Olodaterol_Borghardt2016v2_reference%0APaper%3A%20Borghardt_2016_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_olodaterol/Olodaterol_Borghardt2016v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolodaterol%5D%20Olodaterol_Borghardt2016v2_reference&amp;body=Drug%3A%20olodaterol%0ARecord%3A%20Olodaterol_Borghardt2016v2_reference%0APaper%3A%20Borghardt_2016_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olodaterol%2FOlodaterol_Borghardt2016v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 04:21 UTC</sub>

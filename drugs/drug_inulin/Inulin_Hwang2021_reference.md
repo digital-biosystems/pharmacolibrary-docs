@@ -1,15 +1,14 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V04C&quot;,&quot;href&quot;:&quot;atc/V04C.md&quot;},{&quot;label&quot;:&quot;Inulin&quot;,&quot;href&quot;:&quot;drugs/drug_inulin/&quot;},{&quot;label&quot;:&quot;Hwang_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Inulin_Duong2021_reference&quot;,&quot;label&quot;:&quot;Duong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_inulin/Inulin_Duong2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Inulin — `Inulin_Hwang2021_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> This paper's disposition core is incomplete.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="Inulin" model-id="Inulin_Hwang2021_reference" status="needs_review" stale="false" population="conscious male C57BL/6 mice, vehicle- or cyclosporine A-treated" measured-compound="GFR-Vivo 680 (fluorescently labelled inulin)" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Inulin" model-id="Inulin_Hwang2021_reference" status="rejected" stale="false" population="conscious male C57BL/6 mice, vehicle- or cyclosporine A-treated" measured-compound="GFR-Vivo 680 (fluorescently labelled inulin)" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Hwang SK, Tyszkiewicz C, Morin J, Point GR, Liu CN. Novel in vivo and ex vivo hybrid in vivo imaging system (IVIS) imaging offers a convenient and precise way to measure the glomerular filtration rate in conscious mice. Journal of pharmacological and toxicological methods 110:107084 (2021).
@@ -25,24 +24,23 @@ Hwang SK, Tyszkiewicz C, Morin J, Point GR, Liu CN. Novel in vivo and ex vivo hy
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clr_gfr_vivo_680_fluorescently_labelled_inulin v_gfr_vivo_680_fluorescently_labelled_inulin"></div>
+<div class="pk-prov-rows" hidden data-keys="clr_gfr_vivo_680_fluorescently_labelled_inulin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | GFR values in vehicle-treated mice | CLR | 229 | μL/min |
-| Vd (amikacin, median) | V | 34.9 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_inulin/Inulin_Hwang2021_reference/Inulin_Hwang2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +50,9 @@ Hwang SK, Tyszkiewicz C, Morin J, Point GR, Liu CN. Novel in vivo and ex vivo hy
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Duong_2021) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is inulin's own; they describe GFR-Vivo 680 (fluorescently labelled inulin). Extracted — GFR-Vivo 680 (fluorescently labelled inulin): CLR 229 μL/min, V 34.9 L.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is inulin's own; they describe GFR-Vivo 680 (fluorescently labelled inulin).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has GFR-Vivo 680 (fluorescently labelled inulin), the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | GFR values in vehicle-treated mice | `Q26` · CLR | 229 | μL/min | 3.817e-09 | m3/s | µl/min | llm (0.6) | Hwang_2021:abstract |
-| Vd (amikacin, median) | `Q61` · V | 34.9 | L | 0.0349 | m3 | L | review_gapfill (0.7) | Duong_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,7 +85,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'inulin' — its concentrations stay mass-only
 - molar mass: none found for 'GFR-Vivo 680 (fluorescently labelled inulin)' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Duong_2021's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -128,11 +124,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Hwang_2021:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Duong_2021:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 34.9 L | ['Duong_2021:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -144,19 +138,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -165,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binulin%5D%20Inulin_Hwang2021_reference&body=Drug%3A%20inulin%0ARecord%3A%20Inulin_Hwang2021_reference%0APaper%3A%20Hwang_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_inulin/Inulin_Hwang2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binulin%5D%20Inulin_Hwang2021_reference&amp;body=Drug%3A%20inulin%0ARecord%3A%20Inulin_Hwang2021_reference%0APaper%3A%20Hwang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_inulin%2FInulin_Hwang2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:54 UTC</sub>

@@ -26,38 +26,133 @@ Literature is retrieved from PubMed and available full-text sources. Extraction 
 
 A record counts unless its final status (the reviewer's verdict where there is one, else validation's) is *Rejected* or outside the [status vocabulary](#record-status). A PD record is one response of a paper; a PGx record is one paper and gene; a hand-authored curated exemplar is a record (status *Curated*); a phenotype supplement is shown with its model and not counted again. A paper is its DOI. A generated model is one Modelica file of a record (its SBML, CellML, MATLAB and FMU files are exports of it); models the checks quarantined are included. The Zenodo research dataset counts with the same code and holds the drugs only: the toxins and the Modelica library are not in it.
 
-| After validation and review (live, 01 Dec 2026) | Release 26.11 (Zenodo, drugs; snapshot 2026-11-30) | Live: drugs (vs release) | Live: toxins | Live: total |
+| After validation and review (live, 03 Dec 2026) | Release 26.11 (Zenodo, drugs; snapshot 2026-12-03) | Live: drugs (vs release) | Live: toxins | Live: total |
 |---|---:|---:|---:|---:|
-| Drugs with a counted record | 1,784 | 1,784 (=) | 830 | 2,614 |
-| popPK records | 3,613 | 3,613 (=) | 4,401 | 8,014 |
-| PD records | 5,297 | 5,297 (=) | 1,748 | 7,045 |
+| Drugs with a counted record | 1,773 | 1,773 (=) | 830 | 2,603 |
+| popPK records | 3,448 | 3,448 (=) | 4,401 | 7,849 |
+| PD records | 5,319 | 5,319 (=) | 1,748 | 7,067 |
 | PGx records | 569 | 569 (=) | 260 | 829 |
-| Papers behind them (distinct DOI) | 5,505 | 5,505 (=) | 3,972 | 8,998 |
-| Parameter values of these records | 26,213 | 26,213 (=) | 19,843 | 46,056 |
-| popPK records rejected | 3,214 | 3,214 (=) | 3,383 | 6,597 |
-| PD records rejected | 965 | 965 (=) | 338 | 1,303 |
+| Papers behind them (distinct DOI) | 5,407 | 5,407 (=) | 3,972 | 8,929 |
+| Parameter values of these records | 25,504 | 25,504 (=) | 19,843 | 45,347 |
+| popPK records rejected | 2,720 | 2,720 (=) | 3,383 | 6,103 |
+| PD records rejected | 959 | 959 (=) | 338 | 1,297 |
 | PGx records rejected | 15 | 15 (=) | 9 | 24 |
-| Generated models (Modelica) | 3,226 | 3,226 (=) | 4,632 | 7,858 |
-| Drugs with a generated model | 874 | 874 (=) | 721 | 1,595 |
+| Generated models (Modelica) | 2,602 | 2,602 (=) | 4,632 | 7,234 |
+| Drugs with a generated model | 767 | 767 (=) | 721 | 1,488 |
 
 The live drugs column differs from the release by what changed in the knowledge base since the release snapshot; the release column is what the Zenodo record states. The tiles and cards under *Pipeline output before review* count each stage's own output and are not these numbers.
+
+## Validation by agent
+
+Every record passes three agents. The **scholar** extracts it and validates it against closed-form rules; the **engineer** builds and simulates a model of each record the scholar passed; the **reviewer** compares the simulation with the paper and gives the final verdict. Each cell is *drug records / toxin records*. A record failing several rules counts once under each, so rule counts can add up to more than the records.
+
+### Scholar (validation of the extraction)
+
+| Domain | Records | Passed | Needs review | Rejected | Other |
+|---|---:|---:|---:|---:|---:|
+| popPK | 6,197/7,784 | 1,874/2,554 | 1,679/1,875 | 2,606/3,355 | 38/0 |
+| PD | 6,278/2,086 | 4,513/1,459 | 738/273 | 1,027/354 | 0/0 |
+| PGx | 3,374/1,647 | 724/256 | 4/4 | 15/9 | 2,631/1,378 |
+
+*Other*: PGx evidence-only records and hand-authored records, which the scholar does not validate.
+
+- *popPK rejected:* missing key parameters 1,097/1,486 · C5 748/942 · C8 435/236 · C9 217/307 · no kinetic quantity 0/521 · no distribution volume and no clearance/elimination 274/0
+- *popPK needs review:* disposition incomplete 1,124/1,347 · C5 578/715 · C6 228/206 · a value printed only as a range 0/117 · C1 52/12 · C2 25/31
+- *PD rejected:* P11 1,003/333 · P6 26/24
+- *PD needs review:* categorical outside the template set 456/128 · tte outside the template set 220/132 · P11 66/33 · P12 38/6 · P9 21/7 · P8 3/0
+- *PGx rejected:* G2 15/9
+- *PGx needs review:* G3 4/1 · G4 0/3
+
+### Engineer (model build and simulation)
+
+The engineer takes the records the scholar passed (PD: those its interpretation marks extracted, which can differ from validation's verdict). popPK: a Modelica model built and simulated (*Check failed*: a construction or deviation check failed; *Quarantined*: a parameter left at its default). PD: an exposure-response sweep bound (*Refused*: a parameter the sweep needs is missing; *No template*: a model family the engineer does not build). PGx effects are applied to the popPK model, so PGx has no row.
+
+| Domain | Input | Built, passed | Check failed | Quarantined | Not simulated | Not built | Refused | No template |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| popPK | 1,874/2,554 | 954/2,371 | 563/0 | 351/149 | 6/30 | 0/4 | 0/0 | 0/0 |
+| PD | 4,242/815 | 1,209/279 | 0/0 | 0/0 | 0/0 | 0/0 | 2,127/192 | 906/344 |
+
+- *popPK failures:* quarantined: parameters left at defaults 315/149 · T6 413/0 · T3 217/0 · not simulated 6/30 · quarantined: peripheral compartment missing 31/0 · not built 0/4
+- *PD failures:* no Emax/Imax 1,609/99 · not a sweep family 906/344 · biomarker kinetics incomplete 244/21 · no EC50/IC50 200/44 · no slope 68/28 · EC50 not a potency 6/0
+
+### Reviewer (final verdict)
+
+Records with a reviewer verdict, in the [status vocabulary](#record-status).
+
+| Domain | Reviewed | Reproduces paper | Reproduces with caveats | Simulated | Not simulated | Needs review | Rejected |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| popPK | 6,196/7,773 | 15/91 | 1/0 | 260/1,400 | 4/28 | 3,174/2,878 | 2,740/3,376 |
+| PD | 1,096/311 | 0/0 | 0/0 | 291/60 | 0/0 | 763/231 | 42/20 |
+
+- *popPK needs review:* disposition incomplete 1,126/1,347 · C5 580/715 · unreported default 367/418 · T1 215/506 · model_quarantined 349/149 · cross_check_disputed 453/0
+- *popPK rejected:* missing key parameters 1,097/1,480 · C5 748/941 · C8 435/236 · C9 220/307 · no kinetic quantity 0/521 · no distribution volume and no clearance/elimination 274/0
+- *PD needs review:* T4 425/185 · B4 288/30 · (no reason stated) 50/16
+- *PD rejected:* T3 25/4 · off_target_driver 15/14 · T2 3/2 · T1 1/0 · B4 1/0
+
+<details>
+<summary>What the rules check</summary>
+
+| Rule | Checks |
+|---|---|
+| B4 | biomarker turnover: production, loss and driver links complete |
+| C1 | half-life consistent with the extracted volume and clearance |
+| C2 | covariate model: reference values, signs and centring consistent |
+| C5 | unit present and of the parameter's dimension |
+| C6 | clearance of a plausible magnitude |
+| C8 | every compartment reachable; metabolites linked |
+| C9 | clearance and volume inside the physiological window |
+| G2 | the target parameter exists in the drug's PK/PD record |
+| G3 | mechanism and target parameter agree |
+| P11 | the driver (dose or concentration) can be resolved |
+| P12 | response unit matches the biomarker |
+| P6 | EC50 has the dimension of the driver concentration |
+| P8 | effect direction coherent with Emax |
+| P9 | values positive where required |
+| T1 | replication: the simulation reproduces the paper's reported values |
+| T2 | covariate scenarios / effect direction |
+| T3 | construction: template, output variable, parameter coverage, derived parameters |
+| T4 | PD: E0 or Emax defaulted — a row the paper has is missing |
+| T6 | the engineer deviated from the record (a substitution or default) |
+| EC50 not a potency | the EC50 is an interaction or covariate term |
+| a value printed only as a range | a parameter given only as a range |
+| biomarker kinetics incomplete | production or loss of the biomarker missing |
+| categorical outside the template set | a categorical response: no template |
+| cross_check_disputed | the second reader (cross-check) disputes the record |
+| disposition incomplete | only a volume or only a clearance from this paper |
+| missing key parameters | the paper reports none of the model's key parameters |
+| model_quarantined | the engineer quarantined the model |
+| no EC50/IC50 | no potency to sweep against |
+| no Emax/Imax | no maximum effect: the effect term is missing |
+| no distribution volume and no clearance/elimination | no disposition parameter at all |
+| no kinetic quantity | nothing kinetic was extracted |
+| no slope | a linear record without its slope |
+| not a sweep family | a model family the engineer does not build (time-to-event, categorical, effect compartment, TMDD, …) |
+| not built | no model was generated |
+| not simulated | the model was generated but not simulated |
+| off_target_driver | the response is driven by another drug |
+| quarantined: parameters left at defaults | a core or peripheral parameter left at its base-class default |
+| quarantined: peripheral compartment missing | a 2C/3C record without its peripheral parameters |
+| tte outside the template set | a time-to-event response: no template |
+| unreported default | a parameter the paper does not report (F, ka) set by default |
+
+</details>
 
 <details>
 <summary>Pipeline output before review (scholar tiles and corpus cards)</summary>
 
 | Scholar-extracted, before review | Drugs | Toxins | Total |
 |---|---:|---:|---:|
-| Drugs and toxins with a scholar-extracted record | 1,827 | 742 | 2,569 |
-| popPK rows | 4,544 | 4,451 | 8,995 |
-| PD rows | 4,233 | 815 | 5,048 |
+| Drugs and toxins with a scholar-extracted record | 1,807 | 742 | 2,549 |
+| popPK rows | 3,876 | 4,451 | 8,327 |
+| PD rows | 4,242 | 815 | 5,057 |
 | PGx rows | 177 | 71 | 248 |
 | Papers with a scholar-extracted record (a paper once per drug) | | | 1,500 |
-| Models shipped in the Pharmacolibrary 26.11 library (passed the release checks) | 1,097 | 1,306 | 2,403 |
+| Models shipped in the Pharmacolibrary 26.11.1 library (passed the release checks) | 1,790 | 1,306 | 3,096 |
 
 <div class="pklg">
 
-<div class="tiles"><div class="tile"><i>Drugs processed: ATC / non-ATC / toxins</i><b>4,708 / 28 / 2,180</b><em>1,810 / 17 / 742 with ≥1 popPK/PD/PGx record before review</em></div><div class="tile"><i>Toxins: TK · TD · TGx records</i><b>4,451 · 815 · 71</b><em>Extracted records in the toxin store: toxicokinetics · toxicodynamics · toxicogenomics, in 843 · 243 · 18 toxins</em></div><div class="tile"><i>Papers: all · relevant · extracted</i><b>12,324 · 3,083 · 1,500</b><em>Extracted: 12% of all · 49% of relevant · before review</em></div><div class="tile"><i>Full text (papers)</i><b>5,400</b><em>6,924 abstract-only papers</em></div><div class="tile"><i>Full-text sources (papers)</i><b>2,840 · 2,515</b><em>GROBID-parsed PDFs · publisher JATS XML</em></div><div class="tile"><i>LLM tokens</i><b>116.2M input</b><em>16.85M output · cross-checks included</em></div><div class="tile"><i>Domain coverage (drugs)</i><b>80 · 83 · 41</b><em>Drugs with popPK · PD · PGx records</em></div><div class="tile"><i>Accepted records by species (top 4)</i><b>4,145 · 1,342 · 540 · 272</b><em>human · in vitro · rat · mouse</em></div><div class="tile"><i>Wanted PDFs · expected extracted</i><b>533 · ~259</b><em>At the extracted share of relevant papers (49%)</em></div><div class="tile"><i>Generated models · replicate paper</i><b>7,858 · 149</b><em>2,403 shipped in the 26.11 library · replication fails 785, no reference values 2,419</em></div><div class="tile"><i>Record verdicts (popPK · PD · PGx)</i><b>28,000</b><div class="bar"><span class="s1" style="width:0.0321%" title="Curated (human-checked): 9"></span><span class="s1" style="width:0.3857%" title="Reproduces paper: 108"></span><span class="s2" style="width:0.0036%" title="Reproduces with caveats: 1"></span><span class="s2" style="width:7.7357%" title="Simulated: 2166"></span><span class="s4" style="width:19.8500%" title="Not simulated: 5558"></span><span class="s3" style="width:28.7357%" title="Needs review: 8046"></span><span class="s5" style="width:28.3000%" title="Rejected: 7924"></span><span class="s4" style="width:14.9571%" title="other: 4188"></span></div><em>curated (human-checked) 9 · reproduces paper 108 · reproduces with caveats 1 · simulated 2,166 · not simulated 5,558 · needs review 8,046 · rejected 7,924 · other 4,188</em></div></div>
-<h3 class="csechead">Corpus</h3><div class="cstats"><div class="cbox"><h4>popPK</h4><div class="cnum"><b>8,014</b><span>records after review · front-page count</span></div><div class="cnum"><b>8,995</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">3,242</b><span>simulatable of the scholar-extracted · 36.0%</span></div><table><tr><td>topology</td><td>1C 6558 · 2C 1022 · retention 910</td></tr><tr><td>parameterisation</td><td>mechanistic 7092 · apparent 1889</td></tr><tr><td>covariate equations</td><td>926 (10.3%)</td></tr><tr><td>simulation criterion</td><td>Clearance and volume available</td></tr></table></div><div class="cbox"><h4>PD</h4><div class="cnum"><b>7,045</b><span>records after review · front-page count</span></div><div class="cnum"><b>5,048</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">902</b><span>simulatable of the scholar-extracted · 17.9%</span></div><table><tr><td>family</td><td>sigmoid_emax 1655 · emax 1096 · unknown 717</td></tr><tr><td>driver</td><td>cited_pk 2186 · conc_no_pk 1043</td></tr><tr><td>supported structures</td><td>Emax 553 · turnover 349 · effect-cmt 291</td></tr><tr><td>simulation criterion</td><td>potency + Emax, or a turnover rate</td></tr></table></div><div class="cbox"><h4>PGx</h4><div class="cnum"><b>829</b><span>records after review · front-page count</span></div><div class="cnum"><b>248</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">62</b><span>simulatable of the scholar-extracted · 25.0%</span></div><table><tr><td>mechanism</td><td>safety_allele 186 · metabolism 30</td></tr><tr><td>genes covered</td><td>35</td></tr><tr><td>simulation criterion</td><td>Named PK parameter modified</td></tr></table></div><div class="cbox"><h4>accepted records by species</h4><table class="csp"><tr><td></td><td class="n"><i>popPK</i></td><td class="n"><i>PD</i></td><td class="n"><i>PGx</i></td></tr><tr><td>human</td><td class="n">2,152</td><td class="n">1,664</td><td class="n">329</td></tr><tr><td>in vitro</td><td class="n">13</td><td class="n">1,327</td><td class="n">2</td></tr><tr><td>rat</td><td class="n">100</td><td class="n">440</td><td class="n">0</td></tr><tr><td>mouse</td><td class="n">30</td><td class="n">242</td><td class="n">0</td></tr><tr><td>human + animal</td><td class="n">31</td><td class="n">116</td><td class="n">1</td></tr><tr><td>other animal</td><td class="n">5</td><td class="n">100</td><td class="n">0</td></tr><tr><td>pig</td><td class="n">16</td><td class="n">81</td><td class="n">0</td></tr><tr><td>dog</td><td class="n">43</td><td class="n">52</td><td class="n">0</td></tr><tr><td>13 others</td><td class="n">118</td><td class="n">211</td><td class="n">4</td></tr></table><p class="cnote"><small>Records that passed their checks (popPK: closed-form checks; PGx: including guideline-derived estimates), so they differ from the extracted-record counts beside it.</small></p></div></div>
+<div class="tiles"><div class="tile"><i>Drugs processed: ATC / non-ATC / toxins</i><b>4,708 / 28 / 2,180</b><em>1,791 / 16 / 742 with ≥1 popPK/PD/PGx record before review</em></div><div class="tile"><i>Toxins: TK · TD · TGx records</i><b>4,451 · 815 · 71</b><em>Extracted records in the toxin store: toxicokinetics · toxicodynamics · toxicogenomics, in 843 · 243 · 18 toxins</em></div><div class="tile"><i>Papers: all · relevant · extracted</i><b>12,324 · 3,083 · 1,500</b><em>Extracted: 12% of all · 49% of relevant · before review</em></div><div class="tile"><i>Full text (papers)</i><b>5,400</b><em>6,924 abstract-only papers</em></div><div class="tile"><i>Full-text sources (papers)</i><b>2,840 · 2,515</b><em>GROBID-parsed PDFs · publisher JATS XML</em></div><div class="tile"><i>LLM tokens</i><b>116.2M input</b><em>16.85M output · cross-checks included</em></div><div class="tile"><i>Domain coverage (drugs)</i><b>79 · 83 · 41</b><em>Drugs with popPK · PD · PGx records</em></div><div class="tile"><i>Accepted records by species (top 4)</i><b>3,672 · 1,338 · 512 · 256</b><em>human · in vitro · rat · mouse</em></div><div class="tile"><i>Wanted PDFs · expected extracted</i><b>533 · ~259</b><em>At the extracted share of relevant papers (49%)</em></div><div class="tile"><i>Generated models · replicate paper</i><b>7,234 · 149</b><em>3,096 shipped in the 26.11.1 library · replication fails 792, no reference values 1,845</em></div><div class="tile"><i>Record verdicts (popPK · PD · PGx)</i><b>27,366</b><div class="bar"><span class="s1" style="width:0.0329%" title="Curated (human-checked): 9"></span><span class="s1" style="width:0.3873%" title="Reproduces paper: 106"></span><span class="s2" style="width:0.0037%" title="Reproduces with caveats: 1"></span><span class="s2" style="width:7.3412%" title="Simulated: 2009"></span><span class="s4" style="width:20.4926%" title="Not simulated: 5608"></span><span class="s3" style="width:29.2772%" title="Needs review: 8012"></span><span class="s5" style="width:27.1286%" title="Rejected: 7424"></span><span class="s4" style="width:15.3365%" title="other: 4197"></span></div><em>curated (human-checked) 9 · reproduces paper 106 · reproduces with caveats 1 · simulated 2,009 · not simulated 5,608 · needs review 8,012 · rejected 7,424 · other 4,197</em></div></div>
+<h3 class="csechead">Corpus</h3><div class="cstats"><div class="cbox"><h4>popPK</h4><div class="cnum"><b>7,849</b><span>records after review · front-page count</span></div><div class="cnum"><b>8,327</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">2,776</b><span>simulatable of the scholar-extracted · 33.3%</span></div><table><tr><td>topology</td><td>1C 6081 · retention 910 · 2C 831</td></tr><tr><td>parameterisation</td><td>mechanistic 6704 · apparent 1609</td></tr><tr><td>covariate equations</td><td>926 (11.1%)</td></tr><tr><td>simulation criterion</td><td>Clearance and volume available</td></tr></table></div><div class="cbox"><h4>PD</h4><div class="cnum"><b>7,067</b><span>records after review · front-page count</span></div><div class="cnum"><b>5,057</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">908</b><span>simulatable of the scholar-extracted · 18.0%</span></div><table><tr><td>family</td><td>sigmoid_emax 1657 · emax 1098 · unknown 717</td></tr><tr><td>driver</td><td>cited_pk 2186 · conc_no_pk 1050</td></tr><tr><td>supported structures</td><td>Emax 554 · turnover 354 · effect-cmt 291</td></tr><tr><td>simulation criterion</td><td>potency + Emax, or a turnover rate</td></tr></table></div><div class="cbox"><h4>PGx</h4><div class="cnum"><b>829</b><span>records after review · front-page count</span></div><div class="cnum"><b>248</b><span>extracted by the scholar, before review</span></div><div class="cnum"><b class="ok">62</b><span>simulatable of the scholar-extracted · 25.0%</span></div><table><tr><td>mechanism</td><td>safety_allele 186 · metabolism 30</td></tr><tr><td>genes covered</td><td>35</td></tr><tr><td>simulation criterion</td><td>Named PK parameter modified</td></tr></table></div><div class="cbox"><h4>accepted records by species</h4><table class="csp"><tr><td></td><td class="n"><i>popPK</i></td><td class="n"><i>PD</i></td><td class="n"><i>PGx</i></td></tr><tr><td>human</td><td class="n">1,674</td><td class="n">1,669</td><td class="n">329</td></tr><tr><td>in vitro</td><td class="n">6</td><td class="n">1,330</td><td class="n">2</td></tr><tr><td>rat</td><td class="n">72</td><td class="n">440</td><td class="n">0</td></tr><tr><td>mouse</td><td class="n">14</td><td class="n">242</td><td class="n">0</td></tr><tr><td>human + animal</td><td class="n">25</td><td class="n">116</td><td class="n">1</td></tr><tr><td>other animal</td><td class="n">4</td><td class="n">100</td><td class="n">0</td></tr><tr><td>pig</td><td class="n">12</td><td class="n">82</td><td class="n">0</td></tr><tr><td>dog</td><td class="n">40</td><td class="n">52</td><td class="n">0</td></tr><tr><td>13 others</td><td class="n">94</td><td class="n">211</td><td class="n">4</td></tr></table><p class="cnote"><small>Records that passed their checks (popPK: closed-form checks; PGx: including guideline-derived estimates), so they differ from the extracted-record counts beside it.</small></p></div></div>
 
 <p class="pnote"><a href="#/ledger/">Extraction ledger by panel and run group →</a></p>
 
@@ -70,13 +165,13 @@ The live drugs column differs from the release by what changed in the knowledge 
 | Status | Meaning | popPK (drug/toxin) | PD (drug/toxin) | PGx (drug/toxin) |
 |---|---|---:|---:|---:|
 | **Curated (human-checked)** | Authored or checked by a person against the paper. | 9/0 | 0/0 | 0/0 |
-| **Reproduces paper** | The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified. | 17/91 | 0/0 | 0/0 |
+| **Reproduces paper** | The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified. | 15/91 | 0/0 | 0/0 |
 | **Reproduces with caveats** | Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated). | 1/0 | 0/0 | 0/0 |
-| **Simulated** | The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict. | 408/1,400 | 295/60 | 3/0 |
-| **Not simulated** | Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict. | 25/32 | 3,497/1,186 | 562/256 |
-| **Needs review** | Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified. | 3,153/2,878 | 1,505/502 | 4/4 |
-| **Rejected** | Not accepted; the values are shown for inspection only. | 3,214/3,383 | 965/338 | 15/9 |
-| other | A pipeline status outside this vocabulary (PGx evidence records, records not yet given a status). | 20/0 | 0/0 | 2,790/1,378 |
+| **Simulated** | The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict. | 256/1,400 | 291/60 | 2/0 |
+| **Not simulated** | Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict. | 4/32 | 3,567/1,186 | 563/256 |
+| **Needs review** | Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified. | 3,163/2,878 | 1,461/502 | 4/4 |
+| **Rejected** | Not accepted; the values are shown for inspection only. | 2,720/3,383 | 959/338 | 15/9 |
+| other | A pipeline status outside this vocabulary (PGx evidence records, records not yet given a status). | 29/0 | 0/0 | 2,790/1,378 |
 
 Records per status and domain, as the drug and toxin pages show them; each cell is *drug records / toxin records* (9/0: nine drug records, no toxin record).
 

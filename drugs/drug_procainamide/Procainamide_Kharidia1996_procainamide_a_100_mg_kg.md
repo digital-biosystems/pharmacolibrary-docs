@@ -98,6 +98,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - population split: 'procainamide a: 100 mg/kg' subgroup of Kharidia_1996 (paper reports 4 populations: n-acetylprocainamide a: 100 mg/kg, n-acetylprocainamide a: 50 mg/kg, procainamide a: 100 mg/kg, procainamide a: 50 mg/kg)
 - row roles (LLM): model_class=noncompartmental; 7/7 row label(s) assigned, 18 linked by role; re-tagged procainamide→parent ×20, procainamide→N-acetylprocainamide ×6
+- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -174,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bprocainamide%5D%20Procainamide_Kharidia1996_procainamide_a_100_mg_kg&body=Drug%3A%20procainamide%0ARecord%3A%20Procainamide_Kharidia1996_procainamide_a_100_mg_kg%0APaper%3A%20Kharidia_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_procainamide/Procainamide_Kharidia1996_procainamide_a_100_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprocainamide%5D%20Procainamide_Kharidia1996_procainamide_a_100_mg_kg&amp;body=Drug%3A%20procainamide%0ARecord%3A%20Procainamide_Kharidia1996_procainamide_a_100_mg_kg%0APaper%3A%20Kharidia_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_procainamide%2FProcainamide_Kharidia1996_procainamide_a_100_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-08 20:23 UTC</sub>

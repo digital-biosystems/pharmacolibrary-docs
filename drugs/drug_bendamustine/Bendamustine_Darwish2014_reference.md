@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01A&quot;,&quot;href&quot;:&quot;atc/L01A.md&quot;},{&quot;label&quot;:&quot;bendamustine&quot;,&quot;href&quot;:&quot;drugs/drug_bendamustine/&quot;},{&quot;label&quot;:&quot;Darwish_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bendamustine_Kim2018_reference&quot;,&quot;label&quot;:&quot;Kim_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bendamustine/Bendamustine_Kim2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Bendamustine_Radhakrishnan2019_reference&quot;,&quot;label&quot;:&quot;Radhakrishnan_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bendamustine/Bendamustine_Radhakrishnan2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Bendamustine_Kim2018_reference&quot;,&quot;label&quot;:&quot;Kim_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_bendamustine/Bendamustine_Kim2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +23,13 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_bendamustine auct_bendamustine cl_bendamustine v_bendamustine kabs_bendamustine"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_bendamustine auct_bendamustine cl_bendamustine v_bendamustine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,7 +37,6 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 | area under the curve values from time 0-24 h | AUCt | 8240 | ng*h/mL |
 | clearance | CL | 31.7 | L/h |
 | Vplasma = V1 + V2 | V | 19.7 | L |
-| K a | kabs | 6.0 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bendamustine/Bendamustine_Darwish2014_reference/Bendamustine_Darwish2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -47,7 +46,7 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -55,7 +54,7 @@ Darwish M, Megason G, Bond M, Hellriegel E, Robertson P, Grasela T et al. Popula
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit h ([time]) vs [mass] / [length] ** 3.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bendamustine: Cmax 1 h, AUCt 8.24e+03 ng*h/mL, CL 31.7 L/h, V 19.7 L, kabs 6 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — bendamustine: Cmax 1 h, AUCt 8.24e+03 ng*h/mL, CL 31.7 L/h, V 19.7 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has bendamustine, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | area under the curve values from time 0-24 h | `Q19` · AUCt | 8240 | ng*h/mL |  |  | (h·ng)/ml | llm_corrected (0.6) | Darwish_2014:abstract |
 | clearance | `Q22` · CL | 31.7 | L/h | 8.806e-06 | m3/s | L/h | review_gapfill (0.7) | Darwish_2014_2:review |
 | Vplasma = V1 + V2 | `Q61` · V | 19.7 | L | 0.0197 | m3 | L | review_gapfill (0.7) | Kim_2018:review |
-| K a | `Q49` · kabs | 6.0 | h−1 | 0.001667 | 1/s | 1/h | review_gapfill (0.7) | Lammers_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -94,7 +92,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - gap-filled Q61 (V) from Kim_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Lammers_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Darwish_2014_metadata.yaml (8 record(s)); values are summary statistics, not a fitted model
@@ -141,7 +138,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q19 | pass | [mass] * [time] / [length] ** 3 |  | ['Darwish_2014:abstract'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Darwish_2014_2:review'] |
 | C5_dimension_Q32 | fail | [mass] / [length] ** 3 | h ([time]) | ['Darwish_2014:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Lammers_2017:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kim_2018:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 31.7 | ['Darwish_2014_2:review'] |
 | C8_topology | pass |  |  |  |
@@ -169,5 +165,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbendamustine%5D%20Bendamustine_Darwish2014_reference&body=Drug%3A%20bendamustine%0ARecord%3A%20Bendamustine_Darwish2014_reference%0APaper%3A%20Darwish_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_bendamustine/Bendamustine_Darwish2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbendamustine%5D%20Bendamustine_Darwish2014_reference&amp;body=Drug%3A%20bendamustine%0ARecord%3A%20Bendamustine_Darwish2014_reference%0APaper%3A%20Darwish_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bendamustine%2FBendamustine_Darwish2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:09 UTC</sub>

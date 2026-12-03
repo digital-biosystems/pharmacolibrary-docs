@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;oxcarbazepine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxcarbazepine_Yu2025_reference&quot;,&quot;label&quot;:&quot;Yu_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxcarbazepine/Oxcarbazepine_Yu2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # oxcarbazepine
 
@@ -37,17 +36,16 @@ Oxcarbazepine is an anticonvulsant medication used to treat epilepsy, mood disor
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sinha_2026_bsv_estimates_cv](drugs/drug_oxcarbazepine/Oxcarbazepine_Sinha2026_bsv_estimates_cv.md) | — | general linear (no model) | 0 | Sinha J et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2026) | [10.1007/s40262-025-01579-0](https://doi.org/10.1007/s40262-025-01579-0) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ population_estimates](drugs/drug_oxcarbazepine/Oxcarbazepine_Sinha2026_population_estimates.md) | — | general linear (no model) | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Wu_2024_reference](drugs/drug_oxcarbazepine/Oxcarbazepine_Wu2024_reference.md) | — | 1-compartment (no model) | 5 | Wu W et al., Population pharmacokinetics of oxcarbaz…, Basic & clinical pharmacolo… (2024) | [10.1111/bcpt.14000](https://doi.org/10.1111/bcpt.14000) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Yu_2025_reference](drugs/drug_oxcarbazepine/Oxcarbazepine_Yu2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Yu L et al., Development and Validation of a Populat…, Drug design, development an… (2025) | [10.2147/DDDT.S499085](https://doi.org/10.2147/DDDT.S499085) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Faison_2020_PCH](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | — | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Faison_2020_PCH_2](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_2.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | — | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Faison_2020_PCH_3](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_3.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | — | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Faison_2020_PCH_4](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_4.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | — | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Wamil_1994_percentage_of_neurons_capable_of_sustained_action_potential_firing](drugs/drug_oxcarbazepine/pd_Wamil_1994_percentage_of_neurons_capable_of_sustained_action.md) | percentage of neurons capable of sustained action potential firing ← oxcarbazepine · direct sigmoid Emax (Hill) effect | — | Wamil AW et al., Effects of oxcarbazepine and 10-hydroxy…, European journal of pharmac… (1994) | [10.1016/0014-2999(94)90787-0](https://doi.org/10.1016/0014-2999(94)90787-0) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Faison_2020_PCH](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | model (no simulator) | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Faison_2020_PCH_2](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_2.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | model (no simulator) | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Faison_2020_PCH_3](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_3.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | model (no simulator) | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Faison_2020_PCH_4](drugs/drug_oxcarbazepine/pd_Faison_2020_PCH_4.md) | percent change from baseline 28-day seizure frequency ← monohydroxy derivative · direct log-linear effect | model (no simulator) | Faison S et al., Predicted Efficacy of Once-Daily Extend…, Clinical pharmacology : adv… (2020) | [10.2147/CPAA.S256972](https://doi.org/10.2147/CPAA.S256972) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,13 +59,13 @@ Oxcarbazepine is an anticonvulsant medication used to treat epilepsy, mood disor
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:15 | 3:35 | 0/9/0 | 5/0/0 | 0/0/0 | 172,224/15,743 | einfracz / qwen3.8-27b | 12 | 10/2 | 4/0 | 0 |
+| 2026-10-07 07:15 | 3:35 | 0/8/0 | 5/0/0 | 0/0/0 | 172,224/15,743 | einfracz / qwen3.8-27b | 12 | 10/2 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 58 matched, 16 returned
 - **screened:** 12  ·  **relevant:** 3
-- **records:** 9  ·  extracted 0  ·  needs review 0  ·  rejected 9  ·  stale 0
+- **records:** 8  ·  extracted 0  ·  needs review 0  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -105,5 +103,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxcarbazepine%5D&body=Drug%3A%20oxcarbazepine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxcarbazepine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxcarbazepine%5D&amp;body=Drug%3A%20oxcarbazepine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxcarbazepine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 07:13 UTC</sub>

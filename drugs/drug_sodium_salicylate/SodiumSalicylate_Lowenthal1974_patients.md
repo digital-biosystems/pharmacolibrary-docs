@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;sodium salicylate&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_salicylate/&quot;},{&quot;label&quot;:&quot;Lowenthal_1974 \u00b7 patients&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumSalicylate_Kotschwar2009_reference&quot;,&quot;label&quot;:&quot;Kotschwar_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -26,13 +27,13 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_salicylic_acid 1_salicylic_acid kel_salicylic_acid k13_salicylic_acid k31_salicylic_acid kcomp_salicylic_acid v_salicylic_acid vnorm_salicylic_acid t1_2z_salicylic_acid tlag_salicylic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_salicylic_acid 1_salicylic_acid kel_salicylic_acid k13_salicylic_acid k31_salicylic_acid kcomp_salicylic_acid v_salicylic_acid vnorm_salicylic_acid t1_2z_salicylic_acid"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -45,7 +46,6 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 | Vₐ, liter/kg | V | 0.050 | liter/kg |
 | Vₐ (area), liter/kg | Vnorm | 0.168 | liter/kg |
 | t₁/₂ (β), min | t1/2z | 266 | min |
-| lag time | tlag | 0.42 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_patients/SodiumSalicylate_Lowenthal1974_patients_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,7 +63,7 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q67 unit min⁻¹ (1 / [time]) vs 1 / [time].**
 
-A reported unit could not be converted (equation variable and λ1), so that value has no SI equivalent. Extracted — sodium salicylate: λ1 0.408 min⁻¹, kel 0.0026 1/min, k13 0.281 min⁻¹, k31 0.121 min⁻¹, kcomp 0.00879 min⁻¹, V 0.05 liter/kg, Vnorm 0.168 liter/kg, t1/2z 266 min, … (+1).
+A reported unit could not be converted (equation variable and λ1), so that value has no SI equivalent. Extracted — sodium salicylate: λ1 0.408 min⁻¹, kel 0.0026 1/min, k13 0.281 min⁻¹, k31 0.121 min⁻¹, kcomp 0.00879 min⁻¹, V 0.05 liter/kg, Vnorm 0.168 liter/kg, t1/2z 266 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sodium salicylate, the second reading sodium_salicylate; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -82,7 +82,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Vₐ, liter/kg | `Q61` · V | 0.050 | liter/kg | 0.0035 | m3 | l/kg | llm (0.6) | Lowenthal_1974_table_2:row8:col1, Lowenthal_1974_table_2:row8:col2, Lowenthal_1974_table_2:row8:col3, Lowenthal_1974_table_2:row8:col4, Lowenthal_1974_table_2:row8:col5, Lowenthal_1974_table_2:row8:col6 |
 | Vₐ (area), liter/kg | `Q352` · Vnorm | 0.168 | liter/kg | 0.01176 | m3 | l/kg | llm (0.6) | Lowenthal_1974_table_2:row9:col1, Lowenthal_1974_table_2:row9:col2, Lowenthal_1974_table_2:row9:col3, Lowenthal_1974_table_2:row9:col4, Lowenthal_1974_table_2:row9:col5, Lowenthal_1974_table_2:row9:col6 |
 | t₁/₂ (β), min | `Q57` · t1/2z | 266 | min | 1.596e+04 | s | min | space_fold (0.95) | Lowenthal_1974_table_2:row10:col1, Lowenthal_1974_table_2:row10:col2, Lowenthal_1974_table_2:row10:col3, Lowenthal_1974_table_2:row10:col4, Lowenthal_1974_table_2:row10:col5, Lowenthal_1974_table_2:row10:col6 |
-| lag time | `Q83` · tlag | 0.42 | h | 1512 | s | h | review_gapfill (0.7) | Somani_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -105,7 +104,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q83 (tlag) from Somani_2016's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -164,7 +162,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q57 | pass | [time] |  | ['Lowenthal_1974_table_2:row10:col1', 'Lowenthal_1974_table_2:row10:col2', 'Lowenthal_1974_table_2:row10:col3', 'Lowenthal_1974_table_2:row10:col4', 'Lowenthal_1974_table_2:row10:col5', 'Lowenthal_1974_table_2:row10:col6'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Lowenthal_1974_table_2:row8:col1', 'Lowenthal_1974_table_2:row8:col2', 'Lowenthal_1974_table_2:row8:col3', 'Lowenthal_1974_table_2:row8:col4', 'Lowenthal_1974_table_2:row8:col5', 'Lowenthal_1974_table_2:row8:col6'] |
 | C5_dimension_Q67 | fail | 1 / [time] | min⁻¹ (1 / [time]) | ['Lowenthal_1974_table_2:row3:col1', 'Lowenthal_1974_table_2:row3:col2', 'Lowenthal_1974_table_2:row3:col3', 'Lowenthal_1974_table_2:row3:col4', 'Lowenthal_1974_table_2:row3:col5', 'Lowenthal_1974_table_2:row3:col6'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Somani_2016:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 3.5 L | ['Lowenthal_1974_table_2:row8:col1', 'Lowenthal_1974_table_2:row8:col2', 'Lowenthal_1974_table_2:row8:col3', 'Lowenthal_1974_table_2:row8:col4', 'Lowenthal_1974_table_2:row8:col5', 'Lowenthal_1974_table_2:row8:col6'] |
 
@@ -189,5 +186,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_salicylate%5D%20SodiumSalicylate_Lowenthal1974_patients&body=Drug%3A%20sodium_salicylate%0ARecord%3A%20SodiumSalicylate_Lowenthal1974_patients%0APaper%3A%20Lowenthal_1974%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_patients%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_salicylate%5D%20SodiumSalicylate_Lowenthal1974_patients&amp;body=Drug%3A%20sodium_salicylate%0ARecord%3A%20SodiumSalicylate_Lowenthal1974_patients%0APaper%3A%20Lowenthal_1974%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_salicylate%2FSodiumSalicylate_Lowenthal1974_patients%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:13 UTC</sub>

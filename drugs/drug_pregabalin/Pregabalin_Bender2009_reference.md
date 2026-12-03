@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;pregabalin&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/&quot;},{&quot;label&quot;:&quot;Bender_2009 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pregabalin_Bae2016_reference&quot;,&quot;label&quot;:&quot;Bae_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/Pregabalin_Bae2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chan_2021_LSR28&quot;,&quot;label&quot;:&quot;Chan_2021 \u00b7 LSR28&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/pd_Chan_2021_LSR28.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Miller_2003_monthly_seizure_frequency&quot;,&quot;label&quot;:&quot;Miller_2003 \u00b7 monthly seizure frequency&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/pd_Miller_2003_monthly_seizure_frequency.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -42,7 +41,7 @@ Bender G, Gosset J, Florian J, Tan K, Field M, Marshall S et al. Population phar
 | Q (L/hr) | Q | 0.0225 | L/hr |
 | V2 (L) | V2 | 6.75 | L |
 | θSLD | θSLD | 0.302 |  |
-| Absorption rate constant (k a ) | kabs | 2.0 | h À1 |
+| k a (/hour) | kabs | 6.07 | /hour |
 | Lag time (hour) | tlag | 0.495 | hour |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Bender2009_reference/Pregabalin_Bender2009_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -61,7 +60,7 @@ Bender G, Gosset J, Florian J, Tan K, Field M, Marshall S et al. Population phar
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Extracted — pregabalin: CL 0.034 L/hr, V1 0.27 L, Q 0.0225 L/hr, V2 6.75 L, kabs 2 h À1, tlag 0.495 hour.
+Extracted — pregabalin: CL 0.034 L/hr, V1 0.27 L, Q 0.0225 L/hr, V2 6.75 L, kabs 6.07 /hour, tlag 0.495 hour.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate constant: this record has 2.0, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
@@ -76,7 +75,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q (L/hr) | `Q30` · Q | 0.0225 | L/hr | 6.25e-09 | m3/s | l/h | exact (1) | Tab4:row5:col1, Tab4:row5:col3, Tab4:row5:col4, Tab4:row5:col5, Tab4:row5:col7, Tab4:row5:col8, Tab4:row5:col9, Tab4:row5:col11, Tab4:row5:col12 |
 | V2 (L) | `Q64` · V2 | 6.75 | L | 0.00675 | m3 | l | exact (1) | Tab4:row6:col1, Tab4:row6:col3, Tab4:row6:col4, Tab4:row6:col5, Tab4:row6:col7, Tab4:row6:col8, Tab4:row6:col9, Tab4:row6:col11, Tab4:row6:col12 |
 | θSLD | `Q900` · θSLD | 0.302 |  |  |  |  |  |  |
-| Absorption rate constant (k a ) | `Q49` · kabs | 2.0 | h À1 | 0.0005556 | 1/s | 1/h | review_gapfill (0.7) | Bae_2016:review |
+| k a (/hour) | `Q49` · kabs | 6.07 | /hour | 0.001686 | 1/s | 1/h | review_gapfill (0.7) | van_2018:review |
 | Lag time (hour) | `Q83` · tlag | 0.495 | hour | 1782 | s | h | review_gapfill (0.7) | van_2018:review |
 
 <details class="legend">
@@ -93,7 +92,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - routed 'ω1Q' → Q314 (omega_cov) to covariance — variability estimate, not a structural parameter
 - kept covariate coefficient θSLD=0.302 (covariate SLD) — not an ontology parameter
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=pregabalin
-- gap-filled Q49 (kabs) from Bae_2016's review values (primary lacked it)
+- gap-filled Q49 (kabs) from van_2018's review values (primary lacked it)
 - gap-filled Q83 (tlag) from van_2018's review values (primary lacked it)
 
 **Extraction notes:**
@@ -165,7 +164,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tab4:row3:col1', 'Tab4:row3:col3', 'Tab4:row3:col4', 'Tab4:row3:col5', 'Tab4:row3:col7', 'Tab4:row3:col8', 'Tab4:row3:col9', 'Tab4:row3:col11', 'Tab4:row3:col12'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab4:row5:col1', 'Tab4:row5:col3', 'Tab4:row5:col4', 'Tab4:row5:col5', 'Tab4:row5:col7', 'Tab4:row5:col8', 'Tab4:row5:col9', 'Tab4:row5:col11', 'Tab4:row5:col12'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bae_2016:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['van_2018:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab4:row4:col1', 'Tab4:row4:col3', 'Tab4:row4:col4', 'Tab4:row4:col5', 'Tab4:row4:col7', 'Tab4:row4:col8', 'Tab4:row4:col9', 'Tab4:row4:col11', 'Tab4:row4:col12'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab4:row6:col1', 'Tab4:row6:col3', 'Tab4:row6:col4', 'Tab4:row6:col5', 'Tab4:row6:col7', 'Tab4:row6:col8', 'Tab4:row6:col9', 'Tab4:row6:col11', 'Tab4:row6:col12'] |
 | C5_dimension_Q83 | pass | [time] |  | ['van_2018:review'] |
@@ -196,5 +195,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpregabalin%5D%20Pregabalin_Bender2009_reference&body=Drug%3A%20pregabalin%0ARecord%3A%20Pregabalin_Bender2009_reference%0APaper%3A%20Bender_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pregabalin/Pregabalin_Bender2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpregabalin%5D%20Pregabalin_Bender2009_reference&amp;body=Drug%3A%20pregabalin%0ARecord%3A%20Pregabalin_Bender2009_reference%0APaper%3A%20Bender_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pregabalin%2FPregabalin_Bender2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:16 UTC</sub>

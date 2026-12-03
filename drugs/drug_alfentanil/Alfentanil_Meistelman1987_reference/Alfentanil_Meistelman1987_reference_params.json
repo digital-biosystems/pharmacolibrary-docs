@@ -12,7 +12,7 @@
   "Cl": 3.295337220912073e-06,
   "F": 1.0,
   "MM": 0.4165172,
-  "Tlag": 57.599999999999994,
+  "Tlag": 0.0,
   "VdPerKg": 0.000163,
   "adminCount": 1.0,
   "adminDuration": 600.0,
@@ -21,10 +21,10 @@
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 5308.369682058539
+  "central.C": 5250.769582997472
  },
  "reference_peaks": {
-  "central.C": 0.0021377596690407
+  "central.C": 0.002137759670746409
  },
  "stop_time": 86400.0,
  "template": "PK_1C_enteral",

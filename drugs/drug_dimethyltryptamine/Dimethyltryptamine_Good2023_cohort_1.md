@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Dimethyltryptamine&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/&quot;},{&quot;label&quot;:&quot;Good_2023 \u00b7 cohort_1&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dimethyltryptamine_Jiang2016_reference&quot;,&quot;label&quot;:&quot;Jiang_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/Dimethyltryptamine_Jiang2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2022_psychedelic_intensity&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2022 \u00b7 psychedelic intensity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2022_psychedelic_intensity.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_LZc&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 LZc&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_LZc.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_alpha_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 alpha power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_alpha_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Eckern_s_2023_beta_power&quot;,&quot;label&quot;:&quot;Eckern\u00e4s_2023 \u00b7 beta power&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_dimethyltryptamine/pd_Eckern_s_2023_beta_power.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,20 +24,19 @@ Good M, Joel Z, Benway T, Routledge C, Timmermann C, Erritzoe D et al. Pharmacok
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine clb_dimethyltryptamine v_dimethyltryptamine kabs_dimethyltryptamine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_dimethyltryptamine clb_dimethyltryptamine v_dimethyltryptamine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | intrinsic hepatocyte clearance of DMT [0.62 (1) µM] | CL | 19.4 | µl/min/million cells |
 | estimated blood clearance rate | CLb | 18.2 | l/min |
 | V(m), L | V | 9.55 | L |
-| k a-M | kabs | 0.0748 | min − 1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_cohort_1/Dimethyltryptamine_Good2023_cohort_1_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +54,7 @@ Good M, Joel Z, Benway T, Routledge C, Timmermann C, Erritzoe D et al. Pharmacok
 
 **This paper's disposition core is incomplete; cL has no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Eckernäs_2022, Jiang_2016) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — dimethyltryptamine: CL 19.4 µl/min/million cells, CLb 18.2 l/min, V 9.55 L, kabs 0.0748 min − 1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Eckernäs_2022) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — dimethyltryptamine: CL 19.4 µl/min/million cells, CLb 18.2 l/min, V 9.55 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of estimated blood clearance rate: this record has 18.2, the second reading none; it also differs on 7 more fields. That field does not shape the model.
 
@@ -69,7 +67,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | intrinsic hepatocyte clearance of DMT [0.62 (1) µM] | `Q22` · CL | 19.4 | µl/min/million cells |  |  | µl/min/million cells | boundary (0.8) | Good_2023:other_prose |
 | estimated blood clearance rate | `Q23` · CLb | 18.2 | l/min | 0.0003033 | m3/s | L/h | boundary (0.8) | Good_2023:discussion_prose |
 | V(m), L | `Q61` · V | 9.55 | L | 0.00955 | m3 | L | review_gapfill (0.7) | Eckernäs_2022:review |
-| k a-M | `Q49` · kabs | 0.0748 | min − 1 | 0.001247 | 1/s | 1/h | review_gapfill (0.7) | Jiang_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - gap-filled Q61 (V) from Eckernäs_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Jiang_2016's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab3:row1:col3 = 'V1 (l)'
@@ -144,11 +140,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jiang_2016:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Good_2023_table_10:row14:col1'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Eckernäs_2022:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | µl/min/million cells | ['Good_2023:other_prose'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 19.4 | ['Good_2023:other_prose'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 18.2 | ['Good_2023:discussion_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 1.09e+03 L/h | ['Good_2023:discussion_prose'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 9.55 L | ['Eckernäs_2022:review'] |
@@ -184,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdimethyltryptamine%5D%20Dimethyltryptamine_Good2023_cohort_1&body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20Dimethyltryptamine_Good2023_cohort_1%0APaper%3A%20Good_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dimethyltryptamine/Dimethyltryptamine_Good2023_cohort_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdimethyltryptamine%5D%20Dimethyltryptamine_Good2023_cohort_1&amp;body=Drug%3A%20dimethyltryptamine%0ARecord%3A%20Dimethyltryptamine_Good2023_cohort_1%0APaper%3A%20Good_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dimethyltryptamine%2FDimethyltryptamine_Good2023_cohort_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-09 07:55 UTC</sub>

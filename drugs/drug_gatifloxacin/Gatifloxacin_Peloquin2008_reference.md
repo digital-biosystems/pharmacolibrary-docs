@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;gatifloxacin&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/&quot;},{&quot;label&quot;:&quot;Peloquin_2008 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Gatifloxacin_Wu2024_reference&quot;,&quot;label&quot;:&quot;Wu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Wu2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Fu2024_reference&quot;,&quot;label&quot;:&quot;Fu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Fu2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # gatifloxacin — `Gatifloxacin_Peloquin2008_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
-
-<div class="pk-model-meta" hidden drug="gatifloxacin" model-id="Gatifloxacin_Peloquin2008_reference" status="needs_review" stale="false" population="adults with pulmonary tuberculosis" measured-compound="gatifloxacin" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="gatifloxacin" model-id="Gatifloxacin_Peloquin2008_reference" status="simulated" stale="false" population="adults with pulmonary tuberculosis" measured-compound="gatifloxacin" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Peloquin CA, Hadad DJ, Molino LP, Palaci M, Boom WH, Dietze R et al. Population pharmacokinetics of levofloxacin, gatifloxacin, and moxifloxacin in adults with pulmonary tuberculosis. Antimicrobial agents and chemotherapy 52(3):852–857 (2008).
@@ -21,32 +19,27 @@ Peloquin CA, Hadad DJ, Molino LP, Palaci M, Boom WH, Dietze R et al. Population 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference.svg" alt="Gatifloxacin_Peloquin2008_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cmax_gatifloxacin v_gatifloxacin t1_2z_gatifloxacin cl_gatifloxacin kabs_gatifloxacin tlag_gatifloxacin"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_gatifloxacin v_gatifloxacin t1_2z_gatifloxacin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | maximum plasma concentrations (median | Cmax | 15.55 | microg/ml |
 | volume of distribution (median | V | 81 | liters |
 | elimination half-life (median | t1/2z | 7.4 | h |
-| CL in the elderly group | CL | 5.28 | L h−1 |
-| Ka,AM | kabs | 0.397 | h−1 |
-| LAGAM | tlag | 0.825 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +49,13 @@ Peloquin CA, Hadad DJ, Molino LP, Palaci M, Boom WH, Dietze R et al. Population 
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — gatifloxacin: Cmax 15.6 microg/ml, V 81 liters, t1/2z 7.4 h, CL 5.28 L h−1, kabs 0.397 h−1, tlag 0.825 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has gatifloxacin, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -71,9 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | maximum plasma concentrations (median | `Q32` · Cmax | 15.55 | microg/ml |  |  | µg/ml | llm (0.6) | Peloquin_2008:abstract |
 | volume of distribution (median | `Q61` · V | 81 | liters | 0.081 | m3 | l | exact (1) | Peloquin_2008:abstract |
 | elimination half-life (median | `Q57` · t1/2z | 7.4 | h | 2.664e+04 | s | h | llm (0.6) | Peloquin_2008:abstract |
-| CL in the elderly group | `Q22` · CL | 5.28 | L h−1 | 1.467e-06 | m3/s | L/h | review_gapfill (0.7) | Fu_2024:review |
-| Ka,AM | `Q49` · kabs | 0.397 | h−1 | 0.0001103 | 1/s | 1/h | review_gapfill (0.7) | Wang_2020:review |
-| LAGAM | `Q83` · tlag | 0.825 | h | 2970 | s | h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,19 +72,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['F']
-
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'gatifloxacin' — extend the ontology if this is a real PK parameter (source ['Peloquin_2008:abstract', 'Peloquin_2008:abstract', 'Peloquin_2008:abstract'])
 - dropped unlinked row (NIL): 'moxifloxacin' — extend the ontology if this is a real PK parameter (source ['Peloquin_2008:abstract', 'Peloquin_2008:abstract', 'Peloquin_2008:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gatifloxacin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Fu_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Wang_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 - derived CL=7.58715 L/h from ln2/t½z × V = CL (Q57 × Q61); not separately reported
 
 **Extraction notes:**
@@ -137,15 +121,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fu_2024:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Peloquin_2008:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Peloquin_2008:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Peloquin_2008:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.28 | ['Fu_2024:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 5.28 L/h | ['Fu_2024:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 81 L | ['Peloquin_2008:abstract'] |
 
 **Reviewer per-scenario checks:**
@@ -156,9 +135,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  | no covariate effects in record |
 | T3_derived_parameters | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report | rate-derived clearance must be the value the Modelica model uses |
 | T3_output_variable | pass | C_central (measured=gatifloxacin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
@@ -175,15 +154,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_modelica.zip" download>Gatifloxacin_Peloquin2008_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_fmi.zip" download>Gatifloxacin_Peloquin2008_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_modelica.zip" download>Gatifloxacin_Peloquin2008_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_fmi.zip" download>Gatifloxacin_Peloquin2008_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_matlab.zip" download>Gatifloxacin_Peloquin2008_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_matlab_simbio.zip" download>Gatifloxacin_Peloquin2008_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_sbml.zip" download>Gatifloxacin_Peloquin2008_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_cellml.zip" download>Gatifloxacin_Peloquin2008_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_matlab_simbio.zip" download>Gatifloxacin_Peloquin2008_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_sbml.zip" download>Gatifloxacin_Peloquin2008_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_cellml.zip" download>Gatifloxacin_Peloquin2008_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -194,20 +173,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3754 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 2970 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0004 | kg |
 | input | model | `Cl` | 2.108e-06 | m3/s |
 | input | model | `VdPerKg` | 0.001157 | m3/kg |
-| input | model | `ka` | 0.0001103 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -230,14 +207,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 400 mg, single dose, first-order absorption (ka 0.397 /h, lag 49.5 min, F 0.9). _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg oral (J01MA16) (defined daily dose)._
+**Administration: intravenous** — 400 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg parenteral (J01MA16) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference/Gatifloxacin_Peloquin2008_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Gatifloxacin_Peloquin2008_reference_params.json` · controls `Gatifloxacin_Peloquin2008_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Gatifloxacin_Peloquin2008_reference_params.json` · controls `Gatifloxacin_Peloquin2008_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgatifloxacin%5D%20Gatifloxacin_Peloquin2008_reference&body=Drug%3A%20gatifloxacin%0ARecord%3A%20Gatifloxacin_Peloquin2008_reference%0APaper%3A%20Peloquin_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgatifloxacin%5D%20Gatifloxacin_Peloquin2008_reference&amp;body=Drug%3A%20gatifloxacin%0ARecord%3A%20Gatifloxacin_Peloquin2008_reference%0APaper%3A%20Peloquin_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gatifloxacin%2FGatifloxacin_Peloquin2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-13 12:15 UTC</sub>

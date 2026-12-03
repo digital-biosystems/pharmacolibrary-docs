@@ -26,14 +26,14 @@
   "adminMass": 0.0002,
   "k12": 1.0277777777777777e-05,
   "k21": 1.0277777777777777e-05,
-  "ka": 0.0002777777777777778,
+  "ka": 0.000625,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 5514.632859317961
+  "central.C": 3932.838061384256
  },
  "reference_peaks": {
-  "central.C": 0.001427033757513359
+  "central.C": 0.001986740224243739
  },
  "stop_time": 86400.0,
  "template": "PK_2C_enteral",

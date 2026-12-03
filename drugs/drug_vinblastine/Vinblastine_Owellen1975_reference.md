@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;vinblastine&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/&quot;},{&quot;label&quot;:&quot;Owellen_1975 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Levque1996_reference&quot;,&quot;label&quot;:&quot;Lev\u00eaque_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Levque1996_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Toso1995_reference&quot;,&quot;label&quot;:&quot;Toso_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Toso1995_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="vinblastine" model-id="Vinblastine_Owellen1975_reference" status="needs_review" stale="false" population="patients with malignant disease" measured-compound="vinblastine" parameterization="mechanistic" topology="2C"></div>
 
@@ -22,26 +22,25 @@ Owellen RJ, Hartke CA. The pharmacokinetics of 4-acetyl tritium vinblastine in t
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="a3_vinblastine v1_vinblastine v_vinblastine cl_vinblastine"></div>
+<div class="pk-prov-rows" hidden data-keys="a3_vinblastine v1_vinblastine v_vinblastine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | slower phase | A3 | 185 | min |
 | volume of the central compartment | V1 | 29.7 | liters |
 | total fictive volume of distribution | V | 86.4 | liters |
-| Systemic clearance | CL | 46.2 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Owellen1975_reference/Vinblastine_Owellen1975_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.75). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,11 +50,11 @@ Owellen RJ, Hartke CA. The pharmacokinetics of 4-acetyl tritium vinblastine in t
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only volume was extracted — no clearance.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Levêque_1996) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinblastine: A3 185 min, V1 29.7 liters, V 86.4 liters, CL 46.2 L/h.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vinblastine: A3 185 min, V1 29.7 liters, V 86.4 liters.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of slower phase: this record has 185, the second reading none; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vinblastine, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | slower phase | `Q417` · A3 | 185 | min |  |  | min | llm (0.6) | Owellen_1975:abstract, Owellen_1975:abstract |
 | volume of the central compartment | `Q63` · V1 | 29.7 | liters | 0.0297 | m3 | l | exact (1) | Owellen_1975:abstract, Owellen_1975:abstract |
 | total fictive volume of distribution | `Q61` · V | 86.4 | liters | 0.0864 | m3 | l | llm_confirmed (0.6) | Owellen_1975:abstract, Owellen_1975:abstract |
-| Systemic clearance | `Q22` · CL | 46.2 | L/h | 1.283e-05 | m3/s | L/h | review_gapfill (0.7) | Levêque_1996:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,26 +77,31 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - covariate category for t1/2α from footnote/prose kept as documentation only (['Owellen_1975:abstract', 'Owellen_1975:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=vinblastine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Levêque_1996's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Owellen_1975_metadata.yaml (8 record(s)); values are summary statistics, not a fitted model
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.75 (6/8 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[slower phase]` | 185 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` |  | 4.25 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total fictive volume of distribution]` |  | 86.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total fictive volume of distribution]` | 86.4 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of the central compartment]` |  | 29.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of the central compartment]` | 29.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | vinblastine | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | vinblastine | unknown | mismatch |
 
 </details>
 
@@ -115,12 +118,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Levêque_1996:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Owellen_1975:abstract', 'Owellen_1975:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Owellen_1975:abstract', 'Owellen_1975:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 46.2 | ['Levêque_1996:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 46.2 L/h | ['Levêque_1996:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 86.4 L | ['Owellen_1975:abstract', 'Owellen_1975:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 29.7 L | ['Owellen_1975:abstract', 'Owellen_1975:abstract'] |
 
@@ -155,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvinblastine%5D%20Vinblastine_Owellen1975_reference&body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Owellen1975_reference%0APaper%3A%20Owellen_1975%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vinblastine/Vinblastine_Owellen1975_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinblastine%5D%20Vinblastine_Owellen1975_reference&amp;body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Owellen1975_reference%0APaper%3A%20Owellen_1975%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinblastine%2FVinblastine_Owellen1975_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:11 UTC</sub>

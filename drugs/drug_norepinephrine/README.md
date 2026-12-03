@@ -26,7 +26,7 @@ Norepinephrine is an adrenergic agent used to treat neurogenic shock. It is admi
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Li_2024_reference](drugs/drug_norepinephrine/Norepinephrine_Li2024_reference.md) | — | 1-compartment (no model) | 5 | Li Y et al., Population Pharmacokinetic Modelling of…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01430-y](https://doi.org/10.1007/s40262-024-01430-y) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Li_2024_reference](drugs/drug_norepinephrine/Norepinephrine_Li2024_reference.md) | — | 1-compartment (no model) | 1 | Li Y et al., Population Pharmacokinetic Modelling of…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01430-y](https://doi.org/10.1007/s40262-024-01430-y) |
 
 ## Pharmacodynamics (PD)
 
@@ -67,13 +67,13 @@ Norepinephrine is an adrenergic agent used to treat neurogenic shock. It is admi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:43 | 3:30 | 1/0/0 | 8/0/0 | 0/0/2 | 95,815/20,295 | einfracz / qwen3.8-27b | 14 | 1/13 | 13/1 | 0 |
+| 2026-10-13 12:43 | 3:30 | 0/1/0 | 8/0/0 | 0/0/2 | 95,815/20,295 | einfracz / qwen3.8-27b | 14 | 1/13 | 13/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2306 matched, 77 returned
 - **screened:** 10  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -177,5 +177,5 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnorepinephrine%5D&body=Drug%3A%20norepinephrine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_norepinephrine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnorepinephrine%5D&amp;body=Drug%3A%20norepinephrine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_norepinephrine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 09:38 UTC</sub>

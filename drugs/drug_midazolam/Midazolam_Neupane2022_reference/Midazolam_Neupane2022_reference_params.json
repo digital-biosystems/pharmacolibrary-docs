@@ -2,11 +2,11 @@
  "dose_source": "WHO ATC DDD 15 mg oral (N05CD08)",
  "model_id": "Midazolam_Neupane2022_reference",
  "molar_masses": {
-  "central.C": 0.325767
+  "C_central": 0.325767
  },
- "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
-  "central.C"
+  "C_central"
  ],
  "parameters": {
   "Cl": 1.4222222222222224e-05,
@@ -14,19 +14,22 @@
   "MM": 0.325767,
   "Tlag": 0.0,
   "VdPerKg": 0.0001402857142857143,
+  "VdpPerKg": 0.00014128571428571432,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 1.5e-05,
+  "k12": 3.8055555555555556e-06,
+  "k21": 3.8055555555555556e-06,
   "ka": 0.00014444444444444444,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 2156.332613593904
+  "C_central": 2155.170809561369
  },
  "reference_peaks": {
-  "central.C": 0.0001058765685437326
+  "C_central": 9.142814316096475e-05
  },
  "stop_time": 86400.0,
- "template": "PK_1C_enteral",
- "template_fmu": "PK_1C_enteral.fmu"
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
 }

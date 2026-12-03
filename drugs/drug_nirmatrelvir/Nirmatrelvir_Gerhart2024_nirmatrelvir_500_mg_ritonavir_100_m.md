@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Nirmatrelvir&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/&quot;},{&quot;label&quot;:&quot;Gerhart_2024 \u00b7 nirmatrelvir_500_mg_ritonavir_100_mg&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhu2023_reference&quot;,&quot;label&quot;:&quot;Zhu_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhu2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Lv2025_reference&quot;,&quot;label&quot;:&quot;Lv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Lv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zaryab2026_reference&quot;,&quot;label&quot;:&quot;Zaryab_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zaryab2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -46,7 +46,7 @@ Gerhart J, Cox DS, Singh RSP, Chan PLS, Rao R, Allen R et al. A Comprehensive Re
 | CLr (L/h) | CLR | 2.93 | L/h |
 | t1/2 (h) | t1/2z | 8.05 | h |
 | Vz/F (L) | V/F | 142.4 | L |
-| Ka | kabs | 0.2 | h−1 |
+| Ka | kabs | 0.8 | h–1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m/Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m_provenance.json" list="off"></dbs-provenance></details>
 
@@ -85,7 +85,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | CLr (L/h) | `Q26` · CLR | 2.93 | L/h | 8.139e-07 | m3/s | l/h | exact (1) | Gerhart_2024_table_2:row20:col3 |
 | t1/2 (h) | `Q57` · t1/2z | 8.05 | h | 2.898e+04 | s | h | exact (1) | Gerhart_2024_table_2:row24:col3 |
 | Vz/F (L) | `Q76` · V/F | 142.4 | L | 0.1424 | m3 | l | exact (1) | Gerhart_2024_table_2:row26:col3 |
-| Ka | `Q49` · kabs | 0.2 | h−1 | 5.556e-05 | 1/s | 1/h | review_gapfill (0.7) | Yao_2025:review |
+| Ka | `Q49` · kabs | 0.8 | h–1 | 0.0002222 | 1/s | 1/h | review_gapfill (0.7) | Zhang_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -111,7 +111,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - population split: 'nirmatrelvir 500 mg/ritonavir 100 mg (n = 7)' subgroup of Gerhart_2024 (paper reports 5 populations: nirmatrelvir 150 mg(n = 4), nirmatrelvir 250 mg/ritonavir 100 mg (n = 4), nirmatrelvir 250 mg/ritonavir 100 mg2(n = 4), nirmatrelvir 500 mg/ritonavir 100 mg (n = 7), nirmatrelvir 75 mg/ritonavir 100 mg (n = 4))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Yao_2025's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Zhang_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - transposed table Tab4: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
@@ -160,7 +160,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Gerhart_2024_table_2:row9:col3', 'Gerhart_2024_table_2:row19:col3'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Gerhart_2024_table_2:row3:col3', 'Gerhart_2024_table_2:row10:col3', 'Gerhart_2024_table_2:row21:col3'] |
 | C5_dimension_Q36 | pass | [mass] / [length] ** 3 |  | ['Gerhart_2024_table_2:row12:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yao_2025:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Zhang_2024:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Gerhart_2024_table_2:row24:col3'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Gerhart_2024_table_2:row26:col3'] |
 | C5_unit_missing_Q174 | fail | [mass] / [length] ** 3 | n = 7 | ['Gerhart_2024_table_2:row4:col3', 'Gerhart_2024_table_2:row11:col3', 'Gerhart_2024_table_2:row22:col3'] |
@@ -204,5 +204,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m&body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m%0APaper%3A%20Gerhart_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nirmatrelvir/Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m&amp;body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m%0APaper%3A%20Gerhart_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirmatrelvir%2FNirmatrelvir_Gerhart2024_nirmatrelvir_500_mg_ritonavir_100_m%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:40 UTC</sub>

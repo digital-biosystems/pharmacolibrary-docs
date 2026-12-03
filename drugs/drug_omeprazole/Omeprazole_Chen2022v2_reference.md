@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;omeprazole&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/&quot;},{&quot;label&quot;:&quot;Chen_2022_2 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_KhanAsa2020_reference&quot;,&quot;label&quot;:&quot;Khan-Asa_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_KhanAsa2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Li2022_reference&quot;,&quot;label&quot;:&quot;Li_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Li2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Chung2022_reference&quot;,&quot;label&quot;:&quot;Chung_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Chung2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marques2026_reference&quot;,&quot;label&quot;:&quot;Marques_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marques2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_McCann2023_reference&quot;,&quot;label&quot;:&quot;McCann_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_McCann2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Rao2007_reference&quot;,&quot;label&quot;:&quot;Rao_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Rao2007_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Omeprazole_Litalien2005_reference&quot;,&quot;label&quot;:&quot;Litalien_2005_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Litalien2005_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Omeprazole_Marier2004_children&quot;,&quot;label&quot;:&quot;Marier_2004_children&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/Omeprazole_Marier2004_children.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kirchheiner_2009_2_pH&quot;,&quot;label&quot;:&quot;Kirchheiner_2009_2 \u00b7 pH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kirchheiner_2009_2_pH.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP1A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP1A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP1A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kato_2005_CYP3A&quot;,&quot;label&quot;:&quot;Kato_2005 \u00b7 CYP3A&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Kato_2005_CYP3A.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Simon_2015_IPA&quot;,&quot;label&quot;:&quot;Simon_2015 \u00b7 IPA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_omeprazole/pd_Simon_2015_IPA.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted, plus 5 covariate effects.  
+**Parameters:** 3 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mtt_ratio_for_visit_2_visit_1_1_omeprazole v_f_omeprazole theta_q81_category_omeprazole theta_q27_normal_metabolizer_omeprazole theta_q31_cyp2c19_omeprazole theta_q31_category_omeprazole cl_f_omeprazole kabs_omeprazole tlag_omeprazole"></div>
+<div class="pk-prov-rows" hidden data-keys="mtt_ratio_for_visit_2_visit_1_1_omeprazole v_f_omeprazole theta_q81_category_omeprazole theta_q27_normal_metabolizer_omeprazole theta_q31_cyp2c19_omeprazole theta_q31_category_omeprazole cl_f_omeprazole kabs_omeprazole"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -41,15 +41,14 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 | theta_q27_normal_metabolizer | theta_q27_normal_metabolizer | 16.7 |  | 14.9 |
 | theta_q31_cyp2c19 | theta_q31_cyp2c19 | 0.8 |  | 12.4 |
 | theta_q31_category | theta_q31_category | 0.6 |  | 11.6 |
-| apparent clearance (CL/F, L/h) | CL/F | 221.0 | L/h |  |
-| k 01 | kabs | 0.05 | min À1 |  |
-| lag time (ALAG1, h) | tlag | 0.26 | h |  |
+| median caffeine clearance after oral administration (CLPO-caffeine,posthoc) | CL/F | 8.09 | L/h |  |
+| K a | kabs | 6.0 | h−1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_omeprazole/Omeprazole_Chen2022v2_reference/Omeprazole_Chen2022v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.933). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.824). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,9 +60,9 @@ Chen K, Luo P, Zhu S, Lin Y, Yang N, Huang S et al. Effect of Laparoscopic Sleev
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Carlos_2002, Chung_2022) cannot stand in for this paper's evidence. Extracted — omeprazole: V/F 22.1 L, CL/F 221 L/h, kabs 0.05 min À1, tlag 0.26 h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Lammers_2017) cannot stand in for this paper's evidence. Extracted — omeprazole: V/F 22.1 L, CL/F 8.09 L/h, kabs 6 h−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of mtt_ratio_for_visit_2_visit_1_1: this record has 0.27, the second reading none. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 6.0, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -77,9 +76,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | theta_q27_normal_metabolizer | `Q900` · theta_q27_normal_metabolizer | 16.7 |  |  |  |  | 14.9 |  | pharmaceutics-14-01986-t002:row5:col1 |
 | theta_q31_cyp2c19 | `Q900` · theta_q31_cyp2c19 | 0.8 |  |  |  |  | 12.4 |  | pharmaceutics-14-01986-t002:row6:col1 |
 | theta_q31_category | `Q900` · theta_q31_category | 0.6 |  |  |  |  | 11.6 |  | pharmaceutics-14-01986-t002:row8:col1 |
-| apparent clearance (CL/F, L/h) | `Q27` · CL/F | 221.0 | L/h | 6.139e-05 | m3/s | L/h |  | review_gapfill (0.7) | Chung_2022:review |
-| k 01 | `Q49` · kabs | 0.05 | min À1 | 0.0008333 | 1/s | 1/h |  | review_gapfill (0.7) | Carlos_2002:review |
-| lag time (ALAG1, h) | `Q83` · tlag | 0.26 | h | 936 | s | h |  | review_gapfill (0.7) | Chung_2022:review |
+| median caffeine clearance after oral administration (CLPO-caffeine,posthoc) | `Q27` · CL/F | 8.09 | L/h | 2.247e-06 | m3/s | L/h |  | review_gapfill (0.7) | Lammers_2017:review |
+| K a | `Q49` · kabs | 6.0 | h−1 | 0.001667 | 1/s | 1/h |  | review_gapfill (0.7) | Lammers_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -102,11 +100,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=omeprazole
 - pharmacogenetic covariate 'theta_q27_normal_metabolizer' (normal metabolizer) — PGx domain
 - pharmacogenetic covariate 'theta_q31_cyp2c19' (cyp2c19) — PGx domain
-- gap-filled Q27 (CL/F) from Chung_2022's review values (primary lacked it)
+- gap-filled Q27 (CL/F) from Lammers_2017's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Carlos_2002's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Chung_2022's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Lammers_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - table Chen_2022_2_table_3: no_numeric_grid
@@ -121,12 +118,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.933 (14/15 fields) | 1 |
+| `gpt-oss-120b` | partly confirmed | 0.824 (14/17 fields) | 3 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[k a]` | 6.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[median caffeine clearance after oral administration]` | 8.09 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mtt_ratio_for_visit_2_visit_1_1]` | 0.27 |  | only_one_extracted |
 
 </details>
@@ -144,13 +143,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Chung_2022:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Carlos_2002:review'] |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Lammers_2017:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Lammers_2017:review'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['pharmaceutics-14-01986-t002:row9:col1'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Chung_2022:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 221 L/h | ['Chung_2022:review'] |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 8.09 L/h | ['Lammers_2017:review'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 22.1 L | ['pharmaceutics-14-01986-t002:row9:col1'] |
 
 <details class="legend">
@@ -184,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bomeprazole%5D%20Omeprazole_Chen2022v2_reference&body=Drug%3A%20omeprazole%0ARecord%3A%20Omeprazole_Chen2022v2_reference%0APaper%3A%20Chen_2022_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_omeprazole/Omeprazole_Chen2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bomeprazole%5D%20Omeprazole_Chen2022v2_reference&amp;body=Drug%3A%20omeprazole%0ARecord%3A%20Omeprazole_Chen2022v2_reference%0APaper%3A%20Chen_2022_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_omeprazole%2FOmeprazole_Chen2022v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 21:53 UTC</sub>

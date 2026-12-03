@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;Imipenem&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/&quot;},{&quot;label&quot;:&quot;Gruber_1985 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imipenem_Gruber1985_reference&quot;,&quot;label&quot;:&quot;Gruber_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/Imipenem_Gruber1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Imipenem_Gomez2015_reference&quot;,&quot;label&quot;:&quot;Gomez_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/Imipenem_Gomez2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Imipenem_Chu2010_reference&quot;,&quot;label&quot;:&quot;Chu_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/Imipenem_Chu2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Imipenem_Gruber1985_reference&quot;,&quot;label&quot;:&quot;Gruber_1985_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/Imipenem_Gruber1985_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Imipenem_Gomez2015_reference&quot;,&quot;label&quot;:&quot;Gomez_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_imipenem/Imipenem_Gomez2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -36,7 +36,7 @@ Gruber WC, Rench MA, Garcia-Prats JA, Edwards MS, Baker CJ. Single-dose pharmaco
 | mean peak plasma levels | Cmax | 55.4 | micrograms/ml |
 | mean t1/2 beta | t1/2β | 2.1 | h |
 | calculated volume of distribution | V | 0.41 | liters/kg |
-| CLT (liters/h) | CL | 14.4 | liters/h |
+| plasma clearance | CL | 17.8 | l h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -67,7 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | mean peak plasma levels | `Q32` · Cmax | 55.4 | micrograms/ml |  |  | µg/ml | llm_confirmed (0.6) | Gruber_1985:abstract, Gruber_1985:abstract |
 | mean t1/2 beta | `Q60` · t1/2β | 2.1 | h | 7560 | s | h | llm_confirmed (0.6) | Gruber_1985:abstract, Gruber_1985:abstract |
 | calculated volume of distribution | `Q61` · V | 0.41 | liters/kg | 0.0287 | m3 | l/kg | llm_confirmed (0.6) | Gruber_1985:abstract |
-| CLT (liters/h) | `Q22` · CL | 14.4 | liters/h | 4e-06 | m3/s | L/h | review_gapfill (0.7) | Chu_2010:review |
+| plasma clearance | `Q22` · CL | 17.8 | l h -1 | 4.944e-06 | m3/s | L/h | review_gapfill (0.7) | Gomez_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +80,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=imipenem
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Chu_2010's review values (primary lacked it)
+- gap-filled Q22 (CL) from Gomez_2015's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -121,13 +121,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Chu_2010:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Gomez_2015:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Gruber_1985:abstract', 'Gruber_1985:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Gruber_1985:abstract', 'Gruber_1985:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Gruber_1985:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.4 | ['Chu_2010:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 17.8 | ['Gomez_2015:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 14.4 L/h | ['Chu_2010:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 17.8 L/h | ['Gomez_2015:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 28.7 L | ['Gruber_1985:abstract'] |
 
 **Reviewer per-scenario checks:**
@@ -160,7 +160,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_fmi.zip" download>Imipenem_Gruber1985_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_matlab.zip" download>Imipenem_Gruber1985_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_matlab_simbio.zip" download>Imipenem_Gruber1985_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_sbml.zip" download>Imipenem_Gruber1985_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_sbml.zip" download>Imipenem_Gruber1985_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_imipenem/Imipenem_Gruber1985_reference/Imipenem_Gruber1985_reference_cellml.zip" download>Imipenem_Gruber1985_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -179,7 +179,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 1e-05 | kg |
-| input | model | `Cl` | 4e-06 | m3/s |
+| input | model | `Cl` | 4.944e-06 | m3/s |
 | input | model | `VdPerKg` | 0.00041 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
@@ -218,5 +218,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bimipenem%5D%20Imipenem_Gruber1985_reference&body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Gruber1985_reference%0APaper%3A%20Gruber_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_imipenem/Imipenem_Gruber1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Gruber1985_reference&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Gruber1985_reference%0APaper%3A%20Gruber_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Gruber1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:21 UTC</sub>

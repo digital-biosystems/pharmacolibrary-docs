@@ -4,11 +4,11 @@
 
 # norepinephrine — `Norepinephrine_Li2024_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This paper's disposition core is incomplete.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="norepinephrine" model-id="Norepinephrine_Li2024_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="norepinephrine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="norepinephrine" model-id="Norepinephrine_Li2024_reference" status="rejected" stale="false" population="healthy volunteers" measured-compound="norepinephrine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Li Y, Koomen JV, Eleveld DJ, van den Berg JP, Vos JJ, de Keijzer IN et al. Population Pharmacokinetic Modelling of Norepinephrine in Healthy Volunteers Prior to and During General Anesthesia. Clinical pharmacokinetics 63(11):1597–1608 (2024).
@@ -24,28 +24,24 @@ Li Y, Koomen JV, Eleveld DJ, van den Berg JP, Vos JJ, de Keijzer IN et al. Popul
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_norepinephrine q_norepinephrine cl_norepinephrine v_norepinephrine kabs_norepinephrine tlag_norepinephrine"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_norepinephrine q_norepinephrine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | θ1 | equation variable | 2.1 |  |
 | θ2 | Q | 2.4 | L/h |
-| CL (L/h) | CL | 44.0 | L/h |
-| volume of distribution | V | 1652.0 | L |
-| ka (h−1) | kabs | 0.94 | h−1 |
-| ALAG (h) | tlag | 0.0428 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_norepinephrine/Norepinephrine_Li2024_reference/Norepinephrine_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,11 +51,11 @@ Li Y, Koomen JV, Eleveld DJ, van den Berg JP, Vos JJ, de Keijzer IN et al. Popul
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Hopkins_2016, Yoo_2015) cannot stand in for this paper's evidence. Extracted — norepinephrine: Q 2.4 L/h, CL 44 L/h, V 1.65e+03 L, kabs 0.94 h−1, tlag 0.0428 h.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of exponent for clearance parameters and production rate: this record has none, the second reading 0.75; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has none, the second reading 2.1; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -69,10 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | θ1 | `Q900` · equation variable | 2.1 |  |  |  |  | llm (0.6) | Tab3:row2:col1, Tab3:row2:col2, Tab3:row2:col3, Tab3:row2:col4 |
 | θ2 | `Q30` · Q | 2.4 | L/h | 6.667e-07 | m3/s | L/h | llm (0.6) | Tab3:row3:col2, Tab3:row3:col3, Tab3:row3:col4 |
-| CL (L/h) | `Q22` · CL | 44.0 | L/h | 1.222e-05 | m3/s | L/h | review_gapfill (0.7) | Yoo_2015:review |
-| volume of distribution | `Q61` · V | 1652.0 | L | 1.652 | m3 | L | review_gapfill (0.7) | Hopkins_2016:review |
-| ka (h−1) | `Q49` · kabs | 0.94 | h−1 | 0.0002611 | 1/s | 1/h | review_gapfill (0.7) | Yoo_2015:review |
-| ALAG (h) | `Q83` · tlag | 0.0428 | h | 154.1 | s | h | review_gapfill (0.7) | Yoo_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,11 +82,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'θ2' → L/h (from the popPK convention: 'The paper defines CL in L/min and Vc in L, but does not explicitly state the unit for the intercompartmental clearance p')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=norepinephrine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
-- gap-filled Q22 (CL) from Yoo_2015's review values (primary lacked it)
-- gap-filled Q61 (V) from Hopkins_2016's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Yoo_2015's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Yoo_2015's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab3:row4:col1 = 'Q (min–1)'
@@ -107,15 +95,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | primary re-run | 0.571 (4/7 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[exponent for clearance parameters and production rate]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[exponent for lag time parameter]` |  | 0.25 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ6]` |  | 13.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` |  | 2.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag time (s)*]` |  | 13.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q]` |  | 0.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vc]` |  | 2.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vp]` |  | 3.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θ1]` | 2.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θ2]` | 2.4 |  | only_one_extracted |
 
 </details>
 
@@ -130,16 +122,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Yoo_2015:review'] |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab3:row3:col2', 'Tab3:row3:col3', 'Tab3:row3:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yoo_2015:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Hopkins_2016:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Yoo_2015:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 44 | ['Yoo_2015:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 44 L/h | ['Yoo_2015:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 1.65e+03 L | ['Hopkins_2016:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -151,19 +136,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -172,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnorepinephrine%5D%20Norepinephrine_Li2024_reference&body=Drug%3A%20norepinephrine%0ARecord%3A%20Norepinephrine_Li2024_reference%0APaper%3A%20Li_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_norepinephrine/Norepinephrine_Li2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnorepinephrine%5D%20Norepinephrine_Li2024_reference&amp;body=Drug%3A%20norepinephrine%0ARecord%3A%20Norepinephrine_Li2024_reference%0APaper%3A%20Li_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_norepinephrine%2FNorepinephrine_Li2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 09:38 UTC</sub>

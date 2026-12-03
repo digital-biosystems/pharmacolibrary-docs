@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A01A&quot;,&quot;href&quot;:&quot;atc/A01A.md&quot;},{&quot;label&quot;:&quot;acetylsalicylic acid&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/&quot;},{&quot;label&quot;:&quot;Zapadniuk_1987 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AcetylsalicylicAcid_Koh2025_reference&quot;,&quot;label&quot;:&quot;Koh_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AcetylsalicylicAcid_Shi2008_reference&quot;,&quot;label&quot;:&quot;Shi_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Shi2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AcetylsalicylicAcid_Bayoumy2025_reference&quot;,&quot;label&quot;:&quot;Bayoumy_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Bayoumy2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AcetylsalicylicAcid_Dziubina2026_reference&quot;,&quot;label&quot;:&quot;Dziubina_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Dziubina2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AcetylsalicylicAcid_Thoueille2023_reference&quot;,&quot;label&quot;:&quot;Thoueille_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Thoueille2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AcetylsalicylicAcid_Koh2025_reference&quot;,&quot;label&quot;:&quot;Koh_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Koh2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AcetylsalicylicAcid_Shi2008_reference&quot;,&quot;label&quot;:&quot;Shi_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Shi2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -22,20 +22,18 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_acetylsalicylic_acid cl_acetylsalicylic_acid v_acetylsalicylic_acid kabs_acetylsalicylic_acid tlag_acetylsalicylic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_acetylsalicylic_acid cl_acetylsalicylic_acid tlag_acetylsalicylic_acid"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | The half-life in elderly patients | t1/2z | 6.19 | hrs |
-| 6-TGN clearance | CL | 4.6 | L/h |
-| VTFV | V | 2660.0 | L |
-| first-order absorption rate constant (ka) | kabs | 1.1 | h -1 |
+| CL m /F (L/h) | CL | 2.76 | L/h |
 | Lag 0 (h) | tlag | 2.81 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -54,7 +52,7 @@ Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characterist
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Bayoumy_2025, Hong_2008, Koh_2025, Thoueille_2023) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — acetylsalicylic acid: t1/2z 6.19 hrs, CL 4.6 L/h, V 2.66e+03 L, kabs 1.1 h -1, tlag 2.81 h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Koh_2025) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — acetylsalicylic acid: t1/2z 6.19 hrs, CL 2.76 L/h, tlag 2.81 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl m /f: this record has 2.76, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -65,9 +63,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | The half-life in elderly patients | `Q57` · t1/2z | 6.19 | hrs | 2.228e+04 | s | h | llm (0.6) | Zapadniuk_1987:abstract |
-| 6-TGN clearance | `Q22` · CL | 4.6 | L/h | 1.278e-06 | m3/s | L/h | review_gapfill (0.7) | Bayoumy_2025:review |
-| VTFV | `Q61` · V | 2660.0 | L | 2.66 | m3 | L | review_gapfill (0.7) | Thoueille_2023:review |
-| first-order absorption rate constant (ka) | `Q49` · kabs | 1.1 | h -1 | 0.0003056 | 1/s | 1/h | review_gapfill (0.7) | Hong_2008:review |
+| CL m /F (L/h) | `Q22` · CL | 2.76 | L/h | 7.667e-07 | m3/s | L/h | review_gapfill (0.7) | Koh_2025:review |
 | Lag 0 (h) | `Q83` · tlag | 2.81 | h | 1.012e+04 | s | h | review_gapfill (0.7) | Koh_2025:review |
 
 <details class="legend">
@@ -82,11 +78,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped duplicate Q57 ('The half-life in young patients', value 4.47) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=acetylsalicylic acid
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Bayoumy_2025's review values (primary lacked it)
-- gap-filled Q61 (V) from Thoueille_2023's review values (primary lacked it)
+- gap-filled Q22 (CL) from Koh_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Hong_2008's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Koh_2025's review values (primary lacked it)
 
 **Extraction notes:**
@@ -125,15 +119,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bayoumy_2025:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Hong_2008:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Koh_2025:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Zapadniuk_1987:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Thoueille_2023:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Koh_2025:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.6 | ['Bayoumy_2025:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.76 | ['Koh_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 4.6 L/h | ['Bayoumy_2025:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 2.66e+03 L | ['Thoueille_2023:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 2.76 L/h | ['Koh_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -149,31 +140,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_modelica.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_fmi.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_matlab.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_matlab_simbio.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_matlab_simbio.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_sbml.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference/AcetylsalicylicAcid_Zapadniuk1987_reference_cellml.zip" download>AcetylsalicylicAcid_Zapadniuk1987_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Zapadniuk VI, Korkushko OV, Bezverkhaia IS, Belyĭ AA. [Age-related characteristics of the pharmacokinetics of acetylsalicylic acid]. Farmakologiia i toksikologiia 50(2):79–82 (1987).
-
-**This record:** Pharmacolibrary, model `AcetylsalicylicAcid_Zapadniuk1987_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference>
-
-```bibtex
-@misc{pharmacolibrary_AcetylsalicylicAcidZapadniuk1987reference,
-  title  = {{Pharmacolibrary model AcetylsalicylicAcid_Zapadniuk1987_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -182,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacetylsalicylic_acid%5D%20AcetylsalicylicAcid_Zapadniuk1987_reference&body=Drug%3A%20acetylsalicylic_acid%0ARecord%3A%20AcetylsalicylicAcid_Zapadniuk1987_reference%0APaper%3A%20Zapadniuk_1987%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_acetylsalicylic_acid/AcetylsalicylicAcid_Zapadniuk1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetylsalicylic_acid%5D%20AcetylsalicylicAcid_Zapadniuk1987_reference&amp;body=Drug%3A%20acetylsalicylic_acid%0ARecord%3A%20AcetylsalicylicAcid_Zapadniuk1987_reference%0APaper%3A%20Zapadniuk_1987%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acetylsalicylic_acid%2FAcetylsalicylicAcid_Zapadniuk1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 12:54 UTC</sub>

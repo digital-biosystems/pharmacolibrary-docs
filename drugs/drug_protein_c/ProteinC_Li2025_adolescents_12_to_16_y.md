@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;protein C&quot;,&quot;href&quot;:&quot;drugs/drug_protein_c/&quot;},{&quot;label&quot;:&quot;Li_2025 \u00b7 adolescents_12_to_16_y&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;ProteinC_Cojutti2024_reference&quot;,&quot;label&quot;:&quot;Cojutti_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_protein_c/ProteinC_Cojutti2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;ProteinC_Troisi2024_reference&quot;,&quot;label&quot;:&quot;Troisi_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_protein_c/ProteinC_Troisi2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for protein c's clearance; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="protein C" model-id="ProteinC_Li2025_adolescents_12_to_16_y" status="model_quarantined" stale="false" population="patients with severe congenital or acquired protein C deficiency" measured-compound="protein C" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,20 +26,19 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Evaluation of pharmacokinetics of intr
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_protein_c_concentrate cl_protein_c_concentrate vss_protein_c_concentrate v_protein_c"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_protein_c_concentrate cl_protein_c_concentrate vss_protein_c_concentrate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | t½, hh | t1/2z | 11.9 | h |
 | CL, dL/kg/h | CL | 0.0511 | dL/kg/h |
 | Vdss, dL/kg | Vss | 0.804 | dL/kg |
-| V (L) | V | 20.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_protein_c/ProteinC_Li2025_adolescents_12_to_16_y/ProteinC_Li2025_adolescents_12_to_16_y_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +54,9 @@ Li Z, Sorribes IC, Schneider J, Taylor A. Evaluation of pharmacokinetics of intr
 
 ### Reviewer guidance
 
-**No value for protein c's clearance; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl, Vd; t6_deviations.**
 
-The model was built, but protein c's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — protein c: t1/2z 11.9 h, CL 0.0511 dL/kg/h, Vss 0.804 dL/kg, V 20 L.
+Extracted — protein c: t1/2z 11.9 h, CL 0.0511 dL/kg/h, Vss 0.804 dL/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has protein C, the second reading protein C concentrate; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 | t½, hh | `Q57` · t1/2z | 11.9 | h | 4.284e+04 | s | h | llm (0.6) | Li_2025_table_2:row1:col3 |
 | CL, dL/kg/h | `Q22` · CL | 0.0511 | dL/kg/h | 9.936e-08 | m3/s | dl/(h·kg) | exact (1) | Li_2025_table_2:row2:col3 |
 | Vdss, dL/kg | `Q65` · Vss | 0.804 | dL/kg | 0.005628 | m3 | dl/kg | llm (0.6) | Li_2025_table_2:row5:col3 |
-| V (L) | `Q61` · V | 20.0 | L | 0.02 | m3 | L | review_gapfill (0.7) | Troisi_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - population split: 'adolescents (≥12 to &lt;16 y) (n = 3)' subgroup of Li_2025 (paper reports 4 populations: adolescents (≥12 to &lt;16 y) (n = 3), adults (≥16 y)(n = 9), neonates and infants (birth to &lt;2 y) (n = 10), population estimate)
 - molar mass: none found for 'protein_c' — its concentrations stay mass-only
 - molar mass: none found for 'protein C' — its concentrations stay mass-only
-- gap-filled Q61 (V) from Troisi_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -157,12 +153,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Li_2025_table_2:row2:col3'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Li_2025_table_2:row1:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Troisi_2024:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Li_2025_table_2:row5:col3'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0511 | ['Li_2025_table_2:row2:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.358 L/h | ['Li_2025_table_2:row2:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 20 L | ['Troisi_2024:review'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 5.63 L | ['Li_2025_table_2:row5:col3'] |
 
 **Reviewer per-scenario checks:**
@@ -171,7 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  | no second reading of this record |
@@ -221,5 +215,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bprotein_c%5D%20ProteinC_Li2025_adolescents_12_to_16_y&body=Drug%3A%20protein_c%0ARecord%3A%20ProteinC_Li2025_adolescents_12_to_16_y%0APaper%3A%20Li_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_protein_c/ProteinC_Li2025_adolescents_12_to_16_y%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprotein_c%5D%20ProteinC_Li2025_adolescents_12_to_16_y&amp;body=Drug%3A%20protein_c%0ARecord%3A%20ProteinC_Li2025_adolescents_12_to_16_y%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_protein_c%2FProteinC_Li2025_adolescents_12_to_16_y%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 15:21 UTC</sub>

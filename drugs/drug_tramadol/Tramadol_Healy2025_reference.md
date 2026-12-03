@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;tramadol&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/&quot;},{&quot;label&quot;:&quot;Healy_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tramadol_Bao2023_reference&quot;,&quot;label&quot;:&quot;Bao_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Bao2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Dziubina2026_reference&quot;,&quot;label&quot;:&quot;Dziubina_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Dziubina2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Ekstrand2026_reference&quot;,&quot;label&quot;:&quot;Ekstrand_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Ekstrand2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Garrido2006_reference&quot;,&quot;label&quot;:&quot;Garrido_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Garrido2006_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Pypendop2008_reference&quot;,&quot;label&quot;:&quot;Pypendop_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Pypendop2008_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hannam_2018_PPPM&quot;,&quot;label&quot;:&quot;Hannam_2018 \u00b7 PPPM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/pd_Hannam_2018_PPPM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chun_2025_VAS&quot;,&quot;label&quot;:&quot;Chun_2025 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/pd_Chun_2025_VAS.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tramadol_Bao2023_reference&quot;,&quot;label&quot;:&quot;Bao_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Bao2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Garrido2006_reference&quot;,&quot;label&quot;:&quot;Garrido_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Garrido2006_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tramadol_Pypendop2008_reference&quot;,&quot;label&quot;:&quot;Pypendop_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/Tramadol_Pypendop2008_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Hannam_2018_PPPM&quot;,&quot;label&quot;:&quot;Hannam_2018 \u00b7 PPPM&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/pd_Hannam_2018_PPPM.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chun_2025_VAS&quot;,&quot;label&quot;:&quot;Chun_2025 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_tramadol/pd_Chun_2025_VAS.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 10 extracted, plus 2 covariate effects.  
+**Parameters:** 9 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_tramadol q_tramadol v1_tramadol v2_tramadol cl_o_desmethyltramadol q_o_desmethyltramadol v1_o_desmethyltramadol v2_o_desmethyltramadol clnorm_o_desmethyltramadol theta_q22_cyp2d6_tramadol theta_q370_cyp2d6_o_desmethyltramadol kabs_tramadol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_tramadol q_tramadol v1_tramadol v2_tramadol cl_o_desmethyltramadol q_o_desmethyltramadol v1_o_desmethyltramadol v2_o_desmethyltramadol clnorm_o_desmethyltramadol theta_q22_cyp2d6_tramadol theta_q370_cyp2d6_o_desmethyltramadol"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 | TM50 CLPM | CLnorm | 39.8 | PMA |  |
 | theta_q22_cyp2d6 | theta_q22_cyp2d6 | 36.3 |  | 7.8 |
 | theta_q370_cyp2d6 | theta_q370_cyp2d6 | 11.4 |  | 35 |
-| kₐ | kabs | 0.65 | 1/h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_Healy2025_reference/Tramadol_Healy2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -64,7 +63,7 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (CLnorm), so that value has no SI equivalent. Extracted — tramadol: CL/F 25.6 L/h/70 kg, Q 111 L/h/70 kg, V1 0.211 L/70 kg, V2 102 L/70 kg, kabs 0.65 1/h; O-desmethyltramadol: CL 78.7 L/h/70 kg, Q 1.98 L/h/70 kg, V1 1.45 L/70 kg, V2 101 L/70 kg, CLnorm 39.8 PMA.
+A reported unit could not be converted (CLnorm), so that value has no SI equivalent. Extracted — tramadol: CL/F 25.6 L/h/70 kg, Q 111 L/h/70 kg, V1 0.211 L/70 kg, V2 102 L/70 kg; O-desmethyltramadol: CL 78.7 L/h/70 kg, Q 1.98 L/h/70 kg, V1 1.45 L/70 kg, V2 101 L/70 kg, CLnorm 39.8 PMA.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tramadol → o-desmethyltramadol (metabolism), the second reading none; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -85,7 +84,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | TM50 CLPM | `Q354` · CLnorm | 39.8 | PMA |  |  | pM·a |  | llm_corrected (0.6) | bcp16201-tbl-0005:row19:col2 |
 | theta_q22_cyp2d6 | `Q900` · theta_q22_cyp2d6 | 36.3 |  |  |  |  | 7.8 |  | bcp16201-tbl-0005:row2:col2 |
 | theta_q370_cyp2d6 | `Q900` · theta_q370_cyp2d6 | 11.4 |  |  |  |  | 35 |  | bcp16201-tbl-0005:row15:col2 |
-| kₐ | `Q49` · kabs | 0.65 | 1/h | 0.0001806 | 1/s | 1/h |  | review_gapfill (0.7) | Ekstrand_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -152,7 +150,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - row roles: 3 per-group rows of O-desmethyltramadol other but 0 reference group(s) — kept as printed
 - row roles: per-genotype parameters — typical value from the reference group: CLPP (CYP2D6‐G2), CLMO (OCT1‐G1), CLPM (CYP2D6‐G2)
 - row roles (LLM): model_class=compartmental; 30/30 row label(s) assigned, 13 linked by role; re-tagged parent→O-desmethyltramadol ×16
-- gap-filled Q49 (kabs) from Ekstrand_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - table bcp16201-tbl-0005: missing_unit_binding
@@ -210,7 +207,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['bcp16201-tbl-0005:row4:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['bcp16201-tbl-0005:row5:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['bcp16201-tbl-0005:row11:col2', 'bcp16201-tbl-0005:row29:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ekstrand_2026:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['bcp16201-tbl-0005:row6:col2', 'bcp16201-tbl-0005:row24:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['bcp16201-tbl-0005:row12:col2', 'bcp16201-tbl-0005:row30:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['bcp16201-tbl-0005:row7:col2'] |
@@ -246,5 +242,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btramadol%5D%20Tramadol_Healy2025_reference&body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Healy2025_reference%0APaper%3A%20Healy_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tramadol/Tramadol_Healy2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Healy2025_reference&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Healy2025_reference%0APaper%3A%20Healy_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tramadol%2FTramadol_Healy2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 11:13 UTC</sub>

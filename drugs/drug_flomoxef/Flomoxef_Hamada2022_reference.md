@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;flomoxef&quot;,&quot;href&quot;:&quot;drugs/drug_flomoxef/&quot;},{&quot;label&quot;:&quot;Hamada_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flomoxef_Kusumoto2024_reference&quot;,&quot;label&quot;:&quot;Kusumoto_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flomoxef/Flomoxef_Kusumoto2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Flomoxef_Kusumoto2024_reference&quot;,&quot;label&quot;:&quot;Kusumoto_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_flomoxef/Flomoxef_Kusumoto2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="flomoxef" model-id="Flomoxef_Hamada2022_reference" status="needs_review" stale="false" population="patients with invasive urinary tract infection" measured-compound="flomoxef" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,17 +25,18 @@ Hamada Y, Kasai H, Suzuki-Ito M, Matsumura Y, Doi Y, Hayakawa K. Pharmacokinetic
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_flomoxef"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_flomoxef v_flomoxef"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | 20 &lt; CCR ≦ 40 | CL | 10 | L/h |
+| Vd (L) | V | 3.27 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_flomoxef/Flomoxef_Hamada2022_reference/Flomoxef_Hamada2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +52,9 @@ Hamada Y, Kasai H, Suzuki-Ito M, Matsumura Y, Doi Y, Hayakawa K. Pharmacokinetic
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — flomoxef: CL 10 L/h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kusumoto_2024) cannot stand in for this paper's evidence. Extracted — flomoxef: CL 10 L/h, V 3.27 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none → none (none), the second reading none. That field shapes the model, so the record is marked disputed.
 
@@ -64,6 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | 20 &lt; CCR ≦ 40 | `Q22` · CL | 10 | L/h | 2.778e-06 | m3/s | L/h | llm (0.6) | Hamada_2022_table_3:row5:col1, Hamada_2022_table_3:row5:col2, Hamada_2022_table_3:row5:col3 |
+| Vd (L) | `Q61` · V | 3.27 | L | 0.00327 | m3 | L | review_gapfill (0.7) | Kusumoto_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +81,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - implicit units: '20 &lt; CCR ≦ 40' → L/h (from the popPK convention: "The parameter is identified as 'CL: Total clearance'. In population pharmacokinetic modeling, total clearance is convent")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=flomoxef
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- gap-filled Q61 (V) from Kusumoto_2024's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - companion parameter table 3 transcribed (9 record(s))
@@ -115,9 +120,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Hamada_2022_table_3:row5:col1', 'Hamada_2022_table_3:row5:col2', 'Hamada_2022_table_3:row5:col3'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kusumoto_2024:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10 | ['Hamada_2022_table_3:row5:col1', 'Hamada_2022_table_3:row5:col2', 'Hamada_2022_table_3:row5:col3'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 10 L/h | ['Hamada_2022_table_3:row5:col1', 'Hamada_2022_table_3:row5:col2', 'Hamada_2022_table_3:row5:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 3.27 L | ['Kusumoto_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -150,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bflomoxef%5D%20Flomoxef_Hamada2022_reference&body=Drug%3A%20flomoxef%0ARecord%3A%20Flomoxef_Hamada2022_reference%0APaper%3A%20Hamada_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_flomoxef/Flomoxef_Hamada2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflomoxef%5D%20Flomoxef_Hamada2022_reference&amp;body=Drug%3A%20flomoxef%0ARecord%3A%20Flomoxef_Hamada2022_reference%0APaper%3A%20Hamada_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flomoxef%2FFlomoxef_Hamada2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:06 UTC</sub>

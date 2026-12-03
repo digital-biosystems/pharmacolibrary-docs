@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;vinblastine&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/&quot;},{&quot;label&quot;:&quot;Chong_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Levque1996_reference&quot;,&quot;label&quot;:&quot;Lev\u00eaque_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Levque1996_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Toso1995_reference&quot;,&quot;label&quot;:&quot;Toso_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Toso1995_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; aUC has no unit.
+> Only clearance was extracted — no volume; aUC has no unit.
 
 <div class="pk-model-meta" hidden drug="vinblastine" model-id="Vinblastine_Chong1988_reference" status="needs_review" stale="false" population="patients with primary testicular cancer" measured-compound="vinblastine" parameterization="apparent" topology="1C"></div>
 
@@ -24,14 +24,14 @@ Chong CD, Logothetis CJ, Savaraj N, Fritsche HA, Gietner AM, Samuels ML. The cor
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CLnorm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameterization:** CLnorm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="css_vinblastine auc_vinblastine t1_2z_vinblastine clnorm_f_vinblastine vnorm_vinblastine v_f_vinblastine"></div>
+<div class="pk-prov-rows" hidden data-keys="css_vinblastine auc_vinblastine t1_2z_vinblastine clnorm_f_vinblastine vnorm_vinblastine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Chong CD, Logothetis CJ, Savaraj N, Fritsche HA, Gietner AM, Samuels ML. The cor
 | t1/2 (hr) | t1/2z | .11 | hr |
 | CLs (L/kg/h) | CLnorm/F | .07 | L/kg/h |
 | Vds (L/kg) | Vnorm | .07 | L/kg |
-| apparent Vd | V/F | 75.0 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Chong1988_reference/Vinblastine_Chong1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +55,9 @@ Chong CD, Logothetis CJ, Savaraj N, Fritsche HA, Gietner AM, Samuels ML. The cor
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; aUC has no unit.**
+**Only clearance was extracted — no volume; aUC has no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Levêque_1996) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Css and AUC), so that value has no SI equivalent. Extracted — vinblastine: Css 0.02 ng/mL, AUC 0.02 ng/mL × hr, t1/2z 0.11 hr, CLnorm/F 0.07 L/kg/h, Vnorm 0.07 L/kg, V/F 75 L/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Css and AUC), so that value has no SI equivalent. Extracted — vinblastine: Css 0.02 ng/mL, AUC 0.02 ng/mL × hr, t1/2z 0.11 hr, CLnorm/F 0.07 L/kg/h, Vnorm 0.07 L/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vinblastine, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | t1/2 (hr) | `Q57` · t1/2z | .11 | hr | 396 | s | h | exact (1) | Chong_1988_table_3:row3:col4 |
 | CLs (L/kg/h) | `Q355` · CLnorm/F | .07 | L/kg/h | 1.361e-06 | m3/s | l/(h·kg) | llm (0.6) | Chong_1988_table_3:row4:col4 |
 | Vds (L/kg) | `Q352` · Vnorm | .07 | L/kg | 0.0049 | m3 | l/kg | llm (0.6) | Chong_1988_table_3:row5:col4 |
-| apparent Vd | `Q76` · V/F | 75.0 | L/kg | 5.25 | m3 | L | review_gapfill (0.7) | Levêque_1996:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,7 +87,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=vinblastine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
-- gap-filled Q76 (V/F) from Levêque_1996's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -136,11 +133,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['Chong_1988_table_3:row5:col4'] |
 | C5_dimension_Q355 | pass | [length] ** 3 / [time] |  | ['Chong_1988_table_3:row4:col4'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Chong_1988_table_3:row3:col4'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Levêque_1996:review'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | ng/mL × hr | ['Chong_1988_table_3:row2:col4'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q76 | pass | volume within physiological range | 5.25e+03 L | ['Levêque_1996:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvinblastine%5D%20Vinblastine_Chong1988_reference&body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Chong1988_reference%0APaper%3A%20Chong_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vinblastine/Vinblastine_Chong1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinblastine%5D%20Vinblastine_Chong1988_reference&amp;body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Chong1988_reference%0APaper%3A%20Chong_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinblastine%2FVinblastine_Chong1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:11 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V09F&quot;,&quot;href&quot;:&quot;atc/V09F.md&quot;},{&quot;label&quot;:&quot;sodium iodide (131I)&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_iodide_131i/&quot;},{&quot;label&quot;:&quot;Hardiansyah_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumIodide131i_Ly2023_reference&quot;,&quot;label&quot;:&quot;Ly_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_iodide_131i/SodiumIodide131i_Ly2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,20 +24,19 @@ Hardiansyah D, Riana A, Hänscheid H, Beer AJ, Lassmann M, Glatting G. Non-linea
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="1_sodium_iodide_131i 2_sodium_iodide_131i equation_variable_sodium_iodide_131i kabs_sodium_iodide_131i"></div>
+<div class="pk-prov-rows" hidden data-keys="1_sodium_iodide_131i 2_sodium_iodide_131i equation_variable_sodium_iodide_131i"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | λ1a (1/h) | λ1 | 10 |  |
 | λ2b (1/h) | λ2 | 7 |  |
 | λ3c (1/h) | equation variable | 15 |  |
-| Ka | kabs | 3.39 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_iodide_131i/SodiumIodide131i_Hardiansyah2025_reference/SodiumIodide131i_Hardiansyah2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +54,7 @@ Hardiansyah D, Riana A, Hänscheid H, Beer AJ, Lassmann M, Glatting G. Non-linea
 
 **Only clearance was extracted — no volume; λ1 and λ2 have no unit.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Extracted — sodium iodide 131i: λ1 10, λ2 7, kabs 3.39 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Extracted — sodium iodide 131i: λ1 10, λ2 7.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of ka: this record has 3.39, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -64,16 +62,15 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| λ1a (1/h) | `Q67` · λ1 | 10 |  |  |  |  | llm (0.6) | Tab2:row2:col2 |
-| λ2b (1/h) | `Q68` · λ2 | 7 |  |  |  |  | llm (0.6) | Tab2:row3:col2 |
-| λ3c (1/h) | `Q900` · equation variable | 15 |  |  |  |  | llm (0.6) | Tab2:row4:col2 |
-| Ka | `Q49` · kabs | 3.39 | h−1 | 0.0009417 | 1/s | 1/h | review_gapfill (0.7) | Ly_2023:review |
+| label (paper) | Q-code · name | value | unit | link | source |
+|---|---|---|---|---|---|
+| λ1a (1/h) | `Q67` · λ1 | 10 |  | llm (0.6) | Tab2:row2:col2 |
+| λ2b (1/h) | `Q68` · λ2 | 7 |  | llm (0.6) | Tab2:row3:col2 |
+| λ3c (1/h) | `Q900` · equation variable | 15 |  | llm (0.6) | Tab2:row4:col2 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -93,7 +90,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Ly_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab2:row1:col1 = 'a1'
@@ -145,7 +141,6 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ly_2023:review'] |
 | C5_unit_missing_Q67 | fail | 1 / [time] |  | ['Tab2:row2:col2'] |
 | C5_unit_missing_Q68 | fail | 1 / [time] |  | ['Tab2:row3:col2'] |
 | C8_topology | pass |  |  |  |
@@ -181,5 +176,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_iodide_131i%5D%20SodiumIodide131i_Hardiansyah2025_reference&body=Drug%3A%20sodium_iodide_131i%0ARecord%3A%20SodiumIodide131i_Hardiansyah2025_reference%0APaper%3A%20Hardiansyah_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_iodide_131i/SodiumIodide131i_Hardiansyah2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_iodide_131i%5D%20SodiumIodide131i_Hardiansyah2025_reference&amp;body=Drug%3A%20sodium_iodide_131i%0ARecord%3A%20SodiumIodide131i_Hardiansyah2025_reference%0APaper%3A%20Hardiansyah_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_iodide_131i%2FSodiumIodide131i_Hardiansyah2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:53 UTC</sub>

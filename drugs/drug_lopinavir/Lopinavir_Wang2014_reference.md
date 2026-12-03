@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Lopinavir&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/&quot;},{&quot;label&quot;:&quot;Wang_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lopinavir_Alvarez2021_reference&quot;,&quot;label&quot;:&quot;Alvarez_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Alvarez2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lopinavir_Thoueille2023_reference&quot;,&quot;label&quot;:&quot;Thoueille_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Thoueille2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lopinavir_Calderin2026_reference&quot;,&quot;label&quot;:&quot;Calderin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Calderin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lopinavir_Upton2025_reference&quot;,&quot;label&quot;:&quot;Upton_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Upton2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lopinavir_Alvarez2021_reference&quot;,&quot;label&quot;:&quot;Alvarez_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Alvarez2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lopinavir_Thoueille2023_reference&quot;,&quot;label&quot;:&quot;Thoueille_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lopinavir/Lopinavir_Thoueille2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -24,20 +24,22 @@ Wang K, D'Argenio DZ, Acosta EP, Sheth AN, Delille C, Lennox JL et al. Integrate
 ## Model
 
 **Structure:** 2-compartment; no model was built for this record.  
-**Parameterization:** V/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** CL/F, V/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_f_lopinavir v_f_lopinavir ctrough_lopinavir"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_f_lopinavir v_f_lopinavir ctrough_lopinavir cl_f_lopinavir kabs_lopinavir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CLLPVt/F | V1/F | 4.73 | L/h |
 | Vf/F | V/F | 6 | L |
 | LPVLPVt C trough | Ctrough | 316 | ng/mL |
+| apparent clearance (CL) | CL/F | 3.28 | liters/h |
+| ka (h−1) | kabs | 0.76 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lopinavir/Lopinavir_Wang2014_reference/Lopinavir_Wang2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +57,7 @@ Wang K, D'Argenio DZ, Acosta EP, Sheth AN, Delille C, Lennox JL et al. Integrate
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q290 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lopinavir: V1/F 4.73 L/h, V/F 6 L, Ctrough 316 ng/mL.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lopinavir: V1/F 4.73 L/h, V/F 6 L, Ctrough 316 ng/mL, CL/F 3.28 liters/h, kabs 0.76 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has lopinavir/ritonavir, the second reading lopinavir; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,6 +70,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CLLPVt/F | `Q290` · V1/F | 4.73 | L/h | 1.314e-06 | m3/s | l/h | llm (0.6) | Wang_2014:abstract |
 | Vf/F | `Q76` · V/F | 6 | L | 0.006 | m3 | l | llm (0.6) | Wang_2014:abstract |
 | LPVLPVt C trough | `Q37` · Ctrough | 316 | ng/mL | 0.000316 | kg/m3 | ng/ml | llm_confirmed (0.6) | Wang_2014:abstract, Wang_2014:abstract |
+| apparent clearance (CL) | `Q27` · CL/F | 3.28 | liters/h | 9.111e-07 | m3/s | L/h | review_gapfill (0.7) | Francis_2020:review |
+| ka (h−1) | `Q49` · kabs | 0.76 | h−1 | 0.0002111 | 1/s | 1/h | review_gapfill (0.7) | Thoueille_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,6 +90,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q27 (CL/F) from Francis_2020's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Thoueille_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wang_2014_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model
@@ -125,11 +131,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Francis_2020:review'] |
 | C5_dimension_Q290 | fail | [length] ** 3 | L/h ([length] ** 3 / [time]) | ['Wang_2014:abstract'] |
 | C5_dimension_Q37 | pass | [mass] / [length] ** 3 |  | ['Wang_2014:abstract', 'Wang_2014:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Thoueille_2023:review'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Wang_2014:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 3.28 L/h | ['Francis_2020:review'] |
 | C9_phys_window_Q290 | fail | volume within physiological range | 0.00131 L | ['Wang_2014:abstract'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 6 L | ['Wang_2014:abstract'] |
 
@@ -154,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blopinavir%5D%20Lopinavir_Wang2014_reference&body=Drug%3A%20lopinavir%0ARecord%3A%20Lopinavir_Wang2014_reference%0APaper%3A%20Wang_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lopinavir/Lopinavir_Wang2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blopinavir%5D%20Lopinavir_Wang2014_reference&amp;body=Drug%3A%20lopinavir%0ARecord%3A%20Lopinavir_Wang2014_reference%0APaper%3A%20Wang_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lopinavir%2FLopinavir_Wang2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 02:16 UTC</sub>

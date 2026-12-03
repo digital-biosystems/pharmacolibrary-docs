@@ -24,19 +24,20 @@ Goyal N, Beerahee M, Kalberg C, Church A, Kilbride S, Mehta R. Population pharma
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_vilanterol v2_f_vilanterol equation_variable_vilanterol"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_vilanterol v2_f_vilanterol equation_variable_vilanterol kabs_vilanterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F (umeclidinium) | CL/F | 218 | L/h |
 | V 2/F (umeclidinium) | V2/F | 1160 | L |
 | 10 % decrease in CLCR effect on CL/F (umeclidinium) | equation variable | 3 | % |
+| KA | kabs | -2.94 | h‐1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vilanterol/Vilanterol_Goyal2014_reference/Vilanterol_Goyal2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ Goyal N, Beerahee M, Kalberg C, Church A, Kilbride S, Mehta R. Population pharma
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vilanterol: CL/F 218 L/h, V2/F 1.16e+03 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vilanterol: CL/F 218 L/h, V2/F 1.16e+03 L, kabs -2.94 h‐1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has umeclidinium and vilanterol, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,6 +68,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CL/F (umeclidinium) | `Q27` · CL/F | 218 | L/h | 6.056e-05 | m3/s | l/h | exact (1) | Goyal_2014:abstract |
 | V 2/F (umeclidinium) | `Q82` · V2/F | 1160 | L | 1.16 | m3 | l | space_fold (0.95) | Goyal_2014:abstract |
 | 10 % decrease in CLCR effect on CL/F (umeclidinium) | `Q900` · equation variable | 3 | % |  |  | % | llm_corrected (0.6) | Goyal_2014:abstract |
+| KA | `Q49` · kabs | -2.94 | h‐1 | -0.0008167 | 1/s | 1/h | review_gapfill (0.7) | Mehta_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,6 +86,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=vilanterol
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Mehta_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Goyal_2014_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model
@@ -125,6 +128,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Goyal_2014:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Mehta_2018:review'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Goyal_2014:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail |  |  |  |
@@ -152,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvilanterol%5D%20Vilanterol_Goyal2014_reference&body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Goyal2014_reference%0APaper%3A%20Goyal_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vilanterol/Vilanterol_Goyal2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilanterol%5D%20Vilanterol_Goyal2014_reference&amp;body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Goyal2014_reference%0APaper%3A%20Goyal_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilanterol%2FVilanterol_Goyal2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:32 UTC</sub>

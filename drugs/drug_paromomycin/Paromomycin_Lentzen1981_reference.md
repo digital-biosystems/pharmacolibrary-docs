@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="paromomycin" model-id="Paromomycin_Lentzen1981_reference" status="needs_review" stale="false" population="healthy volunteers and patients with liver cirrhosis" measured-compound="paromomycin" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,19 +22,18 @@ Lentzen H, Kölle EU, Daschner F. [Comparative study of serum levels and urinary
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_paromomycin t1_2_paromomycin v_paromomycin"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_paromomycin t1_2_paromomycin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean half-life | t1/2z | 2.6 | h |
 | distribution half-life | t1/2α | 1.5 | h |
-| volume of distribution | V | 0.998 | liters/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paromomycin/Paromomycin_Lentzen1981_reference/Paromomycin_Lentzen1981_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -50,9 +49,9 @@ Lentzen H, Kölle EU, Daschner F. [Comparative study of serum levels and urinary
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Seifert_2006) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paromomycin: t1/2z 2.6 h, t1/2α 1.5 h, V 0.998 liters/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paromomycin: t1/2z 2.6 h, t1/2α 1.5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has paromomycin, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -64,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | mean half-life | `Q57` · t1/2z | 2.6 | h | 9360 | s | h | llm (0.6) | Lentzen_1981:abstract |
 | distribution half-life | `Q59` · t1/2α | 1.5 | h | 5400 | s | h | llm (0.6) | Lentzen_1981:abstract |
-| volume of distribution | `Q61` · V | 0.998 | liters/kg | 0.06986 | m3 | L | review_gapfill (0.7) | Seifert_2006:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,7 +76,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=paromomycin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Seifert_2006's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -124,9 +121,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q57 | pass | [time] |  | ['Lentzen_1981:abstract'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Lentzen_1981:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Seifert_2006:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 69.9 L | ['Seifert_2006:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparomomycin%5D%20Paromomycin_Lentzen1981_reference&body=Drug%3A%20paromomycin%0ARecord%3A%20Paromomycin_Lentzen1981_reference%0APaper%3A%20Lentzen_1981%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paromomycin/Paromomycin_Lentzen1981_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparomomycin%5D%20Paromomycin_Lentzen1981_reference&amp;body=Drug%3A%20paromomycin%0ARecord%3A%20Paromomycin_Lentzen1981_reference%0APaper%3A%20Lentzen_1981%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paromomycin%2FParomomycin_Lentzen1981_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 18:26 UTC</sub>

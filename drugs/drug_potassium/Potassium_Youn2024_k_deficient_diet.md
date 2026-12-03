@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03A&quot;,&quot;href&quot;:&quot;atc/C03A.md&quot;},{&quot;label&quot;:&quot;Potassium&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/&quot;},{&quot;label&quot;:&quot;Youn_2024 \u00b7 k_deficient_diet&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Potassium_van2023_reference&quot;,&quot;label&quot;:&quot;van_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_van2023_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Comisar2025_reference&quot;,&quot;label&quot;:&quot;Comisar_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Comisar2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Ji2025_reference&quot;,&quot;label&quot;:&quot;Ji_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Ji2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Jiang2024_reference&quot;,&quot;label&quot;:&quot;Jiang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Jiang2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Li2022v2_reference&quot;,&quot;label&quot;:&quot;Li_2022_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Li2022v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Sabo2026_reference&quot;,&quot;label&quot;:&quot;Sabo_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Sabo2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Serkland2026_reference&quot;,&quot;label&quot;:&quot;Serkland_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Serkland2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Siebinga2024_reference&quot;,&quot;label&quot;:&quot;Siebinga_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Siebinga2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Wang2023v2_reference&quot;,&quot;label&quot;:&quot;Wang_2023_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Wang2023v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Potassium_Zhu2026_reference&quot;,&quot;label&quot;:&quot;Zhu_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_potassium/Potassium_Zhu2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="Potassium" model-id="Potassium_Youn2024_k_deficient_diet" status="rejected" stale="false" population="rats" measured-compound="potassium" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,22 +26,19 @@ Youn JH, Gili S, Oh Y, McDonough AA, Higgins J. Kinetic Modeling of In Vivo K+ D
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="k21_potassium k31_potassium kic_potassium v_potassium kabs_potassium tlag_potassium"></div>
+<div class="pk-prov-rows" hidden data-keys="k21_potassium k31_potassium kic_potassium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | k21 | k21 | 0.298 | 1/min |
 | k31 | k31 | 0.199 | 1/min |
 | KICF2 (fast) | kic | 3.33 | fast |
-| V (mL/kg) | V | 1.3 | mL/kg |
-| KG | kabs | 1.4 | h−1 |
-| TVDT | tlag | 2.17 | days |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_potassium/Potassium_Youn2024_k_deficient_diet/Potassium_Youn2024_k_deficient_diet_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,13 +54,13 @@ Youn JH, Gili S, Oh Y, McDonough AA, Higgins J. Kinetic Modeling of In Vivo K+ D
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**No volume or clearance — not a compartmental population PK model.**
 
-A reported unit could not be converted (kic), so that value has no SI equivalent. Extracted — potassium: k21 0.298 1/min, k31 0.199 1/min, kic 3.33 fast, V 1.3 mL/kg, kabs 1.4 h−1, tlag 2.17 days.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (kic), so that value has no SI equivalent.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has potassium, the second reading 41K (stable isotope potassium); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -73,9 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | k21 | `Q302` · k21 | 0.298 | 1/min | 0.004967 | 1/s | 1/h | exact (1) | ijms-25-09664-t001:row2:col2 |
 | k31 | `Q304` · k31 | 0.199 | 1/min | 0.003317 | 1/s | 1/h | exact (1) | ijms-25-09664-t001:row4:col2 |
 | KICF2 (fast) | `Q350` · kic | 3.33 | fast |  |  | fast | llm (0.6) | ijms-25-09664-t001:row7:col2 |
-| V (mL/kg) | `Q61` · V | 1.3 | mL/kg | 9.1e-05 | m3 | L | review_gapfill (0.7) | Alfosea-Cuadrado_2024:review |
-| KG | `Q49` · kabs | 1.4 | h−1 | 0.0003889 | 1/s | 1/h | review_gapfill (0.7) | Aubry_2023:review |
-| TVDT | `Q83` · tlag | 2.17 | days | 1.875e+05 | s | h | review_gapfill (0.7) | Hoeben_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,11 +88,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - population split: 'k+-deficient diet' subgroup of Youn_2024 (paper reports 2 populations: control, k+-deficient diet)
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Alfosea-Cuadrado_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Aubry_2023's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Hoeben_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell ijms-25-09664-t001:row1:col2 = '0.0003 ± 0.0003 ***'
@@ -149,15 +139,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 3 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['ijms-25-09664-t001:row2:col2'] |
 | C5_dimension_Q304 | pass | 1 / [time] |  | ['ijms-25-09664-t001:row4:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Aubry_2023:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Alfosea-Cuadrado_2024:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Hoeben_2026:review'] |
 | C5_unit_missing_Q350 | fail | 1 / [time] | fast | ['ijms-25-09664-t001:row7:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.091 L | ['Alfosea-Cuadrado_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -180,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpotassium%5D%20Potassium_Youn2024_k_deficient_diet&body=Drug%3A%20potassium%0ARecord%3A%20Potassium_Youn2024_k_deficient_diet%0APaper%3A%20Youn_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_potassium/Potassium_Youn2024_k_deficient_diet%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpotassium%5D%20Potassium_Youn2024_k_deficient_diet&amp;body=Drug%3A%20potassium%0ARecord%3A%20Potassium_Youn2024_k_deficient_diet%0APaper%3A%20Youn_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_potassium%2FPotassium_Youn2024_k_deficient_diet%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:40 UTC</sub>

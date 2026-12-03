@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;R03D&quot;,&quot;href&quot;:&quot;atc/R03D.md&quot;},{&quot;label&quot;:&quot;aminophylline&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/&quot;},{&quot;label&quot;:&quot;Kuze_1988 \u00b7 im&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aminophylline_Goetz1989_reference&quot;,&quot;label&quot;:&quot;Goetz_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Goetz1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aminophylline_Jameson1990_reference&quot;,&quot;label&quot;:&quot;Jameson_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Jameson1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aminophylline_Shiu1989_reference&quot;,&quot;label&quot;:&quot;Shiu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Shiu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aminophylline_Amponsah2017_reference&quot;,&quot;label&quot;:&quot;Amponsah_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Amponsah2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aminophylline_Goetz1989_reference&quot;,&quot;label&quot;:&quot;Goetz_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Goetz1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aminophylline_Jameson1990_reference&quot;,&quot;label&quot;:&quot;Jameson_1990_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Jameson1990_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aminophylline_Shiu1989_reference&quot;,&quot;label&quot;:&quot;Shiu_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aminophylline/Aminophylline_Shiu1989_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -61,7 +61,7 @@ Kuze T, Miyazaki H, Taneike T. [Theophylline: pharmacokinetics, metabolism and u
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -121,6 +121,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 3C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: 'im (n=5)' subgroup of Kuze_1988 (paper reports 3 populations: im (n=5), iv (n=10), po (n=5))
+- review gap-fill skipped: this record measures 'theophylline', not aminophylline — the review values are the parent's
 
 **Extraction notes:**
 - LLM selected parameter table(s) 1
@@ -150,27 +151,28 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 13 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kuze_1988_table_1:row10:col3'] |
-| C5_dimension_Q301 | fail | 1 / [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row4:col3'] |
-| C5_dimension_Q302 | fail | 1 / [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row5:col3'] |
-| C5_dimension_Q47 | fail | 1 / [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row3:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kuze_1988_table_1:row15:col3'] |
-| C5_dimension_Q59 | fail | [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row12:col3'] |
-| C5_dimension_Q60 | fail | [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row13:col3'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kuze_1988_table_1:row9:col3'] |
-| C5_dimension_Q63 | fail | [length] ** 3 | mg/kg ([mass]) | ['Kuze_1988_table_1:row7:col3'] |
-| C5_dimension_Q64 | fail | [length] ** 3 | mg/kg ([mass]) | ['Kuze_1988_table_1:row8:col3'] |
-| C5_dimension_Q67 | fail | 1 / [time] | mg/kg ([mass]) | ['Kuze_1988_table_1:row1:col3'] |
-| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Kuze_1988_table_1:row11:col3'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.105 | ['Kuze_1988_table_1:row10:col3'] |
-| C8_topology | fail |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.105 L/h | ['Kuze_1988_table_1:row10:col3'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 55.5 L | ['Kuze_1988_table_1:row9:col3'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 13 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | pass | 5.63 | 5.235 | 0.9298 | 0.25 | reported t½β |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['Kuze_1988_table_1:row10:col3'] |
+| C5_dimension_Q301 | fail | 1 / [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row4:col3'] |
+| C5_dimension_Q302 | fail | 1 / [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row5:col3'] |
+| C5_dimension_Q47 | fail | 1 / [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row3:col3'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Kuze_1988_table_1:row15:col3'] |
+| C5_dimension_Q59 | fail | [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row12:col3'] |
+| C5_dimension_Q60 | fail | [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row13:col3'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['Kuze_1988_table_1:row9:col3'] |
+| C5_dimension_Q63 | fail | [length] ** 3 | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row7:col3'] |
+| C5_dimension_Q64 | fail | [length] ** 3 | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row8:col3'] |
+| C5_dimension_Q67 | fail | 1 / [time] | mg/kg ([mass]) |  |  | ['Kuze_1988_table_1:row1:col3'] |
+| C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  |  |  | ['Kuze_1988_table_1:row11:col3'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.105 |  |  | ['Kuze_1988_table_1:row10:col3'] |
+| C8_topology | fail |  |  |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.105 L/h |  |  | ['Kuze_1988_table_1:row10:col3'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 55.5 L |  |  | ['Kuze_1988_table_1:row9:col3'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -193,5 +195,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baminophylline%5D%20Aminophylline_Kuze1988_im&body=Drug%3A%20aminophylline%0ARecord%3A%20Aminophylline_Kuze1988_im%0APaper%3A%20Kuze_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_aminophylline/Aminophylline_Kuze1988_im%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baminophylline%5D%20Aminophylline_Kuze1988_im&amp;body=Drug%3A%20aminophylline%0ARecord%3A%20Aminophylline_Kuze1988_im%0APaper%3A%20Kuze_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aminophylline%2FAminophylline_Kuze1988_im%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 11:03 UTC</sub>

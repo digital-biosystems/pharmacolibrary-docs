@@ -91,5 +91,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdrotrecogin_alfa_activated%5D%20pd_D_m_t_r_2003_Ca2_i&body=Drug%3A%20drotrecogin_alfa_activated%0ARecord%3A%20pd_D_m_t_r_2003_Ca2_i%0APaper%3A%20D%C3%B6m%C3%B6t%C3%B6r_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_drotrecogin_alfa_activated/pd_D_m_t_r_2003_Ca2_i%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdrotrecogin_alfa_activated%5D%20pd_D_m_t_r_2003_Ca2_i&amp;body=Drug%3A%20drotrecogin_alfa_activated%0ARecord%3A%20pd_D_m_t_r_2003_Ca2_i%0APaper%3A%20D%C3%B6m%C3%B6t%C3%B6r_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_drotrecogin_alfa_activated%2Fpd_D_m_t_r_2003_Ca2_i%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [drotrecogin alfa (activated)](drugs/drug_drotrecogin_alfa_activated/)</sub>

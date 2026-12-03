@@ -18,7 +18,6 @@ Donanemab is an anti-dementia drug used to treat Alzheimer disease. It is author
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Gueorguieva_2025_reference](drugs/drug_donanemab/Donanemab_Gueorguieva2025_reference.md) | — | 2-compartment (no model) | 3 | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Lim_2025_reference](drugs/drug_donanemab/Donanemab_Lim2025_reference.md) | — | 2-compartment (no model) | 3 | Lim S et al., Sex differences in efficacy/safety of a…, Translational and clinical… (2025) | [10.12793/tcp.2025.33.e19](https://doi.org/10.12793/tcp.2025.33.e19) |
 
 ## Pharmacodynamics (PD)
 
@@ -43,13 +42,13 @@ Donanemab is an anti-dementia drug used to treat Alzheimer disease. It is author
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:23 | 3:35 | 0/2/0 | 6/0/0 | 0/0/0 | 66,298/17,745 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-10-13 13:23 | 3:35 | 0/1/0 | 6/0/0 | 0/0/0 | 66,298/17,745 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -77,5 +76,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonanemab%5D&body=Drug%3A%20donanemab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_donanemab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonanemab%5D&amp;body=Drug%3A%20donanemab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donanemab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 01:06 UTC</sub>

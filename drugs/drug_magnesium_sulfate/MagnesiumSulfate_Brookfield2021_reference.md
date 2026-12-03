@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for magnesium sulfate's clearance, volume of distribution, absorption lag time and central→peripheral rate constant; the covariate scenarios were not simulated (+2 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+2 more).
 
 <div class="pk-model-meta" hidden drug="magnesium sulfate" model-id="MagnesiumSulfate_Brookfield2021_reference" status="model_quarantined" stale="false" population="women with severe preeclampsia" measured-compound="magnesium" parameterization="mechanistic" topology="2C"></div>
 
@@ -65,9 +65,9 @@ Brookfield K, Galadanci H, Du L, Wenning L, Mohammed I, Suleiman M et al. Magnes
 
 ### Reviewer guidance
 
-**No value for magnesium sulfate's clearance, volume of distribution, absorption lag time and central→peripheral rate constant; the covariate scenarios were not simulated (+2 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl, Vd (+2 more).**
 
-The model was built, but magnesium sulfate's clearance, volume of distribution, absorption lag time and central→peripheral rate constant had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — magnesium sulfate: CL 3.52 L/h, V1 16.9 L, Q 3.62 L/h, V2 14.3 L, kabs 0.451 hr−1, Fab 0.91.
+The base model was simulated, not the covariate effects the record defines. Extracted — magnesium sulfate: CL 3.52 L/h, V1 16.9 L, Q 3.62 L/h, V2 14.3 L, kabs 0.451 hr−1, Fab 0.91.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has magnesium, the second reading magnesium sulfate; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -191,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmagnesium_sulfate%5D%20MagnesiumSulfate_Brookfield2021_reference&body=Drug%3A%20magnesium_sulfate%0ARecord%3A%20MagnesiumSulfate_Brookfield2021_reference%0APaper%3A%20Brookfield_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_magnesium_sulfate/MagnesiumSulfate_Brookfield2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmagnesium_sulfate%5D%20MagnesiumSulfate_Brookfield2021_reference&amp;body=Drug%3A%20magnesium_sulfate%0ARecord%3A%20MagnesiumSulfate_Brookfield2021_reference%0APaper%3A%20Brookfield_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_magnesium_sulfate%2FMagnesiumSulfate_Brookfield2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:45 UTC</sub>

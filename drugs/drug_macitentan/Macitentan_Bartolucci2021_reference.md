@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> T3_output_variable; t3_topology_template (+1 more).
+> Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).
 
 <div class="pk-model-meta" hidden drug="macitentan" model-id="Macitentan_Bartolucci2021_reference" status="rejected" stale="false" population="healthy adults and adult subjects with pulmonary arterial hypertension" measured-compound="macitentan" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -23,7 +23,7 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_macitentan/Macitentan_Bartolucci2021_reference/Macitentan_Bartolucci2021_reference.svg" alt="Macitentan_Bartolucci2021_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -31,7 +31,7 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="tmax_macitentan tss_macitentan v_f_macitentan cl_macitentan kabs_macitentan"></div>
+<div class="pk-prov-rows" hidden data-keys="tmax_macitentan tss_macitentan v_f_macitentan cl_macitentan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,7 +39,6 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 | steady state after | tss | 3 | days |
 | apparent volume of distribution | V/F | 34 | L |
 | clearance | CL | 1.39 | L/h |
-| ka (h−1) | kabs | 13.92 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_macitentan/Macitentan_Bartolucci2021_reference/Macitentan_Bartolucci2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,9 +54,9 @@ Bartolucci R, Dosne AG, Csonka D, Pérez-Ruixo JJ, Magni P, Poggesi I. A Populat
 
 ### Reviewer guidance
 
-**T3_output_variable; t3_topology_template (+1 more).**
+**Ka use library defaults, not estimates from this paper; t3_output_variable (+3 more).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — macitentan: tmax 9 h, tss 3 days, V/F 34 L, CL 1.39 L/h, kabs 13.9 h−1.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — macitentan: tmax 9 h, tss 3 days, V/F 34 L, CL 1.39 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has macitentan, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | steady state after | `Q72` · tss | 3 | days | 2.592e+05 | s | d | llm (0.6) | Bartolucci_2021:abstract, Bartolucci_2021:abstract |
 | apparent volume of distribution | `Q76` · V/F | 34 | L | 0.034 | m3 | l | exact (1) | Bartolucci_2021:abstract |
 | clearance | `Q22` · CL | 1.39 | L/h | 3.861e-07 | m3/s | l/h | exact (1) | Bartolucci_2021:abstract |
-| ka (h−1) | `Q49` · kabs | 13.92 | h−1 | 0.003867 | 1/s | 1/h | review_gapfill (0.7) | Liu_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,8 +79,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Departures & gaps
 
 **Deviations:**
-- `defaulted_parameters`: ['Tlag']
+- `defaulted_parameters`: ['ka', 'Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
+- `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'accumulation factor' — extend the ontology if this is a real PK parameter (source ['Bartolucci_2021:abstract', 'Bartolucci_2021:abstract'])
@@ -92,7 +92,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Liu_2020's review values (primary lacked it)
 - engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
@@ -137,7 +136,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bartolucci_2021:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Liu_2020:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Bartolucci_2021:abstract', 'Bartolucci_2021:abstract'] |
 | C5_dimension_Q72 | pass | [time] |  | ['Bartolucci_2021:abstract', 'Bartolucci_2021:abstract'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Bartolucci_2021:abstract'] |
@@ -154,10 +152,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable | fail | Metabolite_C (measured=macitentan) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.308 (4 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.308 | cross-check contradicted by a second reader: verdict disputed; agreement 0.308 (4 of 13 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
@@ -176,7 +174,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 10 mg, single dose, first-order absorption (ka 13.9 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 10 mg oral (C02KX04) (defined daily dose)._
+**Administration: oral** — 10 mg, single dose, first-order absorption (ka 0.5 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 10 mg oral (C02KX04) (defined daily dose)._
 
 <dbs-fmusim paramsurl="drugs/drug_macitentan/Macitentan_Bartolucci2021_reference/Macitentan_Bartolucci2021_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_macitentan/Macitentan_Bartolucci2021_reference/Macitentan_Bartolucci2021_reference_sim_controls.json"></dbs-fmusim>
 
@@ -185,5 +183,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmacitentan%5D%20Macitentan_Bartolucci2021_reference&body=Drug%3A%20macitentan%0ARecord%3A%20Macitentan_Bartolucci2021_reference%0APaper%3A%20Bartolucci_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_macitentan/Macitentan_Bartolucci2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmacitentan%5D%20Macitentan_Bartolucci2021_reference&amp;body=Drug%3A%20macitentan%0ARecord%3A%20Macitentan_Bartolucci2021_reference%0APaper%3A%20Bartolucci_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_macitentan%2FMacitentan_Bartolucci2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 15:53 UTC</sub>

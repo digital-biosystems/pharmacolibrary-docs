@@ -62,6 +62,7 @@ Independently confirmed by `gpt-oss-120b`, `qwen3.8-27b`.
 - table section iiv: 'D1 (hours)' routed out of structural estimates ('Base Model Interindividual Variability (%CV)')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lenvatinib
 - model-stage split: 'base model interindividual variability (%cv)' is the base model of Tamai_2017 (paper reports 4 stages: base model interindividual variability (%cv), base model population mean (%rse), final model interindividual variability (%cv), final model population mean (%rse)); same population, different model-building step
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -113,5 +114,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blenvatinib%5D%20Lenvatinib_Tamai2017_base&body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Tamai2017_base%0APaper%3A%20Tamai_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lenvatinib/Lenvatinib_Tamai2017_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenvatinib%5D%20Lenvatinib_Tamai2017_base&amp;body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Tamai2017_base%0APaper%3A%20Tamai_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenvatinib%2FLenvatinib_Tamai2017_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 13:06 UTC</sub>

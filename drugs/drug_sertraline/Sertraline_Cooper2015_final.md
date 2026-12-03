@@ -92,6 +92,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'θ_CL' → L/h (from the paper text: "The paper text explicitly states: 'The population PK parameter estimates for absorption rate constant, volume of distrib")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=sertraline
 - model-stage split: 'model 2 – final sdac f_cl-char mean value (rse%)' is the final model of Cooper_2015 (paper reports 3 stages: base model mean value (rse%), model 1 – sdac f_char mean value (rse%), model 2 – final sdac f_cl-char mean value (rse%)); same population, different model-building step
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -166,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsertraline%5D%20Sertraline_Cooper2015_final&body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Cooper2015_final%0APaper%3A%20Cooper_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sertraline/Sertraline_Cooper2015_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsertraline%5D%20Sertraline_Cooper2015_final&amp;body=Drug%3A%20sertraline%0ARecord%3A%20Sertraline_Cooper2015_final%0APaper%3A%20Cooper_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sertraline%2FSertraline_Cooper2015_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:25 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A05B&quot;,&quot;href&quot;:&quot;atc/A05B.md&quot;},{&quot;label&quot;:&quot;Ornithine&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine/&quot;},{&quot;label&quot;:&quot;Le_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ornithine_Jia2026_reference&quot;,&quot;label&quot;:&quot;Jia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine/Ornithine_Jia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ornithine_Kwack2026_reference&quot;,&quot;label&quot;:&quot;Kwack_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine/Ornithine_Kwack2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ornithine_Serkland2026_reference&quot;,&quot;label&quot;:&quot;Serkland_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine/Ornithine_Serkland2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="Ornithine" model-id="Ornithine_Le1997_reference" status="rejected" stale="false" population="burn patients" measured-compound="ornithine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -25,13 +24,13 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_ornithine t1_2z_ornithine auct_proline auct_glutamine auc_arginine cl_ornithine v_ornithine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_ornithine t1_2z_ornithine auct_proline auct_glutamine auc_arginine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,8 +39,6 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 | area under the curve (AUC)0-7h: proline | AUCt | 41.4 | mmol.min/L |
 | area under the curve (AUC)0-7h: glutamine | AUCt | 20.4 | mmol.min/L |
 | area under the curve (AUC)0-7h: arginine | AUC | 7.3 | mmol.min/L |
-| CL | CL | 0.133 | L/h |
-| V | V | 7.22 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ornithine/Ornithine_Le1997_reference/Ornithine_Le1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +54,9 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q19 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; Q88 unit mmol.min/L ([substance] * [time] / [length] ** 3) vs [mass] * [time] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ornithine: kabs 0.028 min-1, t1/2z 89 min, CL 0.133 L/h, V 7.22 L; proline: AUCt 41.4 mmol.min/L; glutamine: AUCt 20.4 mmol.min/L; arginine: AUC 7.3 mmol.min/L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ornithine: kabs 0.028 min-1, t1/2z 89 min; proline: AUCt 41.4 mmol.min/L; glutamine: AUCt 20.4 mmol.min/L; arginine: AUC 7.3 mmol.min/L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ornithine alpha-ketoglutarate, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,8 +71,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | area under the curve (AUC)0-7h: proline | `Q19` · AUCt | 41.4 | mmol.min/L |  |  | (min·mM)/l | llm_corrected (0.6) | Le_1997:abstract |
 | area under the curve (AUC)0-7h: glutamine | `Q19` · AUCt | 20.4 | mmol.min/L |  |  | (min·mM)/l | llm_corrected (0.6) | Le_1997:abstract |
 | area under the curve (AUC)0-7h: arginine | `Q88` · AUC | 7.3 | mmol.min/L |  |  | (min·mM)/l | llm_confirmed (0.6) | Le_1997:abstract |
-| CL | `Q22` · CL | 0.133 | L/h | 3.694e-08 | m3/s | L/h | review_gapfill (0.7) | Kwack_2026:review |
-| V | `Q61` · V | 7.22 | L | 0.00722 | m3 | L | review_gapfill (0.7) | Kwack_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,8 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=noncompartmental; 5/5 row label(s) assigned, 1 linked by role; re-tagged ornithine→parent ×2, ornithine→proline ×1, ornithine→glutamine ×1, ornithine→arginine ×1
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Kwack_2026's review values (primary lacked it)
-- gap-filled Q61 (V) from Kwack_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -141,15 +134,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | mmol.min/L ([substance] * [time] / [length] ** 3) | ['Le_1997:abstract'] |
 | C5_dimension_Q19 | fail | [mass] * [time] / [length] ** 3 | mmol.min/L ([substance] * [time] / [length] ** 3) | ['Le_1997:abstract'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kwack_2026:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Le_1997:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Le_1997:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kwack_2026:review'] |
 | C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | mmol.min/L ([substance] * [time] / [length] ** 3) | ['Le_1997:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.133 | ['Kwack_2026:review'] |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.133 L/h | ['Kwack_2026:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 7.22 L | ['Kwack_2026:review'] |
+| C8_topology | fail |  |  |  |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -172,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bornithine%5D%20Ornithine_Le1997_reference&body=Drug%3A%20ornithine%0ARecord%3A%20Ornithine_Le1997_reference%0APaper%3A%20Le_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ornithine/Ornithine_Le1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bornithine%5D%20Ornithine_Le1997_reference&amp;body=Drug%3A%20ornithine%0ARecord%3A%20Ornithine_Le1997_reference%0APaper%3A%20Le_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ornithine%2FOrnithine_Le1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:35 UTC</sub>

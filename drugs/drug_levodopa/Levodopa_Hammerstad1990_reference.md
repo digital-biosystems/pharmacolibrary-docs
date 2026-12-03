@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span>
 
-> Only clearance was extracted — no volume.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="levodopa" model-id="Levodopa_Hammerstad1990_reference" status="needs_review" stale="false" population="Rhesus monkeys" measured-compound="levodopa" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,17 +25,19 @@ Hammerstad JP, Woodward WR, Gliessman P, Boucher B, Nutt JG. L-dopa pharmacokine
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_levodopa"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_levodopa v_levodopa kabs_levodopa"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | elimination half-life | t1/2z | 100 | minutes |
+| Vb | V | 10.0 | L |
+| ka | kabs | 1.2 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levodopa/Levodopa_Hammerstad1990_reference/Levodopa_Hammerstad1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +53,9 @@ Hammerstad JP, Woodward WR, Gliessman P, Boucher B, Nutt JG. L-dopa pharmacokine
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levodopa: t1/2z 100 minutes.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Suksai_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levodopa: t1/2z 100 minutes, V 10 L, kabs 1.2 h−1.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -64,6 +66,8 @@ Independently confirmed by `gpt-oss-120b`.
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | elimination half-life | `Q57` · t1/2z | 100 | minutes | 6000 | s | min | half_life_rule (0.95) | Hammerstad_1990:abstract |
+| Vb | `Q61` · V | 10.0 | L | 0.01 | m3 | L | review_gapfill (0.7) | Suksai_2026:review |
+| ka | `Q49` · kabs | 1.2 | h−1 | 0.0003333 | 1/s | 1/h | review_gapfill (0.7) | Suksai_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -75,6 +79,10 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=levodopa
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q61 (V) from Suksai_2026's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Suksai_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Hammerstad_1990_metadata.yaml (1 record(s)); values are summary statistics, not a fitted model
@@ -103,8 +111,11 @@ _All readers agree on the compared fields of this record._
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Suksai_2026:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Hammerstad_1990:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Suksai_2026:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 10 L | ['Suksai_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -137,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevodopa%5D%20Levodopa_Hammerstad1990_reference&body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Hammerstad1990_reference%0APaper%3A%20Hammerstad_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levodopa/Levodopa_Hammerstad1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevodopa%5D%20Levodopa_Hammerstad1990_reference&amp;body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Hammerstad1990_reference%0APaper%3A%20Hammerstad_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levodopa%2FLevodopa_Hammerstad1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 23:39 UTC</sub>

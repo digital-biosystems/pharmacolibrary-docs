@@ -24,13 +24,13 @@ Hussein Z, Pitsiu M, Majid O, Aarons L, de Longueville M, Stockis A. Retrospecti
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_levocetirizine vnorm_levocetirizine cl_levocetirizine frel_levocetirizine aucss_levocetirizine auc_dose_levocetirizine kabs_levocetirizine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_levocetirizine vnorm_levocetirizine cl_levocetirizine frel_levocetirizine aucss_levocetirizine auc_dose_levocetirizine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Hussein Z, Pitsiu M, Majid O, Aarons L, de Longueville M, Stockis A. Retrospecti
 | The estimated relative bioavailability was | Frel | 0.28 | in |
 | AUC(ss), calculated in compliant subjects using posterior estimates of the final model, was | AUCSS | 1952 | ng·h/mL |
 | in adults after intake of 5 mg oral solution | AUC/dose | 2036 | microg l(-1) h |
-| ka (h−1) | kabs | 0.095 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levocetirizine/Levocetirizine_Hussein2005_reference/Levocetirizine_Hussein2005_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Hussein Z, Pitsiu M, Majid O, Aarons L, de Longueville M, Stockis A. Retrospecti
 
 **C7 apparent-parameter coherence violated (double correction).**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levocetirizine: CL/F 0.044 L/h/kg, Vnorm 0.639 l kg(-1), CL 0.6 l h(-1), Frel 0.28 in, AUCSS 1.95e+03 ng·h/mL, AUC/dose 2.04e+03 microg l(-1) h, kabs 0.095 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levocetirizine: CL/F 0.044 L/h/kg, Vnorm 0.639 l kg(-1), CL 0.6 l h(-1), Frel 0.28 in, AUCSS 1.95e+03 ng·h/mL, AUC/dose 2.04e+03 microg l(-1) h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has none, the second reading 1952; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,7 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | The estimated relative bioavailability was | `Q87` · Frel | 0.28 | in |  |  |  | llm_confirmed (0.6) | Hussein_2005:abstract |
 | AUC(ss), calculated in compliant subjects using posterior estimates of the final model, was | `Q18` · AUCSS | 1952 | ng·h/mL |  |  | ng·h/mL | llm_corrected (0.6) | Hussein_2005:abstract |
 | in adults after intake of 5 mg oral solution | `Q189` · AUC/dose | 2036 | microg l(-1) h |  |  | µg/(h·l) | llm (0.6) | Hussein_2005:abstract |
-| ka (h−1) | `Q49` · kabs | 0.095 | h−1 | 2.639e-05 | 1/s | 1/h | review_gapfill (0.7) | Melander_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -101,7 +99,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Melander_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Hussein_2005_metadata.yaml (13 record(s)); values are summary statistics, not a fitted model
@@ -148,7 +145,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Hussein_2005:abstract'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Hussein_2005:abstract'] |
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['Hussein_2005:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Melander_2025:review'] |
 | C5_unit_missing_Q189 | fail | [mass] * [time] / [length] ** 3 | microg l(-1) h | ['Hussein_2005:abstract'] |
 | C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.28 with apparent parameterization |  |
 | C8_topology | pass |  |  |  |
@@ -176,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevocetirizine%5D%20Levocetirizine_Hussein2005_reference&body=Drug%3A%20levocetirizine%0ARecord%3A%20Levocetirizine_Hussein2005_reference%0APaper%3A%20Hussein_2005%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levocetirizine/Levocetirizine_Hussein2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevocetirizine%5D%20Levocetirizine_Hussein2005_reference&amp;body=Drug%3A%20levocetirizine%0ARecord%3A%20Levocetirizine_Hussein2005_reference%0APaper%3A%20Hussein_2005%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levocetirizine%2FLevocetirizine_Hussein2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:17 UTC</sub>

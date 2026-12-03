@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;S01L&quot;,&quot;href&quot;:&quot;atc/S01L.md&quot;},{&quot;label&quot;:&quot;ranibizumab&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/&quot;},{&quot;label&quot;:&quot;Xu_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Crass2025_reference&quot;,&quot;label&quot;:&quot;Crass_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Crass2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Diack2024v2_reference&quot;,&quot;label&quot;:&quot;Diack_2024_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Diack2024v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # ranibizumab — `Ranibizumab_Xu2013_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="ranibizumab" model-id="Ranibizumab_Xu2013_reference" status="rejected" stale="false" population="patients with neovascular age-related macular degeneration" measured-compound="ranibizumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="ranibizumab" model-id="Ranibizumab_Xu2013_reference" status="needs_review" stale="false" population="patients with neovascular age-related macular degeneration" measured-compound="ranibizumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Xu L, Lu T, Tuomi L, Jumbe N, Lu J, Eppler S et al. Pharmacokinetics of ranibizumab in patients with neovascular age-related macular degeneration: a population approach. Investigative ophthalmology & visual science 54(3):1616–1624 (2013).
@@ -23,27 +23,24 @@ Xu L, Lu T, Tuomi L, Jumbe N, Lu J, Eppler S et al. Pharmacokinetics of ranibizu
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab auc_ratio_ranibizumab cl_ranibizumab v_ranibizumab kabs_ranibizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab auc_ratio_ranibizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | VITREOUS ELIMINATION HALF-LIFE (T1/2) | t1/2z | 9 | DAYS |
 | SYSTEMIC-TO-VITREOUS EXPOSURE RATIO | AUC ratio | 90000 | 1: 90,000 |
-| intravitreal clearance of | CL | 0.023 | mL/h |
-| vitreous volume | V | 4.0 | mL |
-| KA | kabs | 0.0528 | days−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Xu2013_reference/Ranibizumab_Xu2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +50,13 @@ Xu L, Lu T, Tuomi L, Jumbe N, Lu J, Eppler S et al. Pharmacokinetics of ranibizu
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Only clearance was extracted — no volume.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ranibizumab: t1/2z 9 DAYS, AUC ratio 9e+04 1: 90,000, CL 0.023 mL/h, V 4 mL, kabs 0.0528 days−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ranibizumab: t1/2z 9 DAYS, AUC ratio 9e+04 1: 90,000.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ranibizumab, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -67,9 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | VITREOUS ELIMINATION HALF-LIFE (T1/2) | `Q57` · t1/2z | 9 | DAYS | 7.776e+05 | s | d | llm (0.6) | Xu_2013:abstract |
 | SYSTEMIC-TO-VITREOUS EXPOSURE RATIO | `Q21` · AUC ratio | 90000 | 1: 90,000 |  |  | 1 | llm_corrected (0.6) | Xu_2013:abstract |
-| intravitreal clearance of | `Q22` · CL | 0.023 | mL/h | 6.389e-12 | m3/s | L/h | review_gapfill (0.7) | Del_2020:review |
-| vitreous volume | `Q61` · V | 4.0 | mL | 4e-06 | m3 | L | review_gapfill (0.7) | Crass_2025:review |
-| KA | `Q49` · kabs | 0.0528 | days−1 | 6.111e-07 | 1/s | 1/h | review_gapfill (0.7) | Crass_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,11 +78,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ranibizumab
 - molar mass: none found for 'ranibizumab' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Del_2020's review values (primary lacked it)
-- gap-filled Q61 (V) from Crass_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Crass_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Xu_2013_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -131,14 +122,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Del_2020:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Crass_2025:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Xu_2013:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Crass_2025:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.023 | ['Del_2020:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | fail | clearance within physiological range | 2.3e-05 L/h | ['Del_2020:review'] |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.004 L | ['Crass_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -150,9 +135,19 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -161,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Branibizumab%5D%20Ranibizumab_Xu2013_reference&body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Xu2013_reference%0APaper%3A%20Xu_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ranibizumab/Ranibizumab_Xu2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Branibizumab%5D%20Ranibizumab_Xu2013_reference&amp;body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Xu2013_reference%0APaper%3A%20Xu_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ranibizumab%2FRanibizumab_Xu2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:21 UTC</sub>

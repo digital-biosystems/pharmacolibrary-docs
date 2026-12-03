@@ -173,32 +173,15 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_modelica.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_fmi.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_fmi.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_matlab.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_matlab_simbio.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_sbml.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_cellml.zip" download>Sorafenib_Huh2021_parameter_estimates_relative_standard_erro_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic Modelling and Simulation to Determine the Optimal Dose of Nanoparticulated Sorafenib to the Reference Sorafenib. Pharmaceutics 13(5) (2021). [doi:10.3390/pharmaceutics13050629](https://doi.org/10.3390/pharmaceutics13050629)
-
-**This record:** Pharmacolibrary, model `Sorafenib_Huh2021_parameter_estimates_relative_standard_erro`. <https://pharmacolibrary.github.io/#/drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro>
-
-```bibtex
-@misc{pharmacolibrary_SorafenibHuh2021parameterestimatesrelativestandarderro,
-  title  = {{Pharmacolibrary model Sorafenib_Huh2021_parameter_estimates_relative_standard_erro}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro},
-  note   = {Parameters from doi:10.3390/pharmaceutics13050629},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -207,5 +190,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsorafenib%5D%20Sorafenib_Huh2021_parameter_estimates_relative_standard_erro&body=Drug%3A%20sorafenib%0ARecord%3A%20Sorafenib_Huh2021_parameter_estimates_relative_standard_erro%0APaper%3A%20Huh_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sorafenib/Sorafenib_Huh2021_parameter_estimates_relative_standard_erro%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsorafenib%5D%20Sorafenib_Huh2021_parameter_estimates_relative_standard_erro&amp;body=Drug%3A%20sorafenib%0ARecord%3A%20Sorafenib_Huh2021_parameter_estimates_relative_standard_erro%0APaper%3A%20Huh_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sorafenib%2FSorafenib_Huh2021_parameter_estimates_relative_standard_erro%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:09 UTC</sub>

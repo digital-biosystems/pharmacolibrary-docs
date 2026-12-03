@@ -1,7 +1,7 @@
 {
  "dose_source": "paper",
  "model_id": "Canakinumab_Chakraborty2012_population_mean_se_of_2",
- "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
   "central.C"
  ],
@@ -36,8 +36,7 @@
  },
  "parameters": {
   "Cl": 1.5856481481481484e-09,
-  "F": 0.9,
-  "Tlag": 0.0,
+  "F": 1.0,
   "VdPerKg": 4.714285714285714e-05,
   "VdpPerKg": 3.8714285714285715e-05,
   "adminCount": 1.0,
@@ -45,16 +44,15 @@
   "adminMass": 0.00014,
   "k12": 2.013888888888889e-09,
   "k21": 2.013888888888889e-09,
-  "ka": 0.00010555555555555555,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 44293.33629194169
+  "central.C": 660.0000000662083
  },
  "reference_peaks": {
-  "central.C": 0.03641221033258935
+  "central.C": 0.04241036410304509
  },
  "stop_time": 7257600.0,
- "template": "PK_2C_enteral",
- "template_fmu": "PK_2C_enteral.fmu"
+ "template": "PK_2C",
+ "template_fmu": "PK_2C.fmu"
 }

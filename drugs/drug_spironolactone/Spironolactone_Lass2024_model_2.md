@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03D&quot;,&quot;href&quot;:&quot;atc/C03D.md&quot;},{&quot;label&quot;:&quot;spironolactone&quot;,&quot;href&quot;:&quot;drugs/drug_spironolactone/&quot;},{&quot;label&quot;:&quot;Lass_2024 \u00b7 model_2&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Spironolactone_Zhou2010_reference&quot;,&quot;label&quot;:&quot;Zhou_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_spironolactone/Spironolactone_Zhou2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for spironolactone's elimination clearance; t3_param_coverage (+2 more).
+> model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="spironolactone" model-id="Spironolactone_Lass2024_model_2" status="model_quarantined" stale="false" population="infants with chronic heart failure, ascites and/or oedema" measured-compound="spironolactone" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -25,19 +24,18 @@ Lass J, Leroux S, Kõrgvee LT, Varendi H, Kipper K, Takkis K et al. Pharmacokine
 
 **Structure:** 1-compartment general linear model (non-mammillary edges) — template `PK_General_Linear`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_7_alphathiomethylspironolactone cl_7_alphathiomethylspironolactone kabs_spironolactone"></div>
+<div class="pk-prov-rows" hidden data-keys="v_7_alphathiomethylspironolactone cl_7_alphathiomethylspironolactone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | VTMS=VCAN | V | 103 | L |
 | CL_TMS | CL | 78 | L/h |
-| Ka (h -1 ) | kabs | 1.63 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_spironolactone/Spironolactone_Lass2024_model_2/Spironolactone_Lass2024_model_2_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Lass J, Leroux S, Kõrgvee LT, Varendi H, Kipper K, Takkis K et al. Pharmacokine
 
 ### Reviewer guidance
 
-**No value for spironolactone's elimination clearance; t3_param_coverage (+2 more).**
+**model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations (+1 more).**
 
-The model was built, but spironolactone's elimination clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — 7 alphathiomethylspironolactone: V 103 L, CL 78 L/h; spironolactone: kabs 1.63 h -1.
+None of the extracted parameters is spironolactone's own; they describe 7 alphathiomethylspironolactone. Extracted — 7 alphathiomethylspironolactone: V 103 L, CL 78 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has spironolactone → 7 alphathiomethylspironolactone (metabolism); spironolactone → canrenone (metabolism), the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 |---|---|---|---|---|---|---|---|---|
 | VTMS=VCAN | `Q61` · V | 103 | L | 0.103 | m3 | L | exact (1) | Lass_2024_table_3:row0:col2 |
 | CL_TMS | `Q22` · CL | 78 | L/h | 2.167e-05 | m3/s | L/h | exact (1) | Lass_2024_table_3:row1:col2 |
-| Ka (h -1 ) | `Q49` · kabs | 1.63 | h -1 | 0.0004528 | 1/s | 1/h | review_gapfill (0.7) | Zhou_2010:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,7 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - row roles (LLM): model_class=compartmental; 21/21 row label(s) assigned, 38 linked by role; re-tagged parent→7 alphathiomethylspironolactone ×22, parent→canrenone ×8
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Zhou_2010's review values (primary lacked it)
 
 **Extraction notes:**
 - final table tab_0: grid unusable → re-running vision table extraction for Lass_2024
@@ -138,7 +134,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Lass_2024_table_3:row1:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Zhou_2010:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Lass_2024_table_3:row0:col2'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 78 | ['Lass_2024_table_3:row1:col2'] |
 | C8_topology | pass |  |  |  |
@@ -151,7 +146,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
-| T3_param_coverage |  | fail | 3 scholar param(s) emitted or defaulted | 2 covered |  | neither emitted nor in defaulted[]: ['kabs'] |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_shared_parameters |  | pass | 2 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
@@ -192,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bspironolactone%5D%20Spironolactone_Lass2024_model_2&body=Drug%3A%20spironolactone%0ARecord%3A%20Spironolactone_Lass2024_model_2%0APaper%3A%20Lass_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_spironolactone/Spironolactone_Lass2024_model_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bspironolactone%5D%20Spironolactone_Lass2024_model_2&amp;body=Drug%3A%20spironolactone%0ARecord%3A%20Spironolactone_Lass2024_model_2%0APaper%3A%20Lass_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_spironolactone%2FSpironolactone_Lass2024_model_2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 18:46 UTC</sub>

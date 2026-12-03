@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01D&quot;,&quot;href&quot;:&quot;atc/C01D.md&quot;},{&quot;label&quot;:&quot;isosorbide dinitrate&quot;,&quot;href&quot;:&quot;drugs/drug_isosorbide_dinitrate/&quot;},{&quot;label&quot;:&quot;Taylor_1980 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IsosorbideDinitrate_Taylor1981_reference&quot;,&quot;label&quot;:&quot;Taylor_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;IsosorbideDinitrate_Jaruratanasirikul2020_reference&quot;,&quot;label&quot;:&quot;Jaruratanasirikul_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Jaruratanasirikul2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IsosorbideDinitrate_Taylor1981_reference&quot;,&quot;label&quot;:&quot;Taylor_1981_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1981_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="isosorbide dinitrate" model-id="IsosorbideDinitrate_Taylor1980_reference" status="needs_review" stale="false" population="normal human subjects" measured-compound="isosorbide dinitrate" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,18 +23,17 @@ Taylor T, Chasseaud LF, Doyle E, Darragh A, O'Kelly DA, Fitzgerald D. Pharmacoki
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_isosorbide_dinitrate v_isosorbide_dinitrate"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_isosorbide_dinitrate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | systemic clearances of drug after infusion | CL | 0.32 | l min-1 |
-| V | V | 30.3 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1980_reference/IsosorbideDinitrate_Taylor1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -50,9 +49,9 @@ Taylor T, Chasseaud LF, Doyle E, Darragh A, O'Kelly DA, Fitzgerald D. Pharmacoki
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Jaruratanasirikul_2020) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — isosorbide dinitrate: CL 0.32 l min-1, V 30.3 L.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — isosorbide dinitrate: CL 0.32 l min-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has isosorbide dinitrate, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -63,7 +62,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | systemic clearances of drug after infusion | `Q22` · CL | 0.32 | l min-1 | 5.333e-06 | m3/s | l/min | llm (0.6) | Taylor_1980:abstract, Taylor_1980:abstract |
-| V | `Q61` · V | 30.3 | L | 0.0303 | m3 | L | review_gapfill (0.7) | Jaruratanasirikul_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,7 +81,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q57 ('elimination half-life', value 10) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=isosorbide dinitrate
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Jaruratanasirikul_2020's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -128,11 +125,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Taylor_1980:abstract', 'Taylor_1980:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Taylor_1980:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Jaruratanasirikul_2020:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.32 | ['Taylor_1980:abstract', 'Taylor_1980:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 19.2 L/h | ['Taylor_1980:abstract', 'Taylor_1980:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 30.3 L | ['Jaruratanasirikul_2020:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -165,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisosorbide_dinitrate%5D%20IsosorbideDinitrate_Taylor1980_reference&body=Drug%3A%20isosorbide_dinitrate%0ARecord%3A%20IsosorbideDinitrate_Taylor1980_reference%0APaper%3A%20Taylor_1980%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_isosorbide_dinitrate/IsosorbideDinitrate_Taylor1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisosorbide_dinitrate%5D%20IsosorbideDinitrate_Taylor1980_reference&amp;body=Drug%3A%20isosorbide_dinitrate%0ARecord%3A%20IsosorbideDinitrate_Taylor1980_reference%0APaper%3A%20Taylor_1980%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isosorbide_dinitrate%2FIsosorbideDinitrate_Taylor1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 10:26 UTC</sub>

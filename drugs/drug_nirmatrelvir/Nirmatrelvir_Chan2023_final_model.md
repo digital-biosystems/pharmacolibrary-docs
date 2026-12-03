@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Nirmatrelvir&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/&quot;},{&quot;label&quot;:&quot;Chan_2023 \u00b7 final_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhu2023_reference&quot;,&quot;label&quot;:&quot;Zhu_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhu2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Lv2025_reference&quot;,&quot;label&quot;:&quot;Lv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Lv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zaryab2026_reference&quot;,&quot;label&quot;:&quot;Zaryab_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zaryab2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nirmatrelvir_Yang2024_reference&quot;,&quot;label&quot;:&quot;Yang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Yang2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nirmatrelvir_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/Nirmatrelvir_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Esmaeili_2024_V&quot;,&quot;label&quot;:&quot;Esmaeili_2024 \u00b7 V&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_nirmatrelvir/pd_Esmaeili_2024_V.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted, plus 3 covariate effects.  
+**Parameters:** 8 extracted, plus 3 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir v3_nirmatrelvir kabs_nirmatrelvir clnorm_nirmatrelvir nclcrpower_lt_nclcrbreakpoint_nirmatrelvir f1power_nirmatrelvir cl_ratio_nirmatrelvir fab_nirmatrelvir theta_q314_age_power_nirmatrelvir v_nirmatrelvir"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v2_nirmatrelvir q_nirmatrelvir v3_nirmatrelvir kabs_nirmatrelvir clnorm_nirmatrelvir nclcrpower_lt_nclcrbreakpoint_nirmatrelvir f1power_nirmatrelvir cl_ratio_nirmatrelvir fab_nirmatrelvir theta_q314_age_power_nirmatrelvir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -48,7 +48,6 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 | Effect of itraconazole on CL | CL_ratio | -0.308 |  |
 | Effect of 150‐mg tablet on F1 | Fab | -0.379 |  |
 | theta_q314_age_power | theta_q314_age_power | -0.425 |  |
-| Vd | V | 97.1 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model/Nirmatrelvir_Chan2023_final_model_provenance.json" list="off"></dbs-provenance></details>
 
@@ -66,7 +65,7 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 **CLnorm has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — nirmatrelvir: CL 9.09 L/h, V2 56.9 L, Q 1.28 L/h, V3 12.8 L, kabs 0.873 1/h, CLnorm 70.1, CL_ratio -0.308, Fab -0.379, … (+1).
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — nirmatrelvir: CL 9.09 L/h, V2 56.9 L, Q 1.28 L/h, V3 12.8 L, kabs 0.873 1/h, CLnorm 70.1, CL_ratio -0.308, Fab -0.379.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has nirmatrelvir/ritonavir, the second reading unknown; it also differs on 23 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -87,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Effect of itraconazole on CL | `Q31` · CL_ratio | -0.308 |  |  |  |  | llm_corrected (0.6) | psp413039-tbl-0003:row11:col1, psp413039-tbl-0003:row11:col2 |
 | Effect of 150‐mg tablet on F1 | `Q40` · Fab | -0.379 |  |  |  |  | llm_confirmed (0.6) | psp413039-tbl-0003:row12:col1, psp413039-tbl-0003:row12:col2 |
 | theta_q314_age_power | `Q900` · theta_q314_age_power | -0.425 |  |  |  |  |  | psp413039-tbl-0003:row13:col1, psp413039-tbl-0003:row13:col2 |
-| Vd | `Q61` · V | 97.1 | L | 0.0971 | m3 | L | review_gapfill (0.7) | Zaryab_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,7 +105,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=nirmatrelvir
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'final model' subgroup of Chan_2023 (paper reports 2 populations: final model, sir a run statistics)
-- gap-filled Q61 (V) from Zaryab_2026's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -170,14 +167,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row4:col1', 'psp413039-tbl-0003:row4:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['psp413039-tbl-0003:row6:col1', 'psp413039-tbl-0003:row6:col2'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Zaryab_2026:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp413039-tbl-0003:row3:col1', 'psp413039-tbl-0003:row3:col2'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['psp413039-tbl-0003:row5:col1', 'psp413039-tbl-0003:row5:col2'] |
 | C5_unit_missing_Q354 | fail | [length] ** 3 / [time] |  | ['psp413039-tbl-0003:row7:col1', 'psp413039-tbl-0003:row7:col2'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 9.09 | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 9.09 L/h | ['psp413039-tbl-0003:row2:col1', 'psp413039-tbl-0003:row2:col2'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 97.1 L | ['Zaryab_2026:review'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 56.9 L | ['psp413039-tbl-0003:row3:col1', 'psp413039-tbl-0003:row3:col2'] |
 
 <details class="legend">
@@ -211,5 +206,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Chan2023_final_model&body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Chan2023_final_model%0APaper%3A%20Chan_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_final_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Chan2023_final_model&amp;body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Chan2023_final_model%0APaper%3A%20Chan_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirmatrelvir%2FNirmatrelvir_Chan2023_final_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:40 UTC</sub>

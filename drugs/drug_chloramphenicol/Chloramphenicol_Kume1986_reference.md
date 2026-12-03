@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D06A&quot;,&quot;href&quot;:&quot;atc/D06A.md&quot;},{&quot;label&quot;:&quot;chloramphenicol&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/&quot;},{&quot;label&quot;:&quot;Kume_1986 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloramphenicol_Perucca1982_reference&quot;,&quot;label&quot;:&quot;Perucca_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Perucca1982_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_30_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_50_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Soback1986_reference&quot;,&quot;label&quot;:&quot;Soback_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Soback1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_30_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_30_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_30_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Chloramphenicol_Anadn1994_50_mg_kg&quot;,&quot;label&quot;:&quot;Anad\u00f3n_1994_50_mg_kg&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_chloramphenicol/Chloramphenicol_Anadn1994_50_mg_kg.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,19 +27,20 @@ Kume BB, Garg RC. Pharmacokinetics and bioavailability of chloramphenicol in nor
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_chloramphenicol cl_chloramphenicol v_f_chloramphenicol"></div>
+<div class="pk-prov-rows" hidden data-keys="v_chloramphenicol cl_chloramphenicol v_f_chloramphenicol tlag_chloramphenicol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | a volume of distribution | V | 2.217 | L/kg |
 | total body clearance | CL | 19.95 | ml/kg/min |
 | The mean apparent volume of distribution | V/F | 2.166 | /kg |
+| Amikacin in: Serum t lag | tlag | 0.0 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,7 +58,7 @@ Kume BB, Garg RC. Pharmacokinetics and bioavailability of chloramphenicol in nor
 
 **V/F has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (V/F), so that value has no SI equivalent. Extracted — chloramphenicol: V 2.22 L/kg, CL 19.9 ml/kg/min, V/F 2.17 /kg.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (V/F), so that value has no SI equivalent. Extracted — chloramphenicol: V 2.22 L/kg, CL 19.9 ml/kg/min, V/F 2.17 /kg, tlag 0 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of a volume of distribution: this record has 2.217, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -70,6 +71,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | a volume of distribution | `Q61` · V | 2.217 | L/kg | 0.1552 | m3 | L | boundary (0.8) | Kume_1986:other_prose |
 | total body clearance | `Q22` · CL | 19.95 | ml/kg/min | 2.327e-05 | m3/s | L/h | boundary (0.8) | Kume_1986:other_prose |
 | The mean apparent volume of distribution | `Q76` · V/F | 2.166 | /kg |  |  | /kg | boundary (0.8) | Kume_1986:other_prose |
+| Amikacin in: Serum t lag | `Q83` · tlag | 0.0 | h | 0 | s | h | review_gapfill (0.7) | Mayers_1991:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,6 +91,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 2C vs LLM 1C — review compartment count
 - status held at "Needs review" — not promoted
+- gap-filled Q83 (tlag) from Mayers_1991's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 1
@@ -131,6 +134,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kume_1986:other_prose'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Mayers_1991:review'] |
 | C5_unit_missing_Q76 | fail | [length] ** 3 | /kg | ['Kume_1986:other_prose'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -151,32 +155,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_modelica.zip" download>Chloramphenicol_Kume1986_reference_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_fmi.zip" download>Chloramphenicol_Kume1986_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_matlab.zip" download>Chloramphenicol_Kume1986_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_matlab_simbio.zip" download>Chloramphenicol_Kume1986_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_sbml.zip" download>Chloramphenicol_Kume1986_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference/Chloramphenicol_Kume1986_reference_cellml.zip" download>Chloramphenicol_Kume1986_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Kume BB, Garg RC. Pharmacokinetics and bioavailability of chloramphenicol in normal and febrile goats. Journal of veterinary pharmacology and therapeutics 9(3):254–263 (1986). [doi:10.1111/j.1365-2885.1986.tb00039.x](https://doi.org/10.1111/j.1365-2885.1986.tb00039.x)
-
-**This record:** Pharmacolibrary, model `Chloramphenicol_Kume1986_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference>
-
-```bibtex
-@misc{pharmacolibrary_ChloramphenicolKume1986reference,
-  title  = {{Pharmacolibrary model Chloramphenicol_Kume1986_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference},
-  note   = {Parameters from doi:10.1111/j.1365-2885.1986.tb00039.x},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -185,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchloramphenicol%5D%20Chloramphenicol_Kume1986_reference&body=Drug%3A%20chloramphenicol%0ARecord%3A%20Chloramphenicol_Kume1986_reference%0APaper%3A%20Kume_1986%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chloramphenicol/Chloramphenicol_Kume1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchloramphenicol%5D%20Chloramphenicol_Kume1986_reference&amp;body=Drug%3A%20chloramphenicol%0ARecord%3A%20Chloramphenicol_Kume1986_reference%0APaper%3A%20Kume_1986%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chloramphenicol%2FChloramphenicol_Kume1986_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 10:54 UTC</sub>

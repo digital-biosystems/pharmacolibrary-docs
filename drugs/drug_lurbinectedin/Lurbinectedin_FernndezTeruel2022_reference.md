@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;lurbinectedin&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/&quot;},{&quot;label&quot;:&quot;Fern\u00e1ndez-Teruel_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lurbinectedin_Fudio2021_reference&quot;,&quot;label&quot;:&quot;Fudio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2021_QTcF&quot;,&quot;label&quot;:&quot;Fudio_2021 \u00b7 \u0394QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2021_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2023_ORR&quot;,&quot;label&quot;:&quot;Fudio_2023 \u00b7 ORR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2023_ORR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lurbinectedin_Fudio2021_reference&quot;,&quot;label&quot;:&quot;Fudio_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/Lurbinectedin_Fudio2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2021_QTcF&quot;,&quot;label&quot;:&quot;Fudio_2021 \u00b7 \u0394QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2021_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Fudio_2023_ORR&quot;,&quot;label&quot;:&quot;Fudio_2023 \u00b7 ORR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_lurbinectedin/pd_Fudio_2023_ORR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -34,7 +34,7 @@ Fernández-Teruel C, Fudio S, Lubomirov R. Integrated exposure-response analysis
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
 | SlopeAUCu (ng·h/L) | AUC | 0.000873 | ng·h/L | 19.9 |
-| CLtot | CL | 11.2 | L/h |  |
+| total plasma clearance | CL | 11.2 | L/h |  |
 | volume of distribution | V | 347.7 | L |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lurbinectedin/Lurbinectedin_FernndezTeruel2022_reference/Lurbinectedin_FernndezTeruel2022_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -64,7 +64,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | RSE% | link | source |
 |---|---|---|---|---|---|---|---|---|---|
 | SlopeAUCu (ng·h/L) | `Q88` · AUC | 0.000873 | ng·h/L |  |  | (h·ng)/l | 19.9 | llm (0.6) | Tab1:row13:col1 |
-| CLtot | `Q22` · CL | 11.2 | L/h | 3.111e-06 | m3/s | L/h |  | review_gapfill (0.7) | Fernández-Teruel_2022:review |
+| total plasma clearance | `Q22` · CL | 11.2 | L/h | 3.111e-06 | m3/s | L/h |  | review_gapfill (0.7) | Fudio_2021:review |
 | volume of distribution | `Q61` · V | 347.7 | L | 0.3477 | m3 | L |  | review_gapfill (0.7) | Fudio_2021:review |
 
 <details class="legend">
@@ -84,7 +84,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped value-less row: 'Table 1. Parameter estimates and their uncertainty for the final ORR, G4 neutropenia and G ≥ 3 thrombocytopenia logistic regression models'
 - dropped value-less row: 'AAG α-1-acid glycoprotein, AUCtot total plasma area under the concentration–time curve, AUCu unbound plasma area under the concentration–time curve, BSA body surface area, Emax maximal response, EC50 half maximal effective concentration, G grade, ORR objective response rate, SE relative standard error'
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=lurbinectedin
-- gap-filled Q22 (CL) from Fernández-Teruel_2022's review values (primary lacked it)
+- gap-filled Q22 (CL) from Fudio_2021's review values (primary lacked it)
 - gap-filled Q61 (V) from Fudio_2021's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -119,15 +119,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 2 |  |
-| C0b_disposition_core | pass |  |  |  |
+| C0_has_structural_params | pass |  | 1 |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fernández-Teruel_2022:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fudio_2021:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Fudio_2021:review'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Tab1:row13:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.2 | ['Fernández-Teruel_2022:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 11.2 | ['Fudio_2021:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 11.2 L/h | ['Fernández-Teruel_2022:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 11.2 L/h | ['Fudio_2021:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 348 L | ['Fudio_2021:review'] |
 
 <details class="legend">
@@ -161,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blurbinectedin%5D%20Lurbinectedin_FernndezTeruel2022_reference&body=Drug%3A%20lurbinectedin%0ARecord%3A%20Lurbinectedin_FernndezTeruel2022_reference%0APaper%3A%20Fern%C3%A1ndez-Teruel_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lurbinectedin/Lurbinectedin_FernndezTeruel2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blurbinectedin%5D%20Lurbinectedin_FernndezTeruel2022_reference&amp;body=Drug%3A%20lurbinectedin%0ARecord%3A%20Lurbinectedin_FernndezTeruel2022_reference%0APaper%3A%20Fern%C3%A1ndez-Teruel_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lurbinectedin%2FLurbinectedin_FernndezTeruel2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 20:44 UTC</sub>

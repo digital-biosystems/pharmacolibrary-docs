@@ -40,7 +40,7 @@ Fritz AK, Benziger DP, Peterson JE, Park GB, Edelson J. Relative bioavailability
 | tmax, obs h | tmax | 1.74 | h |
 | Cmax,obs ng/mL | Cmax | 50.0 | ng/mL |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | CL | 0.035 | l.min−1 |
-| V | V | 6.35 | liters |
+| distribution volume | V | 0.6 | l.kg-1 |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
 
@@ -60,7 +60,7 @@ Fritz AK, Benziger DP, Peterson JE, Park GB, Edelson J. Relative bioavailability
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — paracetamol: tmax 1.74 h, Cmax 50 ng/mL, CL 0.035 l.min−1, V 6.35 liters, kabs 9.76 h -1, tlag 4.2 min.
+A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — paracetamol: tmax 1.74 h, Cmax 50 ng/mL, CL 0.035 l.min−1, V 0.6 l.kg-1, kabs 9.76 h -1, tlag 4.2 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pentazocine and acetaminophen, the second reading acetaminophen and pentazocine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +73,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | tmax, obs h | `Q56` · tmax | 1.74 | h | 6264 | s | h | llm_confirmed (0.6) | Fritz_1984_table_p3_1:row0:col1, Fritz_1984_table_p3_1:row1:col1, Fritz_1984_table_p3_1:row2:col1, Fritz_1984_table_p3_1:row3:col1, Fritz_1984_table_p3_1:row4:col1, Fritz_1984_table_p3_1:row5:col1, Fritz_1984_table_p3_1:row6:col1, Fritz_1984_table_p3_1:row7:col1, Fritz_1984_table_p3_1:row8:col1, Fritz_1984_table_p3_1:row9:col1, Fritz_1984_table_p3_1:row10:col1, Fritz_1984_table_p3_1:row11:col1, Fritz_1984_table_p3_1:row12:col1, Fritz_1984_table_p3_1:row13:col1, Fritz_1984_table_p3_1:row14:col1, Fritz_1984_table_p3_1:row15:col1, Fritz_1984_table_p3_1:row16:col1, Fritz_1984_table_p3_1:row17:col1, Fritz_1984_table_p3_1:row18:col1, Fritz_1984_table_p3_1:row19:col1, Fritz_1984_table_p3_1:row20:col1, Fritz_1984_table_p3_1:row21:col1, Fritz_1984_table_p3_1:row22:col1, Fritz_1984_table_p3_1:row23:col1, Fritz_1984_table_p3_1:row24:col1, Fritz_1984_table_p3_1:row25:col1, Fritz_1984_table_p3_1:row26:col1, Fritz_1984_table_p3_1:row27:col1, Fritz_1984_table_p3_1:row28:col1, Fritz_1984_table_p3_1:row29:col1, Fritz_1984_table_p3_1:row30:col1, Fritz_1984_table_p3_1:row31:col1 |
 | Cmax,obs ng/mL | `Q32` · Cmax | 50.0 | ng/mL |  |  | ng/mL | llm_confirmed (0.6) | Fritz_1984_table_p3_1:row0:col2, Fritz_1984_table_p3_1:row1:col2, Fritz_1984_table_p3_1:row2:col2, Fritz_1984_table_p3_1:row3:col2, Fritz_1984_table_p3_1:row4:col2, Fritz_1984_table_p3_1:row5:col2, Fritz_1984_table_p3_1:row6:col2, Fritz_1984_table_p3_1:row7:col2, Fritz_1984_table_p3_1:row8:col2, Fritz_1984_table_p3_1:row9:col2, Fritz_1984_table_p3_1:row10:col2, Fritz_1984_table_p3_1:row11:col2, Fritz_1984_table_p3_1:row12:col2, Fritz_1984_table_p3_1:row13:col2, Fritz_1984_table_p3_1:row14:col2, Fritz_1984_table_p3_1:row15:col2, Fritz_1984_table_p3_1:row16:col2, Fritz_1984_table_p3_1:row17:col2, Fritz_1984_table_p3_1:row18:col2, Fritz_1984_table_p3_1:row19:col2, Fritz_1984_table_p3_1:row20:col2, Fritz_1984_table_p3_1:row21:col2, Fritz_1984_table_p3_1:row22:col2, Fritz_1984_table_p3_1:row23:col2, Fritz_1984_table_p3_1:row24:col2, Fritz_1984_table_p3_1:row25:col2, Fritz_1984_table_p3_1:row26:col2, Fritz_1984_table_p3_1:row27:col2, Fritz_1984_table_p3_1:row28:col2, Fritz_1984_table_p3_1:row29:col2, Fritz_1984_table_p3_1:row30:col2, Fritz_1984_table_p3_1:row31:col2 |
 | former 27 weeks postmenstrual age with a postnatal age of 10 days | `Q22` · CL | 0.035 | l.min−1 | 5.833e-07 | m3/s | L/h | review_gapfill (0.7) | Allegaert_2014:review |
-| V | `Q61` · V | 6.35 | liters | 0.00635 | m3 | L | review_gapfill (0.7) | Albert_1984:review |
+| distribution volume | `Q61` · V | 0.6 | l.kg-1 | 0.042 | m3 | L | review_gapfill (0.7) | Allegaert_2014:review |
 | ka | `Q49` · kabs | 9.76 | h -1 | 0.002711 | 1/s | 1/h | review_gapfill (0.7) | Anderson_1998:review |
 | Tlag | `Q83` · tlag | 4.2 | min | 252 | s | h | review_gapfill (0.7) | Gibb_2008:review |
 
@@ -95,7 +95,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - gap-filled Q22 (CL) from Allegaert_2014's review values (primary lacked it)
-- gap-filled Q61 (V) from Albert_1984's review values (primary lacked it)
+- gap-filled Q61 (V) from Allegaert_2014's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Anderson_1998's review values (primary lacked it)
@@ -145,12 +145,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Fritz_1984_table_p3_1:row0:col2', 'Fritz_1984_table_p3_1:row1:col2', 'Fritz_1984_table_p3_1:row2:col2', 'Fritz_1984_table_p3_1:row3:col2', 'Fritz_1984_table_p3_1:row4:col2', 'Fritz_1984_table_p3_1:row5:col2', 'Fritz_1984_table_p3_1:row6:col2', 'Fritz_1984_table_p3_1:row7:col2', 'Fritz_1984_table_p3_1:row8:col2', 'Fritz_1984_table_p3_1:row9:col2', 'Fritz_1984_table_p3_1:row10:col2', 'Fritz_1984_table_p3_1:row11:col2', 'Fritz_1984_table_p3_1:row12:col2', 'Fritz_1984_table_p3_1:row13:col2', 'Fritz_1984_table_p3_1:row14:col2', 'Fritz_1984_table_p3_1:row15:col2', 'Fritz_1984_table_p3_1:row16:col2', 'Fritz_1984_table_p3_1:row17:col2', 'Fritz_1984_table_p3_1:row18:col2', 'Fritz_1984_table_p3_1:row19:col2', 'Fritz_1984_table_p3_1:row20:col2', 'Fritz_1984_table_p3_1:row21:col2', 'Fritz_1984_table_p3_1:row22:col2', 'Fritz_1984_table_p3_1:row23:col2', 'Fritz_1984_table_p3_1:row24:col2', 'Fritz_1984_table_p3_1:row25:col2', 'Fritz_1984_table_p3_1:row26:col2', 'Fritz_1984_table_p3_1:row27:col2', 'Fritz_1984_table_p3_1:row28:col2', 'Fritz_1984_table_p3_1:row29:col2', 'Fritz_1984_table_p3_1:row30:col2', 'Fritz_1984_table_p3_1:row31:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Anderson_1998:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Fritz_1984_table_p3_1:row0:col1', 'Fritz_1984_table_p3_1:row1:col1', 'Fritz_1984_table_p3_1:row2:col1', 'Fritz_1984_table_p3_1:row3:col1', 'Fritz_1984_table_p3_1:row4:col1', 'Fritz_1984_table_p3_1:row5:col1', 'Fritz_1984_table_p3_1:row6:col1', 'Fritz_1984_table_p3_1:row7:col1', 'Fritz_1984_table_p3_1:row8:col1', 'Fritz_1984_table_p3_1:row9:col1', 'Fritz_1984_table_p3_1:row10:col1', 'Fritz_1984_table_p3_1:row11:col1', 'Fritz_1984_table_p3_1:row12:col1', 'Fritz_1984_table_p3_1:row13:col1', 'Fritz_1984_table_p3_1:row14:col1', 'Fritz_1984_table_p3_1:row15:col1', 'Fritz_1984_table_p3_1:row16:col1', 'Fritz_1984_table_p3_1:row17:col1', 'Fritz_1984_table_p3_1:row18:col1', 'Fritz_1984_table_p3_1:row19:col1', 'Fritz_1984_table_p3_1:row20:col1', 'Fritz_1984_table_p3_1:row21:col1', 'Fritz_1984_table_p3_1:row22:col1', 'Fritz_1984_table_p3_1:row23:col1', 'Fritz_1984_table_p3_1:row24:col1', 'Fritz_1984_table_p3_1:row25:col1', 'Fritz_1984_table_p3_1:row26:col1', 'Fritz_1984_table_p3_1:row27:col1', 'Fritz_1984_table_p3_1:row28:col1', 'Fritz_1984_table_p3_1:row29:col1', 'Fritz_1984_table_p3_1:row30:col1', 'Fritz_1984_table_p3_1:row31:col1'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Albert_1984:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Allegaert_2014:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Gibb_2008:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.035 | ['Allegaert_2014:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.1 L/h | ['Allegaert_2014:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.35 L | ['Albert_1984:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Allegaert_2014:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Fritz1984_reference&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Fritz1984_reference%0APaper%3A%20Fritz_1984%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Fritz1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Fritz1984_reference&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Fritz1984_reference%0APaper%3A%20Fritz_1984%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Fritz1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:53 UTC</sub>

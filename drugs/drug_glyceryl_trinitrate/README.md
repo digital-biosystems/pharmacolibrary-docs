@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01D&quot;,&quot;href&quot;:&quot;atc/C01D.md&quot;},{&quot;label&quot;:&quot;glyceryl trinitrate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;GlycerylTrinitrate_ElNabarawy2019_reference&quot;,&quot;label&quot;:&quot;El-Nabarawy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_ElNabarawy2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;GlycerylTrinitrate_Kielbasa2019_reference&quot;,&quot;label&quot;:&quot;Kielbasa_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Kielbasa2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # glyceryl trinitrate
 
@@ -14,19 +13,11 @@ Glyceryl trinitrate is an organic nitrate and vasodilator used to treat cardiac 
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q162867](https://www.wikidata.org/wiki/Q162867), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
-## Start here
-
-> **El-Nabarawy_2019_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_ElNabarawy2019_reference.md?tab=Simulation) · [record](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_ElNabarawy2019_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [El-Nabarawy_2019_reference](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_ElNabarawy2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | El-Nabarawy NA et al., Assessment Of Spanlastic Vesicles Of Zo…, Drug design, development an… (2019) | [10.2147/DDDT.S220473](https://doi.org/10.2147/DDDT.S220473) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Kielbasa_2019_reference](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Kielbasa2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Kielbasa W et al., A new era for migraine: Pharmacokinetic…, Cephalalgia : an internatio… (2019) | [10.1177/0333102419840780](https://doi.org/10.1177/0333102419840780) |
-| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Lee_1990_reference](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Lee1990_reference.md) | — | general linear (no model) | 5 | Lee FW et al., Pharmacokinetics and pharmacodynamics o…, The Journal of pharmacology… (1990) | — |
+| <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Lee_1990_reference](drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Lee1990_reference.md) | — | general linear (no model) | 3 | Lee FW et al., Pharmacokinetics and pharmacodynamics o…, The Journal of pharmacology… (1990) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -60,13 +51,13 @@ Glyceryl trinitrate is an organic nitrate and vasodilator used to treat cardiac 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 10:09 | 6:32 | 1/2/0 | 1/0/0 | 0/0/2 | 227,598/8,380 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 3/9 | 9/0 | 0 |
+| 2026-10-06 10:09 | 6:32 | 0/1/0 | 1/0/0 | 0/0/2 | 227,598/8,380 | ollama / qwen3.8:27b-mtp-q8_0 | 9 | 3/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 241 matched, 118 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 3  ·  extracted 1  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -238,5 +229,5 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglyceryl_trinitrate%5D&body=Drug%3A%20glyceryl_trinitrate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glyceryl_trinitrate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 10:03 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglyceryl_trinitrate%5D&amp;body=Drug%3A%20glyceryl_trinitrate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glyceryl_trinitrate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-09-16 13:48 UTC</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for mycophenolic acid's clearance, absorption rate constant and absorption lag time; the covariate scenarios were not simulated (+2 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+2 more).
 
 <div class="pk-model-meta" hidden drug="mycophenolic acid" model-id="MycophenolicAcid_Heida2024_reference" status="model_quarantined" stale="false" population="pediatric kidney transplant patients" measured-compound="mycophenolic acid" parameterization="apparent" topology="2C"></div>
 
@@ -60,9 +60,9 @@ Heida A, Jager NGL, Aarnoutse RE, de Winter BCM, de Jong H, Keizer RJ et al. Mod
 
 ### Reviewer guidance
 
-**No value for mycophenolic acid's clearance, absorption rate constant and absorption lag time; the covariate scenarios were not simulated (+2 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+2 more).**
 
-The model was built, but mycophenolic acid's clearance, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — mycophenolic acid: V1/F 24.9 L, V2/F 1.59e+03 L, Q/F 36.2 L h−1.
+The base model was simulated, not the covariate effects the record defines. Extracted — mycophenolic acid: V1/F 24.9 L, V2/F 1.59e+03 L, Q/F 36.2 L h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mycophenolate mofetil, the second reading mycophenolate mofetil (MMF) / Cellcept; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -206,5 +206,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Heida2024_reference&body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Heida2024_reference%0APaper%3A%20Heida_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mycophenolic_acid/MycophenolicAcid_Heida2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmycophenolic_acid%5D%20MycophenolicAcid_Heida2024_reference&amp;body=Drug%3A%20mycophenolic_acid%0ARecord%3A%20MycophenolicAcid_Heida2024_reference%0APaper%3A%20Heida_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mycophenolic_acid%2FMycophenolicAcid_Heida2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 00:36 UTC</sub>

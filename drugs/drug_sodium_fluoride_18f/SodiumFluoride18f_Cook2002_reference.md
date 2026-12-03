@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; cL has no unit.
+> Only clearance was extracted — no volume; cL has no unit.
 
 <div class="pk-model-meta" hidden drug="sodium fluoride (18F)" model-id="SodiumFluoride18f_Cook2002_reference" status="needs_review" stale="false" population="patients with vertebral Paget&#39;s disease" measured-compound="sodium_fluoride_18f" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,18 +22,17 @@ Cook GJ, Blake GM, Marsden PK, Cronin B, Fogelman I. Quantification of skeletal 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_sodium_fluoride_18f v_sodium_fluoride_18f"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_sodium_fluoride_18f"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | plasma clearance to bone mineral (Ki; 1.03 x 10(-1) vs. | CL | 1.03 | ml/min per milliliter |
-| Vd | V | 61.8 | mL kg−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_fluoride_18f/SodiumFluoride18f_Cook2002_reference/SodiumFluoride18f_Cook2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -49,9 +48,9 @@ Cook GJ, Blake GM, Marsden PK, Cronin B, Fogelman I. Quantification of skeletal 
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; cL has no unit.**
+**Only clearance was extracted — no volume; cL has no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Preijers_2021) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sodium fluoride 18f: CL 1.03 ml/min per milliliter, V 61.8 mL kg−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sodium fluoride 18f: CL 1.03 ml/min per milliliter.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k1: this record has none, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -59,14 +58,13 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| plasma clearance to bone mineral (Ki; 1.03 x 10(-1) vs. | `Q22` · CL | 1.03 | ml/min per milliliter |  |  | ml/(min·perml) | llm_confirmed (0.6) | Cook_2002:abstract, Cook_2002:abstract |
-| Vd | `Q61` · V | 61.8 | mL kg−1 | 0.004326 | m3 | L | review_gapfill (0.7) | Preijers_2021:review |
+| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
+|---|---|---|---|---|---|---|
+| plasma clearance to bone mineral (Ki; 1.03 x 10(-1) vs. | `Q22` · CL | 1.03 | ml/min per milliliter | ml/(min·perml) | llm_confirmed (0.6) | Cook_2002:abstract, Cook_2002:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -79,7 +77,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Preijers_2021's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -119,11 +116,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Preijers_2021:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | ml/min per milliliter | ['Cook_2002:abstract', 'Cook_2002:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.03 | ['Cook_2002:abstract', 'Cook_2002:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 4.33 L | ['Preijers_2021:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -156,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_fluoride_18f%5D%20SodiumFluoride18f_Cook2002_reference&body=Drug%3A%20sodium_fluoride_18f%0ARecord%3A%20SodiumFluoride18f_Cook2002_reference%0APaper%3A%20Cook_2002%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_fluoride_18f/SodiumFluoride18f_Cook2002_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_fluoride_18f%5D%20SodiumFluoride18f_Cook2002_reference&amp;body=Drug%3A%20sodium_fluoride_18f%0ARecord%3A%20SodiumFluoride18f_Cook2002_reference%0APaper%3A%20Cook_2002%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_fluoride_18f%2FSodiumFluoride18f_Cook2002_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:32 UTC</sub>

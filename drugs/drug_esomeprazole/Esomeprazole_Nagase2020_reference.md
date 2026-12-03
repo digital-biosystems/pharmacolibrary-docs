@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;esomeprazole&quot;,&quot;href&quot;:&quot;drugs/drug_esomeprazole/&quot;},{&quot;label&quot;:&quot;Nagase_2020 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Esomeprazole_Chung2022_reference&quot;,&quot;label&quot;:&quot;Chung_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_esomeprazole/Esomeprazole_Chung2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,18 +22,17 @@ Nagase M, Shimada H, Nii M, Ueda S, Higashimori M, Ichikawa K et al. Population 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_esomeprazole kabs_esomeprazole"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_esomeprazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent clearance at 10-mg dose | CL/F | 17.32 | L/h |
-| K A | kabs | 0.95 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_esomeprazole/Esomeprazole_Nagase2020_reference/Esomeprazole_Nagase2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,7 +50,7 @@ Nagase M, Shimada H, Nii M, Ueda S, Higashimori M, Ichikawa K et al. Population 
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — esomeprazole: CL/F 17.3 L/h, kabs 0.95 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — esomeprazole: CL/F 17.3 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has esomeprazole, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -63,7 +61,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | apparent clearance at 10-mg dose | `Q27` · CL/F | 17.32 | L/h | 4.811e-06 | m3/s | l/h | llm_confirmed (0.6) | Nagase_2020:abstract, Nagase_2020:abstract, Nagase_2020:abstract |
-| K A | `Q49` · kabs | 0.95 | h−1 | 0.0002639 | 1/s | 1/h | review_gapfill (0.7) | Chung_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,7 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Chung_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Nagase_2020_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -117,7 +113,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Nagase_2020:abstract', 'Nagase_2020:abstract', 'Nagase_2020:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Chung_2022:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 17.3 L/h | ['Nagase_2020:abstract', 'Nagase_2020:abstract', 'Nagase_2020:abstract'] |
@@ -153,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Besomeprazole%5D%20Esomeprazole_Nagase2020_reference&body=Drug%3A%20esomeprazole%0ARecord%3A%20Esomeprazole_Nagase2020_reference%0APaper%3A%20Nagase_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_esomeprazole/Esomeprazole_Nagase2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Besomeprazole%5D%20Esomeprazole_Nagase2020_reference&amp;body=Drug%3A%20esomeprazole%0ARecord%3A%20Esomeprazole_Nagase2020_reference%0APaper%3A%20Nagase_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_esomeprazole%2FEsomeprazole_Nagase2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 08:49 UTC</sub>

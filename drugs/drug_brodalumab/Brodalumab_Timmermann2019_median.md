@@ -1,15 +1,14 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;brodalumab&quot;,&quot;href&quot;:&quot;drugs/drug_brodalumab/&quot;},{&quot;label&quot;:&quot;Timmermann_2019 \u00b7 median&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Brodalumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_brodalumab/Brodalumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # brodalumab — `Brodalumab_Timmermann2019_median`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This paper's disposition core is incomplete; aUCSS has no unit.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="brodalumab" model-id="Brodalumab_Timmermann2019_median" status="needs_review" stale="false" population="patients with moderate to severe plaque psoriasis" measured-compound="brodalumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="brodalumab" model-id="Brodalumab_Timmermann2019_median" status="rejected" stale="false" population="patients with moderate to severe plaque psoriasis" measured-compound="brodalumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with moderate to severe plaque psoriasis. Basic & clinical pharmacology & toxicology 125(1):16–25 (2019).
@@ -25,27 +24,25 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_brodalumab tmax_brodalumab aucss_brodalumab cl_brodalumab kabs_brodalumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_brodalumab tmax_brodalumab aucss_brodalumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | C max at week 1 dosing 210 mg Q2W+1 (µg/mL) | Cmax | 9.57 | µg/mL |
 | tmax at steady‐state dosing 210 mg Q2W+1 (d) | tmax | 4 | d |
 | AUCss dosing 210 mg Q2W+1 (µg d/mL) | AUCSS | 160 | µg d/mL |
-| CL | CL | 0.19 | L/day |
-| ka | kabs | 0.908 | day−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brodalumab/Brodalumab_Timmermann2019_median/Brodalumab_Timmermann2019_median_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.778). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.778). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +52,9 @@ Timmermann S, Hall A. Population pharmacokinetics of brodalumab in patients with
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; aUCSS has no unit.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Rodríguez-Fernández_2022) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Cmax and AUCSS), so that value has no SI equivalent. Extracted — brodalumab: Cmax 9.57 µg/mL, tmax 4 d, AUCSS 160 µg d/mL, CL 0.19 L/day, kabs 0.908 day−1.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (Cmax and AUCSS), so that value has no SI equivalent.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 0.19, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -70,8 +67,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | C max at week 1 dosing 210 mg Q2W+1 (µg/mL) | `Q32` · Cmax | 9.57 | µg/mL |  |  | µg/ml | llm (0.6) | Timmermann_2019_table_4:row0:col2 |
 | tmax at steady‐state dosing 210 mg Q2W+1 (d) | `Q56` · tmax | 4 | d | 3.456e+05 | s | d | llm_confirmed (0.6) | Timmermann_2019_table_4:row2:col2 |
 | AUCss dosing 210 mg Q2W+1 (µg d/mL) | `Q18` · AUCSS | 160 | µg d/mL |  |  | (d·µg)/ml | llm_confirmed (0.6) | Timmermann_2019_table_4:row3:col2 |
-| CL | `Q22` · CL | 0.19 | L/day | 2.199e-09 | m3/s | L/h | review_gapfill (0.7) | Rodríguez-Fernández_2022:review |
-| ka | `Q49` · kabs | 0.908 | day−1 | 1.051e-05 | 1/s | 1/h | review_gapfill (0.7) | Rodríguez-Fernández_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,10 +83,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - population split: 'median' subgroup of Timmermann_2019 (paper reports 3 populations: mean, median, value (rse%))
 - molar mass: none found for 'brodalumab' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Rodríguez-Fernández_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Rodríguez-Fernández_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Timmermann_2019_table_4:row2:col3 = '1‐6'
@@ -127,15 +120,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 3 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Rodríguez-Fernández_2022:review'] |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Timmermann_2019_table_4:row0:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Rodríguez-Fernández_2022:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Timmermann_2019_table_4:row2:col2'] |
 | C5_unit_missing_Q18 | fail | [mass] * [time] / [length] ** 3 | µg d/mL | ['Timmermann_2019_table_4:row3:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.19 | ['Rodríguez-Fernández_2022:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00792 L/h | ['Rodríguez-Fernández_2022:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -147,19 +136,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -168,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrodalumab%5D%20Brodalumab_Timmermann2019_median&body=Drug%3A%20brodalumab%0ARecord%3A%20Brodalumab_Timmermann2019_median%0APaper%3A%20Timmermann_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brodalumab/Brodalumab_Timmermann2019_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrodalumab%5D%20Brodalumab_Timmermann2019_median&amp;body=Drug%3A%20brodalumab%0ARecord%3A%20Brodalumab_Timmermann2019_median%0APaper%3A%20Timmermann_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brodalumab%2FBrodalumab_Timmermann2019_median%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:36 UTC</sub>

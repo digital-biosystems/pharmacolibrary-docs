@@ -5,9 +5,11 @@
 
 # lenvatinib — `Lenvatinib_Majid2024_reference`
 
-> ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
+> ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-<div class="pk-model-meta" hidden drug="lenvatinib" model-id="Lenvatinib_Majid2024_reference" status="not_simulated" stale="false" population="patients with cancer (RR-DTC, RCC, HCC)" measured-compound="lenvatinib" parameterization="apparent" topology="general_linear"></div>
+> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
+
+<div class="pk-model-meta" hidden drug="lenvatinib" model-id="Lenvatinib_Majid2024_reference" status="needs_review" stale="false" population="patients with cancer (RR-DTC, RCC, HCC)" measured-compound="lenvatinib" parameterization="apparent" topology="general_linear"></div>
 
 ## Citation
 Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Population pharmacokinetic-pharmacodynamic modeling of serum biomarkers as predictors of tumor dynamics following lenvatinib treatment in patients with radioiodine-refractory differentiated thyroid cancer (RR-DTC). CPT: pharmacometrics & systems pharmacology 13(6):954–969 (2024).
@@ -27,7 +29,7 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 **Availability:** Model available in **Models**; browser simulation unavailable.
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_lenvatinib v1_f_lenvatinib v2_f_lenvatinib v3_f_lenvatinib q_lenvatinib q2_lenvatinib kabs_lenvatinib d1_lenvatinib fab_lenvatinib cl_ratio_lenvatinib theta_cl_f_albumin_power_lenvatinib"></div>
 
@@ -53,7 +55,7 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75), qwen3.8-27b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75), qwen3.8-27b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +65,7 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 
 ### Reviewer guidance
 
-**The model was built but has not been simulated yet; the covariate scenarios were not simulated (+1 more).**
+**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
 
 The base model was simulated, not the covariate effects the record defines. Extracted — lenvatinib: CL/F 6.28 L/h, V1/F 46 L, V2/F 28.3 L, V3/F 30.9 L, Q 3.57 L/h, Q2 0.688 L/h, kabs 0.803 1/h, D1 1.27 h, … (+2).
 
@@ -95,6 +97,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 ## Departures & gaps
 
 **Deviations:**
+- `defaulted_parameters`: ['Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
 
 **Interpretation flags:**
@@ -187,6 +190,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=lenvatinib) | C_central |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
@@ -205,15 +209,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_modelica.zip" download>Lenvatinib_Majid2024_reference_modelica.zip</a> <span class="pk-size">(4.9 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_matlab.zip" download>Lenvatinib_Majid2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_matlab_simbio.zip" download>Lenvatinib_Majid2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_sbml.zip" download>Lenvatinib_Majid2024_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_cellml.zip" download>Lenvatinib_Majid2024_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_modelica.zip" download>Lenvatinib_Majid2024_reference_modelica.zip</a> <span class="pk-size">(5.1 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_matlab.zip" download>Lenvatinib_Majid2024_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_matlab_simbio.zip" download>Lenvatinib_Majid2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_sbml.zip" download>Lenvatinib_Majid2024_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference/Lenvatinib_Majid2024_reference_cellml.zip" download>Lenvatinib_Majid2024_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## How to cite
@@ -240,5 +245,5 @@ _Browser simulation unavailable: no shared WebAssembly template. The **Models** 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blenvatinib%5D%20Lenvatinib_Majid2024_reference&body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Majid2024_reference%0APaper%3A%20Majid_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenvatinib%5D%20Lenvatinib_Majid2024_reference&amp;body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Majid2024_reference%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenvatinib%2FLenvatinib_Majid2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:54 UTC</sub>

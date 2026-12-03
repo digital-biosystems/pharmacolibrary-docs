@@ -21,7 +21,7 @@ Valganciclovir is an antiviral nucleoside analogue prescribed for cytomegaloviru
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
 | valganciclovir | parent | 354.362 | C14H22N6O5 | DrugBank | [64147](https://pubchem.ncbi.nlm.nih.gov/compound/64147) | Czock_2002, Dvořáčková_2026, Itohara_2025 |
-| ganciclovir | metabolite | 255.23 | — | the paper | — | Czock_2002, Dvořáčková_2026, Itohara_2025 |
+| ganciclovir | metabolite | 255.234 | C9H13N5O4 | PubChem | [135398740](https://pubchem.ncbi.nlm.nih.gov/compound/135398740) | Czock_2002, Dvořáčková_2026, Itohara_2025 |
 
 ## popPK records
 
@@ -97,5 +97,5 @@ Valganciclovir is an antiviral nucleoside analogue prescribed for cytomegaloviru
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalganciclovir%5D&body=Drug%3A%20valganciclovir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_valganciclovir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalganciclovir%5D&amp;body=Drug%3A%20valganciclovir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_valganciclovir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 06:53 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;mefloquine&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/&quot;},{&quot;label&quot;:&quot;Simpson_1999 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_CherkaouiRbati2023_reference&quot;,&quot;label&quot;:&quot;Cherkaoui-Rbati_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_CherkaouiRbati2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only volume was extracted — no clearance; aUC has no unit.
+> This paper's disposition core is incomplete; aUC has no unit.
 
 <div class="pk-model-meta" hidden drug="mefloquine" model-id="Mefloquine_Simpson1999_reference" status="needs_review" stale="false" population="adults with acute falciparum malaria" measured-compound="mefloquine" parameterization="apparent" topology="1C"></div>
 
@@ -22,19 +22,21 @@ Simpson JA, Price R, ter Kuile F, Teja-Isavatharm P, Nosten F, Chongsuphajaisidd
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auc_mefloquine v_f_mefloquine"></div>
+<div class="pk-prov-rows" hidden data-keys="auc_mefloquine v_f_mefloquine cl_f_mefloquine kabs_mefloquine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | AUC(0-infinity) | AUC | 50 |  |
 | V/F | V/F | 8.14 | L/kg |
+| CL/F (L/h) [Dihydroartemisinin GMR (90 % CI)] | CL/F | 1.0 | L/h |
+| absorption rate constant | kabs | 0.28 | h⁻¹ |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Simpson1999_reference/Mefloquine_Simpson1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -50,9 +52,9 @@ Simpson JA, Price R, ter Kuile F, Teja-Isavatharm P, Nosten F, Chongsuphajaisidd
 
 ### Reviewer guidance
 
-**Only volume was extracted — no clearance; aUC has no unit.**
+**This paper's disposition core is incomplete; aUC has no unit.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — mefloquine: AUC 50, V/F 8.14 L/kg.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Mim_2026, Rattanapunya_2015) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — mefloquine: AUC 50, V/F 8.14 L/kg, CL/F 1 L/h, kabs 0.28 h⁻¹.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent volume of distribution (v/f) - split doses monotherapy: this record has none, the second reading 8.14; it also differs on 2 more fields. That field does not shape the model.
 
@@ -64,6 +66,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | AUC(0-infinity) | `Q88` · AUC | 50 |  |  |  |  | exact (1) | Simpson_1999:abstract, Simpson_1999:abstract, Simpson_1999:abstract, Simpson_1999:abstract |
 | V/F | `Q76` · V/F | 8.14 | L/kg | 0.5698 | m3 | l/kg | exact (1) | Simpson_1999:abstract, Simpson_1999:abstract |
+| CL/F (L/h) [Dihydroartemisinin GMR (90 % CI)] | `Q27` · CL/F | 1.0 | L/h | 2.778e-07 | m3/s | L/h | review_gapfill (0.7) | Rattanapunya_2015:review |
+| absorption rate constant | `Q49` · kabs | 0.28 | h⁻¹ | 7.778e-05 | 1/s | 1/h | review_gapfill (0.7) | Mim_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -76,6 +80,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped unlinked row (NIL): 'mefloquine dose' — extend the ontology if this is a real PK parameter (source ['Simpson_1999:abstract'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=mefloquine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q27 (CL/F) from Rattanapunya_2015's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Mim_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Simpson_1999_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -112,10 +120,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Rattanapunya_2015:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Mim_2026:review'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Simpson_1999:abstract', 'Simpson_1999:abstract'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 |  | ['Simpson_1999:abstract', 'Simpson_1999:abstract', 'Simpson_1999:abstract', 'Simpson_1999:abstract'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 1 L/h | ['Rattanapunya_2015:review'] |
 | C9_phys_window_Q76 | pass | volume within physiological range | 570 L | ['Simpson_1999:abstract', 'Simpson_1999:abstract'] |
 
 <details class="legend">
@@ -149,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmefloquine%5D%20Mefloquine_Simpson1999_reference&body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Simpson1999_reference%0APaper%3A%20Simpson_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mefloquine/Mefloquine_Simpson1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmefloquine%5D%20Mefloquine_Simpson1999_reference&amp;body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Simpson1999_reference%0APaper%3A%20Simpson_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mefloquine%2FMefloquine_Simpson1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 00:55 UTC</sub>

@@ -12,19 +12,19 @@ The data are published on Zenodo, release 26.11.
 
 The numbers the Zenodo record states, counted by the same code as the website's (see [About](#/pipeline) for the definitions and the live numbers). The dataset holds the drugs only; the toxins and the Modelica library are not in it.
 
-| Research dataset 26.11 (snapshot 2026-11-30, drugs only) | Count |
+| Research dataset 26.11 (snapshot 2026-12-03, drugs only) | Count |
 |---|---:|
-| Drugs with a counted record | 1,784 |
-| popPK records | 3,613 |
-| PD records | 5,297 |
+| Drugs with a counted record | 1,773 |
+| popPK records | 3,448 |
+| PD records | 5,319 |
 | PGx records | 569 |
-| Papers behind them (distinct DOI) | 5,505 |
-| Parameter values of these records | 26,213 |
-| popPK records rejected | 3,214 |
-| PD records rejected | 965 |
+| Papers behind them (distinct DOI) | 5,407 |
+| Parameter values of these records | 25,504 |
+| popPK records rejected | 2,720 |
+| PD records rejected | 959 |
 | PGx records rejected | 15 |
-| Generated models (Modelica) | 3,226 |
-| Drugs with a generated model | 874 |
+| Generated models (Modelica) | 2,602 |
+| Drugs with a generated model | 767 |
 
 Cite the research dataset. The two source corpora are its supplements: each file keeps the licence of its paper, listed in `ATTRIBUTIONS.csv` and `MANIFEST.csv`. The non-commercial corpus is for non-commercial use only.
 

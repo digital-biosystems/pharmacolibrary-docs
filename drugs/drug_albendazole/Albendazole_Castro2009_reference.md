@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P02C&quot;,&quot;href&quot;:&quot;atc/P02C.md&quot;},{&quot;label&quot;:&quot;albendazole&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/&quot;},{&quot;label&quot;:&quot;Castro_2009 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Albendazole_Algorta2022_reference&quot;,&quot;label&quot;:&quot;Algorta_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Algorta2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Albendazole_Chhonker2023_reference&quot;,&quot;label&quot;:&quot;Chhonker_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Chhonker2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Albendazole_Formentini2001_reference&quot;,&quot;label&quot;:&quot;Formentini_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Formentini2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Albendazole_Fimbo2023_reference&quot;,&quot;label&quot;:&quot;Fimbo_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Fimbo2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Albendazole_Algorta2022_reference&quot;,&quot;label&quot;:&quot;Algorta_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Algorta2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Albendazole_Castro2009_reference&quot;,&quot;label&quot;:&quot;Castro_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Castro2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Albendazole_Formentini2001_reference&quot;,&quot;label&quot;:&quot;Formentini_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_albendazole/Albendazole_Formentini2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for albendazole's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations (+1 more).
+> Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
-<div class="pk-model-meta" hidden drug="albendazole" model-id="Albendazole_Castro2009_reference" status="model_quarantined" stale="false" population="patients with neurocysticercosis" measured-compound="albendazole sulfoxide" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="albendazole" model-id="Albendazole_Castro2009_reference" status="needs_review" stale="false" population="patients with neurocysticercosis" measured-compound="albendazole sulfoxide" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Castro N, Márquez-Caraveo C, Brundage RC, González-Esquivel D, Suárez AM, Góngora F et al. Population pharmacokinetics of albendazole in patients with neurocysticercosis. International journal of clinical pharmacology and therapeutics 47(11):679–685 (2009).
@@ -23,19 +23,23 @@ Castro N, Márquez-Caraveo C, Brundage RC, González-Esquivel D, Suárez AM, Gó
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CLm/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Parameterization:** CL/F, CLm/F, V/F, Vm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 4 extracted.  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference.svg" alt="Albendazole_Castro2009_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clm_f_albendazole_sulfoxide vm_f_albendazole_sulfoxide"></div>
+<div class="pk-prov-rows" hidden data-keys="clm_f_albendazole_sulfoxide vm_f_albendazole_sulfoxide cl_f_albendazole_sulfoxide v_f_albendazole_sulfoxide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CLm/F | 51.6 | l/h |
 | V/F | Vm/F | 4560 | l |
+| Ivermectin H2B1a Cl/F (L/h) | CL/F | 14.27 | L/h |
+| Ivermectin H2B1a V/F (L) | V/F | 881.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +55,9 @@ Castro N, Márquez-Caraveo C, Brundage RC, González-Esquivel D, Suárez AM, Gó
 
 ### Reviewer guidance
 
-**No value for albendazole's clearance, volume of distribution, absorption rate constant and absorption lag time; t6_deviations (+1 more).**
+**Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
-The model was built, but albendazole's clearance, volume of distribution, absorption rate constant and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — albendazole: CLm/F 51.6 l/h, Vm/F 4.56e+03 l.
+These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — albendazole: CLm/F 51.6 l/h, Vm/F 4.56e+03 l; albendazole sulfoxide: CL/F 14.3 L/h, V/F 881 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has albendazole sulfoxide, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,6 +69,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 |---|---|---|---|---|---|---|---|---|
 | CL/F | `Q351` · CLm/F | 51.6 | l/h | 1.433e-05 | m3/s | l/h | exact (1) | Castro_2009:abstract |
 | V/F | `Q367` · Vm/F | 4560 | l | 4.56 | m3 | l | exact (1) | Castro_2009:abstract |
+| Ivermectin H2B1a Cl/F (L/h) | `Q27` · CL/F | 14.27 | L/h | 3.964e-06 | m3/s | L/h | review_gapfill (0.7) | Algorta_2022:review |
+| Ivermectin H2B1a V/F (L) | `Q76` · V/F | 881.0 | L | 0.881 | m3 | L | review_gapfill (0.7) | Algorta_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -72,6 +78,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 </details>
 
 ## Departures & gaps
+
+**Deviations:**
+- `defaulted_parameters`: ['ka', 'Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
+- `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): '30 mg/kg/day' — extend the ontology if this is a real PK parameter (source ['Castro_2009:abstract'])
@@ -83,6 +95,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
 - row roles (LLM): model_class=noncompartmental; 6/6 row label(s) assigned, 2 linked by role; re-tagged albendazole sulfoxide→parent ×5
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q27 (CL/F) from Algorta_2022's review values (primary lacked it)
+- gap-filled Q76 (V/F) from Algorta_2022's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Castro_2009_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -121,10 +137,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Algorta_2022:review'] |
 | C5_dimension_Q351 | pass | [length] ** 3 / [time] |  | ['Castro_2009:abstract'] |
 | C5_dimension_Q367 | pass | [length] ** 3 |  | ['Castro_2009:abstract'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Algorta_2022:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 14.3 L/h | ['Algorta_2022:review'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 881 L | ['Algorta_2022:review'] |
 
 **Reviewer per-scenario checks:**
 
@@ -134,7 +154,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable | pass | C_central (measured=albendazole sulfoxide) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | skipped |  |  |  | no structural disposition parameters in record |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.5 (5 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.5 | cross-check contradicted by a second reader: verdict disputed; agreement 0.5 (5 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
@@ -154,14 +174,39 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_modelica.zip" download>Albendazole_Castro2009_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_fmi.zip" download>Albendazole_Castro2009_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_matlab.zip" download>Albendazole_Castro2009_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_matlab_simbio.zip" download>Albendazole_Castro2009_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_sbml.zip" download>Albendazole_Castro2009_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_cellml.zip" download>Albendazole_Castro2009_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_fmi.zip" download>Albendazole_Castro2009_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_matlab.zip" download>Albendazole_Castro2009_reference_matlab.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_matlab_simbio.zip" download>Albendazole_Castro2009_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_sbml.zip" download>Albendazole_Castro2009_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_cellml.zip" download>Albendazole_Castro2009_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.2813 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.0004 | kg |
+| input | model | `Cl` | 3.964e-06 | m3/s |
+| input | model | `VdPerKg` | 0.01259 | m3/kg |
+| input | model | `ka` | 0.0001389 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
 ## How to cite
 
@@ -181,10 +226,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 400 mg, single dose, first-order absorption (ka 0.5 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 400 mg oral (P02CA03) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_albendazole/Albendazole_Castro2009_reference/Albendazole_Castro2009_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Albendazole_Castro2009_reference_params.json` · controls `Albendazole_Castro2009_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balbendazole%5D%20Albendazole_Castro2009_reference&body=Drug%3A%20albendazole%0ARecord%3A%20Albendazole_Castro2009_reference%0APaper%3A%20Castro_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_albendazole/Albendazole_Castro2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balbendazole%5D%20Albendazole_Castro2009_reference&amp;body=Drug%3A%20albendazole%0ARecord%3A%20Albendazole_Castro2009_reference%0APaper%3A%20Castro_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_albendazole%2FAlbendazole_Castro2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 17:26 UTC</sub>

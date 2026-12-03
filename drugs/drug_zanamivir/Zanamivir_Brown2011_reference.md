@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;zanamivir&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/&quot;},{&quot;label&quot;:&quot;Brown_2011 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Wollacott2016_reference&quot;,&quot;label&quot;:&quot;Wollacott_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Wollacott2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zanamivir_Zuo2020_base&quot;,&quot;label&quot;:&quot;Zuo_2020_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_base.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zanamivir_Zuo2020_final&quot;,&quot;label&quot;:&quot;Zuo_2020_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zanamivir/Zanamivir_Zuo2020_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="zanamivir" model-id="Zanamivir_Brown2011_reference" status="needs_review" stale="false" population="hollow-fiber infection model system" measured-compound="zanamivir" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,19 +25,17 @@ Brown AN, Bulitta JB, McSharry JJ, Weng Q, Adams JR, Kulawy R et al. Effect of h
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_zanamivir cl_zanamivir v_zanamivir"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_zanamivir"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 2.5 | h |
-| CL 2 mg/kg | CL | 14.1 | mL/h |
-| Vd 2 mg/kg | V | 5089.0 | mL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zanamivir/Zanamivir_Brown2011_reference/Zanamivir_Brown2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Brown AN, Bulitta JB, McSharry JJ, Weng Q, Adams JR, Kulawy R et al. Effect of h
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Wollacott_2016) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — zanamivir: t1/2z 2.5 h, CL 14.1 mL/h, V 5.09e+03 mL.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — zanamivir: t1/2z 2.5 h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of auc: this record has none, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
@@ -66,8 +64,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | half-life | `Q57` · t1/2z | 2.5 | h | 9000 | s | h | llm (0.6) | Brown_2011:abstract, Brown_2011:abstract |
-| CL 2 mg/kg | `Q22` · CL | 14.1 | mL/h | 3.917e-09 | m3/s | L/h | review_gapfill (0.7) | Wollacott_2016:review |
-| Vd 2 mg/kg | `Q61` · V | 5089.0 | mL | 0.005089 | m3 | L | review_gapfill (0.7) | Wollacott_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,8 +75,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=zanamivir
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Wollacott_2016's review values (primary lacked it)
-- gap-filled Q61 (V) from Wollacott_2016's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -120,13 +114,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Wollacott_2016:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Brown_2011:abstract', 'Brown_2011:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Wollacott_2016:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 14.1 | ['Wollacott_2016:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0141 L/h | ['Wollacott_2016:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 5.09 L | ['Wollacott_2016:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzanamivir%5D%20Zanamivir_Brown2011_reference&body=Drug%3A%20zanamivir%0ARecord%3A%20Zanamivir_Brown2011_reference%0APaper%3A%20Brown_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zanamivir/Zanamivir_Brown2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzanamivir%5D%20Zanamivir_Brown2011_reference&amp;body=Drug%3A%20zanamivir%0ARecord%3A%20Zanamivir_Brown2011_reference%0APaper%3A%20Brown_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zanamivir%2FZanamivir_Brown2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 06:05 UTC</sub>

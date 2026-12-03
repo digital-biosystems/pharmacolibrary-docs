@@ -112,15 +112,16 @@ Primary extraction: `openai:gpt-6-luna`; retained regardless of cross-check verd
 ## Model downloads
 
 <div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_modelica.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_matlab.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_matlab.zip</a> <span class="pk-size">(3.9 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_sbml.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_cellml.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_cellml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_modelica.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_modelica.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_matlab.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_sbml.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ibrutinib/Ibrutinib_Ibrahim2023_PD_sbp/Ibrutinib_Ibrahim2023_PD_sbp_cellml.zip" download>Ibrutinib_Ibrahim2023_PD_sbp_cellml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-12-01).</p>
 </div></div>
 
 ## How to cite
@@ -144,5 +145,5 @@ _Browser simulation unavailable: this PD model family has no browser template ye
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bibrutinib%5D%20pd_Ibrahim_2023_sBP&body=Drug%3A%20ibrutinib%0ARecord%3A%20pd_Ibrahim_2023_sBP%0APaper%3A%20Ibrahim_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ibrutinib/pd_Ibrahim_2023_sBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibrutinib%5D%20pd_Ibrahim_2023_sBP&amp;body=Drug%3A%20ibrutinib%0ARecord%3A%20pd_Ibrahim_2023_sBP%0APaper%3A%20Ibrahim_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ibrutinib%2Fpd_Ibrahim_2023_sBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [ibrutinib](drugs/drug_ibrutinib/)</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;ziprasidone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ziprasidone_Bao2024_reference&quot;,&quot;label&quot;:&quot;Bao_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Huang2021_reference&quot;,&quot;label&quot;:&quot;Huang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Huang2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Li2018_reference&quot;,&quot;label&quot;:&quot;Li_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Li2018_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ziprasidone_Bao2024_reference&quot;,&quot;label&quot;:&quot;Bao_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ziprasidone_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ziprasidone
 
@@ -41,9 +41,6 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Bao_2024_reference](drugs/drug_ziprasidone/Ziprasidone_Bao2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Bao S et al., Ziprasidone population pharmacokinetics…, Naunyn-Schmiedeberg's archi… (2024) | [10.1007/s00210-024-03244-y](https://doi.org/10.1007/s00210-024-03244-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Li_2026_reference](drugs/drug_ziprasidone/Ziprasidone_Li2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Li X et al., Multi-objective optimization in populat…, Journal of pharmacokinetics… (2026) | [10.1007/s10928-026-10036-9](https://doi.org/10.1007/s10928-026-10036-9) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Huang_2021_reference](drugs/drug_ziprasidone/Ziprasidone_Huang2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Huang S et al., Modeling and Simulation for Individuali…, Drug design, development an… (2021) | [10.2147/dddt.s327506](https://doi.org/10.2147/dddt.s327506) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Li_2018_reference](drugs/drug_ziprasidone/Ziprasidone_Li2018_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Li A et al., Development of a population pharmacokin…, BMJ open (2018) | [10.1136/bmjopen-2017-020070](https://doi.org/10.1136/bmjopen-2017-020070) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Zhang_2024_reference](drugs/drug_ziprasidone/Ziprasidone_Zhang2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhang C et al., Effects of Aripiprazole on Olanzapine P…, Neuropsychiatric disease an… (2024) | [10.2147/ndt.s455183](https://doi.org/10.2147/ndt.s455183) |
 
 ## Pharmacodynamics (PD)
 
@@ -82,13 +79,13 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:23 | 0:06 | 2/3/0 | 4/0/0 | 0/0/4 | 3,533/164 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
+| 2026-11-24 07:23 | 0:06 | 2/0/0 | 4/0/0 | 0/0/4 | 3,533/164 | einfracz / qwen3.8-27b | 32 | 4/25 | 31/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 248 matched, 147 returned
 - **screened:** 3  ·  **relevant:** 1
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -327,5 +324,5 @@ It is taken orally or by intramuscular injection, with the injectable form used 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bziprasidone%5D&body=Drug%3A%20ziprasidone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ziprasidone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bziprasidone%5D&amp;body=Drug%3A%20ziprasidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ziprasidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 06:58 UTC</sub>

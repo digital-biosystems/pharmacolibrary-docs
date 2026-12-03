@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C10A&quot;,&quot;href&quot;:&quot;atc/C10A.md&quot;},{&quot;label&quot;:&quot;fenofibrate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenofibrate_Back2018_reference&quot;,&quot;label&quot;:&quot;Back_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fenofibrate/Fenofibrate_Back2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fenofibrate_Zhang2024_reference&quot;,&quot;label&quot;:&quot;Zhang_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fenofibrate/Fenofibrate_Zhang2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fenofibrate_Back2018_reference&quot;,&quot;label&quot;:&quot;Back_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fenofibrate/Fenofibrate_Back2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # fenofibrate
 
@@ -35,7 +35,6 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Back_2018_reference](drugs/drug_fenofibrate/Fenofibrate_Back2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Back HM et al., A mechanism-based pharmacokinetic model…, BMC pharmacology & toxicolo… (2018) | [10.1186/s40360-018-0194-5](https://doi.org/10.1186/s40360-018-0194-5) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Zhang_2024_reference](drugs/drug_fenofibrate/Fenofibrate_Zhang2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhang C et al., Drug-drug interaction and initial dosag…, Frontiers in psychiatry (2024) | [10.3389/fpsyt.2024.1377268](https://doi.org/10.3389/fpsyt.2024.1377268) |
 
 ## Pharmacodynamics (PD)
 
@@ -84,13 +83,13 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:09 | 50:41 | 1/1/0 | 1/0/0 | 0/0/17 | 974,531/76,242 | ollama / qwen3.8:27b-mtp-q8_0 | 58 | 10/41 | 54/4 | 0 |
+| 2026-10-07 11:09 | 50:41 | 1/0/0 | 1/0/0 | 0/0/17 | 974,531/76,242 | ollama / qwen3.8:27b-mtp-q8_0 | 58 | 10/41 | 54/4 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 258 matched, 151 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -203,5 +202,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfenofibrate%5D&body=Drug%3A%20fenofibrate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fenofibrate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfenofibrate%5D&amp;body=Drug%3A%20fenofibrate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fenofibrate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:36 UTC</sub>

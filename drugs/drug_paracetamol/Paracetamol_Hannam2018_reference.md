@@ -36,7 +36,7 @@ Hannam JA, Anderson BJ, Potts A. Acetaminophen, ibuprofen, and tramadol analgesi
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL ACET (L/h.70 kg -1 ) | CL | 13.2 | L/h.70 kg -1 |
-| V | V | 6.35 | liters |
+| distribution volume | V | 0.6 | l.kg-1 |
 | ka | kabs | 9.76 | h -1 |
 | Tlag | tlag | 4.2 | min |
 
@@ -56,7 +56,7 @@ Hannam JA, Anderson BJ, Potts A. Acetaminophen, ibuprofen, and tramadol analgesi
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Albert_1984, Anderson_1998, Gibb_2008) cannot stand in for this paper's evidence. None of the extracted parameters is paracetamol's own; they describe paracetamol, ibuprofen. Extracted — paracetamol, ibuprofen: CL 13.2 L/h.70 kg -1, V 6.35 liters, kabs 9.76 h -1, tlag 4.2 min.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Allegaert_2014, Anderson_1998, Gibb_2008) cannot stand in for this paper's evidence. None of the extracted parameters is paracetamol's own; they describe paracetamol, ibuprofen. Extracted — paracetamol, ibuprofen: CL 13.2 L/h.70 kg -1, V 0.6 l.kg-1, kabs 9.76 h -1, tlag 4.2 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has paracetamol, ibuprofen, the second reading paracetamol; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,7 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | CL ACET (L/h.70 kg -1 ) | `Q22` · CL | 13.2 | L/h.70 kg -1 | 3.667e-06 | m3/s | L/h | boundary (0.8) | Hannam_2018:other_prose |
-| V | `Q61` · V | 6.35 | liters | 0.00635 | m3 | L | review_gapfill (0.7) | Albert_1984:review |
+| distribution volume | `Q61` · V | 0.6 | l.kg-1 | 0.042 | m3 | L | review_gapfill (0.7) | Allegaert_2014:review |
 | ka | `Q49` · kabs | 9.76 | h -1 | 0.002711 | 1/s | 1/h | review_gapfill (0.7) | Anderson_1998:review |
 | Tlag | `Q83` · tlag | 4.2 | min | 252 | s | h | review_gapfill (0.7) | Gibb_2008:review |
 
@@ -86,7 +86,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'paracetamol, ibuprofen' — its concentrations stay mass-only
-- gap-filled Q61 (V) from Albert_1984's review values (primary lacked it)
+- gap-filled Q61 (V) from Allegaert_2014's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Anderson_1998's review values (primary lacked it)
@@ -128,19 +128,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | ratio | tol | source |
-|---|---|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 1 |  |  |  |
-| C0b_disposition_core | pass |  |  |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |  |  |
-| C1_half_life_beta | pass | 0.34 | 0.333 | 0.9794 | 0.25 | reported t½β |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Anderson_1998:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['Albert_1984:review'] |
-| C5_dimension_Q83 | pass | [time] |  |  |  | ['Gibb_2008:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 13.2 |  |  | ['Hannam_2018:other_prose'] |
-| C8_topology | pass |  |  |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 13.2 L/h |  |  | ['Hannam_2018:other_prose'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.35 L |  |  | ['Albert_1984:review'] |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Anderson_1998:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Allegaert_2014:review'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Gibb_2008:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 13.2 | ['Hannam_2018:other_prose'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 13.2 L/h | ['Hannam_2018:other_prose'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Allegaert_2014:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -173,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Hannam2018_reference&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Hannam2018_reference%0APaper%3A%20Hannam_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Hannam2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Hannam2018_reference&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Hannam2018_reference%0APaper%3A%20Hannam_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Hannam2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:59 UTC</sub>

@@ -80,5 +80,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bendoxifen%5D%20pd_Sanchez_Spitman_2020_RFSt&body=Drug%3A%20endoxifen%0ARecord%3A%20pd_Sanchez_Spitman_2020_RFSt%0APaper%3A%20Sanchez-Spitman_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_endoxifen/pd_Sanchez_Spitman_2020_RFSt%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bendoxifen%5D%20pd_Sanchez_Spitman_2020_RFSt&amp;body=Drug%3A%20endoxifen%0ARecord%3A%20pd_Sanchez_Spitman_2020_RFSt%0APaper%3A%20Sanchez-Spitman_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_endoxifen%2Fpd_Sanchez_Spitman_2020_RFSt%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Endoxifen](drugs/drug_endoxifen/)</sub>

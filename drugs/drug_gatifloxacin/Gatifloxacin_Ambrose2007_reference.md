@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;gatifloxacin&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/&quot;},{&quot;label&quot;:&quot;Ambrose_2007 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Wu2024_reference&quot;,&quot;label&quot;:&quot;Wu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Wu2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Gatifloxacin_Fu2024_reference&quot;,&quot;label&quot;:&quot;Fu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Fu2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Gatifloxacin_Peloquin2008_reference&quot;,&quot;label&quot;:&quot;Peloquin_2008_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/Gatifloxacin_Peloquin2008_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Tasso_2011_bactericidal_activity&quot;,&quot;label&quot;:&quot;Tasso_2011 \u00b7 bactericidal activity&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_gatifloxacin/pd_Tasso_2011_bactericidal_activity.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> No value for gatifloxacin's clearance; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="gatifloxacin" model-id="Gatifloxacin_Ambrose2007_reference" status="model_quarantined" stale="false" population="mice with B. anthracis infection" measured-compound="gatifloxacin" parameterization="apparent" topology="2C"></div>
 
@@ -25,13 +25,13 @@ Ambrose PG, Forrest A, Craig WA, Rubino CM, Bhavnani SM, Drusano GL et al. Pharm
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_f_gatifloxacin v2_f_gatifloxacin q_f_gatifloxacin tlag_gatifloxacin t1_2z_gatifloxacin kabs_gatifloxacin"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_f_gatifloxacin v2_f_gatifloxacin q_f_gatifloxacin tlag_gatifloxacin t1_2z_gatifloxacin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Ambrose PG, Forrest A, Craig WA, Rubino CM, Bhavnani SM, Drusano GL et al. Pharm
 | CL D /F | Q/F | 7.7 | L/h/kg |
 | t lag | tlag | 0.23 | h |
 | t 1/2 | t1/2z | 0.60 | h |
-| Ka,AM | kabs | 0.397 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gatifloxacin/Gatifloxacin_Ambrose2007_reference/Gatifloxacin_Ambrose2007_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +55,9 @@ Ambrose PG, Forrest A, Craig WA, Rubino CM, Bhavnani SM, Drusano GL et al. Pharm
 
 ### Reviewer guidance
 
-**No value for gatifloxacin's clearance; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations.**
 
-The model was built, but gatifloxacin's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — gatifloxacin: V1/F 0.2 L/kg, V2/F 1.6 L/kg, Q/F 7.7 L/h/kg, tlag 0.23 h, t1/2z 0.6 h, kabs 0.397 h−1.
+Extracted — gatifloxacin: V1/F 0.2 L/kg, V2/F 1.6 L/kg, Q/F 7.7 L/h/kg, tlag 0.23 h, t1/2z 0.6 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has gatifloxacin, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CL D /F | `Q69` · Q/F | 7.7 | L/h/kg | 0.0001497 | m3/s | L/h | space_fold (0.95) | Ambrose_2007_table_1:row4:col2 |
 | t lag | `Q83` · tlag | 0.23 | h | 828 | s | h | space_fold (0.95) | Ambrose_2007_table_1:row6:col2 |
 | t 1/2 | `Q57` · t1/2z | 0.60 | h | 2160 | s | h | space_fold (0.95) | Ambrose_2007_table_1:row7:col2 |
-| Ka,AM | `Q49` · kabs | 0.397 | h−1 | 0.0001103 | 1/s | 1/h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -104,7 +102,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - implicit units: 't lag' → h (from the popPK convention: 'Lag time (t lag) is a time parameter. The standard unit for time in pharmacokinetic modeling, especially when half-life ')
 - implicit units: 't 1/2' → h (from the paper text: "The text explicitly states: 'half-life was shorter in mice than in humans (2.7 versus 0.1 liter/h/kg and 0.6 versus 9 h,")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=gatifloxacin
-- gap-filled Q49 (kabs) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Ambrose_2007_table_1:row5:col2 = '2.7 11.0'
@@ -155,7 +152,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['Ambrose_2007_table_1:row2:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Ambrose_2007_table_1:row7:col2'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Ambrose_2007_table_1:row4:col2'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Ambrose_2007_table_1:row3:col2'] |
@@ -172,9 +168,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
 | X1_cross_check |  | skipped |  |  | no second reading of this record |
 | T1_cmax | reference | skipped |  |  | no simulated metric for this quantity (single reference sim) |
 | T1_t_half_terminal | reference | skipped | 0.6 |  | no simulated metric for this quantity (single reference sim) |
@@ -211,5 +207,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgatifloxacin%5D%20Gatifloxacin_Ambrose2007_reference&body=Drug%3A%20gatifloxacin%0ARecord%3A%20Gatifloxacin_Ambrose2007_reference%0APaper%3A%20Ambrose_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gatifloxacin/Gatifloxacin_Ambrose2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgatifloxacin%5D%20Gatifloxacin_Ambrose2007_reference&amp;body=Drug%3A%20gatifloxacin%0ARecord%3A%20Gatifloxacin_Ambrose2007_reference%0APaper%3A%20Ambrose_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gatifloxacin%2FGatifloxacin_Ambrose2007_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-13 12:12 UTC</sub>

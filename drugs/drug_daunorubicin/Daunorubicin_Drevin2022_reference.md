@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated. · molar_mass_missing:daunorubicinol: a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule">Needs review</span>
 
-> No value for daunorubicin's clearance; the covariate scenarios were not simulated (+6 more).
+> The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+5 more).
 
 <div class="pk-model-meta" hidden drug="daunorubicin" model-id="Daunorubicin_Drevin2022_reference" status="model_quarantined" stale="false" population="adults with acute myeloid leukaemia" measured-compound="daunorubicin and daunorubicinol" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -25,7 +25,7 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 
 ## Model
 
-**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
+**Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 9 extracted, plus 1 covariate effect.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -68,9 +68,9 @@ Drevin G, Briet M, Bazzoli C, Gyan E, Schmidt A, Dombret H et al. Daunorubicin a
 
 ### Reviewer guidance
 
-**No value for daunorubicin's clearance; the covariate scenarios were not simulated (+6 more).**
+**The covariate scenarios were not simulated; model_quarantined: core parameter(s) left to base-class default: Cl (+5 more).**
 
-The model was built, but daunorubicin's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. Extracted — daunorubicin and daunorubicinol: V1 21.1 L; daunorubicin: V2 1.45e+03 L, V3 323 L, Q 69.4 L/h, Q2 125 L/h; daunorubicinol: Q 591 L/h, V2 536 L, kfm 3.73 1/h, CL 41.3 L/h.
+The base model was simulated, not the covariate effects the record defines. Extracted — daunorubicin and daunorubicinol: V1 21.1 L; daunorubicin: V2 1.45e+03 L, V3 323 L, Q 69.4 L/h, Q2 125 L/h; daunorubicinol: Q 591 L/h, V2 536 L, kfm 3.73 1/h, CL 41.3 L/h.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which molecule was measured: this record has daunorubicin and daunorubicinol, the second reading daunorubicin; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -188,10 +188,10 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T3_metabolite_built[daunorubicinol] |  | fail | own V, CL and formation clearance &gt; 0 | {'V': 0, 'CL': 0, 'formation': 0} |  | daunorubicinol: V, CL, formation not set — the metabolite's compartment would be the template default |
 | T3_metabolite_output[daunorubicinol] |  | skipped |  |  |  | the simulation recorded no per-molecule outputs |
 | T3_molar_mass[daunorubicinol] |  | fail |  | {'MW': 0, 'MW_m1': 0} |  | a molar mass is missing: the model forms 1 mg of metabolite per mg of parent converted, not one molecule per molecule |
-| T3_param_coverage |  | fail | 7 scholar param(s) emitted or defaulted | 5 covered |  | neither emitted nor in defaulted[]: ['V2', 'V2'] |
+| T3_param_coverage |  | pass | 7 scholar param(s) emitted or defaulted | 7 covered |  | all structural parameters accounted for |
 | T3_rate_constant_conversion |  | pass | none (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_shared_parameters |  | pass | 7 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_1C |  | engineer template must match the scholar topology |
+| T3_topology_template |  | fail | parent_metabolite_central → PK_3M_9C* | PK_3C |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.045 (13 of 34 compared fields agree, 14 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, qwen3.8-27b) | 0.045 | cross-check contradicted by a second reader: verdict disputed; agreement 0.045 (13 of 34 compared fields agree, 14 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-oss-120b, qwen3.8-27b) |
 
@@ -226,5 +226,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaunorubicin%5D%20Daunorubicin_Drevin2022_reference&body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_Drevin2022_reference%0APaper%3A%20Drevin_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daunorubicin/Daunorubicin_Drevin2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaunorubicin%5D%20Daunorubicin_Drevin2022_reference&amp;body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_Drevin2022_reference%0APaper%3A%20Drevin_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daunorubicin%2FDaunorubicin_Drevin2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 16:52 UTC</sub>

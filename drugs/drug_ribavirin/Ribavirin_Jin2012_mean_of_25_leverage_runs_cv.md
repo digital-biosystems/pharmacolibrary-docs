@@ -84,6 +84,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=ribavirin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'mean of 25 leverage runs (% cv)' subgroup of Jin_2012 (paper reports 2 populations: mean of 25 leverage runs (% cv), population mean in final pk model)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table Jin_2012_table_p5_1: ambiguous_numeric_format
@@ -143,32 +145,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_modelica.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_fmi.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_fmi.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_matlab.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_matlab_simbio.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_sbml.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_cellml.zip" download>Ribavirin_Jin2012_mean_of_25_leverage_runs_cv_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Jin R, Fossler MJ, McHutchison JG, Howell CD, Dowling TC. Population pharmacokinetics and pharmacodynamics of ribavirin in patients with chronic hepatitis C genotype 1 infection. The AAPS journal 14(3):571–580 (2012). [doi:10.1208/s12248-012-9368-z](https://doi.org/10.1208/s12248-012-9368-z)
-
-**This record:** Pharmacolibrary, model `Ribavirin_Jin2012_mean_of_25_leverage_runs_cv`. <https://pharmacolibrary.github.io/#/drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv>
-
-```bibtex
-@misc{pharmacolibrary_RibavirinJin2012meanof25leveragerunscv,
-  title  = {{Pharmacolibrary model Ribavirin_Jin2012_mean_of_25_leverage_runs_cv}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv},
-  note   = {Parameters from doi:10.1208/s12248-012-9368-z},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -177,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bribavirin%5D%20Ribavirin_Jin2012_mean_of_25_leverage_runs_cv&body=Drug%3A%20ribavirin%0ARecord%3A%20Ribavirin_Jin2012_mean_of_25_leverage_runs_cv%0APaper%3A%20Jin_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ribavirin/Ribavirin_Jin2012_mean_of_25_leverage_runs_cv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bribavirin%5D%20Ribavirin_Jin2012_mean_of_25_leverage_runs_cv&amp;body=Drug%3A%20ribavirin%0ARecord%3A%20Ribavirin_Jin2012_mean_of_25_leverage_runs_cv%0APaper%3A%20Jin_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ribavirin%2FRibavirin_Jin2012_mean_of_25_leverage_runs_cv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:43 UTC</sub>

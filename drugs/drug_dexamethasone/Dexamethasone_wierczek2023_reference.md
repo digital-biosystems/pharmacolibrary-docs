@@ -36,7 +36,7 @@
 | label | parameter | value | unit |
 |---|---|---|---|
 | apparent weight‐normalized total apparent clearance (CL/F) value ... in patients with COVID‐19 | CL/F | 0.077 | L/h/kg |
-| K a | kabs | 0.773 | day -1 |
+| k a | kabs | 2.95 | h -1 |
 | t lag (h) | tlag | 0.29 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_wierczek2023_reference/Dexamethasone_wierczek2023_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -55,7 +55,7 @@
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — dexamethasone: CL/F 0.077 L/h/kg, kabs 0.773 day -1, tlag 0.29 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — dexamethasone: CL/F 0.077 L/h/kg, kabs 2.95 h -1, tlag 0.29 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dexamethasone, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +66,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | apparent weight‐normalized total apparent clearance (CL/F) value ... in patients with COVID‐19 | `Q27` · CL/F | 0.077 | L/h/kg | 1.497e-06 | m3/s | L/h | boundary (0.8) | Świerczek_2023:other_prose |
-| K a | `Q49` · kabs | 0.773 | day -1 | 8.947e-06 | 1/s | 1/h | review_gapfill (0.7) | Luo_2022:review |
+| k a | `Q49` · kabs | 2.95 | h -1 | 0.0008194 | 1/s | 1/h | review_gapfill (0.7) | Yu_2026:review |
 | t lag (h) | `Q83` · tlag | 0.29 | h | 1044 | s | h | review_gapfill (0.7) | Świerczek_2023:review |
 
 <details class="legend">
@@ -89,7 +89,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=dexamethasone
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Luo_2022's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Yu_2026's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Świerczek_2023's review values (primary lacked it)
 
 **Extraction notes:**
@@ -131,7 +131,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Świerczek_2023:other_prose'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Luo_2022:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yu_2026:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Świerczek_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -168,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexamethasone%5D%20Dexamethasone_wierczek2023_reference&body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_wierczek2023_reference%0APaper%3A%20%C5%9Awierczek_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dexamethasone/Dexamethasone_wierczek2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_wierczek2023_reference&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_wierczek2023_reference%0APaper%3A%20%C5%9Awierczek_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexamethasone%2FDexamethasone_wierczek2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 00:16 UTC</sub>

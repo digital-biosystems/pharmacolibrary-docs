@@ -23,21 +23,19 @@ Piana C, Zhao W, Adkison K, Burger D, Jacqz-Aigrain E, Danhof M et al. Covariate
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_lamivudine v_lamivudine auc_lamivudine kabs_lamivudine tlag_lamivudine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_lamivudine v_lamivudine auc_lamivudine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 16.5 | l h⁻¹ |
 | V | V | 46.0 | l |
 | AUC(0,12 h) children &lt;14 kg | AUC | 4.44 | mg l⁻¹ h |
-| Ka,AM | kabs | 0.397 | h−1 |
-| LAGAM | tlag | 0.825 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Piana2014_reference/Lamivudine_Piana2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +53,7 @@ Piana C, Zhao W, Adkison K, Burger D, Jacqz-Aigrain E, Danhof M et al. Covariate
 
 **AUC has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lamivudine: CL 16.5 l h⁻¹, V 46 l, AUC 4.44 mg l⁻¹ h, kabs 0.397 h−1, tlag 0.825 h.
+Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lamivudine: CL 16.5 l h⁻¹, V 46 l, AUC 4.44 mg l⁻¹ h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has none, the second reading 4.44; it also differs on 3 more fields. That field does not shape the model.
 
@@ -68,8 +66,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | CL | `Q22` · CL | 16.5 | l h⁻¹ | 4.583e-06 | m3/s | l/h | exact (1) | Piana_2014:abstract |
 | V | `Q61` · V | 46.0 | l | 0.046 | m3 | l | exact (1) | Piana_2014:abstract |
 | AUC(0,12 h) children &lt;14 kg | `Q88` · AUC | 4.44 | mg l⁻¹ h |  |  | mg/(h·l) | llm_confirmed (0.6) | Piana_2014:abstract |
-| Ka,AM | `Q49` · kabs | 0.397 | h−1 | 0.0001103 | 1/s | 1/h | review_gapfill (0.7) | Wang_2020:review |
-| LAGAM | `Q83` · tlag | 0.825 | h | 2970 | s | h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,8 +84,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Wang_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Piana_2014_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -128,9 +122,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Piana_2014:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Piana_2014:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 | mg l⁻¹ h | ['Piana_2014:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 16.5 | ['Piana_2014:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -168,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blamivudine%5D%20Lamivudine_Piana2014_reference&body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Piana2014_reference%0APaper%3A%20Piana_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lamivudine/Lamivudine_Piana2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Piana2014_reference&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Piana2014_reference%0APaper%3A%20Piana_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Piana2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 13:08 UTC</sub>

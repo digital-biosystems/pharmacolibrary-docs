@@ -24,13 +24,13 @@ Naik H, Tsai MC, Fiedler-Kelly J, Qiu P, Vakilynejad M. A Population Pharmacokin
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted, plus 5 covariate effects.  
+**Parameters:** 8 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vmax_peginesatide km_peginesatide v1_peginesatide kabs_peginesatide fab_peginesatide q_peginesatide v2_peginesatide theta_q319_bmi_power_peginesatide theta_q335_age_peginesatide theta_km_weight_power_peginesatide theta_q335_category_peginesatide theta_kabs_category_peginesatide"></div>
+<div class="pk-prov-rows" hidden data-keys="vmax_peginesatide km_peginesatide v1_peginesatide kabs_peginesatide fab_peginesatide q_peginesatide v2_peginesatide theta_q319_bmi_power_peginesatide theta_q335_age_peginesatide theta_km_weight_power_peginesatide theta_q335_category_peginesatide theta_kabs_category_peginesatide cl_peginesatide"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@ Naik H, Tsai MC, Fiedler-Kelly J, Qiu P, Vakilynejad M. A Population Pharmacokin
 | theta_km_weight_power | theta_km_weight_power | -0.190 |  | 25.5 |  |
 | theta_q335_category | theta_q335_category | 0.482 |  | 22.4 |  |
 | theta_kabs_category | theta_kabs_category | 0.00815 |  | 20.3 |  |
+| mean systemic clearance | CL | 0.5 | mL/hr•kg |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_peginesatide/Peginesatide_Naik2013_reference/Peginesatide_Naik2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,7 +64,7 @@ Naik H, Tsai MC, Fiedler-Kelly J, Qiu P, Vakilynejad M. A Population Pharmacokin
 
 **Vmax has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Km and Fab), so that value has no SI equivalent. Extracted — peginesatide: Vmax 44.7, Km 1.86e+03 ng/mL, V1 35.6 mL/kg, kabs 0.00869 1/hr, Fab 0.499 F1, Q 5.23 mL/kg/hr, V2 7.42 mL/kg.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Km and Fab), so that value has no SI equivalent. Extracted — peginesatide: Vmax 44.7, Km 1.86e+03 ng/mL, V1 35.6 mL/kg, kabs 0.00869 1/hr, Fab 0.499 F1, Q 5.23 mL/kg/hr, V2 7.42 mL/kg, CL 0.5 mL/hr•kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading peginesatide → hemoglobin (pharmacodynamic_stimulation); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -85,6 +86,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | theta_km_weight_power | `Q900` · theta_km_weight_power | -0.190 |  |  |  |  | 25.5 |  | pone-0066422-t006:row10:col1, pone-0066422-t006:row10:col2 |  |
 | theta_q335_category | `Q900` · theta_q335_category | 0.482 |  |  |  |  | 22.4 |  | pone-0066422-t006:row11:col1, pone-0066422-t006:row11:col2, pone-0066422-t006:row11:col3, pone-0066422-t006:row11:col4 |  |
 | theta_kabs_category | `Q900` · theta_kabs_category | 0.00815 |  |  |  |  | 20.3 |  | pone-0066422-t006:row13:col1, pone-0066422-t006:row13:col2, pone-0066422-t006:row13:col3, pone-0066422-t006:row13:col4 |  |
+| mean systemic clearance | `Q22` · CL | 0.5 | mL/hr•kg | 9.722e-09 | m3/s | L/h |  | review_gapfill (0.7) | Naik_2013:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,6 +109,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'peginesatide' — its concentrations stay mass-only
+- gap-filled Q22 (CL) from Naik_2013's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -150,17 +153,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 7 |  |
+| C0_has_structural_params | pass |  | 8 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['pone-0066422-t006:row2:col1', 'pone-0066422-t006:row2:col2', 'pone-0066422-t006:row2:col3', 'pone-0066422-t006:row2:col4'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Naik_2013:review'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pone-0066422-t006:row6:col1', 'pone-0066422-t006:row6:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['pone-0066422-t006:row4:col1', 'pone-0066422-t006:row4:col2', 'pone-0066422-t006:row4:col3', 'pone-0066422-t006:row4:col4'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['pone-0066422-t006:row3:col1', 'pone-0066422-t006:row3:col2', 'pone-0066422-t006:row3:col3', 'pone-0066422-t006:row3:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pone-0066422-t006:row7:col1', 'pone-0066422-t006:row7:col2', 'pone-0066422-t006:row7:col3', 'pone-0066422-t006:row7:col4'] |
 | C5_unit_missing_Q66 | fail | [mass] / [time] |  | ['pone-0066422-t006:row1:col1', 'pone-0066422-t006:row1:col2', 'pone-0066422-t006:row1:col3', 'pone-0066422-t006:row1:col4'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.5 | ['Naik_2013:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.035 L/h | ['Naik_2013:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 2.49 L | ['pone-0066422-t006:row3:col1', 'pone-0066422-t006:row3:col2', 'pone-0066422-t006:row3:col3', 'pone-0066422-t006:row3:col4'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 0.519 L | ['pone-0066422-t006:row7:col1', 'pone-0066422-t006:row7:col2', 'pone-0066422-t006:row7:col3', 'pone-0066422-t006:row7:col4'] |
 
@@ -195,5 +201,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpeginesatide%5D%20Peginesatide_Naik2013_reference&body=Drug%3A%20peginesatide%0ARecord%3A%20Peginesatide_Naik2013_reference%0APaper%3A%20Naik_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_peginesatide/Peginesatide_Naik2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpeginesatide%5D%20Peginesatide_Naik2013_reference&amp;body=Drug%3A%20peginesatide%0ARecord%3A%20Peginesatide_Naik2013_reference%0APaper%3A%20Naik_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_peginesatide%2FPeginesatide_Naik2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 21:32 UTC</sub>

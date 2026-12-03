@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">horse</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="phenylbutazone" model-id="Phenylbutazone_Lees1987_reference" status="needs_review" stale="false" population="horses" measured-compound="phenylbutazone" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,21 +24,18 @@ Lees P, Taylor JB, Maitho TE, Millar JD, Higgins AJ. Metabolism, excretion, phar
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_phenylbutazone t1_2_phenylbutazone v_phenylbutazone kabs_phenylbutazone tlag_phenylbutazone"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_phenylbutazone t1_2_phenylbutazone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | beta | kel | 0.13 | h-1 |
 | t1/2 beta | t1/2β | 5.46 | h |
-| Volume of distribution (reported by Welsh) | V | 117.3 | ml/kg |
-| k a | kabs | 1.32 | 1/h |
-| t lag | tlag | 0.45 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylbutazone/Phenylbutazone_Lees1987_reference/Phenylbutazone_Lees1987_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +51,9 @@ Lees P, Taylor JB, Maitho TE, Millar JD, Higgins AJ. Metabolism, excretion, phar
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Ekstrand_2026, Munn_2022) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenylbutazone: kel 0.13 h-1, t1/2β 5.46 h, V 117 ml/kg, kabs 1.32 1/h, tlag 0.45 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenylbutazone: kel 0.13 h-1, t1/2β 5.46 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of c1b: this record has none, the second reading 17.9; it also differs on 4 more fields. That field does not shape the model.
 
@@ -68,9 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | beta | `Q47` · kel | 0.13 | h-1 | 3.611e-05 | 1/s | 1/h | exact (1) | Lees_1987:abstract |
 | t1/2 beta | `Q60` · t1/2β | 5.46 | h | 1.966e+04 | s | h | exact (1) | Lees_1987:abstract |
-| Volume of distribution (reported by Welsh) | `Q61` · V | 117.3 | ml/kg | 0.008211 | m3 | L | review_gapfill (0.7) | Munn_2022:review |
-| k a | `Q49` · kabs | 1.32 | 1/h | 0.0003667 | 1/s | 1/h | review_gapfill (0.7) | Ekstrand_2026:review |
-| t lag | `Q83` · tlag | 0.45 | h | 1620 | s | h | review_gapfill (0.7) | Ekstrand_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,11 +79,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=phenylbutazone
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Munn_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Ekstrand_2026's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Ekstrand_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Lees_1987_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -129,12 +120,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Lees_1987:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ekstrand_2026:review'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Lees_1987:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Munn_2022:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Ekstrand_2026:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 8.21 L | ['Munn_2022:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bphenylbutazone%5D%20Phenylbutazone_Lees1987_reference&body=Drug%3A%20phenylbutazone%0ARecord%3A%20Phenylbutazone_Lees1987_reference%0APaper%3A%20Lees_1987%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_phenylbutazone/Phenylbutazone_Lees1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenylbutazone%5D%20Phenylbutazone_Lees1987_reference&amp;body=Drug%3A%20phenylbutazone%0ARecord%3A%20Phenylbutazone_Lees1987_reference%0APaper%3A%20Lees_1987%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenylbutazone%2FPhenylbutazone_Lees1987_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:55 UTC</sub>

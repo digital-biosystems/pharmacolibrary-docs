@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B02B&quot;,&quot;href&quot;:&quot;atc/B02B.md&quot;},{&quot;label&quot;:&quot;fibrinogen, human&quot;,&quot;href&quot;:&quot;drugs/drug_fibrinogen_human/&quot;},{&quot;label&quot;:&quot;Khayat_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;FibrinogenHuman_Jia2026_reference&quot;,&quot;label&quot;:&quot;Jia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fibrinogen_human/FibrinogenHuman_Jia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FibrinogenHuman_Ma2026_reference&quot;,&quot;label&quot;:&quot;Ma_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fibrinogen_human/FibrinogenHuman_Ma2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;FibrinogenHuman_Yang2025_reference&quot;,&quot;label&quot;:&quot;Yang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fibrinogen_human/FibrinogenHuman_Yang2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="fibrinogen, human" model-id="FibrinogenHuman_Khayat2023_reference" status="needs_review" stale="false" population="pediatric patients with congenital afibrinogenemia" measured-compound="fibrinogen" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,20 +24,18 @@ Khayat CD, Navarro-Puerto J, Ross CR, Subramanian K, Kalappanavar NK, Rucker K e
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_fibrinogen t1_2z_fibrinogen v_fibrinogen kabs_fibrinogen"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_fibrinogen t1_2z_fibrinogen"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cmax | Cmax | 1.3 | g/l |
 | half-life ( t1/2 ) | t1/2z | 60.6 | h |
-| Vd threshold | V | 5.0 | L/kg |
-| absorption rate constant | kabs | 1.22 | /h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fibrinogen_human/FibrinogenHuman_Khayat2023_reference/FibrinogenHuman_Khayat2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +51,9 @@ Khayat CD, Navarro-Puerto J, Ross CR, Subramanian K, Kalappanavar NK, Rucker K e
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Bandín-Vilar_2022, Hernández-Gago_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — fibrinogen human: Cmax 1.3 g/l, t1/2z 60.6 h, V 5 L/kg, kabs 1.22 /h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — fibrinogen human: Cmax 1.3 g/l, t1/2z 60.6 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of incremental in vivo recovery: this record has none, the second reading 1.86. That field does not shape the model.
 
@@ -68,8 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | Cmax | `Q32` · Cmax | 1.3 | g/l |  |  | g/l | exact (1) | Khayat_2023:abstract |
 | half-life ( t1/2 ) | `Q57` · t1/2z | 60.6 | h | 2.182e+05 | s | h | llm (0.6) | Khayat_2023:abstract |
-| Vd threshold | `Q61` · V | 5.0 | L/kg | 0.35 | m3 | L | review_gapfill (0.7) | Hernández-Gago_2026:review |
-| absorption rate constant | `Q49` · kabs | 1.22 | /h | 0.0003389 | 1/s | 1/h | review_gapfill (0.7) | Bandín-Vilar_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,11 +79,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - molar mass: none found for 'fibrinogen_human' — its concentrations stay mass-only
 - molar mass: none found for 'fibrinogen' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- skipped review gap-fill of CL from Ma_2026: its label names a different analyte ('colistin') — 'The clearance (CL) value for colistin'
-- gap-filled Q61 (V) from Hernández-Gago_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bandín-Vilar_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Khayat_2023_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -124,11 +116,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Khayat_2023:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bandín-Vilar_2022:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Khayat_2023:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Hernández-Gago_2026:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 350 L | ['Hernández-Gago_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -161,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfibrinogen_human%5D%20FibrinogenHuman_Khayat2023_reference&body=Drug%3A%20fibrinogen_human%0ARecord%3A%20FibrinogenHuman_Khayat2023_reference%0APaper%3A%20Khayat_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fibrinogen_human/FibrinogenHuman_Khayat2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfibrinogen_human%5D%20FibrinogenHuman_Khayat2023_reference&amp;body=Drug%3A%20fibrinogen_human%0ARecord%3A%20FibrinogenHuman_Khayat2023_reference%0APaper%3A%20Khayat_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fibrinogen_human%2FFibrinogenHuman_Khayat2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 19:06 UTC</sub>

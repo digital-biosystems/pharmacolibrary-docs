@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L02B&quot;,&quot;href&quot;:&quot;atc/L02B.md&quot;},{&quot;label&quot;:&quot;tamoxifen&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/&quot;},{&quot;label&quot;:&quot;Li_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_Bosch2023_reference&quot;,&quot;label&quot;:&quot;Bosch_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -29,19 +29,18 @@ Li MH, Yu H, Wang TF, Chang ND, Zhang JQ, Du D et al. Tamoxifen embedded in lipi
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_tamoxifen v_tamoxifen tlag_tamoxifen"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_tamoxifen v_tamoxifen"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance of daunorubicin in the liposomes group | CL | 0.013 | times those in free drug group |
 | volume of distribution for daunorubicin liposome | V | 19.3 | mL |
-| sediment for | tlag | 50.0 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tamoxifen/Tamoxifen_Li2014_reference/Tamoxifen_Li2014_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +58,7 @@ Li MH, Yu H, Wang TF, Chang ND, Zhang JQ, Du D et al. Tamoxifen embedded in lipi
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — tamoxifen: CL 0.013 times those in free drug group, V 19.3 mL, tlag 50 min.
+A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — tamoxifen: CL 0.013 times those in free drug group, V 19.3 mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has liposomal daunorubicin plus tamoxifen, the second reading liposomal daunorubicin; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | clearance of daunorubicin in the liposomes group | `Q22` · CL | 0.013 | times those in free drug group |  |  | times those in free drug group | boundary (0.8) | Li_2014:other_prose |
 | volume of distribution for daunorubicin liposome | `Q61` · V | 19.3 | mL | 1.93e-05 | m3 | L | boundary (0.8) | Li_2014:other_prose |
-| sediment for | `Q83` · tlag | 50.0 | min | 3000 | s | h | review_gapfill (0.7) | Jan_2000:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,7 +86,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Jan_2000's review values (primary lacked it)
 
 **Extraction notes:**
 - table Li_2014_table_1: no_numeric_grid
@@ -131,7 +128,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q83 | pass | [time] |  | ['Jan_2000:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | times those in free drug group | ['Li_2014:other_prose'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.013 | ['Li_2014:other_prose'] |
 | C8_topology | pass |  |  |  |
@@ -158,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btamoxifen%5D%20Tamoxifen_Li2014_reference&body=Drug%3A%20tamoxifen%0ARecord%3A%20Tamoxifen_Li2014_reference%0APaper%3A%20Li_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tamoxifen/Tamoxifen_Li2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btamoxifen%5D%20Tamoxifen_Li2014_reference&amp;body=Drug%3A%20tamoxifen%0ARecord%3A%20Tamoxifen_Li2014_reference%0APaper%3A%20Li_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tamoxifen%2FTamoxifen_Li2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-19 21:48 UTC</sub>

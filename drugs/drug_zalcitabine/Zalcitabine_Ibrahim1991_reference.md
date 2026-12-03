@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).
+> The covariate scenarios were not simulated; cross_check_disputed (+1 more).
 
 <div class="pk-model-meta" hidden drug="zalcitabine" model-id="Zalcitabine_Ibrahim1991_reference" status="needs_review" stale="false" population="rats administered high-dose DDC" measured-compound="2&#39;,3&#39;-dideoxycytidine (DDC; zalcitabine)" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,9 +23,9 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference.svg" alt="Zalcitabine_Ibrahim1991_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,7 +33,7 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_2_3_dideoxycytidine_ddc_zalcitabine cl_2_3_dideoxycytidine_ddc_zalcitabine clr_2_3_dideoxycytidine_ddc_zalcitabine clnr_2_3_dideoxycytidine_ddc_zalcitabine vss_2_3_dideoxycytidine_ddc_zalcitabine v_2_3_dideoxycytidine_ddc_zalcitabine kabs_2_3_dideoxycytidine_ddc_zalcitabine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_2_3_dideoxycytidine_ddc_zalcitabine cl_2_3_dideoxycytidine_ddc_zalcitabine clr_2_3_dideoxycytidine_ddc_zalcitabine clnr_2_3_dideoxycytidine_ddc_zalcitabine vss_2_3_dideoxycytidine_ddc_zalcitabine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,8 +42,6 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 | renal | CLR | 0.73 | L/h/kg |
 | nonrenal | CLNR | 0.75 | L/h/kg |
 | steady-state volume of distribution of DDC | Vss | 1.25 | L/kg |
-| V e D in occipital cortex in the baseline condition | V | 0.6 | ml g À1 |
-| ka | kabs | 50.0 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,9 +61,9 @@ Ibrahim SS, Boudinot FD. Pharmacokinetics of 2',3'-dideoxycytidine after high-do
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; the covariate scenarios were not simulated (+2 more).**
+**The covariate scenarios were not simulated; cross_check_disputed (+1 more).**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is zalcitabine's own; they describe 2',3'-dideoxycytidine (DDC; zalcitabine). Extracted — 2',3'-dideoxycytidine (DDC; zalcitabine): t1/2z 1.29 h, CL 1.48 L/h/kg, CLR 0.73 L/h/kg, CLNR 0.75 L/h/kg, Vss 1.25 L/kg, V 0.6 ml g À1, kabs 50 h-1.
+The base model was simulated, not the covariate effects the record defines. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is zalcitabine's own; they describe 2',3'-dideoxycytidine (DDC; zalcitabine). Extracted — 2',3'-dideoxycytidine (DDC; zalcitabine): t1/2z 1.29 h, CL 1.48 L/h/kg, CLR 0.73 L/h/kg, CLNR 0.75 L/h/kg, Vss 1.25 L/kg.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has 2',3'-dideoxycytidine (DDC; zalcitabine), the second reading 2',3'-dideoxycytidine; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,8 +78,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 | renal | `Q26` · CLR | 0.73 | L/h/kg | 1.419e-05 | m3/s | l/(h·kg) | llm (0.6) | Ibrahim_1991:abstract |
 | nonrenal | `Q79` · CLNR | 0.75 | L/h/kg | 1.458e-05 | m3/s | l/(h·kg) | llm (0.6) | Ibrahim_1991:abstract |
 | steady-state volume of distribution of DDC | `Q65` · Vss | 1.25 | L/kg | 0.0875 | m3 | l/kg | llm_corrected (0.6) | Ibrahim_1991:abstract |
-| V e D in occipital cortex in the baseline condition | `Q61` · V | 0.6 | ml g À1 | 0.042 | m3 | L | review_gapfill (0.7) | Gründer_2003:review |
-| ka | `Q49` · kabs | 50.0 | h-1 | 0.01389 | 1/s | 1/h | review_gapfill (0.7) | Senek_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,16 +87,14 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 ## Departures & gaps
 
 **Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
+- `vss_as_v`: Vss (Q65) used as the distribution volume — no Vc/V reported
 
 **Interpretation flags:**
 - covariate renal for CLint from footnote/prose kept as documentation only (['Ibrahim_1991:abstract', 'Ibrahim_1991:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=2',3'-dideoxycytidine (DDC; zalcitabine)
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Gründer_2003's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Senek_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Ibrahim_1991_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -150,15 +144,12 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ibrahim_1991:abstract'] |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Ibrahim_1991:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Senek_2020:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Ibrahim_1991:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 / [mass] |  | ['Gründer_2003:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Ibrahim_1991:abstract'] |
 | C5_dimension_Q79 | pass | [length] ** 3 / [time] |  | ['Ibrahim_1991:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.48 | ['Ibrahim_1991:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 104 L/h | ['Ibrahim_1991:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 42 L | ['Gründer_2003:review'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 87.5 L | ['Ibrahim_1991:abstract'] |
 
 **Reviewer per-scenario checks:**
@@ -168,9 +159,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_output_variable |  | pass | C_central (measured=2',3'-dideoxycytidine (DDC; zalcitabine)) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.125 (2 of 16 compared fields agree, 12 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.125 | cross-check contradicted by a second reader: verdict disputed; agreement 0.125 (2 of 16 compared fields agree, 12 extracted by one reader only); 0 of 1 reader(s) without a contradiction (qwen3.8-27b) |
 
 <details class="legend">
@@ -187,15 +178,15 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_modelica.zip" download>Zalcitabine_Ibrahim1991_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_fmi.zip" download>Zalcitabine_Ibrahim1991_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_matlab.zip" download>Zalcitabine_Ibrahim1991_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_matlab_simbio.zip" download>Zalcitabine_Ibrahim1991_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_sbml.zip" download>Zalcitabine_Ibrahim1991_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_modelica.zip" download>Zalcitabine_Ibrahim1991_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_fmi.zip" download>Zalcitabine_Ibrahim1991_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_matlab.zip" download>Zalcitabine_Ibrahim1991_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_matlab_simbio.zip" download>Zalcitabine_Ibrahim1991_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_sbml.zip" download>Zalcitabine_Ibrahim1991_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_cellml.zip" download>Zalcitabine_Ibrahim1991_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -206,20 +197,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.2112 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 2.25e-06 | kg |
+| input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 2.878e-05 | m3/s |
-| input | model | `VdPerKg` | 0.0006 | m3/kg |
-| input | model | `ka` | 0.01389 | 1/s |
+| input | model | `VdPerKg` | 0.00125 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -242,14 +231,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 2.25 mg, single dose, first-order absorption (ka 50 /h, F 0.9). _The paper's dose was not captured; the default is the WHO ATC DDD 2.25 mg oral (J05AF03) (defined daily dose)._
+**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
 
-<dbs-fmusim paramsurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference/Zalcitabine_Ibrahim1991_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Zalcitabine_Ibrahim1991_reference_params.json` · controls `Zalcitabine_Ibrahim1991_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Zalcitabine_Ibrahim1991_reference_params.json` · controls `Zalcitabine_Ibrahim1991_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzalcitabine%5D%20Zalcitabine_Ibrahim1991_reference&body=Drug%3A%20zalcitabine%0ARecord%3A%20Zalcitabine_Ibrahim1991_reference%0APaper%3A%20Ibrahim_1991%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zalcitabine/Zalcitabine_Ibrahim1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzalcitabine%5D%20Zalcitabine_Ibrahim1991_reference&amp;body=Drug%3A%20zalcitabine%0ARecord%3A%20Zalcitabine_Ibrahim1991_reference%0APaper%3A%20Ibrahim_1991%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zalcitabine%2FZalcitabine_Ibrahim1991_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 05:49 UTC</sub>

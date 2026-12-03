@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A11A&quot;,&quot;href&quot;:&quot;atc/A11A.md&quot;},{&quot;label&quot;:&quot;Iron&quot;,&quot;href&quot;:&quot;drugs/drug_iron/&quot;},{&quot;label&quot;:&quot;Phatruengdet_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iron_Ekobena2025_reference&quot;,&quot;label&quot;:&quot;Ekobena_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iron/Iron_Ekobena2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iron_Lv2025_reference&quot;,&quot;label&quot;:&quot;Lv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iron/Iron_Lv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bart_2018_ferritin&quot;,&quot;label&quot;:&quot;Bart_2018 \u00b7 ferritin&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_iron/pd_Bart_2018_ferritin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> This paper's disposition core is incomplete; cLb and CL have no unit.
+> Only clearance was extracted — no volume; cLb and CL have no unit.
 
 <div class="pk-model-meta" hidden drug="Iron" model-id="Iron_Phatruengdet2022_reference" status="needs_review" stale="false" population="rats" measured-compound="iron-tannic nanoparticles" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -27,21 +26,18 @@ Phatruengdet T, Khuemjun P, Intakhad J, Krunchanuchat S, Chariyakornkul A, Wongp
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clb_iron_tannic_nanoparticles cl_iron_tannic_nanoparticles v_iron_tannic_nanoparticles kabs_iron_tannic_nanoparticles tlag_iron_tannic_nanoparticles"></div>
+<div class="pk-prov-rows" hidden data-keys="clb_iron_tannic_nanoparticles cl_iron_tannic_nanoparticles"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Blood clearance rate constant | CLb | 0.96 | hr-1 |
 | FTs metabolites clearance (k4) | CL | 0.07 | hr-1 |
-| apparent distribution volume | V | 11.6 | L |
-| absorption rate | kabs | 2.6 | h−1 |
-| lag time | tlag | 0.235 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iron/Iron_Phatruengdet2022_reference/Iron_Phatruengdet2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,9 +53,9 @@ Phatruengdet T, Khuemjun P, Intakhad J, Krunchanuchat S, Chariyakornkul A, Wongp
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; cLb and CL have no unit.**
+**Only clearance was extracted — no volume; cLb and CL have no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Ekobena_2025) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CLb and CL), so that value has no SI equivalent. None of the extracted parameters is iron's own; they describe iron-tannic nanoparticles. Extracted — iron-tannic nanoparticles: CLb 0.96 hr-1, CL 0.07 hr-1, V 11.6 L, kabs 2.6 h−1, tlag 0.235 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CLb and CL), so that value has no SI equivalent. None of the extracted parameters is iron's own; they describe iron-tannic nanoparticles. Extracted — iron-tannic nanoparticles: CLb 0.96 hr-1, CL 0.07 hr-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has iron-tannic nanoparticles, the second reading Iron-tannic nanoparticles (FTs); it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,17 +63,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| Blood clearance rate constant | `Q23` · CLb | 0.96 | hr-1 |  |  | hr-1 | boundary (0.8) | Phatruengdet_2022:results_prose |
-| FTs metabolites clearance (k4) | `Q22` · CL | 0.07 | hr-1 |  |  | hr-1 | boundary (0.8) | Phatruengdet_2022:results_prose |
-| apparent distribution volume | `Q61` · V | 11.6 | L | 0.0116 | m3 | L | review_gapfill (0.7) | Ekobena_2025:review |
-| absorption rate | `Q49` · kabs | 2.6 | h−1 | 0.0007222 | 1/s | 1/h | review_gapfill (0.7) | Ekobena_2025:review |
-| lag time | `Q83` · tlag | 0.235 | h | 846 | s | h | review_gapfill (0.7) | Ekobena_2025:review |
+| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
+|---|---|---|---|---|---|---|
+| Blood clearance rate constant | `Q23` · CLb | 0.96 | hr-1 | hr-1 | boundary (0.8) | Phatruengdet_2022:results_prose |
+| FTs metabolites clearance (k4) | `Q22` · CL | 0.07 | hr-1 | hr-1 | boundary (0.8) | Phatruengdet_2022:results_prose |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -89,11 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
-- gap-filled Q61 (V) from Ekobena_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Ekobena_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Ekobena_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -138,14 +128,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ekobena_2025:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ekobena_2025:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Ekobena_2025:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | hr-1 | ['Phatruengdet_2022:results_prose'] |
 | C5_unit_missing_Q23 | fail | [length] ** 3 / [time] | hr-1 | ['Phatruengdet_2022:results_prose'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.07 | ['Phatruengdet_2022:results_prose'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.96 | ['Phatruengdet_2022:results_prose'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 11.6 L | ['Ekobena_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -178,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biron%5D%20Iron_Phatruengdet2022_reference&body=Drug%3A%20iron%0ARecord%3A%20Iron_Phatruengdet2022_reference%0APaper%3A%20Phatruengdet_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iron/Iron_Phatruengdet2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biron%5D%20Iron_Phatruengdet2022_reference&amp;body=Drug%3A%20iron%0ARecord%3A%20Iron_Phatruengdet2022_reference%0APaper%3A%20Phatruengdet_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iron%2FIron_Phatruengdet2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:25 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="cilnidipine" model-id="Cilnidipine_Suryawanshi2026_reference" status="rejected" stale="false" population="male wistar rats" measured-compound="cilnidipine" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,13 +24,13 @@ Suryawanshi A, Ratnaparkhi M, Shinde R. Preclinical evaluation of cilnidipine na
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_cilnidipine tmax_cilnidipine auc_cilnidipine mrt_cilnidipine v_cilnidipine"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_cilnidipine tmax_cilnidipine auc_cilnidipine mrt_cilnidipine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -38,7 +38,6 @@ Suryawanshi A, Ratnaparkhi M, Shinde R. Preclinical evaluation of cilnidipine na
 | Tmax | tmax | 1 | h |
 | AUC0-ꚙ | AUC∞ | 6124.8 | ng·h/mL |
 | Mean residence time | MRT | 11.2 | h |
-| volume spread | V | 100.0 | µl |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cilnidipine/Cilnidipine_Suryawanshi2026_reference/Cilnidipine_Suryawanshi2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,13 +53,13 @@ Suryawanshi A, Ratnaparkhi M, Shinde R. Preclinical evaluation of cilnidipine na
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**No volume or clearance — not a compartmental population PK model.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cilnidipine: Cmax 892 ng/mL, tmax 1 h, AUC∞ 6.12e+03 ng·h/mL, MRT 11.2 h, V 100 µl.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2.65-fold: this record has none, the second reading 2.65; it also differs on 3 more fields. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -70,7 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Tmax | `Q56` · tmax | 1 | h | 3600 | s | h | exact (1) | Suryawanshi_2026:abstract, Suryawanshi_2026:abstract |
 | AUC0-ꚙ | `Q17` · AUC∞ | 6124.8 | ng·h/mL |  |  | (h·ng)/ml | llm (0.6) | Suryawanshi_2026:abstract |
 | Mean residence time | `Q53` · MRT | 11.2 | h | 4.032e+04 | s | h | exact (1) | Suryawanshi_2026:abstract |
-| volume spread | `Q61` · V | 100.0 | µl | 1e-07 | m3 | L | review_gapfill (0.7) | Kim_2025_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,7 +80,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cilnidipine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Kim_2025_2's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -120,14 +117,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 4 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Suryawanshi_2026:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Suryawanshi_2026:abstract', 'Suryawanshi_2026:abstract'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Suryawanshi_2026:abstract'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Suryawanshi_2026:abstract', 'Suryawanshi_2026:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kim_2025_2:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.0001 L | ['Kim_2025_2:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -150,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcilnidipine%5D%20Cilnidipine_Suryawanshi2026_reference&body=Drug%3A%20cilnidipine%0ARecord%3A%20Cilnidipine_Suryawanshi2026_reference%0APaper%3A%20Suryawanshi_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cilnidipine/Cilnidipine_Suryawanshi2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcilnidipine%5D%20Cilnidipine_Suryawanshi2026_reference&amp;body=Drug%3A%20cilnidipine%0ARecord%3A%20Cilnidipine_Suryawanshi2026_reference%0APaper%3A%20Suryawanshi_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cilnidipine%2FCilnidipine_Suryawanshi2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-09-29 07:38 UTC</sub>

@@ -6,7 +6,7 @@
  ],
  "parameters": {
   "E0": 0.212,
-  "EC50": 0.95,
+  "EC50": 8.91250938134,
   "Emax": 0.059,
   "exposure_per_s": 1.0,
   "gamma": 1.2
@@ -14,9 +14,9 @@
  "reference_peaks": {},
  "reference_points": {
   "0": 0.212,
-  "0.95": 0.2415
+  "8.912509381337454": 0.2415
  },
- "stop_time": 9.5,
+ "stop_time": 90.0,
  "subtitle": "QT c interval (QTc) against dofetilide concentration",
  "template": "PD_SigmoidEmaxSweep",
  "template_fmu": "PD_SigmoidEmaxSweep.fmu",
@@ -30,7 +30,7 @@
   },
   "EC50": {
    "display_only": true,
-   "display_unit": "log (nM)",
+   "display_unit": "nM",
    "factor": 1.0,
    "si_unit": "1"
   },
@@ -42,7 +42,7 @@
   },
   "exposure": {
    "display_only": true,
-   "display_unit": "log (nM)",
+   "display_unit": "nM",
    "factor": 1.0,
    "si_unit": "1"
   },
@@ -55,7 +55,7 @@
   "response_unit": "ms"
  },
  "x_axis": {
-  "display_unit": "log (nM)",
+  "display_unit": "nM",
   "factor": 1.0,
   "label": "dofetilide concentration",
   "per_s": 1.0,

@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;sodium salicylate&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_salicylate/&quot;},{&quot;label&quot;:&quot;Lowenthal_1974 \u00b7 four_normal_subjects&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumSalicylate_Kotschwar2009_reference&quot;,&quot;label&quot;:&quot;Kotschwar_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_salicylate/SodiumSalicylate_Kotschwar2009_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -26,19 +27,18 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_salicylic_acid t1_2_salicylic_acid tlag_salicylic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="v_salicylic_acid t1_2_salicylic_acid"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vₐ, liter | V | 5.43 | liter |
 | tₔ (β), min | t1/2β | 247 | min |
-| lag time | tlag | 0.42 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +56,7 @@ Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric 
 
 **No value for sodium salicylate's clearance; the model does not reproduce the paper's terminal half-life (paper 5, model 1.37) (+2 more).**
 
-The model was built, but sodium salicylate's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — sodium salicylate: V 5.43 liter, t1/2β 247 min, tlag 0.42 h.
+The model was built, but sodium salicylate's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — sodium salicylate: V 5.43 liter, t1/2β 247 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sodium salicylate, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | Vₐ, liter | `Q61` · V | 5.43 | liter | 0.00543 | m3 | l | llm (0.6) | Lowenthal_1974_table_3:row5:col2 |
 | tₔ (β), min | `Q60` · t1/2β | 247 | min | 1.482e+04 | s | min | llm (0.6) | Lowenthal_1974_table_3:row7:col2 |
-| lag time | `Q83` · tlag | 0.42 | h | 1512 | s | h | review_gapfill (0.7) | Somani_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,7 +83,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - population split: 'four normal subjects*' subgroup of Lowenthal_1974 (paper reports 3 populations: four normal subjects*, patients, six anephric patients)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Somani_2016's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -127,7 +125,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q60 | pass | [time] |  | ['Lowenthal_1974_table_3:row7:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Lowenthal_1974_table_3:row5:col2'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Somani_2016:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 5.43 L | ['Lowenthal_1974_table_3:row5:col2'] |
 
@@ -138,7 +135,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=salicylic acid) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.571 (4 of 7 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.571 | cross-check contradicted by a second reader: verdict disputed; agreement 0.571 (4 of 7 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
@@ -159,32 +156,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_modelica.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_modelica.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_fmi.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_matlab.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_matlab_simbio.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_matlab_simbio.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_sbml.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects/SodiumSalicylate_Lowenthal1974_four_normal_subjects_cellml.zip" download>SodiumSalicylate_Lowenthal1974_four_normal_subjects_cellml.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Lowenthal DT, Briggs WA, Levy G. Kinetics of salicylate elimination by anephric patients. The Journal of clinical investigation 54(5):1221–1226 (1974). [doi:10.1172/JCI107865](https://doi.org/10.1172/JCI107865)
-
-**This record:** Pharmacolibrary, model `SodiumSalicylate_Lowenthal1974_four_normal_subjects`. <https://pharmacolibrary.github.io/#/drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects>
-
-```bibtex
-@misc{pharmacolibrary_SodiumSalicylateLowenthal1974fournormalsubjects,
-  title  = {{Pharmacolibrary model SodiumSalicylate_Lowenthal1974_four_normal_subjects}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects},
-  note   = {Parameters from doi:10.1172/JCI107865},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -193,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_salicylate%5D%20SodiumSalicylate_Lowenthal1974_four_normal_subjects&body=Drug%3A%20sodium_salicylate%0ARecord%3A%20SodiumSalicylate_Lowenthal1974_four_normal_subjects%0APaper%3A%20Lowenthal_1974%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_salicylate/SodiumSalicylate_Lowenthal1974_four_normal_subjects%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_salicylate%5D%20SodiumSalicylate_Lowenthal1974_four_normal_subjects&amp;body=Drug%3A%20sodium_salicylate%0ARecord%3A%20SodiumSalicylate_Lowenthal1974_four_normal_subjects%0APaper%3A%20Lowenthal_1974%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_salicylate%2FSodiumSalicylate_Lowenthal1974_four_normal_subjects%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:13 UTC</sub>

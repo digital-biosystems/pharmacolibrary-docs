@@ -25,9 +25,8 @@ Interferon beta-1a is an immunomodulating agent used to treat various forms of m
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="monkey" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mager_2003_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Mager2003_reference.md) | — | parent + metabolite (no model) | 2 | Mager DE et al., Receptor-mediated pharmacokinetics and…, The Journal of pharmacology… (2003) | [10.1124/jpet.103.049502](https://doi.org/10.1124/jpet.103.049502) |
+| <span class="pk-rf" hidden data-species="monkey" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mager_2003_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Mager2003_reference.md) | — | parent + metabolite (no model) | 1 | Mager DE et al., Receptor-mediated pharmacokinetics and…, The Journal of pharmacology… (2003) | [10.1124/jpet.103.049502](https://doi.org/10.1124/jpet.103.049502) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Salmon_1996_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Salmon1996_reference.md) | — | 1-compartment (no model) | 0 | Salmon P et al., Pharmacokinetics and pharmacodynamics o…, Journal of interferon & cyt… (1996) | [10.1089/jir.1996.16.759](https://doi.org/10.1089/jir.1996.16.759) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Savic_2017_reference](drugs/drug_interferon_beta_1a/InterferonBeta1a_Savic2017_reference.md) | held back | 2-compartment, oral | 5 | Savic RM et al., Population Pharmacokinetics of Cladribi…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0516-6](https://doi.org/10.1007/s40262-017-0516-6) |
 
 ## Pharmacodynamics (PD)
 
@@ -47,13 +46,13 @@ Interferon beta-1a is an immunomodulating agent used to treat various forms of m
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:05 | 4:15 | 0/3/0 | 1/0/0 | 0/0/0 | 166,091/42,288 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-10-06 23:05 | 4:15 | 0/2/0 | 1/0/0 | 0/0/0 | 166,091/42,288 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 16 matched, 16 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -91,5 +90,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binterferon_beta_1a%5D&body=Drug%3A%20interferon_beta_1a%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_interferon_beta_1a/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binterferon_beta_1a%5D&amp;body=Drug%3A%20interferon_beta_1a%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_interferon_beta_1a%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 23:04 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q352 unit 1/kg (dimensionless) vs [length] ** 3.
+> No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q352 unit 1/kg (dimensionless) vs [length] ** 3.
 
 <div class="pk-model-meta" hidden drug="mexiletine" model-id="Mexiletine_Vozeh1982_reference" status="rejected" stale="false" population="patients treated for arrhythmias" measured-compound="mexiletine" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,19 +24,18 @@ Vozeh S, Katz G, Steiner V, Follath F. Population pharmacokinetic parameters in 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vnorm_mexiletine kabs_mexiletine v_mexiletine"></div>
+<div class="pk-prov-rows" hidden data-keys="vnorm_mexiletine kabs_mexiletine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | Vd [1/kg] | Vnorm | 5.3 | 1/kg |  |
 | ka [h-1] | kabs | 3.1 | h-1 | 0.54 (None% RSE) |
-| volume of distribution | V | 74.0 | L |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mexiletine/Mexiletine_Vozeh1982_reference/Mexiletine_Vozeh1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,9 +51,9 @@ Vozeh S, Katz G, Steiner V, Follath F. Population pharmacokinetic parameters in 
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q352 unit 1/kg (dimensionless) vs [length] ** 3.**
+**No volume or clearance — not a compartmental population PK model; c5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q352 unit 1/kg (dimensionless) vs [length] ** 3.**
 
-A reported unit could not be converted (Vnorm), so that value has no SI equivalent. Extracted — mexiletine: Vnorm 5.3 1/kg, kabs 3.1 h-1, V 74 L.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (Vnorm), so that value has no SI equivalent. Extracted — mexiletine: Vnorm 5.3 1/kg, kabs 3.1 h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mexiletine, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|---|
 | Vd [1/kg] | `Q352` · Vnorm | 5.3 | 1/kg |  |  | 1/kg | llm_corrected (0.6) | tab_0:row4:col1 |  |
 | ka [h-1] | `Q49` · kabs | 3.1 | h-1 | 0.0008611 | 1/s | 1/h | llm_confirmed (0.6) | tab_0:row5:col1 | 0.54 (None% RSE) |
-| volume of distribution | `Q61` · V | 74.0 | L | 0.074 | m3 | L | review_gapfill (0.7) | Sauer_2025:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -86,7 +84,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=mexiletine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
-- gap-filled Q61 (V) from Sauer_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -132,12 +129,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q352 | fail | [length] ** 3 | 1/kg (dimensionless) | ['tab_0:row4:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['tab_0:row5:col1'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Sauer_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 74 L | ['Sauer_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -160,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmexiletine%5D%20Mexiletine_Vozeh1982_reference&body=Drug%3A%20mexiletine%0ARecord%3A%20Mexiletine_Vozeh1982_reference%0APaper%3A%20Vozeh_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mexiletine/Mexiletine_Vozeh1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmexiletine%5D%20Mexiletine_Vozeh1982_reference&amp;body=Drug%3A%20mexiletine%0ARecord%3A%20Mexiletine_Vozeh1982_reference%0APaper%3A%20Vozeh_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mexiletine%2FMexiletine_Vozeh1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-08 19:55 UTC</sub>

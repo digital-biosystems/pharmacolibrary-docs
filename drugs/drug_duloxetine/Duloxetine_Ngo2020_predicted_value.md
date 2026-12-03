@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06A&quot;,&quot;href&quot;:&quot;atc/N06A.md&quot;},{&quot;label&quot;:&quot;duloxetine&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/&quot;},{&quot;label&quot;:&quot;Ngo_2020 \u00b7 predicted_value&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Duloxetine_Chen2024_reference&quot;,&quot;label&quot;:&quot;Chen_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Chen2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Sharma2000_reference&quot;,&quot;label&quot;:&quot;Sharma_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Sharma2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Shibata2023_reference&quot;,&quot;label&quot;:&quot;Shibata_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Shibata2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Skinner2004_reference&quot;,&quot;label&quot;:&quot;Skinner_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Skinner2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Tianmei2007_reference&quot;,&quot;label&quot;:&quot;Tianmei_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Tianmei2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Duloxetine_Sharma2000_reference&quot;,&quot;label&quot;:&quot;Sharma_2000_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Sharma2000_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Shibata2023_reference&quot;,&quot;label&quot;:&quot;Shibata_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Shibata2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Skinner2004_reference&quot;,&quot;label&quot;:&quot;Skinner_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Skinner2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Duloxetine_Tianmei2007_reference&quot;,&quot;label&quot;:&quot;Tianmei_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_duloxetine/Duloxetine_Tianmei2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -26,14 +26,14 @@ Ngo TL, Lee CH, Han N, Back HM, Rhee SJ, Noh K et al. Application of an Inter-Sp
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, V/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
+**Parameterization:** CL/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_duloxetine cl_f_duloxetine clfm_4_hydroxy_duloxetine v2_f_duloxetine kcomp_duloxetine cl_f_4_hydroxy_duloxetine v_f_duloxetine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_duloxetine cl_f_duloxetine clfm_4_hydroxy_duloxetine v2_f_duloxetine kcomp_duloxetine cl_f_4_hydroxy_duloxetine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,7 +43,6 @@ Ngo TL, Lee CH, Han N, Back HM, Rhee SJ, Noh K et al. Application of an Inter-Sp
 | Vp/Fp | V2/F | 1022 | L |
 | Kep | kcomp | 0.0547 | 1/h |
 | CLm/Fm | CL/F | 212 | L/h |
-| V/F (L) | V/F | 2460.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_duloxetine/Duloxetine_Ngo2020_predicted_value/Duloxetine_Ngo2020_predicted_value_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,7 +60,7 @@ Ngo TL, Lee CH, Han N, Back HM, Rhee SJ, Noh K et al. Application of an Inter-Sp
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — duloxetine: kabs 0.687 1/h, CL/F 34.1 L/h, V2/F 1.02e+03 L, kcomp 0.0547 1/h, V/F 2.46e+03 L; 4-hydroxy duloxetine: CLfm 21.8 L/h, CL/F 212 L/h.
+Extracted — duloxetine: kabs 0.687 1/h, CL/F 34.1 L/h, V2/F 1.02e+03 L, kcomp 0.0547 1/h; 4-hydroxy duloxetine: CLfm 21.8 L/h, CL/F 212 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has duloxetine → 4-hydroxy duloxetine (metabolism), the second reading none; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,7 +76,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | Vp/Fp | `Q82` · V2/F | 1022 | L | 1.022 | m3 | L | llm (0.6) | Ngo_2020_table_3:row3:col2 |
 | Kep | `Q48` · kcomp | 0.0547 | 1/h | 1.519e-05 | 1/s | 1/h | llm (0.6) | Ngo_2020_table_3:row4:col2 |
 | CLm/Fm | `Q27` · CL/F | 212 | L/h | 5.889e-05 | m3/s | L/h | exact (1) | Ngo_2020_table_3:row5:col2, Ngo_2020_table_3:row6:col2 |
-| V/F (L) | `Q76` · V/F | 2460.0 | L | 2.46 | m3 | L | review_gapfill (0.7) | Chen_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - population split: 'predicted value' subgroup of Ngo_2020 (paper reports 2 populations: estimates, predicted value)
 - row roles: 6 per-group rows of duloxetine summary_statistic but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 24/24 row label(s) assigned, 45 linked by role; re-tagged parent→4-hydroxy duloxetine ×47
-- gap-filled Q76 (V/F) from Chen_2024's review values (primary lacked it)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -161,13 +158,11 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q370 | pass | [length] ** 3 / [time] |  | ['Ngo_2020_table_3:row2:col2'] |
 | C5_dimension_Q48 | pass | 1 / [time] |  | ['Ngo_2020_table_3:row4:col2'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Ngo_2020_table_3:row0:col2'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Chen_2024:review'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Ngo_2020_table_3:row3:col2'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 34.1 L/h | ['Ngo_2020_table_3:row1:col2'] |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 212 L/h | ['Ngo_2020_table_3:row5:col2', 'Ngo_2020_table_3:row6:col2'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 2.46e+03 L | ['Chen_2024:review'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 1.02e+03 L | ['Ngo_2020_table_3:row3:col2'] |
 
 <details class="legend">
@@ -191,5 +186,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bduloxetine%5D%20Duloxetine_Ngo2020_predicted_value&body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Ngo2020_predicted_value%0APaper%3A%20Ngo_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_duloxetine/Duloxetine_Ngo2020_predicted_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bduloxetine%5D%20Duloxetine_Ngo2020_predicted_value&amp;body=Drug%3A%20duloxetine%0ARecord%3A%20Duloxetine_Ngo2020_predicted_value%0APaper%3A%20Ngo_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_duloxetine%2FDuloxetine_Ngo2020_predicted_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:53 UTC</sub>

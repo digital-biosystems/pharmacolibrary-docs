@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> No volume or clearance — not a compartmental population PK model.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
 <div class="pk-model-meta" hidden drug="quinine" model-id="Quinine_Krishna2001_reference" status="rejected" stale="false" population="children with severe malaria" measured-compound="quinine" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,17 +27,18 @@ Krishna S, Nagaraja NV, Planche T, Agbenyega T, Bedo-Addo G, Ansong D et al. Pop
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 1 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_quinine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_quinine cl_quinine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | k a | kabs | 3.5 | /h |
+| CL (free QN) | CL | 0.156 | mL/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quinine/Quinine_Krishna2001_reference/Quinine_Krishna2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,19 +54,20 @@ Krishna S, Nagaraja NV, Planche T, Agbenyega T, Bedo-Addo G, Ansong D et al. Pop
 
 ### Reviewer guidance
 
-**No volume or clearance — not a compartmental population PK model.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper.
+Extracted — quinine: kabs 3.5 /h, CL 0.156 mL/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has quinine dihydrochloride, the second reading quinine; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | k a | `Q49` · kabs | 3.5 | /h | 0.0009722 | 1/s | 1/h | space_fold (0.95) | Krishna_2001:other_prose |
+| CL (free QN) | `Q22` · CL | 0.156 | mL/h | 4.333e-11 | m3/s | L/h | review_gapfill (0.7) | Maciel_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +81,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=quinine
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
+- gap-filled Q22 (CL) from Maciel_2024's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table tab_0: no_numeric_grid
@@ -112,11 +118,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Scholar closed-form checks:**
 
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | pass | 1 |
-| C0b_disposition_core | fail |  |
-| C8_topology | pass |  |
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 1 |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Maciel_2024:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.156 | ['Maciel_2024:review'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | fail | clearance within physiological range | 0.000156 L/h | ['Maciel_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -139,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquinine%5D%20Quinine_Krishna2001_reference&body=Drug%3A%20quinine%0ARecord%3A%20Quinine_Krishna2001_reference%0APaper%3A%20Krishna_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_quinine/Quinine_Krishna2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinine%5D%20Quinine_Krishna2001_reference&amp;body=Drug%3A%20quinine%0ARecord%3A%20Quinine_Krishna2001_reference%0APaper%3A%20Krishna_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quinine%2FQuinine_Krishna2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:51 UTC</sub>

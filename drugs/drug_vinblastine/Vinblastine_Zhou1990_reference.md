@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01C&quot;,&quot;href&quot;:&quot;atc/L01C.md&quot;},{&quot;label&quot;:&quot;vinblastine&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/&quot;},{&quot;label&quot;:&quot;Zhou_1990 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Levque1996_reference&quot;,&quot;label&quot;:&quot;Lev\u00eaque_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Levque1996_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Toso1995_reference&quot;,&quot;label&quot;:&quot;Toso_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Toso1995_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Vinblastine_Lu1983_reference&quot;,&quot;label&quot;:&quot;Lu_1983_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Lu1983_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Vinblastine_Malik2016_reference&quot;,&quot;label&quot;:&quot;Malik_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/Vinblastine_Malik2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation&quot;,&quot;label&quot;:&quot;Piwnica-Worms_1995 \u00b7 Tc-SESTAMIBI cellular accumulation&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_vinblastine/pd_Piwnica_Worms_1995_Tc_SESTAMIBI_cellular_accumulation.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 4 covariate effects.  
+**Parameters:** 3 extracted, plus 4 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_vinblastine vss_vinblastine clnorm_vinblastine theta_q415_weight_power_vinblastine theta_q59_weight_power_vinblastine theta_q415_weight_power_vinblastine_2 theta_q60_weight_power_vinblastine cl_vinblastine"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_vinblastine vss_vinblastine clnorm_vinblastine theta_q415_weight_power_vinblastine theta_q59_weight_power_vinblastine theta_q415_weight_power_vinblastine_2 theta_q60_weight_power_vinblastine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,7 +44,6 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 | theta_q59_weight_power | theta_q59_weight_power | 0.51 |  |
 | theta_q415_weight_power | theta_q415_weight_power | 47.0 |  |
 | theta_q60_weight_power | theta_q60_weight_power | 7.5 |  |
-| Systemic clearance | CL | 46.2 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vinblastine/Vinblastine_Zhou1990_reference/Vinblastine_Zhou1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +61,7 @@ Zhou XJ, Martin M, Placidi M, Cano JP, Rahmani R. In vivo and in vitro pharmacok
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — vinblastine: V1 5.86 l/kg, Vss 11.5 l/kg, CLnorm 1.49 l/h/kg, CL 46.2 L/h.
+Extracted — vinblastine: V1 5.86 l/kg, Vss 11.5 l/kg, CLnorm 1.49 l/h/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vinblastine, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -79,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | theta_q59_weight_power | `Q900` · theta_q59_weight_power | 0.51 |  |  |  |  |  | Zhou_1990_table_1:row0:col3 |
 | theta_q415_weight_power | `Q900` · theta_q415_weight_power | 47.0 |  |  |  |  |  | Zhou_1990_table_1:row0:col4 |
 | theta_q60_weight_power | `Q900` · theta_q60_weight_power | 7.5 |  |  |  |  |  | Zhou_1990_table_1:row0:col5 |
-| Systemic clearance | `Q22` · CL | 46.2 | L/h | 1.283e-05 | m3/s | L/h | review_gapfill (0.7) | Levêque_1996:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,7 +93,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=vinblastine
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
-- gap-filled Q22 (CL) from Levêque_1996's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 
@@ -117,7 +114,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['vinblastine', 'metabolites', 'metabolism'], ['vincristine', 'metabolites', 'metabolism']] | [['vinblastine', 'vinblastine metabolite', 'metabolism'], ['vincristine', 'vincristine metabolite', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['vinblastine', 'metabolites', 'metabolism'], ['vincristine', 'metabolites', 'metabolism']] | [['vinblastine', 'vinblastine metabolite(s)', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[estimated parameters: cls].parameter_id` | Q354 | Q22 | mismatch |
 | `gpt-oss-120b` | `parameters[estimated parameters: vt].parameter_id` | Q65 | Q61 | mismatch |
 | `gpt-oss-120b` | `screen.dose_compound` | vinblastine | unknown | mismatch |
@@ -142,13 +139,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Levêque_1996:review'] |
 | C5_dimension_Q354 | pass | [length] ** 3 / [time] |  | ['Zhou_1990_table_1:row0:col8'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Zhou_1990_table_1:row0:col6'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Zhou_1990_table_1:row0:col7'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 46.2 | ['Levêque_1996:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 46.2 L/h | ['Levêque_1996:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 410 L | ['Zhou_1990_table_1:row0:col6'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 802 L | ['Zhou_1990_table_1:row0:col7'] |
 
@@ -173,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvinblastine%5D%20Vinblastine_Zhou1990_reference&body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Zhou1990_reference%0APaper%3A%20Zhou_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vinblastine/Vinblastine_Zhou1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvinblastine%5D%20Vinblastine_Zhou1990_reference&amp;body=Drug%3A%20vinblastine%0ARecord%3A%20Vinblastine_Zhou1990_reference%0APaper%3A%20Zhou_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vinblastine%2FVinblastine_Zhou1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 02:11 UTC</sub>

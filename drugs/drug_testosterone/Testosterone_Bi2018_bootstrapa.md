@@ -26,19 +26,18 @@ Bi Y, Perry PJ, Ellerby M, Murry DJ. Population Pharmacokinetic/Pharmacodynamic 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_testosterone v_f_testosterone kabs_testosterone"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_testosterone v_f_testosterone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 2.6 | kL/day |
 | V/F | V/F | 14.4 | kL |
-| ka (absorption rate constant) | kabs | 16.67 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_testosterone/Testosterone_Bi2018_bootstrapa/Testosterone_Bi2018_bootstrapa_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +55,7 @@ Bi Y, Perry PJ, Ellerby M, Murry DJ. Population Pharmacokinetic/Pharmacodynamic 
 
 **CL/F and V/F have no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL/F and V/F), so that value has no SI equivalent. Extracted — testosterone: CL/F 2.6 kL/day, V/F 14.4 kL, kabs 16.7 h−1.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL/F and V/F), so that value has no SI equivalent. Extracted — testosterone: CL/F 2.6 kL/day, V/F 14.4 kL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has testosterone, the second reading total testosterone; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -64,15 +63,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| CL/F | `Q27` · CL/F | 2.6 | kL/day |  |  | kL/day | exact (1) | Bi_2018:results_prose |
-| V/F | `Q76` · V/F | 14.4 | kL |  |  | kL | exact (1) | Bi_2018:results_prose |
-| ka (absorption rate constant) | `Q49` · kabs | 16.67 | h−1 | 0.004631 | 1/s | 1/h | review_gapfill (0.7) | Lee_2018:review |
+| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
+|---|---|---|---|---|---|---|
+| CL/F | `Q27` · CL/F | 2.6 | kL/day | kL/day | exact (1) | Bi_2018:results_prose |
+| V/F | `Q76` · V/F | 14.4 | kL | kL | exact (1) | Bi_2018:results_prose |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -99,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 - population split: 'bootstrapa' subgroup of Bi_2018 (paper reports 2 populations: bootstrapa, final model)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Lee_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell psp412287-tbl-0002:row10:col4 = '(−3.56 to −0.842)'
@@ -162,7 +159,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Lee_2018:review'] |
 | C5_unit_missing_Q27 | fail | [length] ** 3 / [time] | kL/day | ['Bi_2018:results_prose'] |
 | C5_unit_missing_Q76 | fail | [length] ** 3 | kL | ['Bi_2018:results_prose'] |
 | C7_apparent_coherence | pass |  |  |  |
@@ -199,5 +195,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btestosterone%5D%20Testosterone_Bi2018_bootstrapa&body=Drug%3A%20testosterone%0ARecord%3A%20Testosterone_Bi2018_bootstrapa%0APaper%3A%20Bi_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_testosterone/Testosterone_Bi2018_bootstrapa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btestosterone%5D%20Testosterone_Bi2018_bootstrapa&amp;body=Drug%3A%20testosterone%0ARecord%3A%20Testosterone_Bi2018_bootstrapa%0APaper%3A%20Bi_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_testosterone%2FTestosterone_Bi2018_bootstrapa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 08:29 UTC</sub>

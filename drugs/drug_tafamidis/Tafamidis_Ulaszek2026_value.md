@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;tafamidis&quot;,&quot;href&quot;:&quot;drugs/drug_tafamidis/&quot;},{&quot;label&quot;:&quot;Ulaszek_2026 \u00b7 value&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tafamidis_Parkinson2013_reference&quot;,&quot;label&quot;:&quot;Parkinson_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tafamidis/Tafamidis_Parkinson2013_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="tafamidis" model-id="Tafamidis_Ulaszek2026_value" status="rejected" stale="false" population="virtual healthy male subjects aged 30-40 years" measured-compound="tafamidis" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -27,13 +26,13 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 3 covariate effects.  
+**Parameters:** 2 extracted, plus 3 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="koff_tafamidis kon_tafamidis theta_kon_category_tafamidis theta_kon_albumin_tafamidis theta_koff_albumin_tafamidis cl_tafamidis kabs_tafamidis"></div>
+<div class="pk-prov-rows" hidden data-keys="koff_tafamidis kon_tafamidis theta_kon_category_tafamidis theta_kon_albumin_tafamidis theta_koff_albumin_tafamidis"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,8 +41,6 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 | theta_kon_category | theta_kon_category | 16200 |  |
 | theta_kon_albumin | theta_kon_albumin | 1000 |  |
 | theta_koff_albumin | theta_koff_albumin | 1800 |  |
-| CL | CL | 0.12 | l/h/kg |
-| K A (oral) | kabs | 0.41 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tafamidis/Tafamidis_Ulaszek2026_value/Tafamidis_Ulaszek2026_value_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,9 +56,9 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — tafamidis: koff 0.0024 1/h, kon 3.6e+05, CL 0.12 l/h/kg, kabs 0.41 1/h.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Extracted — tafamidis: koff 0.0024 1/h, kon 3.6e+05.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tafamidis meglumine, the second reading tafamidis; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -76,8 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | theta_kon_category | `Q900` · theta_kon_category | 16200 |  |  |  |  |  | Ulaszek_2026_table_2:row5:col1 |
 | theta_kon_albumin | `Q900` · theta_kon_albumin | 1000 |  |  |  |  |  | Ulaszek_2026_table_2:row9:col1 |
 | theta_koff_albumin | `Q900` · theta_koff_albumin | 1800 |  |  |  |  |  | Ulaszek_2026_table_2:row10:col1 |
-| CL | `Q22` · CL | 0.12 | l/h/kg | 2.333e-06 | m3/s | L/h | review_gapfill (0.7) | Parkinson_2013:review |
-| K A (oral) | `Q49` · kabs | 0.41 | 1/h | 0.0001139 | 1/s | 1/h | review_gapfill (0.7) | Parkinson_2013:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,10 +90,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - population split: 'value' subgroup of Ulaszek_2026 (paper reports 2 populations: dosing regimen, value)
-- gap-filled Q22 (CL) from Parkinson_2013's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Parkinson_2013's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-18-00367-t002:row2:col2 = '171,000 (125,000–258,000)'
@@ -162,15 +155,11 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C2_reference | pass |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Parkinson_2013:review'] |
 | C5_dimension_Q330 | pass | 1 / [time] |  | ['Ulaszek_2026_table_2:row2:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Parkinson_2013:review'] |
 | C5_unit_missing_Q329 | fail | [length] ** 3 / [mass] / [time] |  | ['Ulaszek_2026_table_2:row3:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.12 | ['Parkinson_2013:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['kon/koff'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 8.4 L/h | ['Parkinson_2013:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -193,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btafamidis%5D%20Tafamidis_Ulaszek2026_value&body=Drug%3A%20tafamidis%0ARecord%3A%20Tafamidis_Ulaszek2026_value%0APaper%3A%20Ulaszek_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tafamidis/Tafamidis_Ulaszek2026_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btafamidis%5D%20Tafamidis_Ulaszek2026_value&amp;body=Drug%3A%20tafamidis%0ARecord%3A%20Tafamidis_Ulaszek2026_value%0APaper%3A%20Ulaszek_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tafamidis%2FTafamidis_Ulaszek2026_value%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:51 UTC</sub>

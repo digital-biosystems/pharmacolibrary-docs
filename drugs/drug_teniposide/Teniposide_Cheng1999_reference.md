@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="teniposide" model-id="Teniposide_Cheng1999_reference" status="needs_review" stale="false" population="patients with ovarian cancer receiving intraperitoneal chemotherapy" measured-compound="teniposide" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,20 +22,19 @@ Cheng A, Peng Z, Hong Z. [A pharmacokinetic study of teniposide in intraperitone
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_ratio_teniposide auc_ratio_teniposide t1_2_teniposide cl_teniposide"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_ratio_teniposide auc_ratio_teniposide t1_2_teniposide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | ratio of Cmax between peritoneal fluid and plasma | Cmax_ratio | 13.46 |  |
 | ratio of AUC between peritoneal fluid and plasma | AUC ratio | 7.65 |  |
 | elimination half-lives (T1/2 beta) in the peritoneum | t1/2β | 5.28 | hours |
-| a lower etoposide clearance (3.92 | CL | 3.92 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teniposide/Teniposide_Cheng1999_reference/Teniposide_Cheng1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +50,9 @@ Cheng A, Peng Z, Hong Z. [A pharmacokinetic study of teniposide in intraperitone
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Jouinot_2018) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — teniposide: Cmax_ratio 13.5, AUC ratio 7.65, t1/2β 5.28 hours, CL 3.92 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — teniposide: Cmax_ratio 13.5, AUC ratio 7.65, t1/2β 5.28 hours.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of a lower etoposide clearance (3.92: this record has 3.92, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | ratio of Cmax between peritoneal fluid and plasma | `Q33` · Cmax_ratio | 13.46 |  |  |  |  | llm_corrected (0.6) | Cheng_1999:abstract |
 | ratio of AUC between peritoneal fluid and plasma | `Q21` · AUC ratio | 7.65 |  |  |  |  | llm_corrected (0.6) | Cheng_1999:abstract |
 | elimination half-lives (T1/2 beta) in the peritoneum | `Q60` · t1/2β | 5.28 | hours | 1.901e+04 | s | h | llm_confirmed (0.6) | Cheng_1999:abstract |
-| a lower etoposide clearance (3.92 | `Q22` · CL | 3.92 | L/h | 1.089e-06 | m3/s | L/h | review_gapfill (0.7) | Jouinot_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +78,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=teniposide
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Jouinot_2018's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -121,11 +118,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Jouinot_2018:review'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Cheng_1999:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.92 | ['Jouinot_2018:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 3.92 L/h | ['Jouinot_2018:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -158,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bteniposide%5D%20Teniposide_Cheng1999_reference&body=Drug%3A%20teniposide%0ARecord%3A%20Teniposide_Cheng1999_reference%0APaper%3A%20Cheng_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_teniposide/Teniposide_Cheng1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteniposide%5D%20Teniposide_Cheng1999_reference&amp;body=Drug%3A%20teniposide%0ARecord%3A%20Teniposide_Cheng1999_reference%0APaper%3A%20Cheng_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teniposide%2FTeniposide_Cheng1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 05:40 UTC</sub>

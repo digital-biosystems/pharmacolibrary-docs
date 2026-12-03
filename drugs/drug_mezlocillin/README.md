@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;mezlocillin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mezlocillin_Jungbluth1989_reference&quot;,&quot;label&quot;:&quot;Jungbluth_1989_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_Jungbluth1989_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mezlocillin_Modr1982_reference&quot;,&quot;label&quot;:&quot;Modr_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mezlocillin_FrimodtMller1980_reference&quot;,&quot;label&quot;:&quot;Frimodt-M\u00f6ller_1980_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_FrimodtMller1980_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mezlocillin_Pacifici2010_reference&quot;,&quot;label&quot;:&quot;Pacifici_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_Pacifici2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mezlocillin_Modr1982_reference&quot;,&quot;label&quot;:&quot;Modr_1982_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mezlocillin_FrimodtMller1980_reference&quot;,&quot;label&quot;:&quot;Frimodt-M\u00f6ller_1980_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mezlocillin/Mezlocillin_FrimodtMller1980_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # mezlocillin
 
@@ -25,25 +25,24 @@ Mezlocillin is a broad-spectrum penicillin antibiotic used to treat conditions l
 
 ## Start here
 
-> **Jungbluth_1989_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> male Sprague-Dawley rats. [Run it in the simulator](drugs/drug_mezlocillin/Mezlocillin_Jungbluth1989_reference.md?tab=Simulation) · [record](drugs/drug_mezlocillin/Mezlocillin_Jungbluth1989_reference.md)
+> **Modr_1982_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> healthy adults, n = 7. [Run it in the simulator](drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference.md?tab=Simulation) · [record](drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jungbluth_1989 · CL</text><circle cx="280.6" cy="30.0" r="4" fill="#78909c"><title>Jungbluth_1989 · CL: 0.3294 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Modr_1982 · CL</text><circle cx="530.4" cy="46.0" r="4" fill="#ef6c00"><title>Modr_1982 · CL: 8.809 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Modr_1982 · V</text><circle cx="254.6" cy="30.0" r="4" fill="#ef6c00"><title>Modr_1982 · V: 15.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Jungbluth_1989 · V ·/kg</text><circle cx="350.3" cy="46.0" r="4" fill="#78909c"><title>Jungbluth_1989 · V ·/kg: 28.7 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Jungbluth_1989 · CL</text><circle cx="280.6" cy="30.0" r="4" fill="#ef6c00"><title>Jungbluth_1989 · CL: 0.3294 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Modr_1982 · CL</text><circle cx="530.4" cy="46.0" r="4" fill="#ef6c00"><title>Modr_1982 · CL: 8.809 L/h</title></circle></svg></div>
 
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Jungbluth_1989_reference](drugs/drug_mezlocillin/Mezlocillin_Jungbluth1989_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Jungbluth GL et al., Dose-dependent pharmacokinetics of mezl…, Antimicrobial agents and ch… (1989) | [10.1128/AAC.33.6.839](https://doi.org/10.1128/AAC.33.6.839) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: Vd; peripheral…</sub> | [Jungbluth_1989_reference](drugs/drug_mezlocillin/Mezlocillin_Jungbluth1989_reference.md) | held back | 2-compartment, IV | 2 | Jungbluth GL et al., Dose-dependent pharmacokinetics of mezl…, Antimicrobial agents and ch… (1989) | [10.1128/AAC.33.6.839](https://doi.org/10.1128/AAC.33.6.839) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Modr_1982_reference](drugs/drug_mezlocillin/Mezlocillin_Modr1982_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Modr Z et al., [Pharmacokinetics and dosage of mezloci…, Infection 10 Suppl (1982) | [10.1007/BF01640669](https://doi.org/10.1007/BF01640669) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cano_1982_reference](drugs/drug_mezlocillin/Mezlocillin_Cano1982_reference.md) | — | 1-compartment (no model) | 0 | Cano JP et al., [Pharmacokinetics of intravenous mezloc…, La Nouvelle presse medicale (1982) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: biomarker_kinetics_as_drug_pk</sub> | [Frimodt-Möller_1980_reference](drugs/drug_mezlocillin/Mezlocillin_FrimodtMller1980_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Frimodt-Möller N et al., Mezlocillin pharmacokinetics after sing…, Antimicrobial agents and ch… (1980) | [10.1128/AAC.17.4.599](https://doi.org/10.1128/AAC.17.4.599) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Pacifici_2010_reference](drugs/drug_mezlocillin/Mezlocillin_Pacifici2010_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Pacifici GM, Clinical Pharmacokinetics of Penicillin…, Pharmaceuticals (Basel, Swi… (2010) | [10.3390/ph3082568](https://doi.org/10.3390/ph3082568) |
 
 ## Pharmacodynamics (PD)
 
@@ -64,13 +63,13 @@ Mezlocillin is a broad-spectrum penicillin antibiotic used to treat conditions l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:09 | 3:19 | 2/3/0 | 2/0/0 | 0/0/0 | 188,207/14,766 | einfracz / qwen3.8-27b | 4 | 2/2 | 4/0 | 0 |
+| 2026-10-07 10:09 | 3:19 | 2/2/0 | 2/0/0 | 0/0/0 | 188,207/14,766 | einfracz / qwen3.8-27b | 4 | 2/2 | 4/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 36 matched, 33 returned
 - **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -116,5 +115,5 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmezlocillin%5D&body=Drug%3A%20mezlocillin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mezlocillin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmezlocillin%5D&amp;body=Drug%3A%20mezlocillin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mezlocillin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:07 UTC</sub>

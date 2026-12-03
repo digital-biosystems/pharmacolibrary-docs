@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;cangrelor&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cangrelor_Henrich2021_reference&quot;,&quot;label&quot;:&quot;Henrich_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cangrelor/Cangrelor_Henrich2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vargas_2021_LTA&quot;,&quot;label&quot;:&quot;Vargas_2021 \u00b7 LTA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cangrelor/pd_Vargas_2021_LTA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vargas_2021_MF&quot;,&quot;label&quot;:&quot;Vargas_2021 \u00b7 MF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cangrelor/pd_Vargas_2021_MF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # cangrelor
 
@@ -27,7 +26,6 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Henrich_2021_reference](drugs/drug_cangrelor/Cangrelor_Henrich2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Henrich A et al., Pharmacokinetic/pharmacodynamic modelin…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12641](https://doi.org/10.1002/psp4.12641) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Vargas_2021_cohort_1](drugs/drug_cangrelor/Cangrelor_Vargas2021_cohort_1.md) | — | parent + metabolite (no model) | 0 | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ cohort_2](drugs/drug_cangrelor/Cangrelor_Vargas2021_cohort_2.md) | — | parent + metabolite (no model) | 0 |  |  |
 
@@ -36,9 +34,9 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_activity](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_activity.md) | Mpro activity biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_LTA](drugs/drug_cangrelor/pd_Vargas_2021_LTA.md) | maximal platelet aggregation ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_MF](drugs/drug_cangrelor/pd_Vargas_2021_MF.md) | thrombus growth ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_binding](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_binding.md) | Mpro binding biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vargas_2021_LTA](drugs/drug_cangrelor/pd_Vargas_2021_LTA.md) | maximal platelet aggregation ← cangrelor · direct Emax (saturable) effect | ▶ model + simulator | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Vargas_2021_MF](drugs/drug_cangrelor/pd_Vargas_2021_MF.md) | thrombus growth ← cangrelor · direct Emax (saturable) effect | ▶ model + simulator | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 
 ## Pharmacogenomics (PGx)
 
@@ -65,13 +63,13 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:06 | 0:52 | 0/3/0 | 4/0/0 | 0/0/1 | 20,549/1,721 | einfracz / qwen3.8-27b | 16 | 13/10 | 5/11 | 0 |
+| 2026-10-13 12:06 | 0:52 | 0/2/0 | 4/0/0 | 0/0/1 | 20,549/1,721 | einfracz / qwen3.8-27b | 16 | 13/10 | 5/11 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 110 matched, 50 returned
 - **screened:** 11  ·  **relevant:** 1
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Screened and excluded
@@ -173,5 +171,5 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcangrelor%5D&body=Drug%3A%20cangrelor%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cangrelor/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcangrelor%5D&amp;body=Drug%3A%20cangrelor%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cangrelor%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 12:22 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01M&quot;,&quot;href&quot;:&quot;atc/J01M.md&quot;},{&quot;label&quot;:&quot;norfloxacin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Norfloxacin_Martnez2017_reference&quot;,&quot;label&quot;:&quot;Mart\u00ednez_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # norfloxacin
 
@@ -24,25 +23,12 @@ Norfloxacin is a fluoroquinolone antibiotic used to treat conditions such as uri
 | norfloxacin | parent | 319.331 | C16H18FN3O3 | DrugBank | [4539](https://pubchem.ncbi.nlm.nih.gov/compound/4539) | Anadón_1995, Xu_2015 |
 | norfloxacin nicotinate | metabolite | 442.447 | C22H23FN4O5 | PubChem | [83908](https://pubchem.ncbi.nlm.nih.gov/compound/83908) | Xu_2015 |
 
-## Start here
-
-> **Martínez_2017_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference.md?tab=Simulation) · [record](drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Anadón_1995 · CL ·/kg</text><circle cx="233.3" cy="30.0" r="4" fill="#ef6c00"><title>Anadón_1995 · CL ·/kg: 13.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Martínez_2017 · CL ·/kg</text><circle cx="233.3" cy="46.0" r="4" fill="#78909c"><title>Martínez_2017 · CL ·/kg: 13.3 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Anadón_1995 · V ·/kg</text><circle cx="266.3" cy="30.0" r="4" fill="#ef6c00"><title>Anadón_1995 · V ·/kg: 165.2 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Martínez_2017 · V ·/kg</text><circle cx="266.3" cy="46.0" r="4" fill="#78909c"><title>Martínez_2017 · V ·/kg: 165.2 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span> | [Martínez_2017_reference](drugs/drug_norfloxacin/Norfloxacin_Martnez2017_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Martínez MA et al., Oral Bioavailability and Plasma Disposi…, Frontiers in veterinary sci… (2017) | [10.3389/fvets.2017.00077](https://doi.org/10.3389/fvets.2017.00077) |
-| <span class="pk-rf" hidden data-species="pig" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Anadón_1995_reference](drugs/drug_norfloxacin/Norfloxacin_Anadn1995_reference.md) | — | 1-compartment (no model) | 6 | Anadón A et al., Pharmacokinetics and tissue residues of…, Journal of veterinary pharm… (1995) | [10.1111/j.1365-2885.1995.tb00582.x](https://doi.org/10.1111/j.1365-2885.1995.tb00582.x) |
-| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Xu_2015_reference](drugs/drug_norfloxacin/Norfloxacin_Xu2015_reference.md) | — | 1-compartment (no model) | 7 | Xu N et al., Comparative pharmacokinetics of norflox…, Journal of veterinary pharm… (2015) | [10.1111/jvp.12193](https://doi.org/10.1111/jvp.12193) |
+| <span class="pk-rf" hidden data-species="pig" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Anadón_1995_reference](drugs/drug_norfloxacin/Norfloxacin_Anadn1995_reference.md) | — | 1-compartment (no model) | 4 | Anadón A et al., Pharmacokinetics and tissue residues of…, Journal of veterinary pharm… (1995) | [10.1111/j.1365-2885.1995.tb00582.x](https://doi.org/10.1111/j.1365-2885.1995.tb00582.x) |
+| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Xu_2015_reference](drugs/drug_norfloxacin/Norfloxacin_Xu2015_reference.md) | — | 1-compartment (no model) | 5 | Xu N et al., Comparative pharmacokinetics of norflox…, Journal of veterinary pharm… (2015) | [10.1111/jvp.12193](https://doi.org/10.1111/jvp.12193) |
 | <span class="pk-rf" hidden data-species="rabbit" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Pavithra_2009_reference](drugs/drug_norfloxacin/Norfloxacin_Pavithra2009_reference.md) | — | 1-compartment (no model) | 0 | Pavithra BH et al., Modification of pharmacokinetics of nor…, Journal of veterinary scien… (2009) | [10.4142/jvs.2009.10.4.293](https://doi.org/10.4142/jvs.2009.10.4.293) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Soback_1994_reference](drugs/drug_norfloxacin/Norfloxacin_Soback1994_reference.md) | — | 1-compartment (no model) | 0 | Soback S et al., Effect of lactation on single-dose phar…, Antimicrobial agents and ch… (1994) | [10.1128/AAC.38.10.2336](https://doi.org/10.1128/AAC.38.10.2336) |
 
@@ -76,13 +62,13 @@ Norfloxacin is a fluoroquinolone antibiotic used to treat conditions such as uri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:37 | 6:48 | 3/2/0 | 13/0/0 | 0/0/0 | 354,958/23,201 | einfracz / qwen3.8-27b | 26 | 7/5 | 12/0 | 0 |
+| 2026-10-07 11:37 | 6:48 | 2/2/0 | 13/0/0 | 0/0/0 | 354,958/23,201 | einfracz / qwen3.8-27b | 26 | 7/5 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 47 matched, 47 returned
 - **screened:** 12  ·  **relevant:** 12
-- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -144,5 +130,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnorfloxacin%5D&body=Drug%3A%20norfloxacin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_norfloxacin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnorfloxacin%5D&amp;body=Drug%3A%20norfloxacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_norfloxacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 11:33 UTC</sub>

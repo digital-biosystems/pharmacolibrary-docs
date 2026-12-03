@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C01D&quot;,&quot;href&quot;:&quot;atc/C01D.md&quot;},{&quot;label&quot;:&quot;glyceryl trinitrate&quot;,&quot;href&quot;:&quot;drugs/drug_glyceryl_trinitrate/&quot;},{&quot;label&quot;:&quot;Lee_1990 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;GlycerylTrinitrate_ElNabarawy2019_reference&quot;,&quot;label&quot;:&quot;El-Nabarawy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_ElNabarawy2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;GlycerylTrinitrate_Kielbasa2019_reference&quot;,&quot;label&quot;:&quot;Kielbasa_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Kielbasa2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
-> C7 apparent-parameter coherence violated (double correction).
+> C7 apparent-parameter coherence violated (double correction); c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="glyceryl trinitrate" model-id="GlycerylTrinitrate_Lee1990_reference" status="rejected" stale="false" population="conscious dogs" measured-compound="glyceryl_trinitrate" parameterization="apparent" topology="general_linear"></div>
 
@@ -23,22 +22,20 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 ## Model
 
 **Structure:** general linear; no model was built for this record.  
-**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_glyceryl_trinitrate t1_2z_glyceryl_trinitrate cl_f_glyceryl_trinitrate v_f_glyceryl_trinitrate kabs_glyceryl_trinitrate"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_glyceryl_trinitrate t1_2z_glyceryl_trinitrate cl_f_glyceryl_trinitrate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Bioavailability of oral GTN (0.25 mg/kg) | Fab | 0.015 | mg/kg |
 | half-lives | t1/2z | 45 | min |
 | apparent clearances | CL/F | 16 | ml/min/kg |
-| V/F | V/F | 6.5 | L |
-| ka | kabs | 0.02 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Lee1990_reference/GlycerylTrinitrate_Lee1990_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +51,9 @@ Lee FW, Salmonson T, Metzler CH, Benet LZ. Pharmacokinetics and pharmacodynamics
 
 ### Reviewer guidance
 
-**C7 apparent-parameter coherence violated (double correction).**
+**C7 apparent-parameter coherence violated (double correction); c8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — glyceryl trinitrate: Fab 0.015 mg/kg, t1/2z 45 min, CL/F 16 ml/min/kg, V/F 6.5 L, kabs 0.02 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — glyceryl trinitrate: Fab 0.015 mg/kg, t1/2z 45 min, CL/F 16 ml/min/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,8 +66,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 | Bioavailability of oral GTN (0.25 mg/kg) | `Q40` · Fab | 0.015 | mg/kg |  |  |  | llm_confirmed (0.6) | Lee_1990:abstract |
 | half-lives | `Q57` · t1/2z | 45 | min | 2700 | s | min | llm (0.6) | Lee_1990:abstract |
 | apparent clearances | `Q27` · CL/F | 16 | ml/min/kg | 1.867e-05 | m3/s | ml/(min·kg) | llm_confirmed (0.6) | Lee_1990:abstract |
-| V/F | `Q76` · V/F | 6.5 | L | 0.0065 | m3 | L | review_gapfill (0.7) | Kielbasa_2019:review |
-| ka | `Q49` · kabs | 0.02 | h−1 | 5.556e-06 | 1/s | 1/h | review_gapfill (0.7) | Kielbasa_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,10 +84,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - topology: 2 first-order transfer(s) across 3 compounds → general_linear
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q76 (V/F) from Kielbasa_2019's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Kielbasa_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Lee_1990_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -134,13 +127,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Lee_1990:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kielbasa_2019:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Lee_1990:abstract'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Kielbasa_2019:review'] |
 | C7_apparent_coherence | fail | F==1, Fm==1, no molar corr. | absolute F=0.015 with apparent parameterization |  |
-| C8_topology | pass |  |  |  |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 67.2 L/h | ['Lee_1990:abstract'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 6.5 L | ['Kielbasa_2019:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -163,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bglyceryl_trinitrate%5D%20GlycerylTrinitrate_Lee1990_reference&body=Drug%3A%20glyceryl_trinitrate%0ARecord%3A%20GlycerylTrinitrate_Lee1990_reference%0APaper%3A%20Lee_1990%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_glyceryl_trinitrate/GlycerylTrinitrate_Lee1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglyceryl_trinitrate%5D%20GlycerylTrinitrate_Lee1990_reference&amp;body=Drug%3A%20glyceryl_trinitrate%0ARecord%3A%20GlycerylTrinitrate_Lee1990_reference%0APaper%3A%20Lee_1990%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glyceryl_trinitrate%2FGlycerylTrinitrate_Lee1990_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-09-16 13:48 UTC</sub>

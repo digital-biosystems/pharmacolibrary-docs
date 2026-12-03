@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H03A&quot;,&quot;href&quot;:&quot;atc/H03A.md&quot;},{&quot;label&quot;:&quot;Levothyroxine&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/&quot;},{&quot;label&quot;:&quot;Geola_1981 \u00b7 after_therapy_a&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levothyroxine_Latif2015_reference&quot;,&quot;label&quot;:&quot;Latif_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Latif2015_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Levothyroxine_Younis2018_reference&quot;,&quot;label&quot;:&quot;Younis_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Younis2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Levothyroxine_Younis2018_reference&quot;,&quot;label&quot;:&quot;Younis_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_levothyroxine/Levothyroxine_Younis2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,19 +25,18 @@ Geola FL, Hershman JM, Reed AW, Premachandra BN. Circulating thyroid hormone aut
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kmet_thyroxine cl_thyroxine v_thyroxine"></div>
+<div class="pk-prov-rows" hidden data-keys="kmet_thyroxine v_thyroxine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | T4 MCR (liters/day) | kmet | 1.02 | liters/day |
-| plasma clearance | CL | 24.13 | mL/min/kg |
-| V* | V | 47.0 | liter |
+| total distribution volume of T3 | V | 46.6 | liters/60 kg body wt |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levothyroxine/Levothyroxine_Geola1981_after_therapy_a/Levothyroxine_Geola1981_after_therapy_a_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +54,7 @@ Geola FL, Hershman JM, Reed AW, Premachandra BN. Circulating thyroid hormone aut
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q51 unit liters/day ([length] ** 3 / [time]) vs 1 / [time].**
 
-A reported unit could not be converted (kmet), so that value has no SI equivalent. Extracted — levothyroxine: kmet 1.02 liters/day, CL 24.1 mL/min/kg, V 47 liter.
+A reported unit could not be converted (kmet), so that value has no SI equivalent. Extracted — levothyroxine: kmet 1.02 liters/day, V 46.6 liters/60 kg body wt.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has levothyroxine, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | T4 MCR (liters/day) | `Q51` · kmet | 1.02 | liters/day |  |  | l/d | llm (0.6) | Geola_1981_table_1:row12:col2 |
-| plasma clearance | `Q22` · CL | 24.13 | mL/min/kg | 2.815e-05 | m3/s | L/h | review_gapfill (0.7) | Latif_2015:review |
-| V* | `Q61` · V | 47.0 | liter | 0.047 | m3 | L | review_gapfill (0.7) | Inada_1975:review |
+| total distribution volume of T3 | `Q61` · V | 46.6 | liters/60 kg body wt | 0.05437 | m3 | L | review_gapfill (0.7) | Inada_1975:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,7 +88,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - population split: 'after therapy a' subgroup of Geola_1981 (paper reports 2 populations: after therapy a, before therapy)
-- gap-filled Q22 (CL) from Latif_2015's review values (primary lacked it)
 - gap-filled Q61 (V) from Inada_1975's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
@@ -134,13 +131,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Latif_2015:review'] |
 | C5_dimension_Q51 | fail | 1 / [time] | liters/day ([length] ** 3 / [time]) | ['Geola_1981_table_1:row12:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Inada_1975:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 24.13 | ['Latif_2015:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 101 L/h | ['Latif_2015:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 47 L | ['Inada_1975:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 54.4 L | ['Inada_1975:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -163,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevothyroxine%5D%20Levothyroxine_Geola1981_after_therapy_a&body=Drug%3A%20levothyroxine%0ARecord%3A%20Levothyroxine_Geola1981_after_therapy_a%0APaper%3A%20Geola_1981%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levothyroxine/Levothyroxine_Geola1981_after_therapy_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevothyroxine%5D%20Levothyroxine_Geola1981_after_therapy_a&amp;body=Drug%3A%20levothyroxine%0ARecord%3A%20Levothyroxine_Geola1981_after_therapy_a%0APaper%3A%20Geola_1981%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levothyroxine%2FLevothyroxine_Geola1981_after_therapy_a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 01:13 UTC</sub>

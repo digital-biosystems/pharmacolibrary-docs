@@ -22,13 +22,13 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_azithromycin t1_2z_azithromycin cmax_azithromycin tmax_azithromycin kabs_azithromycin tlag_azithromycin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_azithromycin t1_2z_azithromycin cmax_azithromycin tmax_azithromycin kabs_azithromycin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -36,8 +36,7 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 | terminal half-life | t1/2z | 54.5 | hours |
 | maximum concentration in serum (Cmax) | Cmax | 318.2 | microg/L |
 | time to achieve Cmax | tmax | 2.4 | hours |
-| Ka | kabs | 0.71 | 1/h |
-| Tlag | tlag | 0.75 | h |
+| ka (h−1) The absorption rate constant of azithromycin | kabs | 0.78 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_azithromycin/Azithromycin_Stevens1997_reference/Azithromycin_Stevens1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -47,7 +46,7 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -55,7 +54,7 @@ Stevens RC, Reed MD, Shenep JL, Baker DK, Foulds G, Luke DR et al. Pharmacokinet
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — azithromycin: CL/F 4.83 L/hour/kg, t1/2z 54.5 hours, Cmax 318 microg/L, tmax 2.4 hours, kabs 0.71 1/h, tlag 0.75 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — azithromycin: CL/F 4.83 L/hour/kg, t1/2z 54.5 hours, Cmax 318 microg/L, tmax 2.4 hours, kabs 0.78 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 0.71, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -69,8 +68,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | terminal half-life | `Q57` · t1/2z | 54.5 | hours | 1.962e+05 | s | h | llm (0.6) | Stevens_1997:abstract |
 | maximum concentration in serum (Cmax) | `Q32` · Cmax | 318.2 | microg/L |  |  | µg/l | llm_confirmed (0.6) | Stevens_1997:abstract |
 | time to achieve Cmax | `Q56` · tmax | 2.4 | hours | 8640 | s | h | llm_corrected (0.6) | Stevens_1997:abstract |
-| Ka | `Q49` · kabs | 0.71 | 1/h | 0.0001972 | 1/s | 1/h | review_gapfill (0.7) | Alshehri_2023:review |
-| Tlag | `Q83` · tlag | 0.75 | h | 2700 | s | h | review_gapfill (0.7) | Alshehri_2023:review |
+| ka (h−1) The absorption rate constant of azithromycin | `Q49` · kabs | 0.78 | h−1 | 0.0002167 | 1/s | 1/h | review_gapfill (0.7) | Hao_2013:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,8 +82,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Alshehri_2023's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Alshehri_2023's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Hao_2013's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Stevens_1997_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -123,10 +120,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Stevens_1997:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Stevens_1997:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Alshehri_2023:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Hao_2013:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Stevens_1997:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Stevens_1997:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Alshehri_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 338 L/h | ['Stevens_1997:abstract'] |
@@ -162,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bazithromycin%5D%20Azithromycin_Stevens1997_reference&body=Drug%3A%20azithromycin%0ARecord%3A%20Azithromycin_Stevens1997_reference%0APaper%3A%20Stevens_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_azithromycin/Azithromycin_Stevens1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bazithromycin%5D%20Azithromycin_Stevens1997_reference&amp;body=Drug%3A%20azithromycin%0ARecord%3A%20Azithromycin_Stevens1997_reference%0APaper%3A%20Stevens_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_azithromycin%2FAzithromycin_Stevens1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:33 UTC</sub>

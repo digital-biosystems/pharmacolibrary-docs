@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for fosfomycin's clearance; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="fosfomycin" model-id="Fosfomycin_Edwina2023_reference" status="model_quarantined" stale="false" population="healthy male volunteers" measured-compound="fosfomycin" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,9 +53,9 @@ Edwina AE, Koch BCP, Muller AE, Al Jalali V, Matzneller P, Zeitlinger M et al. P
 
 ### Reviewer guidance
 
-**No value for fosfomycin's clearance; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations.**
 
-The model was built, but fosfomycin's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — fosfomycin: kel 0.774 1/h, Q 11.8 L/h, V1 10.2 L, V2 9.74 L.
+Extracted — fosfomycin: kel 0.774 1/h, Q 11.8 L/h, V1 10.2 L, V2 9.74 L.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -168,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfosfomycin%5D%20Fosfomycin_Edwina2023_reference&body=Drug%3A%20fosfomycin%0ARecord%3A%20Fosfomycin_Edwina2023_reference%0APaper%3A%20Edwina_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fosfomycin/Fosfomycin_Edwina2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfosfomycin%5D%20Fosfomycin_Edwina2023_reference&amp;body=Drug%3A%20fosfomycin%0ARecord%3A%20Fosfomycin_Edwina2023_reference%0APaper%3A%20Edwina_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fosfomycin%2FFosfomycin_Edwina2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-13 11:15 UTC</sub>

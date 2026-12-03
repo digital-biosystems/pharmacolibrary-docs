@@ -4,11 +4,11 @@
 
 # desflurane — `Desflurane_Wissing2000_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Only volume was extracted — no clearance.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="desflurane" model-id="Desflurane_Wissing2000_reference" status="needs_review" stale="false" population="patients undergoing maxillofacial surgery" measured-compound="desflurane" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="desflurane" model-id="Desflurane_Wissing2000_reference" status="rejected" stale="false" population="patients undergoing maxillofacial surgery" measured-compound="desflurane" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Wissing H, Kuhn I, Rietbrock S, Fuhr U. Pharmacokinetics of inhaled anaesthetics in a clinical setting: comparison of desflurane, isoflurane and sevoflurane. British journal of anaesthesia 84(4):443–449 (2000).
@@ -26,7 +26,7 @@ Wissing H, Kuhn I, Rietbrock S, Fuhr U. Pharmacokinetics of inhaled anaesthetics
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="blood_air_partition_desflurane fab_desflurane"></div>
 
@@ -39,7 +39,7 @@ Wissing H, Kuhn I, Rietbrock S, Fuhr U. Pharmacokinetics of inhaled anaesthetics
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,9 +49,9 @@ Wissing H, Kuhn I, Rietbrock S, Fuhr U. Pharmacokinetics of inhaled anaesthetics
 
 ### Reviewer guidance
 
-**Only volume was extracted — no clearance.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — desflurane: blood_air_partition 612 mlvapour kgbw-1, Fab 30.7 mlvapour kgbw-1 min-1.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has desflurane, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -121,8 +121,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | status | obtained |
 |---|---|---|
 | C0_has_structural_params | pass | 2 |
-| C0b_disposition_core | pass |  |
-| C0c_disposition_complete | fail |  |
+| C0b_disposition_core | fail |  |
 | C8_topology | pass |  |
 
 <details class="legend">
@@ -135,19 +134,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -156,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdesflurane%5D%20Desflurane_Wissing2000_reference&body=Drug%3A%20desflurane%0ARecord%3A%20Desflurane_Wissing2000_reference%0APaper%3A%20Wissing_2000%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_desflurane/Desflurane_Wissing2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdesflurane%5D%20Desflurane_Wissing2000_reference&amp;body=Drug%3A%20desflurane%0ARecord%3A%20Desflurane_Wissing2000_reference%0APaper%3A%20Wissing_2000%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_desflurane%2FDesflurane_Wissing2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:11 UTC</sub>

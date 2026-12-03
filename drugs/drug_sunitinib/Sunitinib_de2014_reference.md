@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;sunitinib&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/&quot;},{&quot;label&quot;:&quot;de_2014 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sunitinib_Naeem2024_reference&quot;,&quot;label&quot;:&quot;Naeem_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/Sunitinib_Naeem2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sunitinib_Wang2020_reference&quot;,&quot;label&quot;:&quot;Wang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/Sunitinib_Wang2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sunitinib_Yang2025_reference&quot;,&quot;label&quot;:&quot;Yang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/Sunitinib_Yang2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Sunitinib_Naeem2024_reference&quot;,&quot;label&quot;:&quot;Naeem_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/Sunitinib_Naeem2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Sunitinib_Wang2020_reference&quot;,&quot;label&quot;:&quot;Wang_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sunitinib/Sunitinib_Wang2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="sunitinib" model-id="Sunitinib_de2014_reference" status="needs_review" stale="false" population="GIST patients from four phase I–III trials" measured-compound="sunitinib" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -24,19 +24,18 @@ de Wit D, van Erp NP, Khosravan R, Wiltshire R, Allred R, Demetri GD et al. Effe
 ## Model
 
 **Structure:** parent + metabolite; no model was built for this record.  
-**Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_sunitinib v_f_sunitinib kabs_sunitinib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_sunitinib kabs_sunitinib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Major gastrectomy (n = 45) CL/F | CL/F | 42.7 | L/hr |
-| Vd/F θ 2 Apparent volume of distribution | V/F | 173.0 | L |
 | ka | kabs | 13.92 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sunitinib/Sunitinib_de2014_reference/Sunitinib_de2014_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -53,9 +52,9 @@ de Wit D, van Erp NP, Khosravan R, Wiltshire R, Allred R, Demetri GD et al. Effe
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Liu_2020, Shahraz_2026) cannot stand in for this paper's evidence. Extracted — sunitinib: CL/F 42.7 L/hr, V/F 173 L, kabs 13.9 h−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — sunitinib: CL/F 42.7 L/hr, kabs 13.9 h−1.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on how the 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Major gastrectomy (n = 45) CL/F | `Q27` · CL/F | 42.7 | L/hr | 1.186e-05 | m3/s | L/h | boundary (0.8) | de_2014:other_prose |
-| Vd/F θ 2 Apparent volume of distribution | `Q76` · V/F | 173.0 | L | 0.173 | m3 | L | review_gapfill (0.7) | Shahraz_2026:review |
 | ka | `Q49` · kabs | 13.92 | h−1 | 0.003867 | 1/s | 1/h | review_gapfill (0.7) | Liu_2020:review |
 
 <details class="legend">
@@ -85,7 +83,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on how the 
 - template fit: none — only the metabolite is modelled — no parent compartment
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 1/1 row label(s) assigned, 0 linked by role
-- gap-filled Q76 (V/F) from Shahraz_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Liu_2020's review values (primary lacked it)
@@ -127,11 +124,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Liu_2020:review'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Shahraz_2026:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 42.7 L/h | ['de_2014:other_prose'] |
-| C9_phys_window_Q76 | pass | volume within physiological range | 173 L | ['Shahraz_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsunitinib%5D%20Sunitinib_de2014_reference&body=Drug%3A%20sunitinib%0ARecord%3A%20Sunitinib_de2014_reference%0APaper%3A%20de_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sunitinib/Sunitinib_de2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsunitinib%5D%20Sunitinib_de2014_reference&amp;body=Drug%3A%20sunitinib%0ARecord%3A%20Sunitinib_de2014_reference%0APaper%3A%20de_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sunitinib%2FSunitinib_de2014_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:32 UTC</sub>

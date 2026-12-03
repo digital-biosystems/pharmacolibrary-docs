@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).
+> model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="bempedoic acid" model-id="BempedoicAcid_Amore2023_reference" status="model_quarantined" stale="false" population="healthy adults" measured-compound="bempedoic_acid" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,7 +53,7 @@ Amore BM, Patel N, Batheja P, Templeton IE, Jones HM, Louie MJ et al. Physiologi
 
 ### Reviewer guidance
 
-**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations (+1 more).**
+**model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp; t6_deviations.**
 
 Extracted — bempedoic acid: CL 0.81 L/h, V 24.5 L, Q 1.5 mL/min.
 
@@ -133,15 +133,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=bempedoic_acid) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.368 (7 of 19 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.368 | cross-check contradicted by a second reader: verdict disputed; agreement 0.368 (7 of 19 compared fields agree, 8 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=bempedoic_acid) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -157,33 +157,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_modelica.zip" download>BempedoicAcid_Amore2023_reference_modelica.zip</a> <span class="pk-size">(3.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_fmi.zip" download>BempedoicAcid_Amore2023_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_matlab.zip" download>BempedoicAcid_Amore2023_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_matlab_simbio.zip" download>BempedoicAcid_Amore2023_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_sbml.zip" download>BempedoicAcid_Amore2023_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference/BempedoicAcid_Amore2023_reference_cellml.zip" download>BempedoicAcid_Amore2023_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Amore BM, Patel N, Batheja P, Templeton IE, Jones HM, Louie MJ et al. Physiologically Based Pharmacokinetic Model Development and Verification for Bioequivalence Testing of Bempedoic Acid Oral Suspension and Reference Tablet Formulation. Pharmaceutics 15(5) (2023). [doi:10.3390/pharmaceutics15051476](https://doi.org/10.3390/pharmaceutics15051476)
-
-**This record:** Pharmacolibrary, model `BempedoicAcid_Amore2023_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference>
-
-```bibtex
-@misc{pharmacolibrary_BempedoicAcidAmore2023reference,
-  title  = {{Pharmacolibrary model BempedoicAcid_Amore2023_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference},
-  note   = {Parameters from doi:10.3390/pharmaceutics15051476},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -192,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbempedoic_acid%5D%20BempedoicAcid_Amore2023_reference&body=Drug%3A%20bempedoic_acid%0ARecord%3A%20BempedoicAcid_Amore2023_reference%0APaper%3A%20Amore_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_bempedoic_acid/BempedoicAcid_Amore2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbempedoic_acid%5D%20BempedoicAcid_Amore2023_reference&amp;body=Drug%3A%20bempedoic_acid%0ARecord%3A%20BempedoicAcid_Amore2023_reference%0APaper%3A%20Amore_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bempedoic_acid%2FBempedoicAcid_Amore2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:51 UTC</sub>

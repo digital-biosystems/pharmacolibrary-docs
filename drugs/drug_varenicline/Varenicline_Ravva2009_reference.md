@@ -25,13 +25,13 @@ Ravva P, Gastonguay MR, Tensfeldt TG, Faessel HM. Population pharmacokinetic ana
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_varenicline clr_varenicline equation_variable_varenicline v2_varenicline v3_varenicline q2_varenicline t1_2ka_varenicline t1_2_varenicline other_varenicline"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_varenicline clr_varenicline equation_variable_varenicline v2_varenicline v3_varenicline q2_varenicline t1_2ka_varenicline t1_2_varenicline other_varenicline kabs_varenicline"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ Ravva P, Gastonguay MR, Tensfeldt TG, Faessel HM. Population pharmacokinetic ana
 | θ_ka | t1/2ka | 1.69 | h⁻¹ |  |
 | θ_Al原因ag | t1/2α | 0.43 | h |  |
 | θ_other | θ_other | 0.71 |  |  |
+| ka fixed | kabs | 0.98 | h -1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_varenicline/Varenicline_Ravva2009_reference/Varenicline_Ravva2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,7 +62,7 @@ Ravva P, Gastonguay MR, Tensfeldt TG, Faessel HM. Population pharmacokinetic ana
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q95 unit h⁻¹ (1 / [time]) vs [time].**
 
-A reported unit could not be converted (equation variable and t1/2ka ), so that value has no SI equivalent. Extracted — varenicline: CL 10.4 l h⁻¹, CLR 0.54 l h⁻¹, V2 337 l, V3 78.1 l, Q2 2.08 l h⁻¹, t1/2ka 1.69 h⁻¹, t1/2α 0.43 h.
+A reported unit could not be converted (equation variable and t1/2ka ), so that value has no SI equivalent. Extracted — varenicline: CL 10.4 l h⁻¹, CLR 0.54 l h⁻¹, V2 337 l, V3 78.1 l, Q2 2.08 l h⁻¹, t1/2ka 1.69 h⁻¹, t1/2α 0.43 h, kabs 0.98 h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 059: this record has none, the second reading 19715.9; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,6 +81,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | θ_ka | `Q95` · t1/2ka | 1.69 | h⁻¹ |  |  | 1/h | llm (0.6) | Ravva_2009_table_p6_2:row18:col1 |  |
 | θ_Al原因ag | `Q59` · t1/2α | 0.43 | h | 1548 | s | h | llm (0.6) | Ravva_2009_table_p6_2:row20:col1 |  |
 | θ_other | `Q900` · θ_other | 0.71 |  |  |  |  |  |  |  |
+| ka fixed | `Q49` · kabs | 0.98 | h -1 | 0.0002722 | 1/s | 1/h | review_gapfill (0.7) | Glatard_2019:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -110,6 +112,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Glatard_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - table Ravva_2009_table_p6_2: unbound_uncertainty
@@ -156,6 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ravva_2009_table_p6_2:row1:col1'] |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Ravva_2009_table_p6_2:row2:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Glatard_2019:review'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Ravva_2009_table_p6_2:row20:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Ravva_2009_table_p6_2:row6:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Ravva_2009_table_p6_2:row12:col1'] |
@@ -187,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvarenicline%5D%20Varenicline_Ravva2009_reference&body=Drug%3A%20varenicline%0ARecord%3A%20Varenicline_Ravva2009_reference%0APaper%3A%20Ravva_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_varenicline/Varenicline_Ravva2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvarenicline%5D%20Varenicline_Ravva2009_reference&amp;body=Drug%3A%20varenicline%0ARecord%3A%20Varenicline_Ravva2009_reference%0APaper%3A%20Ravva_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_varenicline%2FVarenicline_Ravva2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 16:50 UTC</sub>

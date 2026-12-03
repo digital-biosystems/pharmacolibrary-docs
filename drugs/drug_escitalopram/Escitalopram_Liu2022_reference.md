@@ -25,13 +25,13 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted, plus 2 covariate effects.  
+**Parameters:** 2 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_escitalopram v_f_escitalopram theta_q49_im_escitalopram theta_q47_pm_escitalopram age_escitalopram kabs_escitalopram"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_escitalopram v_f_escitalopram theta_q49_im_escitalopram theta_q47_pm_escitalopram age_escitalopram"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 | theta_q49_im | theta_q49_im | 0.847 |  |
 | theta_q47_pm | theta_q47_pm | 0.479 |  |
 | θ Age | θ Age | 0.0077 |  |
-| absorption rate constant | kabs | 1.48 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics 
 
 **The model does not reproduce the paper's terminal half-life (model/paper ratio 0.693).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — escitalopram: CL/F 16.3 L/h, V/F 815 L, kabs 1.48 h -1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — escitalopram: CL/F 16.3 L/h, V/F 815 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has escitalopram, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | theta_q49_im | `Q900` · theta_q49_im | 0.847 |  |  |  |  |  | T4:row7:col1, T4:row7:col3, T4:row7:col4 |
 | theta_q47_pm | `Q900` · theta_q47_pm | 0.479 |  |  |  |  |  | T4:row8:col1, T4:row8:col3, T4:row8:col4 |
 | θ Age | `Q900` · θ Age | 0.0077 |  |  |  |  |  |  |
-| absorption rate constant | `Q49` · kabs | 1.48 | h -1 | 0.0004111 | 1/s | 1/h | review_gapfill (0.7) | Friberg_2006:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,7 +89,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=escitalopram
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Friberg_2006's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell T4:row3:col2 = '6%'
@@ -140,7 +137,6 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |  |  |
 | C1_half_life_beta | fail | 50 | 34.66 | 0.6931 | 0.25 | reported t½β |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['T4:row3:col1', 'T4:row3:col3', 'T4:row3:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Friberg_2006:review'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['T4:row4:col1', 'T4:row4:col3', 'T4:row4:col4'] |
 | C7_apparent_coherence | pass |  |  |  |  |  |
 | C8_topology | pass |  |  |  |  |  |
@@ -161,32 +157,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_modelica.zip" download>Escitalopram_Liu2022_reference_modelica.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_fmi.zip" download>Escitalopram_Liu2022_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_matlab.zip" download>Escitalopram_Liu2022_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_matlab_simbio.zip" download>Escitalopram_Liu2022_reference_matlab_simbio.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_sbml.zip" download>Escitalopram_Liu2022_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_escitalopram/Escitalopram_Liu2022_reference/Escitalopram_Liu2022_reference_cellml.zip" download>Escitalopram_Liu2022_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Liu S, Xiao T, Huang S, Li X, Kong W, Yang Y et al. Population pharmacokinetics model for escitalopram in Chinese psychiatric patients: effect of CYP2C19 and age. Frontiers in pharmacology 13:964758 (2022). [doi:10.3389/fphar.2022.964758](https://doi.org/10.3389/fphar.2022.964758)
-
-**This record:** Pharmacolibrary, model `Escitalopram_Liu2022_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_escitalopram/Escitalopram_Liu2022_reference>
-
-```bibtex
-@misc{pharmacolibrary_EscitalopramLiu2022reference,
-  title  = {{Pharmacolibrary model Escitalopram_Liu2022_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_escitalopram/Escitalopram_Liu2022_reference},
-  note   = {Parameters from doi:10.3389/fphar.2022.964758},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -195,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bescitalopram%5D%20Escitalopram_Liu2022_reference&body=Drug%3A%20escitalopram%0ARecord%3A%20Escitalopram_Liu2022_reference%0APaper%3A%20Liu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_escitalopram/Escitalopram_Liu2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bescitalopram%5D%20Escitalopram_Liu2022_reference&amp;body=Drug%3A%20escitalopram%0ARecord%3A%20Escitalopram_Liu2022_reference%0APaper%3A%20Liu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_escitalopram%2FEscitalopram_Liu2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:57 UTC</sub>

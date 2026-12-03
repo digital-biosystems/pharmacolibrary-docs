@@ -61,6 +61,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - status held at "Needs review" — not promoted
 - model-stage split: 'final ac886 model' is the final model of Vaddady_2024 (paper reports 2 stages: final ac886 model, final quizartinib model); same population, different model-building step
 - row roles (LLM): model_class=compartmental; 8/8 row label(s) assigned, 0 linked by role; re-tagged quizartinib→parent ×14, AC886→parent ×10
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - table Vaddady_2024_table_p12_1: unknown_column_role
@@ -126,5 +127,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquizartinib%5D%20Quizartinib_Vaddady2024_final&body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Vaddady2024_final%0APaper%3A%20Vaddady_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_quizartinib/Quizartinib_Vaddady2024_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquizartinib%5D%20Quizartinib_Vaddady2024_final&amp;body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Vaddady2024_final%0APaper%3A%20Vaddady_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quizartinib%2FQuizartinib_Vaddady2024_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:10 UTC</sub>

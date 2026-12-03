@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;secukinumab&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/&quot;},{&quot;label&quot;:&quot;Bruin_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Secukinumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/Secukinumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rodriguez_Fernandez_2024_PASI&quot;,&quot;label&quot;:&quot;Rodriguez-Fernandez_2024 \u00b7 PASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/pd_Rodriguez_Fernandez_2024_PASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Secukinumab_Bruin2017_reference&quot;,&quot;label&quot;:&quot;Bruin_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/Secukinumab_Bruin2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Secukinumab_RodrguezFernndez2022_reference&quot;,&quot;label&quot;:&quot;Rodr\u00edguez-Fern\u00e1ndez_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/Secukinumab_RodrguezFernndez2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Rodriguez_Fernandez_2024_PASI&quot;,&quot;label&quot;:&quot;Rodriguez-Fernandez_2024 \u00b7 PASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_secukinumab/pd_Rodriguez_Fernandez_2024_PASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for secukinumab's volume of distribution and absorption lag time; t6_deviations.
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0552, model 0.459); the model does not reproduce the paper's time of the peak (tmax) (paper 144, model 24) (+1 more).
 
-<div class="pk-model-meta" hidden drug="secukinumab" model-id="Secukinumab_Bruin2017_reference" status="model_quarantined" stale="false" population="patients with moderate to severe psoriasis" measured-compound="secukinumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="secukinumab" model-id="Secukinumab_Bruin2017_reference" status="needs_review" stale="false" population="patients with moderate to severe psoriasis" measured-compound="secukinumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of Secukinumab in Patients With Moderate to Severe Psoriasis. Journal of clinical pharmacology 57(7):876–885 (2017).
@@ -23,10 +23,12 @@ Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of 
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 6 extracted.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference.svg" alt="Secukinumab_Bruin2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -56,9 +58,9 @@ Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of 
 
 ### Reviewer guidance
 
-**No value for secukinumab's volume of distribution and absorption lag time; t6_deviations.**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0552, model 0.459); the model does not reproduce the paper's time of the peak (tmax) (paper 144, model 24) (+1 more).**
 
-The model was built, but secukinumab's volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — secukinumab: CL 0.19 L/day, V2 3.61 L, Q 0.39 L/day, V3 2.87 L, kabs 0.18 1/day, Frel 72.9.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Extracted — secukinumab: CL 0.19 L/day, V2 3.61 L, Q 0.39 L/day, V3 2.87 L, kabs 0.18 1/day, Frel 72.9.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -82,6 +84,10 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - table section iiv: 'CL, L/day' routed out of structural estimates ('Interindividual Variability, %CV')
 - table section iiv: 'V2, L' routed out of structural estimates ('Interindividual Variability, %CV')
@@ -91,6 +97,7 @@ Independently confirmed by `gpt-oss-120b`.
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - molar mass: none found for 'secukinumab' — its concentrations stay mass-only
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
+- nonmem_v2_central: 'V2, L' read as the central volume and 'V3, L' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -135,13 +142,14 @@ _All readers agree on the compared fields of this record._
 |---|---|---|---|---|---|---|
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=secukinumab) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (17 of 17 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
-| T1_cmax | reference | skipped | 55.2 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_cmax | reference | skipped | 27.6 |  |  | no simulated metric for this quantity (single reference sim) |
-| T1_tmax | reference | skipped | 6 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_cmax | reference | fail | 0.0552 | 0.4594 | 8.322 | reported 55.2 μg/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 0.0276 | 0.4594 | 16.64 | reported 27.6 μg/mL→SI vs simulated kg/m3 |
+| T1_tmax | reference | fail | 144 | 24 | 0.1667 | reported 6.0 days→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -157,22 +165,70 @@ _All readers agree on the compared fields of this record._
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_modelica.zip" download>Secukinumab_Bruin2017_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_fmi.zip" download>Secukinumab_Bruin2017_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_matlab.zip" download>Secukinumab_Bruin2017_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_matlab_simbio.zip" download>Secukinumab_Bruin2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_sbml.zip" download>Secukinumab_Bruin2017_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_cellml.zip" download>Secukinumab_Bruin2017_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | dosing | `F` | 72.9 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 0.00015 | kg |
+| input | model | `Cl` | 2.199e-09 | m3/s |
+| input | model | `VdPerKg` | 5.157e-05 | m3/kg |
+| input | model | `VdpPerKg` | 4.1e-05 | m3/kg |
+| input | model | `k12` | 4.514e-09 | m3/s |
+| input | model | `k21` | 4.514e-09 | m3/s |
+| input | model | `ka` | 2.083e-06 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Bruin G, Loesche C, Nyirady J, Sander O. Population Pharmacokinetic Modeling of Secukinumab in Patients With Moderate to Severe Psoriasis. Journal of clinical pharmacology 57(7):876–885 (2017). [doi:10.1002/jcph.876](https://doi.org/10.1002/jcph.876)
+
+**This record:** Pharmacolibrary, model `Secukinumab_Bruin2017_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_secukinumab/Secukinumab_Bruin2017_reference>
+
+```bibtex
+@misc{pharmacolibrary_SecukinumabBruin2017reference,
+  title  = {{Pharmacolibrary model Secukinumab_Bruin2017_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_secukinumab/Secukinumab_Bruin2017_reference},
+  note   = {Parameters from doi:10.1002/jcph.876},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 150 mg, single dose, first-order absorption (ka 0.0075 /h, F 72.9). Doses in the paper: 150, 300 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_secukinumab/Secukinumab_Bruin2017_reference/Secukinumab_Bruin2017_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Secukinumab_Bruin2017_reference_params.json` · controls `Secukinumab_Bruin2017_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsecukinumab%5D%20Secukinumab_Bruin2017_reference&body=Drug%3A%20secukinumab%0ARecord%3A%20Secukinumab_Bruin2017_reference%0APaper%3A%20Bruin_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_secukinumab/Secukinumab_Bruin2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsecukinumab%5D%20Secukinumab_Bruin2017_reference&amp;body=Drug%3A%20secukinumab%0ARecord%3A%20Secukinumab_Bruin2017_reference%0APaper%3A%20Bruin_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_secukinumab%2FSecukinumab_Bruin2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 00:30 UTC</sub>

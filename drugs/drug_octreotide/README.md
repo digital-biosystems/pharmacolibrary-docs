@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;H01C&quot;,&quot;href&quot;:&quot;atc/H01C.md&quot;},{&quot;label&quot;:&quot;octreotide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Octreotide_Choe2017_reference&quot;,&quot;label&quot;:&quot;Choe_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_octreotide/Octreotide_Choe2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Octreotide_Min2025_reference&quot;,&quot;label&quot;:&quot;Min_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_octreotide/Octreotide_Min2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # octreotide
 
@@ -26,11 +25,9 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ding_2004_reference](drugs/drug_octreotide/Octreotide_Ding2004_reference.md) | — | 1-compartment (no model) | 6 | Ding JS et al., [Determination of octreotide in human p…, Yao xue xue bao = Acta phar… (2004) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Ma_2005_reference](drugs/drug_octreotide/Octreotide_Ma2005_reference.md) | — | 1-compartment (no model) | 3 | Ma P et al., Pharmacokinetic-pharmacodynamic compari…, Clinical pharmacology and t… (2005) | [10.1016/j.clpt.2005.04.003](https://doi.org/10.1016/j.clpt.2005.04.003) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Choe_2017_reference](drugs/drug_octreotide/Octreotide_Choe2017_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Choe S et al., Parameter estimation for sigmoid E&lt;sub&gt;…, Translational and clinical… (2017) | [10.12793/tcp.2017.25.2.74](https://doi.org/10.12793/tcp.2017.25.2.74) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Min_2025_reference](drugs/drug_octreotide/Octreotide_Min2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Min JS et al., A Comprehensive Review on the Pharmacok…, Drug design, development an… (2025) | [10.2147/dddt.s506957](https://doi.org/10.2147/dddt.s506957) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zhou_2000_reference](drugs/drug_octreotide/Octreotide_Zhou2000_reference.md) | — | 1-compartment (no model) | 2 | Zhou H et al., Population PK and PK/PD modelling of mi…, British journal of clinical… (2000) | [10.1046/j.1365-2125.2000.00297.x](https://doi.org/10.1046/j.1365-2125.2000.00297.x) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ding_2004_reference](drugs/drug_octreotide/Octreotide_Ding2004_reference.md) | — | 1-compartment (no model) | 5 | Ding JS et al., [Determination of octreotide in human p…, Yao xue xue bao = Acta phar… (2004) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ma_2005_reference](drugs/drug_octreotide/Octreotide_Ma2005_reference.md) | — | 1-compartment (no model) | 1 | Ma P et al., Pharmacokinetic-pharmacodynamic compari…, Clinical pharmacology and t… (2005) | [10.1016/j.clpt.2005.04.003](https://doi.org/10.1016/j.clpt.2005.04.003) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zhou_2000_reference](drugs/drug_octreotide/Octreotide_Zhou2000_reference.md) | — | 1-compartment (no model) | 1 | Zhou H et al., Population PK and PK/PD modelling of mi…, British journal of clinical… (2000) | [10.1046/j.1365-2125.2000.00297.x](https://doi.org/10.1046/j.1365-2125.2000.00297.x) |
 
 ## Pharmacodynamics (PD)
 
@@ -51,13 +48,13 @@ Octreotide is a somatostatin analogue used to treat acromegaly, carcinoid syndro
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:49 | 18:48 | 2/3/0 | 2/0/0 | 0/0/0 | 712,235/24,480 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
+| 2026-10-07 09:49 | 18:48 | 2/1/0 | 2/0/0 | 0/0/0 | 712,235/24,480 | einfracz / qwen3.8-27b | 27 | 4/22 | 27/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 319 matched, 119 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -150,5 +147,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boctreotide%5D&body=Drug%3A%20octreotide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_octreotide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boctreotide%5D&amp;body=Drug%3A%20octreotide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_octreotide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 09:41 UTC</sub>

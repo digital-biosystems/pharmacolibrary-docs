@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D07A&quot;,&quot;href&quot;:&quot;atc/D07A.md&quot;},{&quot;label&quot;:&quot;mometasone&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/&quot;},{&quot;label&quot;:&quot;Bartels_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mometasone_Vlachou2021_reference&quot;,&quot;label&quot;:&quot;Vlachou_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/Mometasone_Vlachou2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Llanos_Paez_2023_FEV1&quot;,&quot;label&quot;:&quot;Llanos-Paez_2023 \u00b7 FEV1&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/pd_Llanos_Paez_2023_FEV1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2002_constitutive_human_eosinophil_apoptosis&quot;,&quot;label&quot;:&quot;Zhang_2002 \u00b7 constitutive human eosinophil apoptosis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/pd_Zhang_2002_constitutive_human_eosinophil_apoptosis.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhang_2002_human_neutrophil_apoptosis&quot;,&quot;label&quot;:&quot;Zhang_2002 \u00b7 human neutrophil apoptosis&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/pd_Zhang_2002_human_neutrophil_apoptosis.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zvidzayi_2021_AUEC&quot;,&quot;label&quot;:&quot;Zvidzayi_2021 \u00b7 AUEC&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_mometasone/pd_Zvidzayi_2021_AUEC.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -24,14 +23,14 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted, plus 4 covariate effects.  
+**Parameterization:** V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 3 extracted, plus 4 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_f_mometasone_furoate kabs_mometasone_furoate d1_mometasone_furoate body_weight_on_cl_f_mometasone_furoate body_weight_on_vc_f_mometasone_furoate body_weight_on_q_f_mometasone_furoate body_weight_on_vp_f_mometasone_furoate cl_f_mometasone_furoate"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_f_mometasone_furoate kabs_mometasone_furoate d1_mometasone_furoate body_weight_on_cl_f_mometasone_furoate body_weight_on_vc_f_mometasone_furoate body_weight_on_q_f_mometasone_furoate body_weight_on_vp_f_mometasone_furoate"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,7 +41,6 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 | body_weight_on_vc_f | body_weight_on_vc_f | 1 |  |
 | body_weight_on_q_f | body_weight_on_q_f | 0.75 |  |
 | body_weight_on_vp_f | body_weight_on_vp_f | 1 |  |
-| Cl/F (ml/min) | CL/F | 370.0 | ml/min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mometasone/Mometasone_Bartels2021_reference/Mometasone_Bartels2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +58,7 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — mometasone: V2/F 1.3e+03 L, kabs 50 L/h, D1 0.01 h, CL/F 370 ml/min.
+A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — mometasone: V2/F 1.3e+03 L, kabs 50 L/h, D1 0.01 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of body_weight_on_cl_f: this record has 0.75, the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | body_weight_on_vc_f | `Q900` · body_weight_on_vc_f | 1 |  |  |  |  |  | Tab5:row23:col3 |
 | body_weight_on_q_f | `Q900` · body_weight_on_q_f | 0.75 |  |  |  |  |  | Tab5:row25:col1, Tab5:row25:col3, Tab5:row25:col5 |
 | body_weight_on_vp_f | `Q900` · body_weight_on_vp_f | 1 |  |  |  |  |  | Tab5:row26:col1, Tab5:row26:col3, Tab5:row26:col5 |
-| Cl/F (ml/min) | `Q27` · CL/F | 370.0 | ml/min | 6.167e-06 | m3/s | L/h | review_gapfill (0.7) | Vlachou_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +96,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
-- gap-filled Q27 (CL/F) from Vlachou_2021's review values (primary lacked it)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -153,13 +149,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Vlachou_2021:review'] |
 | C5_dimension_Q310 | pass | [time] |  | ['Tab5:row8:col5'] |
 | C5_dimension_Q49 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['Tab5:row7:col1'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab5:row6:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | fail |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 22.2 L/h | ['Vlachou_2021:review'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 1.3e+03 L | ['Tab5:row6:col3'] |
 
 <details class="legend">
@@ -183,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmometasone%5D%20Mometasone_Bartels2021_reference&body=Drug%3A%20mometasone%0ARecord%3A%20Mometasone_Bartels2021_reference%0APaper%3A%20Bartels_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mometasone/Mometasone_Bartels2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmometasone%5D%20Mometasone_Bartels2021_reference&amp;body=Drug%3A%20mometasone%0ARecord%3A%20Mometasone_Bartels2021_reference%0APaper%3A%20Bartels_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mometasone%2FMometasone_Bartels2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-08 00:38 UTC</sub>

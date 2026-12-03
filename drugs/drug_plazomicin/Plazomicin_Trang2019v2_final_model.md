@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01G&quot;,&quot;href&quot;:&quot;atc/J01G.md&quot;},{&quot;label&quot;:&quot;plazomicin&quot;,&quot;href&quot;:&quot;drugs/drug_plazomicin/&quot;},{&quot;label&quot;:&quot;Trang_2019_2 \u00b7 final_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Plazomicin_Kuti2019v2_reference&quot;,&quot;label&quot;:&quot;Kuti_2019_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_plazomicin/Plazomicin_Kuti2019v2_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Plazomicin_Trang2019v2_geometric_mean_value_cv_d&quot;,&quot;label&quot;:&quot;Trang_2019_2_geometric_mean_value_cv_d&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_plazomicin/Plazomicin_Trang2019v2_geometric_mean_value_cv_d.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Plazomicin_Trang2019v2_geometric_mean_value_cv_d&quot;,&quot;label&quot;:&quot;Trang_2019_2_geometric_mean_value_cv_d&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_plazomicin/Plazomicin_Trang2019v2_geometric_mean_value_cv_d.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # plazomicin — `Plazomicin_Trang2019v2_final_model`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This paper's disposition core is incomplete.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="plazomicin" model-id="Plazomicin_Trang2019v2_final_model" status="needs_review" stale="false" population="adult patients with cUTI/AP and serious infections caused by CRE" measured-compound="plazomicin" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="plazomicin" model-id="Plazomicin_Trang2019v2_final_model" status="rejected" stale="false" population="adult patients with cUTI/AP and serious infections caused by CRE" measured-compound="plazomicin" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Population Pharmacokinetic Analyses for Plazomicin Using Pooled Data from Phase 1, 2, and 3 Clinical Studies. Antimicrobial agents and chemotherapy 63(4) (2019).
@@ -25,13 +25,13 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted, plus 5 covariate effects.  
+**Parameters:** 2 extracted, plus 5 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clnr_plazomicin clr_plazomicin equation_variable_plazomicin theta_q319_weight_power_plazomicin theta_q319_weight_power_plazomicin_2 theta_q319_weight_power_plazomicin_3 theta_q335_age_vp1_slope_plazomicin theta_q319_height_power_plazomicin v_plazomicin"></div>
+<div class="pk-prov-rows" hidden data-keys="clnr_plazomicin clr_plazomicin equation_variable_plazomicin theta_q319_weight_power_plazomicin theta_q319_weight_power_plazomicin_2 theta_q319_weight_power_plazomicin_3 theta_q335_age_vp1_slope_plazomicin theta_q319_height_power_plazomicin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,13 +43,12 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 | theta_q319_weight_power | theta_q319_weight_power | 1.17 |  |
 | theta_q335_age_vp1_slope | theta_q335_age_vp1_slope | 0.00954 |  |
 | theta_q319_height_power | theta_q319_height_power | 3.38 |  |
-| Tigecycline 4 Vc (L) | V | 100.2 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_plazomicin/Plazomicin_Trang2019v2_final_model/Plazomicin_Trang2019v2_final_model_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.381). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.381). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,9 +58,9 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kuti_2019_2) cannot stand in for this paper's evidence. A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — plazomicin: CLNR 0.491 liters/h, CLR 4.8 liters/h, V 100 L.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (equation variable), so that value has no SI equivalent.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[coefficient].parameter_id`: this record has Q900, the second reading Q61; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -79,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | theta_q319_weight_power | `Q900` · theta_q319_weight_power | 1.17 |  |  |  |  |  | T2:row20:col1, T2:row20:col2 |
 | theta_q335_age_vp1_slope | `Q900` · theta_q335_age_vp1_slope | 0.00954 |  |  |  |  |  | T2:row21:col1, T2:row21:col2 |
 | theta_q319_height_power | `Q900` · theta_q319_height_power | 3.38 |  |  |  |  |  | T2:row25:col1, T2:row25:col2 |
-| Tigecycline 4 Vc (L) | `Q61` · V | 100.2 | L | 0.1002 | m3 | L | review_gapfill (0.7) | Kuti_2019_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -108,7 +106,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=plazomicin
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'final model' subgroup of Trang_2019_2 (paper reports 2 populations: final model, geometric mean value (% cv)d)
-- gap-filled Q61 (V) from Kuti_2019_2's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -195,12 +192,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['T2:row4:col1', 'T2:row4:col2'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kuti_2019_2:review'] |
 | C5_dimension_Q79 | pass | [length] ** 3 / [time] |  | ['T2:row3:col1', 'T2:row3:col2'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 100 L | ['Kuti_2019_2:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -212,19 +207,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -233,5 +218,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bplazomicin%5D%20Plazomicin_Trang2019v2_final_model&body=Drug%3A%20plazomicin%0ARecord%3A%20Plazomicin_Trang2019v2_final_model%0APaper%3A%20Trang_2019_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_plazomicin/Plazomicin_Trang2019v2_final_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bplazomicin%5D%20Plazomicin_Trang2019v2_final_model&amp;body=Drug%3A%20plazomicin%0ARecord%3A%20Plazomicin_Trang2019v2_final_model%0APaper%3A%20Trang_2019_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_plazomicin%2FPlazomicin_Trang2019v2_final_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:58 UTC</sub>

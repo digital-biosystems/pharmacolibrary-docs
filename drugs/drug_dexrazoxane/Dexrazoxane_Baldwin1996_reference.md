@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> Only volume was extracted — no clearance.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="dexrazoxane" model-id="Dexrazoxane_Baldwin1996_reference" status="needs_review" stale="false" population="male beagle dogs" measured-compound="dexrazoxane" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,13 +24,13 @@ Baldwin JR, Lewis RC, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Dose-ind
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vss_dexrazoxane kp_dexrazoxane fu_dexrazoxane eh_dexrazoxane"></div>
+<div class="pk-prov-rows" hidden data-keys="vss_dexrazoxane kp_dexrazoxane fu_dexrazoxane eh_dexrazoxane v_dexrazoxane"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -38,6 +38,7 @@ Baldwin JR, Lewis RC, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Dose-ind
 | blood cell to plasma partitioning ratio | Kp | 0.517 |  |
 | fu | fu | 0.95 |  |
 | hepatic and renal drug extraction ratios | EH | 0.228 |  |
+| V | V | 14.6 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexrazoxane/Dexrazoxane_Baldwin1996_reference/Dexrazoxane_Baldwin1996_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +54,9 @@ Baldwin JR, Lewis RC, Phillips BA, Overmyer SK, Hatfield NZ, Narang PK. Dose-ind
 
 ### Reviewer guidance
 
-**Only volume was extracted — no clearance.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dexrazoxane: Vss 0.67 L kg-1, Kp 0.517, fu 0.95, EH 0.228.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Mody_2023_2) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — dexrazoxane: Vss 0.67 L kg-1, Kp 0.517, fu 0.95, EH 0.228, V 14.6 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of gfr: this record has none, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -69,6 +70,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | blood cell to plasma partitioning ratio | `Q410` · Kp | 0.517 |  |  |  |  | llm (0.6) | Baldwin_1996:abstract |
 | fu | `Q46` · fu | 0.95 |  | 0.95 |  |  | exact (1) | Baldwin_1996:abstract |
 | hepatic and renal drug extraction ratios | `Q39` · EH | 0.228 |  | 0.228 |  |  | llm (0.6) | Baldwin_1996:abstract, Baldwin_1996:abstract |
+| V | `Q61` · V | 14.6 | L | 0.0146 | m3 | L | review_gapfill (0.7) | Mody_2023_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -91,6 +93,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=dexrazoxane
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q61 (V) from Mody_2023_2's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Baldwin_1996_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -132,8 +136,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Baldwin_1996:abstract'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Baldwin_1996:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Baldwin_1996:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Mody_2023_2:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Baldwin_1996:abstract'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 14.6 L | ['Mody_2023_2:review'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 46.9 L | ['Baldwin_1996:abstract'] |
 
 <details class="legend">
@@ -167,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexrazoxane%5D%20Dexrazoxane_Baldwin1996_reference&body=Drug%3A%20dexrazoxane%0ARecord%3A%20Dexrazoxane_Baldwin1996_reference%0APaper%3A%20Baldwin_1996%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dexrazoxane/Dexrazoxane_Baldwin1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexrazoxane%5D%20Dexrazoxane_Baldwin1996_reference&amp;body=Drug%3A%20dexrazoxane%0ARecord%3A%20Dexrazoxane_Baldwin1996_reference%0APaper%3A%20Baldwin_1996%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexrazoxane%2FDexrazoxane_Baldwin1996_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 19:37 UTC</sub>

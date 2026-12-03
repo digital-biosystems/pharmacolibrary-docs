@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
-> No value for sildenafil's clearance and absorption lag time; t3_param_coverage (+3 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="sildenafil" model-id="Sildenafil_Russo2019_final" status="model_quarantined" stale="false" population="rabbits" measured-compound="sildenafil" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -25,7 +25,7 @@ Russo FM, Mian P, Krekels EH, Van Calsteren K, Tibboel D, Deprest J et al. Pregn
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -57,9 +57,9 @@ Russo FM, Mian P, Krekels EH, Van Calsteren K, Tibboel D, Deprest J et al. Pregn
 
 ### Reviewer guidance
 
-**No value for sildenafil's clearance and absorption lag time; t3_param_coverage (+3 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t3_topology_template (+2 more).**
 
-The model was built, but sildenafil's clearance and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — desmethylsildenafil: CL/F 13.3 L/h; sildenafil: V1 32.1 L, V2 110 L, Q 25.5 L/h, kabs 25 h-1.
+Extracted — desmethylsildenafil: CL/F 13.3 L/h; sildenafil: V1 32.1 L, V2 110 L, Q 25.5 L/h, kabs 25 h-1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has sildenafil → desmethylsildenafil (metabolism), the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -152,9 +152,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_param_coverage | fail | 5 scholar param(s) emitted or defaulted | 4 covered |  | neither emitted nor in defaulted[]: ['V2'] |
+| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_shared_parameters | pass | 1 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.643 (9 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.643 | cross-check contradicted by a second reader: verdict disputed; agreement 0.643 (9 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
@@ -189,5 +189,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsildenafil%5D%20Sildenafil_Russo2019_final&body=Drug%3A%20sildenafil%0ARecord%3A%20Sildenafil_Russo2019_final%0APaper%3A%20Russo_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sildenafil/Sildenafil_Russo2019_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsildenafil%5D%20Sildenafil_Russo2019_final&amp;body=Drug%3A%20sildenafil%0ARecord%3A%20Sildenafil_Russo2019_final%0APaper%3A%20Russo_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sildenafil%2FSildenafil_Russo2019_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 09:04 UTC</sub>

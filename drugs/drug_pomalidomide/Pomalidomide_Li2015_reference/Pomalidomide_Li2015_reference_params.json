@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Pomalidomide_Li2015_reference",
+ "molar_masses": {
+  "central.C": 0.2732441
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "range",
+ "paper_doses_mg": [
+  0.5,
+  10.0
+ ],
+ "parameters": {
+  "Cl": 2.3666666666666667e-06,
+  "F": 1.0,
+  "MM": 0.2732441,
+  "Tlag": 1386.0,
+  "VdPerKg": 0.0008328571428571428,
+  "VdpPerKg": 0.0001207142857142857,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 5e-07,
+  "k12": 2.8055555555555556e-07,
+  "k21": 2.8055555555555556e-07,
+  "ka": 0.00034722222222222224,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 8484.168336673347
+ },
+ "reference_peaks": {
+  "central.C": 6.325010649199276e-06
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

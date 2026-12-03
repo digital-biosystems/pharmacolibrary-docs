@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for propacetamol's bioavailability, volume of distribution and absorption lag time — all 5 extracted parameters describe paracetamol, not propacetamol; t3_param_coverage (+2 more).
+> model_quarantined: core parameter(s) left to base-class default: Vd; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="propacetamol" model-id="Propacetamol_Prins2008_reference" status="model_quarantined" stale="false" population="infants after craniofacial surgery" measured-compound="paracetamol" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,7 +22,7 @@ Prins SA, Van Dijk M, Van Leeuwen P, Searle S, Anderson BJ, Tibboel D et al. Pha
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
 **Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
@@ -54,9 +54,9 @@ Prins SA, Van Dijk M, Van Leeuwen P, Searle S, Anderson BJ, Tibboel D et al. Pha
 
 ### Reviewer guidance
 
-**No value for propacetamol's bioavailability, volume of distribution and absorption lag time — all 5 extracted parameters describe paracetamol, not propacetamol; t3_param_coverage (+2 more).**
+**model_quarantined: core parameter(s) left to base-class default: Vd; t3_topology_template (+2 more).**
 
-The model was built, but propacetamol's bioavailability, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paracetamol: t1/2ka 4.6 h, t1/2z 0.028 h, CL 12 l.h(-1).70 kg(-1), Q 116 l.h(-1).70 kg(-1), V2 7.9 l.70 kg(-1).
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is propacetamol's own; they describe paracetamol. Extracted — paracetamol: t1/2ka 4.6 h, t1/2z 0.028 h, CL 12 l.h(-1).70 kg(-1), Q 116 l.h(-1).70 kg(-1), V2 7.9 l.70 kg(-1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mixed (propacetamol/paracetamol), the second reading propacetamol; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -138,8 +138,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=paracetamol) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | fail | 3 scholar param(s) emitted or defaulted | 2 covered |  | neither emitted nor in defaulted[]: ['V2'] |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.636 | cross-check contradicted by a second reader: verdict disputed; agreement 0.636 (7 of 11 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
@@ -158,31 +158,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
 <tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_propacetamol/Propacetamol_Prins2008_reference/Propacetamol_Prins2008_reference_fmi.zip" download>Propacetamol_Prins2008_reference_fmi.zip</a> <span class="pk-size">(4.0 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_propacetamol/Propacetamol_Prins2008_reference/Propacetamol_Prins2008_reference_matlab.zip" download>Propacetamol_Prins2008_reference_matlab.zip</a> <span class="pk-size">(3.3 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_propacetamol/Propacetamol_Prins2008_reference/Propacetamol_Prins2008_reference_matlab_simbio.zip" download>Propacetamol_Prins2008_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_propacetamol/Propacetamol_Prins2008_reference/Propacetamol_Prins2008_reference_sbml.zip" download>Propacetamol_Prins2008_reference_sbml.zip</a> <span class="pk-size">(2.4 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_propacetamol/Propacetamol_Prins2008_reference/Propacetamol_Prins2008_reference_cellml.zip" download>Propacetamol_Prins2008_reference_cellml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Prins SA, Van Dijk M, Van Leeuwen P, Searle S, Anderson BJ, Tibboel D et al. Pharmacokinetics and analgesic effects of intravenous propacetamol vs rectal paracetamol in children after major craniofacial surgery. Paediatric anaesthesia 18(7):582–592 (2008). [doi:10.1111/j.1460-9592.2008.02619.x](https://doi.org/10.1111/j.1460-9592.2008.02619.x)
-
-**This record:** Pharmacolibrary, model `Propacetamol_Prins2008_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_propacetamol/Propacetamol_Prins2008_reference>
-
-```bibtex
-@misc{pharmacolibrary_PropacetamolPrins2008reference,
-  title  = {{Pharmacolibrary model Propacetamol_Prins2008_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_propacetamol/Propacetamol_Prins2008_reference},
-  note   = {Parameters from doi:10.1111/j.1460-9592.2008.02619.x},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -191,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpropacetamol%5D%20Propacetamol_Prins2008_reference&body=Drug%3A%20propacetamol%0ARecord%3A%20Propacetamol_Prins2008_reference%0APaper%3A%20Prins_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_propacetamol/Propacetamol_Prins2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropacetamol%5D%20Propacetamol_Prins2008_reference&amp;body=Drug%3A%20propacetamol%0ARecord%3A%20Propacetamol_Prins2008_reference%0APaper%3A%20Prins_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propacetamol%2FPropacetamol_Prins2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:20 UTC</sub>

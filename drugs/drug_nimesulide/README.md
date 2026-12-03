@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M01A&quot;,&quot;href&quot;:&quot;atc/M01A.md&quot;},{&quot;label&quot;:&quot;nimesulide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Nimesulide_Dziubina2026_reference&quot;,&quot;label&quot;:&quot;Dziubina_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nimesulide/Nimesulide_Dziubina2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nimesulide_Gapiska2025_reference&quot;,&quot;label&quot;:&quot;Gapi\u0144ska_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nimesulide/Nimesulide_Gapiska2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Nimesulide_Huang2025_reference&quot;,&quot;label&quot;:&quot;Huang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nimesulide/Nimesulide_Huang2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # nimesulide
 
@@ -19,9 +18,6 @@ Nimesulide is a non-steroidal anti-inflammatory drug used to treat acute pain, o
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Dziubina_2026_reference](drugs/drug_nimesulide/Nimesulide_Dziubina2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Dziubina A et al., Searching for Mechanisms of Analgesic A…, Methods and protocols (2026) | [10.3390/mps9020041](https://doi.org/10.3390/mps9020041) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Gapińska_2025_reference](drugs/drug_nimesulide/Nimesulide_Gapiska2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Gapińska N et al., Effect of SSR504734, a Selective Glycin…, ACS chemical neuroscience (2025) | [10.1021/acschemneuro.5c00039](https://doi.org/10.1021/acschemneuro.5c00039) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Huang_2025_reference](drugs/drug_nimesulide/Nimesulide_Huang2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Huang L et al., Enterohepatic Recirculation-Mediated Re…, Toxics (2025) | [10.3390/toxics13110919](https://doi.org/10.3390/toxics13110919) |
 | <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Rao_2007_reference](drugs/drug_nimesulide/Nimesulide_Rao2007_reference.md) | — | 1-compartment (no model) | 0 | Rao GS et al., Pharmacokinetics and bioavailability of…, Journal of veterinary pharm… (2007) | [10.1111/j.1365-2885.2007.00838.x](https://doi.org/10.1111/j.1365-2885.2007.00838.x) |
 
 ## Pharmacodynamics (PD)
@@ -54,13 +50,13 @@ Nimesulide is a non-steroidal anti-inflammatory drug used to treat acute pain, o
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:43 | 16:01 | 0/4/0 | 13/0/0 | 0/0/0 | 823,922/26,178 | einfracz / qwen3.8-27b | 28 | 6/18 | 28/0 | 0 |
+| 2026-10-07 01:43 | 16:01 | 0/1/0 | 13/0/0 | 0/0/0 | 823,922/26,178 | einfracz / qwen3.8-27b | 28 | 6/18 | 28/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 211 matched, 85 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -133,5 +129,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnimesulide%5D&body=Drug%3A%20nimesulide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nimesulide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnimesulide%5D&amp;body=Drug%3A%20nimesulide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nimesulide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 01:38 UTC</sub>

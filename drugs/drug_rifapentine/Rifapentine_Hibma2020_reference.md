@@ -182,32 +182,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_modelica.zip" download>Rifapentine_Hibma2020_reference_modelica.zip</a> <span class="pk-size">(4.7 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_fmi.zip" download>Rifapentine_Hibma2020_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_matlab.zip" download>Rifapentine_Hibma2020_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_matlab_simbio.zip" download>Rifapentine_Hibma2020_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_sbml.zip" download>Rifapentine_Hibma2020_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_rifapentine/Rifapentine_Hibma2020_reference/Rifapentine_Hibma2020_reference_cellml.zip" download>Rifapentine_Hibma2020_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Hibma JE, Radtke KK, Dorman SE, Jindani A, Dooley KE, Weiner M et al. Rifapentine Population Pharmacokinetics and Dosing Recommendations for Latent Tuberculosis Infection. American journal of respiratory and critical care medicine 202(6):866–877 (2020). [doi:10.1164/rccm.201912-2489OC](https://doi.org/10.1164/rccm.201912-2489OC)
-
-**This record:** Pharmacolibrary, model `Rifapentine_Hibma2020_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_rifapentine/Rifapentine_Hibma2020_reference>
-
-```bibtex
-@misc{pharmacolibrary_RifapentineHibma2020reference,
-  title  = {{Pharmacolibrary model Rifapentine_Hibma2020_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_rifapentine/Rifapentine_Hibma2020_reference},
-  note   = {Parameters from doi:10.1164/rccm.201912-2489OC},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -216,5 +199,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifapentine%5D%20Rifapentine_Hibma2020_reference&body=Drug%3A%20rifapentine%0ARecord%3A%20Rifapentine_Hibma2020_reference%0APaper%3A%20Hibma_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rifapentine/Rifapentine_Hibma2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifapentine%5D%20Rifapentine_Hibma2020_reference&amp;body=Drug%3A%20rifapentine%0ARecord%3A%20Rifapentine_Hibma2020_reference%0APaper%3A%20Hibma_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifapentine%2FRifapentine_Hibma2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:25 UTC</sub>

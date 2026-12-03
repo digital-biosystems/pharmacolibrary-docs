@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M03A&quot;,&quot;href&quot;:&quot;atc/M03A.md&quot;},{&quot;label&quot;:&quot;pancuronium&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pancuronium_Bienert2020_reference&quot;,&quot;label&quot;:&quot;Bienert_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Bienert2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pancuronium_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pancuronium_Roch2011_reference&quot;,&quot;label&quot;:&quot;Roch_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Roch2011_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # pancuronium
 
@@ -27,11 +26,8 @@ Pancuronium is a non-depolarizing neuromuscular blocking agent used to relax ske
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Cronnelly_1983_reference](drugs/drug_pancuronium/Pancuronium_Cronnelly1983_reference.md) | — | 1-compartment (no model) | 3 | Cronnelly R et al., Pharmacokinetics and pharmacodynamics o…, Anesthesiology (1983) | [10.1097/00000542-198305000-00002](https://doi.org/10.1097/00000542-198305000-00002) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Bienert_2020_reference](drugs/drug_pancuronium/Pancuronium_Bienert2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 4 | Bienert A et al., The influence of cardiac output on prop…, Journal of pharmacokinetics… (2020) | [10.1007/s10928-020-09712-1](https://doi.org/10.1007/s10928-020-09712-1) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Cronnelly_1983_reference](drugs/drug_pancuronium/Pancuronium_Cronnelly1983_reference.md) | — | 1-compartment (no model) | 2 | Cronnelly R et al., Pharmacokinetics and pharmacodynamics o…, Anesthesiology (1983) | [10.1097/00000542-198305000-00002](https://doi.org/10.1097/00000542-198305000-00002) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Duvaldestin_1978_reference](drugs/drug_pancuronium/Pancuronium_Duvaldestin1978_reference.md) | — | 1-compartment (no model) | 0 | Duvaldestin P et al., Pancuronium pharmacokinetics in patient…, British journal of anaesthe… (1978) | [10.1093/bja/50.11.1131](https://doi.org/10.1093/bja/50.11.1131) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Rantanen_2026_reference](drugs/drug_pancuronium/Pancuronium_Rantanen2026_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Rantanen M et al., Population pharmacokinetics of methylpr…, European journal of clinica… (2026) | [10.1007/s00228-026-04168-7](https://doi.org/10.1007/s00228-026-04168-7) |
-| <span class="pk-rf" hidden data-species="pig" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">pig</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Roch_2011_reference](drugs/drug_pancuronium/Pancuronium_Roch2011_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Roch A et al., Effect of fluid loading during hypovola…, Critical care (London, Engl… (2011) | [10.1186/cc10455](https://doi.org/10.1186/cc10455) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sohn_1986_reference](drugs/drug_pancuronium/Pancuronium_Sohn1986_reference.md) | — | 1-compartment (no model) | 0 | Sohn YJ et al., Comparative pharmacokinetics and dynami…, Anesthesia and analgesia (1986) | — |
 
 ## Pharmacodynamics (PD)
@@ -59,13 +55,13 @@ Pancuronium is a non-depolarizing neuromuscular blocking agent used to relax ske
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:29 | 17:11 | 1/5/0 | 8/0/0 | 0/0/0 | 527,846/21,594 | einfracz / qwen3.8-27b | 13 | 0/10 | 13/0 | 0 |
+| 2026-10-07 02:29 | 17:11 | 1/2/0 | 8/0/0 | 0/0/0 | 527,846/21,594 | einfracz / qwen3.8-27b | 13 | 0/10 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 258 matched, 96 returned
 - **screened:** 7  ·  **relevant:** 7
-- **records:** 6  ·  extracted 0  ·  needs review 1  ·  rejected 5  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -165,5 +161,5 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpancuronium%5D&body=Drug%3A%20pancuronium%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pancuronium/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpancuronium%5D&amp;body=Drug%3A%20pancuronium%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pancuronium%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 02:27 UTC</sub>

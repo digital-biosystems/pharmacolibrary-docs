@@ -24,19 +24,20 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_vilanterol equation_variable_vilanterol cl_f_vilanterol"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_vilanterol equation_variable_vilanterol cl_f_vilanterol kabs_vilanterol"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Treatment | kel | 106 | h−1 |
 | N | equation variable | 413 |  |
 | FF CL/F | CL/F | 513 | L/h |
+| KA | kabs | -2.94 | h‐1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vilanterol/Vilanterol_Mehta2020_reference/Vilanterol_Mehta2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — vilanterol: kel 106 h−1, CL/F 513 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — vilanterol: kel 106 h−1, CL/F 513 L/h, kabs -2.94 h‐1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vilanterol, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,6 +68,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Treatment | `Q47` · kel | 106 | h−1 | 0.02944 | 1/s | 1/h | llm (0.6) | Mehta_2020_table_4:row0:col2, Mehta_2020_table_4:row0:col3, Mehta_2020_table_4:row0:col5, Mehta_2020_table_4:row0:col6, Mehta_2020_table_4:row0:col8, Mehta_2020_table_4:row0:col9, Mehta_2020_table_4:row0:col11, Mehta_2020_table_4:row0:col12 |
 | N | `Q900` · equation variable | 413 |  |  |  |  | llm (0.6) | Mehta_2020_table_4:row1:col1, Mehta_2020_table_4:row1:col4, Mehta_2020_table_4:row1:col7, Mehta_2020_table_4:row1:col10 |
 | FF CL/F | `Q27` · CL/F | 513 | L/h | 0.0001425 | m3/s | L/h | boundary (0.8) | Mehta_2020:results_prose |
+| KA | `Q49` · kabs | -2.94 | h‐1 | -0.0008167 | 1/s | 1/h | review_gapfill (0.7) | Mehta_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -104,6 +106,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
+- gap-filled Q49 (kabs) from Mehta_2018's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab9:row1:col1 = '73.5 [69.7, 77.3]'
@@ -190,6 +193,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Mehta_2020_table_4:row0:col2', 'Mehta_2020_table_4:row0:col3', 'Mehta_2020_table_4:row0:col5', 'Mehta_2020_table_4:row0:col6', 'Mehta_2020_table_4:row0:col8', 'Mehta_2020_table_4:row0:col9', 'Mehta_2020_table_4:row0:col11', 'Mehta_2020_table_4:row0:col12'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Mehta_2018:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 513 L/h | ['Mehta_2020:results_prose'] |
@@ -225,5 +229,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvilanterol%5D%20Vilanterol_Mehta2020_reference&body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2020_reference%0APaper%3A%20Mehta_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vilanterol/Vilanterol_Mehta2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilanterol%5D%20Vilanterol_Mehta2020_reference&amp;body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2020_reference%0APaper%3A%20Mehta_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilanterol%2FVilanterol_Mehta2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:32 UTC</sub>

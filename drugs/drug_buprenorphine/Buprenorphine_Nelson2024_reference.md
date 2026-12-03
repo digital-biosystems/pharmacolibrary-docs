@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;buprenorphine&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/&quot;},{&quot;label&quot;:&quot;Nelson_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Buprenorphine_Kraft2018_reference&quot;,&quot;label&quot;:&quot;Kraft_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_i_v&quot;,&quot;label&quot;:&quot;Robertson_2005_i_v&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_otm&quot;,&quot;label&quot;:&quot;Robertson_2005_otm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Thigpen2019_reference&quot;,&quot;label&quot;:&quot;Thigpen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Walsh_2024_VAS&quot;,&quot;label&quot;:&quot;Walsh_2024 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/pd_Walsh_2024_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Buprenorphine_Kraft2018_reference&quot;,&quot;label&quot;:&quot;Kraft_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_i_v&quot;,&quot;label&quot;:&quot;Robertson_2005_i_v&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_otm&quot;,&quot;label&quot;:&quot;Robertson_2005_otm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Thigpen2019_reference&quot;,&quot;label&quot;:&quot;Thigpen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Walsh_2024_VAS&quot;,&quot;label&quot;:&quot;Walsh_2024 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/pd_Walsh_2024_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -41,7 +41,7 @@ Nelson GR, Mama KR, Weiner D, McKemie DS, Kass PH, Steinmetz SJ et al. Pharmacok
 | T max (hours) | tmax | 8.25 | hours |
 | AUC inf (hours ng mL e1 ) | AUC∞ | 4.16 | h·ng/mL |
 | Mean clearance | CL | 3.5 | L/hr/kg |
-| mean volume of distribution | V | 2.8 | L/kg |
+| volume of distribution | V | 5.2 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Nelson2024_reference/Buprenorphine_Nelson2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +59,7 @@ Nelson GR, Mama KR, Weiner D, McKemie DS, Kass PH, Steinmetz SJ et al. Pharmacok
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kraft_2018, Tang_2021) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax and AUC∞), so that value has no SI equivalent. Extracted — buprenorphine: Cmax 0.042 ng/mL, tmax 8.25 hours, AUC∞ 4.16 h·ng/mL, CL 3.5 L/hr/kg, V 2.8 L/kg.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kraft_2018, Thigpen_2019) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax and AUC∞), so that value has no SI equivalent. Extracted — buprenorphine: Cmax 0.042 ng/mL, tmax 8.25 hours, AUC∞ 4.16 h·ng/mL, CL 3.5 L/hr/kg, V 5.2 L/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of mean clearance: this record has 3.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -73,7 +73,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | T max (hours) | `Q56` · tmax | 8.25 | hours | 2.97e+04 | s | h | space_fold (0.95) | tab_0:row4:col2, tab_0:row4:col3, tab_0:row4:col4 |
 | AUC inf (hours ng mL e1 ) | `Q17` · AUC∞ | 4.16 | h·ng/mL |  |  | h·ng/mL | space_fold (0.95) | tab_0:row6:col1, tab_0:row6:col2, tab_0:row6:col3, tab_0:row6:col4 |
 | Mean clearance | `Q22` · CL | 3.5 | L/hr/kg | 6.806e-05 | m3/s | L/h | review_gapfill (0.7) | Kraft_2018:review |
-| mean volume of distribution | `Q61` · V | 2.8 | L/kg | 0.196 | m3 | L | review_gapfill (0.7) | Tang_2021:review |
+| volume of distribution | `Q61` · V | 5.2 | L/kg | 0.364 | m3 | L | review_gapfill (0.7) | Thigpen_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,7 +89,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'AUC inf (hours ng mL e1 )' → h·ng/mL (from the paper text: "The input parameters list 'AUC inf (hours ng mL e1)', and the paper text consistently uses 'ng mL e1' (ng/mL) for concen")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=buprenorphine
 - gap-filled Q22 (CL) from Kraft_2018's review values (primary lacked it)
-- gap-filled Q61 (V) from Tang_2021's review values (primary lacked it)
+- gap-filled Q61 (V) from Thigpen_2019's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -130,11 +130,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kraft_2018:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['tab_0:row2:col2', 'tab_0:row2:col3', 'tab_0:row2:col4'] |
 | C5_dimension_Q56 | pass | [time] |  | ['tab_0:row4:col2', 'tab_0:row4:col3', 'tab_0:row4:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tang_2021:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Thigpen_2019:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.5 | ['Kraft_2018:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 245 L/h | ['Kraft_2018:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 196 L | ['Tang_2021:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 364 L | ['Thigpen_2019:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbuprenorphine%5D%20Buprenorphine_Nelson2024_reference&body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Nelson2024_reference%0APaper%3A%20Nelson_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_buprenorphine/Buprenorphine_Nelson2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbuprenorphine%5D%20Buprenorphine_Nelson2024_reference&amp;body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Nelson2024_reference%0APaper%3A%20Nelson_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_buprenorphine%2FBuprenorphine_Nelson2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:48 UTC</sub>

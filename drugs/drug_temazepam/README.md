@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05C&quot;,&quot;href&quot;:&quot;atc/N05C.md&quot;},{&quot;label&quot;:&quot;temazepam&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Temazepam_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_temazepam/Temazepam_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # temazepam
 
@@ -23,18 +22,11 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 |---|---|---|---|---|---|---|
 | temazepam | parent | 300.74 | C16H13ClN2O2 | DrugBank | [5391](https://pubchem.ncbi.nlm.nih.gov/compound/5391) | Ghabrial_1986, Schwarz_1979 |
 
-## Start here
-
-> **Wang_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_temazepam/Temazepam_Wang2022_reference.md?tab=Simulation) · [record](drugs/drug_temazepam/Temazepam_Wang2022_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Ghabrial_1986_reference](drugs/drug_temazepam/Temazepam_Ghabrial1986_reference.md) | — | 1-compartment (no model) | 1 | Ghabrial H et al., The effects of age and chronic liver di…, European journal of clinica… (1986) | [10.1007/BF00614203](https://doi.org/10.1007/BF00614203) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Wang_2022_reference](drugs/drug_temazepam/Temazepam_Wang2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Wang LL et al., Pharmacokinetics of Diazepam and Its Me…, Drugs in R&D (2022) | [10.1007/s40268-021-00375-y](https://doi.org/10.1007/s40268-021-00375-y) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.00).">human + animal</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Schwarz_1979_dog](drugs/drug_temazepam/Temazepam_Schwarz1979_dog.md) | — | 1-compartment (no model) | 3 | Schwarz HJ, Pharmacokinetics and metabolism of tema…, British journal of clinical… (1979) | [10.1111/j.1365-2125.1979.tb00451.x](https://doi.org/10.1111/j.1365-2125.1979.tb00451.x) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.00).">human + animal</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ man](drugs/drug_temazepam/Temazepam_Schwarz1979_man.md) | — | 1-compartment (no model) | 3 |  |  |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.00).">human + animal</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ mouse](drugs/drug_temazepam/Temazepam_Schwarz1979_mouse.md) | — | 1-compartment (no model) | 2 |  |  |
@@ -58,13 +50,13 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:14 | 0:03 | 2/4/0 | 0/1/0 | 0/0/0 | 3,950/164 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
+| 2026-11-24 04:14 | 0:03 | 1/4/0 | 0/1/0 | 0/0/0 | 3,950/164 | einfracz / qwen3.8-27b | 3 | 1/2 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 13 matched, 13 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -97,5 +89,5 @@ Temazepam is a benzodiazepine medication mainly used to treat severe insomnia. I
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btemazepam%5D&body=Drug%3A%20temazepam%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_temazepam/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btemazepam%5D&amp;body=Drug%3A%20temazepam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_temazepam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 04:13 UTC</sub>

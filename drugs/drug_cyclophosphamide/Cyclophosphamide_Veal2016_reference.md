@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01A&quot;,&quot;href&quot;:&quot;atc/L01A.md&quot;},{&quot;label&quot;:&quot;cyclophosphamide&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/&quot;},{&quot;label&quot;:&quot;Veal_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyclophosphamide_Iliopoulou2021_reference&quot;,&quot;label&quot;:&quot;Iliopoulou_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Iliopoulou2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Cao2025_reference&quot;,&quot;label&quot;:&quot;Cao_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Cao2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Huang2026_reference&quot;,&quot;label&quot;:&quot;Huang_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Huang2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Shemesh2020_reference&quot;,&quot;label&quot;:&quot;Shemesh_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Shemesh2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Tsyplakova2025_reference&quot;,&quot;label&quot;:&quot;Tsyplakova_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Tsyplakova2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Xie2025_reference&quot;,&quot;label&quot;:&quot;Xie_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Xie2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cyclophosphamide_Zhou2026_reference&quot;,&quot;label&quot;:&quot;Zhou_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Zhou2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cyclophosphamide_Iliopoulou2021_reference&quot;,&quot;label&quot;:&quot;Iliopoulou_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cyclophosphamide/Cyclophosphamide_Iliopoulou2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,20 +25,19 @@ Veal GJ, Cole M, Chinnaswamy G, Sludden J, Jamieson D, Errington J et al. Cyclop
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide auc_cyclophosphamide kabs_cyclophosphamide"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_cyclophosphamide v_cyclophosphamide auc_cyclophosphamide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (L/h/m2) | CL | 1.83 | L/h/m2 |
 | V1 (L) | V | 17.3 | L |
 | AUC (mg/ml min) | AUC | 10.3 | mg/ml.min |
-| K a | kabs | 0.773 | day -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cyclophosphamide/Cyclophosphamide_Veal2016_reference/Cyclophosphamide_Veal2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +55,7 @@ Veal GJ, Cole M, Chinnaswamy G, Sludden J, Jamieson D, Errington J et al. Cyclop
 
 **CL has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL and AUC), so that value has no SI equivalent. Extracted — cyclophosphamide: CL 1.83 L/h/m2, V 17.3 L, AUC 10.3 mg/ml.min, kabs 0.773 day -1.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL and AUC), so that value has no SI equivalent. Extracted — cyclophosphamide: CL 1.83 L/h/m2, V 17.3 L, AUC 10.3 mg/ml.min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 0.773, the second reading none. That field does not shape the model.
 
@@ -69,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | CL (L/h/m2) | `Q22` · CL | 1.83 | L/h/m2 |  |  | l/(h·m2) | exact (1) | tbl2:row4:col1, tbl2:row4:col2, tbl2:row4:col3 |
 | V1 (L) | `Q61` · V | 17.3 | L | 0.0173 | m3 | l | exact (1) | tbl2:row5:col2, tbl2:row5:col3 |
 | AUC (mg/ml min) | `Q88` · AUC | 10.3 | mg/ml.min |  |  | mg/ml.min | exact (1) | tbl2:row6:col2, tbl2:row6:col3 |
-| K a | `Q49` · kabs | 0.773 | day -1 | 8.947e-06 | 1/s | 1/h | review_gapfill (0.7) | Luo_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,7 +94,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Luo_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - transposed table tbl2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
@@ -134,7 +131,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Luo_2022:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tbl2:row5:col2', 'tbl2:row5:col3'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['tbl2:row6:col2', 'tbl2:row6:col3'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | L/h/m2 | ['tbl2:row4:col1', 'tbl2:row4:col2', 'tbl2:row4:col3'] |
@@ -173,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Veal2016_reference&body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Veal2016_reference%0APaper%3A%20Veal_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cyclophosphamide/Cyclophosphamide_Veal2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Veal2016_reference&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Veal2016_reference%0APaper%3A%20Veal_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclophosphamide%2FCyclophosphamide_Veal2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:43 UTC</sub>

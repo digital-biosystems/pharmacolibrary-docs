@@ -1,0 +1,48 @@
+{
+ "dose_source": "paper",
+ "model_id": "Secukinumab_Bruin2017_reference",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  150.0,
+  300.0
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Bruin_2017:other_prose",
+    "value_si": 0.055200000000000006
+   },
+   {
+    "source": "Bruin_2017:other_prose",
+    "value_si": 0.027600000000000003
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 2.1990740740740743e-09,
+  "F": 72.9,
+  "Tlag": 0.0,
+  "VdPerKg": 5.157142857142857e-05,
+  "VdpPerKg": 4.1e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.00015,
+  "k12": 4.513888888888889e-09,
+  "k21": 4.513888888888889e-09,
+  "ka": 2.083333333333333e-06,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 86400.0
+ },
+ "reference_peaks": {
+  "central.C": 0.4593840235117235
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

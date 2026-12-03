@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V08A&quot;,&quot;href&quot;:&quot;atc/V08A.md&quot;},{&quot;label&quot;:&quot;iotalamic acid&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/&quot;},{&quot;label&quot;:&quot;B\u00e4ck_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IotalamicAcid_Shin2015_reference&quot;,&quot;label&quot;:&quot;Shin_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iotalamic_acid/IotalamicAcid_Shin2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
+> Only clearance was extracted — no volume; the clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="iotalamic acid" model-id="IotalamicAcid_Bck1988_reference" status="needs_review" stale="false" population="healthy female volunteers" measured-compound="iothalamic acid" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,18 +24,17 @@ Bäck SE, Krutzén E, Nilsson-Ehle P. Contrast media as markers for glomerular f
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_iothalamic_acid v_iothalamic_acid"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_iothalamic_acid"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Plasma clearance (metrizoate) | CL | 191 | ml/min |
-| volume of distribution | V | 0.21 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_iotalamic_acid/IotalamicAcid_Bck1988_reference/IotalamicAcid_Bck1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,9 +50,9 @@ Bäck SE, Krutzén E, Nilsson-Ehle P. Contrast media as markers for glomerular f
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
+**Only clearance was extracted — no volume; the clearance plausibility check could not be computed.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Shin_2015) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — iotalamic acid: CL 191 ml/min, V 0.21 L/kg.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — iotalamic acid: CL 191 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has iothalamic acid (with metrizoate, amidotrizoate, iohexol), the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Plasma clearance (metrizoate) | `Q22` · CL | 191 | ml/min | 3.183e-06 | m3/s | ml/min | llm_confirmed (0.6) | Bäck_1988:abstract |
-| volume of distribution | `Q61` · V | 0.21 | L/kg | 0.0147 | m3 | L | review_gapfill (0.7) | Shin_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q22 ('Plasma clearance (iohexol)', value 121) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=iothalamic acid
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Shin_2015's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -124,11 +120,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Bäck_1988:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Shin_2015:review'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 191 | ['Bäck_1988:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 11.5 L/h | ['Bäck_1988:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 14.7 L | ['Shin_2015:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -161,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biotalamic_acid%5D%20IotalamicAcid_Bck1988_reference&body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Bck1988_reference%0APaper%3A%20B%C3%A4ck_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iotalamic_acid/IotalamicAcid_Bck1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biotalamic_acid%5D%20IotalamicAcid_Bck1988_reference&amp;body=Drug%3A%20iotalamic_acid%0ARecord%3A%20IotalamicAcid_Bck1988_reference%0APaper%3A%20B%C3%A4ck_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iotalamic_acid%2FIotalamicAcid_Bck1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 00:30 UTC</sub>

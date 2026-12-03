@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;fentanyl&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/&quot;},{&quot;label&quot;:&quot;Bower_1982 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fentanyl_Cavallaro2026_reference&quot;,&quot;label&quot;:&quot;Cavallaro_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Cavallaro2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_SaizRodrguez2019_reference&quot;,&quot;label&quot;:&quot;Saiz-Rodr\u00edguez_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_SaizRodrguez2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Andersen1986_reference&quot;,&quot;label&quot;:&quot;Andersen_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Andersen1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ariano2001_elderly&quot;,&quot;label&quot;:&quot;Ariano_2001_elderly&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_elderly.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ariano2001_reference&quot;,&quot;label&quot;:&quot;Ariano_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ariano2001_young&quot;,&quot;label&quot;:&quot;Ariano_2001_young&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_young.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Choi2016_reference&quot;,&quot;label&quot;:&quot;Choi_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Choi2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Davis1986_reference&quot;,&quot;label&quot;:&quot;Davis_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Davis1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Grimsrud2020_reference&quot;,&quot;label&quot;:&quot;Grimsrud_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Grimsrud2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Koehntop1986_reference&quot;,&quot;label&quot;:&quot;Koehntop_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Koehntop1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Lemmens1994_reference&quot;,&quot;label&quot;:&quot;Lemmens_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Lemmens1994_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ueshima2025_reference&quot;,&quot;label&quot;:&quot;Ueshima_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ueshima2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Vller2019_reference&quot;,&quot;label&quot;:&quot;V\u00f6ller_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Vller2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Lemmens_1994_SE&quot;,&quot;label&quot;:&quot;Lemmens_1994 \u00b7 SE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/pd_Lemmens_1994_SE.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Veng_Pedersen_1995_pCO2&quot;,&quot;label&quot;:&quot;Veng-Pedersen_1995 \u00b7 pCO2&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/pd_Veng_Pedersen_1995_pCO2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fentanyl_Ariano2001_elderly&quot;,&quot;label&quot;:&quot;Ariano_2001_elderly&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_elderly.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ariano2001_young&quot;,&quot;label&quot;:&quot;Ariano_2001_young&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_young.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Choi2016_reference&quot;,&quot;label&quot;:&quot;Choi_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Choi2016_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Koehntop1986_reference&quot;,&quot;label&quot;:&quot;Koehntop_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Koehntop1986_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Lemmens1994_reference&quot;,&quot;label&quot;:&quot;Lemmens_1994_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Lemmens1994_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Vller2019_reference&quot;,&quot;label&quot;:&quot;V\u00f6ller_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Vller2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Ariano2001_reference&quot;,&quot;label&quot;:&quot;Ariano_2001_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Ariano2001_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_Grimsrud2020_reference&quot;,&quot;label&quot;:&quot;Grimsrud_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_Grimsrud2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fentanyl_SaizRodrguez2019_reference&quot;,&quot;label&quot;:&quot;Saiz-Rodr\u00edguez_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/Fentanyl_SaizRodrguez2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Lemmens_1994_SE&quot;,&quot;label&quot;:&quot;Lemmens_1994 \u00b7 SE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/pd_Lemmens_1994_SE.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Veng_Pedersen_1995_pCO2&quot;,&quot;label&quot;:&quot;Veng-Pedersen_1995 \u00b7 pCO2&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_fentanyl/pd_Veng_Pedersen_1995_pCO2.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +23,13 @@ Bower S, Hull CJ. Comparative pharmacokinetics of fentanyl and alfentanil. Briti
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 11 extracted.  
+**Parameters:** 10 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_fentanyl k21_fentanyl cl_fentanyl t1_2z_fentanyl k12_fentanyl v1_fentanyl kel_fentanyl vss_fentanyl t1_2_fentanyl kabs_fentanyl tlag_fentanyl"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_fentanyl k21_fentanyl cl_fentanyl t1_2z_fentanyl k12_fentanyl v1_fentanyl kel_fentanyl vss_fentanyl t1_2_fentanyl tlag_fentanyl"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,14 +42,13 @@ Bower S, Hull CJ. Comparative pharmacokinetics of fentanyl and alfentanil. Briti
 | k₁₀ (h⁻¹) | kel | 1.34 | h⁻¹ |
 | Vss (litre) | Vss | 35.48 | litre |
 | TFB (h) | t1/2γ | 1.59 | h |
-| Pt Number 1 keo Three Doses | kabs | 0.27 | minute -1 |
 | t1pp ranged from | tlag | 15.0 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fentanyl/Fentanyl_Bower1982_reference/Fentanyl_Bower1982_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,9 +60,9 @@ Bower S, Hull CJ. Comparative pharmacokinetics of fentanyl and alfentanil. Briti
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Extracted — fentanyl: V2 16.3 litre, k21 2.14 h⁻¹, CL 14.3 litre h⁻¹, t1/2z 1.63 h, k12 3.3 h⁻¹, V1 10.9 litre, kel 1.34 h⁻¹, Vss 35.5 litre, … (+3).
+Extracted — fentanyl: V2 16.3 litre, k21 2.14 h⁻¹, CL 14.3 litre h⁻¹, t1/2z 1.63 h, k12 3.3 h⁻¹, V1 10.9 litre, kel 1.34 h⁻¹, Vss 35.5 litre, … (+2).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fentanyl, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fentanyl, the second reading fentanyl and alfentanil; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -80,7 +79,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | k₁₀ (h⁻¹) | `Q47` · kel | 1.34 | h⁻¹ | 0.0003722 | 1/s | 1/h | exact (1) | Bower_1982_table_2:row4:col7, Bower_1982_table_2:row6:col7, Bower_1982_table_2:row7:col7, Bower_1982_table_2:row9:col7, Bower_1982_table_2:row11:col7, Bower_1982_table_2:row13:col7, Bower_1982_table_2:row14:col7, Bower_1982_table_2:row17:col7, Bower_1982_table_2:row18:col7, Bower_1982_table_2:row19:col7, Bower_1982_table_2:row20:col7 |
 | Vss (litre) | `Q65` · Vss | 35.48 | litre | 0.03548 | m3 | l | exact (1) | Bower_1982_table_2:row6:col4, Bower_1982_table_2:row8:col4, Bower_1982_table_2:row9:col4, Bower_1982_table_2:row11:col4, Bower_1982_table_2:row12:col4, Bower_1982_table_2:row15:col4, Bower_1982_table_2:row16:col4, Bower_1982_table_2:row17:col4, Bower_1982_table_2:row18:col4, Bower_1982_table_3:row0:col4, Bower_1982_table_3:row1:col4, Bower_1982_table_3:row2:col4, Bower_1982_table_3:row3:col4, Bower_1982_table_3:row4:col4, Bower_1982_table_3:row5:col4, Bower_1982_table_3:row6:col4 |
 | TFB (h) | `Q89` · t1/2γ | 1.59 | h | 5724 | s | h | llm (0.6) | Bower_1982_table_3:row0:col9, Bower_1982_table_3:row1:col9, Bower_1982_table_3:row2:col9, Bower_1982_table_3:row3:col9, Bower_1982_table_3:row4:col9, Bower_1982_table_3:row5:col9, Bower_1982_table_3:row6:col9 |
-| Pt Number 1 keo Three Doses | `Q49` · kabs | 0.27 | minute -1 | 0.0045 | 1/s | 1/h | review_gapfill (0.7) | Torda_1997:review |
 | t1pp ranged from | `Q83` · tlag | 15.0 | min | 900 | s | h | review_gapfill (0.7) | Andersen_1986:review |
 
 <details class="legend">
@@ -108,7 +106,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q22 ('Cl (litre h-1)', value '20.66') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=fentanyl
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Torda_1997's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Andersen_1986's review values (primary lacked it)
 
 **Extraction notes:**
@@ -125,16 +122,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.692 (9/13 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.714 (10/14 fields) | 4 |
 
 <details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[t1pp ranged from]` | 15.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tfb]` | 1.59 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vss].value` | 35.48 | 27.23 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | fentanyl | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | fentanyl | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | fentanyl | fentanyl and alfentanil | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | fentanyl | fentanyl and alfentanil | mismatch |
 
 </details>
 
@@ -155,7 +152,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q301 | pass | 1 / [time] |  | ['Bower_1982_table_2:row2:col5', 'Bower_1982_table_2:row3:col5', 'Bower_1982_table_2:row4:col5', 'Bower_1982_table_2:row6:col5', 'Bower_1982_table_2:row7:col5', 'Bower_1982_table_2:row8:col5', 'Bower_1982_table_2:row9:col5', 'Bower_1982_table_2:row11:col5', 'Bower_1982_table_2:row13:col5', 'Bower_1982_table_2:row14:col5', 'Bower_1982_table_2:row15:col5', 'Bower_1982_table_2:row16:col5', 'Bower_1982_table_2:row17:col5', 'Bower_1982_table_2:row18:col5', 'Bower_1982_table_2:row19:col5', 'Bower_1982_table_2:row20:col5'] |
 | C5_dimension_Q302 | pass | 1 / [time] |  | ['Bower_1982_table_2:row1:col6', 'Bower_1982_table_2:row2:col6', 'Bower_1982_table_2:row4:col6', 'Bower_1982_table_2:row6:col6', 'Bower_1982_table_2:row7:col6', 'Bower_1982_table_2:row8:col6', 'Bower_1982_table_2:row9:col6', 'Bower_1982_table_2:row12:col6', 'Bower_1982_table_2:row14:col6', 'Bower_1982_table_2:row15:col6', 'Bower_1982_table_2:row16:col6', 'Bower_1982_table_2:row17:col6', 'Bower_1982_table_2:row18:col6', 'Bower_1982_table_2:row19:col6', 'Bower_1982_table_2:row20:col6'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Bower_1982_table_2:row4:col7', 'Bower_1982_table_2:row6:col7', 'Bower_1982_table_2:row7:col7', 'Bower_1982_table_2:row9:col7', 'Bower_1982_table_2:row11:col7', 'Bower_1982_table_2:row13:col7', 'Bower_1982_table_2:row14:col7', 'Bower_1982_table_2:row17:col7', 'Bower_1982_table_2:row18:col7', 'Bower_1982_table_2:row19:col7', 'Bower_1982_table_2:row20:col7'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Torda_1997:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Bower_1982_table_2:row1:col9', 'Bower_1982_table_2:row2:col9', 'Bower_1982_table_2:row3:col9', 'Bower_1982_table_2:row5:col9', 'Bower_1982_table_2:row8:col9', 'Bower_1982_table_2:row9:col9', 'Bower_1982_table_2:row11:col9', 'Bower_1982_table_2:row12:col9', 'Bower_1982_table_2:row13:col9', 'Bower_1982_table_2:row14:col9', 'Bower_1982_table_2:row15:col9', 'Bower_1982_table_2:row16:col9', 'Bower_1982_table_2:row17:col9', 'Bower_1982_table_2:row18:col9', 'Bower_1982_table_2:row19:col9', 'Bower_1982_table_2:row20:col9'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Bower_1982_table_2:row4:col2', 'Bower_1982_table_2:row5:col2', 'Bower_1982_table_2:row6:col2', 'Bower_1982_table_2:row7:col2', 'Bower_1982_table_2:row9:col2', 'Bower_1982_table_2:row11:col2', 'Bower_1982_table_2:row13:col2', 'Bower_1982_table_2:row14:col2', 'Bower_1982_table_2:row15:col2', 'Bower_1982_table_2:row16:col2', 'Bower_1982_table_2:row18:col2', 'Bower_1982_table_2:row19:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Bower_1982_table_2:row1:col3', 'Bower_1982_table_2:row2:col3', 'Bower_1982_table_2:row3:col3', 'Bower_1982_table_2:row4:col3', 'Bower_1982_table_2:row5:col3', 'Bower_1982_table_2:row7:col3', 'Bower_1982_table_2:row11:col3', 'Bower_1982_table_2:row13:col3', 'Bower_1982_table_2:row14:col3', 'Bower_1982_table_2:row15:col3', 'Bower_1982_table_2:row17:col3', 'Bower_1982_table_2:row18:col3'] |
@@ -190,5 +186,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfentanyl%5D%20Fentanyl_Bower1982_reference&body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Bower1982_reference%0APaper%3A%20Bower_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fentanyl/Fentanyl_Bower1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfentanyl%5D%20Fentanyl_Bower1982_reference&amp;body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Bower1982_reference%0APaper%3A%20Bower_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fentanyl%2FFentanyl_Bower1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 04:30 UTC</sub>

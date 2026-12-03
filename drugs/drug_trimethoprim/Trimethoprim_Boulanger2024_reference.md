@@ -129,6 +129,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - implicit units: 'CL_TMP' → L/h/kg (from the paper text: "The text states: 'The population clearance of TMP (1.53 L/h/kg) was found to be 10 times higher...'. Although the parame")
 - apparent-by-design (ADVISORY, codes unchanged): extravascular dosing with no identifiable F, so these reported disposition parameters are likely apparent unless the model puts first-pass in its structure — Q61 (Vd_SDZ); Q22 (CL_SDZ)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trimethoprim
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - unparsed cell tbl0001:row2:col3 = '&lt;0.1'
@@ -219,7 +222,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_modelica.zip" download>Trimethoprim_Boulanger2024_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_modelica.zip" download>Trimethoprim_Boulanger2024_reference_modelica.zip</a> <span class="pk-size">(5.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_fmi.zip" download>Trimethoprim_Boulanger2024_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_matlab.zip" download>Trimethoprim_Boulanger2024_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference/Trimethoprim_Boulanger2024_reference_matlab_simbio.zip" download>Trimethoprim_Boulanger2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
@@ -283,5 +286,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrimethoprim%5D%20Trimethoprim_Boulanger2024_reference&body=Drug%3A%20trimethoprim%0ARecord%3A%20Trimethoprim_Boulanger2024_reference%0APaper%3A%20Boulanger_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trimethoprim/Trimethoprim_Boulanger2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrimethoprim%5D%20Trimethoprim_Boulanger2024_reference&amp;body=Drug%3A%20trimethoprim%0ARecord%3A%20Trimethoprim_Boulanger2024_reference%0APaper%3A%20Boulanger_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trimethoprim%2FTrimethoprim_Boulanger2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:15 UTC</sub>

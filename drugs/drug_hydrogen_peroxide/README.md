@@ -29,6 +29,7 @@ _not available_
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hornberger_1989_aggregation](drugs/drug_hydrogen_peroxide/pd_Hornberger_1989_aggregation.md) | aggregation biomarker turnover ← Hydrogen Peroxide | — | Hornberger W et al., Hydrogen peroxide and methyl mercury ar…, Journal of clinical chemist… (1989) | [10.1515/cclm.1989.27.9.567](https://doi.org/10.1515/cclm.1989.27.9.567) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hornberger_1989_shape_change](drugs/drug_hydrogen_peroxide/pd_Hornberger_1989_shape_change.md) | shape change biomarker turnover ← Hydrogen Peroxide | — | Hornberger W et al., Hydrogen peroxide and methyl mercury ar…, Journal of clinical chemist… (1989) | [10.1515/cclm.1989.27.9.567](https://doi.org/10.1515/cclm.1989.27.9.567) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8:27b-mtp-q8_0, p(non-human) 1.00).">in vitro</span> | [Zhong_2021_Arylsulfatase](drugs/drug_hydrogen_peroxide/pd_Zhong_2021_Arylsulfatase.md) | Arylsulfatase biomarker turnover ← hydrogen_peroxide | — | Zhong SS et al., Inhibition Properties of Arylsulfatase…, ACS omega (2021) | [10.1021/acsomega.0c06060](https://doi.org/10.1021/acsomega.0c06060) |
+| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by qwen3.8:27b-mtp-q8_0, p(non-human) 1.00).">in vitro</span> | [Aliyari_2025_SARS_CoV_2](drugs/drug_hydrogen_peroxide/pd_Aliyari_2025_SARS_CoV_2.md) | SARS-CoV-2 infectivity ← H2O2 · direct sigmoid Emax (Hill) effect | — | Aliyari SR et al., Infectivity and structure of SARS-CoV-2…, mBio (2025) | [10.1128/mbio.03994-24](https://doi.org/10.1128/mbio.03994-24) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -42,7 +43,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:20 | 5:53 | 0/0/0 | 7/0/0 | 0/0/0 | 816,210/17,290 | einfracz / qwen3.8-27b | 77 | 19/85 | 73/4 | 0 |
+| 2026-10-07 19:20 | 5:53 | 0/0/0 | 7/1/0 | 0/0/0 | 816,210/17,290 | einfracz / qwen3.8-27b | 77 | 19/85 | 73/4 | 0 |
 
 ## Coverage
 
@@ -332,5 +333,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydrogen_peroxide%5D&body=Drug%3A%20hydrogen_peroxide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_hydrogen_peroxide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydrogen_peroxide%5D&amp;body=Drug%3A%20hydrogen_peroxide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydrogen_peroxide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

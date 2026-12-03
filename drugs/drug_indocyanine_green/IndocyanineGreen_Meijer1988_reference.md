@@ -1,15 +1,14 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V04C&quot;,&quot;href&quot;:&quot;atc/V04C.md&quot;},{&quot;label&quot;:&quot;indocyanine green&quot;,&quot;href&quot;:&quot;drugs/drug_indocyanine_green/&quot;},{&quot;label&quot;:&quot;Meijer_1988 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;IndocyanineGreen_Han2025_reference&quot;,&quot;label&quot;:&quot;Han_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_indocyanine_green/IndocyanineGreen_Han2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # indocyanine green — `IndocyanineGreen_Meijer1988_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> Only clearance was extracted — no volume; the clearance plausibility check could not be computed.
+> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
-<div class="pk-model-meta" hidden drug="indocyanine green" model-id="IndocyanineGreen_Meijer1988_reference" status="needs_review" stale="false" population="patients with catheters" measured-compound="indocyanine_green" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="indocyanine green" model-id="IndocyanineGreen_Meijer1988_reference" status="rejected" stale="false" population="patients with catheters" measured-compound="indocyanine_green" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Meijer DK, Weert B, Vermeer GA. Pharmacokinetics of biliary excretion in man. VI. Indocyanine green. European journal of clinical pharmacology 35(3):295–303 (1988).
@@ -23,24 +22,25 @@ Meijer DK, Weert B, Vermeer GA. Pharmacokinetics of biliary excretion in man. VI
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_indocyanine_green cl_indocyanine_green"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_indocyanine_green cl_indocyanine_green v_indocyanine_green"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | t1/2 | t1/2z | 5 | min |
 | clearance | CL | 475 | ml.min-1 |
+| ICG Distribution Volume | V | 32.6 | mL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_indocyanine_green/IndocyanineGreen_Meijer1988_reference/IndocyanineGreen_Meijer1988_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,13 +50,13 @@ Meijer DK, Weert B, Vermeer GA. Pharmacokinetics of biliary excretion in man. VI
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume; the clearance plausibility check could not be computed.**
+**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — indocyanine green: t1/2z 5 min, CL 475 ml.min-1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — indocyanine green: t1/2z 5 min, CL 475 ml.min-1, V 32.6 mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has indocyanine_green, the second reading indocyanine green; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -64,6 +64,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | t1/2 | `Q57` · t1/2z | 5 | min | 300 | s | min | half_life_rule (0.95) | Meijer_1988:abstract, Meijer_1988:abstract, Meijer_1988:abstract, Meijer_1988:abstract |
 | clearance | `Q22` · CL | 475 | ml.min-1 | 7.917e-06 | m3/s | ml/min | exact (1) | Meijer_1988:abstract, Meijer_1988:abstract |
+| ICG Distribution Volume | `Q61` · V | 32.6 | mL | 3.26e-05 | m3 | L | review_gapfill (0.7) | Mathes_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,6 +83,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q57 ('apparent t1/2', value 67.6) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=indocyanine_green
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q61 (V) from Mathes_2019's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Meijer_1988_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -126,9 +130,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Meijer_1988:abstract', 'Meijer_1988:abstract'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Meijer_1988:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Meijer_1988:abstract', 'Meijer_1988:abstract', 'Meijer_1988:abstract', 'Meijer_1988:abstract'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Mathes_2019:review'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 475 | ['Meijer_1988:abstract', 'Meijer_1988:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 28.5 L/h | ['Meijer_1988:abstract', 'Meijer_1988:abstract'] |
+| C9_phys_window_Q61 | fail | volume within physiological range | 0.0326 L | ['Mathes_2019:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -140,19 +146,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -161,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bindocyanine_green%5D%20IndocyanineGreen_Meijer1988_reference&body=Drug%3A%20indocyanine_green%0ARecord%3A%20IndocyanineGreen_Meijer1988_reference%0APaper%3A%20Meijer_1988%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_indocyanine_green/IndocyanineGreen_Meijer1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bindocyanine_green%5D%20IndocyanineGreen_Meijer1988_reference&amp;body=Drug%3A%20indocyanine_green%0ARecord%3A%20IndocyanineGreen_Meijer1988_reference%0APaper%3A%20Meijer_1988%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_indocyanine_green%2FIndocyanineGreen_Meijer1988_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 23:00 UTC</sub>

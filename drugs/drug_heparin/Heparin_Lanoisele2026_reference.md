@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="heparin" model-id="Heparin_Lanoisele2026_reference" status="needs_review" stale="false" population="adult cardiac surgery patients" measured-compound="heparin" parameterization="mechanistic" topology="1C"></div>
 
@@ -27,20 +27,18 @@ Lanoiselée J, Gibert A, Gouin-Thibault I, Mansour A, Pontis A, Morizot C et al.
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_heparin q_heparin v_heparin kabs_heparin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_heparin q_heparin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | UFH clearance | CL | 1.5 | L h -1 |
 | intercompartmental clearance | Q | 0.29 | L h -1 |
-| V (mL)* | V | 3661.0 | mL |
-| Ka (h -1 ) | kabs | 0.079 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +54,9 @@ Lanoiselée J, Gibert A, Gouin-Thibault I, Mansour A, Pontis A, Morizot C et al.
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Gouin-Thibault_2024) cannot stand in for this paper's evidence. Extracted — heparin: CL 1.5 L h -1, Q 0.29 L h -1, V 3.66e+03 mL, kabs 0.079 h -1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — heparin: CL 1.5 L h -1, Q 0.29 L h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has heparin, protamine, the second reading UFH; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,8 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | UFH clearance | `Q22` · CL | 1.5 | L h -1 | 4.167e-07 | m3/s | L/h | boundary (0.8) | Lanoiselée_2026:other_prose |
 | intercompartmental clearance | `Q30` · Q | 0.29 | L h -1 | 8.056e-08 | m3/s | L/h | exact (1) | Lanoiselée_2026:other_prose |
-| V (mL)* | `Q61` · V | 3661.0 | mL | 0.003661 | m3 | L | review_gapfill (0.7) | Gouin-Thibault_2024:review |
-| Ka (h -1 ) | `Q49` · kabs | 0.079 | h -1 | 2.194e-05 | 1/s | 1/h | review_gapfill (0.7) | Gouin-Thibault_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -105,9 +101,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'heparin' — its concentrations stay mass-only
-- gap-filled Q61 (V) from Gouin-Thibault_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Gouin-Thibault_2024's review values (primary lacked it)
 
 ## Validation
 
@@ -146,12 +140,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Gouin-Thibault_2024:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Gouin-Thibault_2024:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.5 | ['Lanoiselée_2026:other_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 1.5 L/h | ['Lanoiselée_2026:other_prose'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 3.66 L | ['Gouin-Thibault_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,32 +158,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_modelica.zip" download>Heparin_Lanoisele2026_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_fmi.zip" download>Heparin_Lanoisele2026_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_matlab.zip" download>Heparin_Lanoisele2026_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_matlab_simbio.zip" download>Heparin_Lanoisele2026_reference_matlab_simbio.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_sbml.zip" download>Heparin_Lanoisele2026_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_heparin/Heparin_Lanoisele2026_reference/Heparin_Lanoisele2026_reference_cellml.zip" download>Heparin_Lanoisele2026_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Lanoiselée J, Gibert A, Gouin-Thibault I, Mansour A, Pontis A, Morizot C et al. Optimising protamine dosing for heparin reversal after cardiopulmonary bypass: a population pharmacokinetic-pharmacodynamic study. British journal of anaesthesia 136(3):847–855 (2026). [doi:10.1016/j.bja.2025.11.057](https://doi.org/10.1016/j.bja.2025.11.057)
-
-**This record:** Pharmacolibrary, model `Heparin_Lanoisele2026_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_heparin/Heparin_Lanoisele2026_reference>
-
-```bibtex
-@misc{pharmacolibrary_HeparinLanoisele2026reference,
-  title  = {{Pharmacolibrary model Heparin_Lanoisele2026_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_heparin/Heparin_Lanoisele2026_reference},
-  note   = {Parameters from doi:10.1016/j.bja.2025.11.057},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -201,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bheparin%5D%20Heparin_Lanoisele2026_reference&body=Drug%3A%20heparin%0ARecord%3A%20Heparin_Lanoisele2026_reference%0APaper%3A%20Lanoisel%C3%A9e_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_heparin/Heparin_Lanoisele2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bheparin%5D%20Heparin_Lanoisele2026_reference&amp;body=Drug%3A%20heparin%0ARecord%3A%20Heparin_Lanoisele2026_reference%0APaper%3A%20Lanoisel%C3%A9e_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_heparin%2FHeparin_Lanoisele2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 18:10 UTC</sub>

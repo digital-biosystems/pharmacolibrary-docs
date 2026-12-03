@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;donepezil&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/&quot;},{&quot;label&quot;:&quot;Jung_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Rolan2025_reference&quot;,&quot;label&quot;:&quot;Rolan_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Rolan2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Jung2022_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="donepezil" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,20 +25,19 @@ Jung W, Jung H, Vu NT, Kim GY, Kim GW, Chae JW et al. Model-Based Equivalent Dos
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_donepezil v_donepezil kabs_donepezil tlag_donepezil"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_donepezil kabs_donepezil tlag_donepezil"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 10 | L/h |
-| Propofol Vd | V | 300.0 | L |
-| Absorption rate constant, /hour | kabs | 2.73 | /hour |
-| Lag time, hours | tlag | 0.54 | hours |
+| Oral Ka (1/h) | kabs | 0.0497 | 1/h |
+| Tlag | tlag | 4.06 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Jung2022_reference/Donepezil_Jung2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +53,9 @@ Jung W, Jung H, Vu NT, Kim GY, Kim GW, Chae JW et al. Model-Based Equivalent Dos
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Bakker_2021, Ynineb_2025) cannot stand in for this paper's evidence. Extracted — donepezil: CL 10 L/h, V 300 L, kabs 2.73 /hour, tlag 0.54 hours.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — donepezil: CL 10 L/h, kabs 0.0497 1/h, tlag 4.06 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate constant: this record has 2.73, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -67,9 +66,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | clearance | `Q22` · CL | 10 | L/h | 2.778e-06 | m3/s | L/h | exact (1) | Jung_2022:discussion_prose |
-| Propofol Vd | `Q61` · V | 300.0 | L | 0.3 | m3 | L | review_gapfill (0.7) | Ynineb_2025:review |
-| Absorption rate constant, /hour | `Q49` · kabs | 2.73 | /hour | 0.0007583 | 1/s | 1/h | review_gapfill (0.7) | Bakker_2021:review |
-| Lag time, hours | `Q83` · tlag | 0.54 | hours | 1944 | s | h | review_gapfill (0.7) | Bakker_2021:review |
+| Oral Ka (1/h) | `Q49` · kabs | 0.0497 | 1/h | 1.381e-05 | 1/s | 1/h | review_gapfill (0.7) | Jung_2022:review |
+| Tlag | `Q83` · tlag | 4.06 | min | 243.6 | s | h | review_gapfill (0.7) | Kaikousidis_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,11 +86,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=donepezil
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
-- gap-filled Q61 (V) from Ynineb_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bakker_2021's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Bakker_2021's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Jung_2022's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Kaikousidis_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-14-00244-t003:row1:col2 = '0.0497 (25%)'
@@ -134,16 +131,14 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 1 |  |
+| C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bakker_2021:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Ynineb_2025:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Bakker_2021:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jung_2022:review'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Kaikousidis_2023:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 10 | ['Jung_2022:discussion_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 10 L/h | ['Jung_2022:discussion_prose'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 300 L | ['Ynineb_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonepezil%5D%20Donepezil_Jung2022_reference&body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Jung2022_reference%0APaper%3A%20Jung_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_donepezil/Donepezil_Jung2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Jung2022_reference&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Jung2022_reference%0APaper%3A%20Jung_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Jung2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:30 UTC</sub>

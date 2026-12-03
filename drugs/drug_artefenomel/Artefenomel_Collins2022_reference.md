@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Artefenomel&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/&quot;},{&quot;label&quot;:&quot;Collins_2022 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Artefenomel_McCarthy2019_reference&quot;,&quot;label&quot;:&quot;McCarthy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Artefenomel_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Artefenomel_McCarthy2020_reference&quot;,&quot;label&quot;:&quot;McCarthy_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abd_Rahman_2024_PRU&quot;,&quot;label&quot;:&quot;Abd-Rahman_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_Abd_Rahman_2024_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCarthy_2016_parasitaemia&quot;,&quot;label&quot;:&quot;McCarthy_2016 \u00b7 parasitaemia&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_McCarthy_2016_parasitaemia.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Artefenomel_McCarthy2019_reference&quot;,&quot;label&quot;:&quot;McCarthy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abd_Rahman_2024_PRU&quot;,&quot;label&quot;:&quot;Abd-Rahman_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_Abd_Rahman_2024_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCarthy_2016_parasitaemia&quot;,&quot;label&quot;:&quot;McCarthy_2016 \u00b7 parasitaemia&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_McCarthy_2016_parasitaemia.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # Artefenomel — `Artefenomel_Collins2022_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Only clearance was extracted — no volume; cL has no unit.
 
-<div class="pk-model-meta" hidden drug="Artefenomel" model-id="Artefenomel_Collins2022_reference" status="rejected" stale="false" population="healthy adults" measured-compound="artefenomel" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Artefenomel" model-id="Artefenomel_Collins2022_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="artefenomel" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Collins KA, Abd-Rahman AN, Marquart L, Ballard E, Gobeau N, Griffin P et al. Antimalarial Activity of Artefenomel Against Asexual Parasites and Transmissible Gametocytes During Experimental Blood-Stage Plasmodium vivax Infection. The Journal of infectious diseases 225(6):1062–1069 (2022).
@@ -25,25 +25,24 @@ Collins KA, Abd-Rahman AN, Marquart L, Ballard E, Gobeau N, Griffin P et al. Ant
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_artefenomel v_artefenomel kabs_artefenomel"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_artefenomel kabs_artefenomel"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | parasite clearance half-life | CL | 8.67 | hours |
-| estimated volume of distribution | V | 1.5 | mL |
-| ka, hour−1 | kabs | 0.943 | hour−1 |
+| Ka (h−1) | kabs | 0.18 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_Collins2022_reference/Artefenomel_Collins2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,21 +52,20 @@ Collins KA, Abd-Rahman AN, Marquart L, Ballard E, Gobeau N, Griffin P et al. Ant
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Only clearance was extracted — no volume; cL has no unit.**
 
-A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — artefenomel: CL 8.67 hours, V 1.5 mL, kabs 0.943 hour−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL), so that value has no SI equivalent. Extracted — artefenomel: CL 8.67 hours, kabs 0.18 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of estimated volume of distribution: this record has 1.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | parasite clearance half-life | `Q22` · CL | 8.67 | hours |  |  | hours | boundary (0.8) | Collins_2022:other_prose |
-| estimated volume of distribution | `Q61` · V | 1.5 | mL | 1.5e-06 | m3 | L | review_gapfill (0.7) | Demarta-Gatsi_2023:review |
-| ka, hour−1 | `Q49` · kabs | 0.943 | hour−1 | 0.0002619 | 1/s | 1/h | review_gapfill (0.7) | Abd-Rahman_2020:review |
+| Ka (h−1) | `Q49` · kabs | 0.18 | h−1 | 5e-05 | 1/s | 1/h | review_gapfill (0.7) | McCarthy_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -81,10 +79,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=artefenomel
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
-- gap-filled Q61 (V) from Demarta-Gatsi_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Abd-Rahman_2020's review values (primary lacked it)
+- gap-filled Q49 (kabs) from McCarthy_2016's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 3
@@ -120,12 +117,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Abd-Rahman_2020:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Demarta-Gatsi_2023:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['McCarthy_2016:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | hours | ['Collins_2022:other_prose'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.67 | ['Collins_2022:other_prose'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.0015 L | ['Demarta-Gatsi_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -137,9 +132,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -148,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bartefenomel%5D%20Artefenomel_Collins2022_reference&body=Drug%3A%20artefenomel%0ARecord%3A%20Artefenomel_Collins2022_reference%0APaper%3A%20Collins_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_artefenomel/Artefenomel_Collins2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bartefenomel%5D%20Artefenomel_Collins2022_reference&amp;body=Drug%3A%20artefenomel%0ARecord%3A%20Artefenomel_Collins2022_reference%0APaper%3A%20Collins_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_artefenomel%2FArtefenomel_Collins2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 10:45 UTC</sub>

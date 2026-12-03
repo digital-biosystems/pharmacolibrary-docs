@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B05X&quot;,&quot;href&quot;:&quot;atc/B05X.md&quot;},{&quot;label&quot;:&quot;Arginine&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/&quot;},{&quot;label&quot;:&quot;Wang_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Arginine_Guo2023_reference&quot;,&quot;label&quot;:&quot;Guo_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Guo2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Camargo2025_reference&quot;,&quot;label&quot;:&quot;Camargo_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Camargo2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Henninger2026_reference&quot;,&quot;label&quot;:&quot;Henninger_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Henninger2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Yu2025_reference&quot;,&quot;label&quot;:&quot;Yu_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Yu2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,25 +24,23 @@ Wang J, Zheng H, Wang K, Wang Z, Ding Y. Population pharmacokinetics of arginine
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_arginine v_arginine kabs_arginine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_arginine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 44.1 | L/h |
-| V | V | 22.4 | L |
-| ka | kabs | 0.226 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_arginine/Arginine_Wang2018_reference/Arginine_Wang2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.143). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,9 +52,9 @@ Wang J, Zheng H, Wang K, Wang Z, Ding Y. Population pharmacokinetics of arginine
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — arginine: CL 44.1 L/h, V 22.4 L, kabs 0.226 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — arginine: CL 44.1 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has arginine glutamate, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has arginine glutamate, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -66,8 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | CL | `Q22` · CL | 44.1 | L/h | 1.225e-05 | m3/s | l/h | exact (1) | Wang_2018:abstract |
-| V | `Q61` · V | 22.4 | L | 0.0224 | m3 | L | review_gapfill (0.7) | Camargo_2025:review |
-| ka | `Q49` · kabs | 0.226 | h−1 | 6.278e-05 | 1/s | 1/h | review_gapfill (0.7) | Camargo_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,10 +77,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Camargo_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Camargo_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wang_2018_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -97,15 +90,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.143 (1/7 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.125 (1/8 fields) | 7 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['arginine glutamate', 'arginine', 'hydrolysis'], ['arginine glutamate', 'glutamate', 'hydrolysis']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[cl]` | 44.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl]` |  | 44.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dose]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v]` |  | 23.1 | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | arginine glutamate | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | arginine | unknown | mismatch |
@@ -126,12 +120,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Wang_2018:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Camargo_2025:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Camargo_2025:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 44.1 | ['Wang_2018:abstract'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 44.1 L/h | ['Wang_2018:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 22.4 L | ['Camargo_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -154,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Barginine%5D%20Arginine_Wang2018_reference&body=Drug%3A%20arginine%0ARecord%3A%20Arginine_Wang2018_reference%0APaper%3A%20Wang_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_arginine/Arginine_Wang2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Barginine%5D%20Arginine_Wang2018_reference&amp;body=Drug%3A%20arginine%0ARecord%3A%20Arginine_Wang2018_reference%0APaper%3A%20Wang_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_arginine%2FArginine_Wang2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 23:54 UTC</sub>

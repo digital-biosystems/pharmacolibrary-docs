@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;ceftaroline fosamil&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CeftarolineFosamil_Adamiszak2025_reference&quot;,&quot;label&quot;:&quot;Adamiszak_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;CeftarolineFosamil_Principe2022_reference&quot;,&quot;label&quot;:&quot;Principe_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Principe2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;CeftarolineFosamil_Adamiszak2025_reference&quot;,&quot;label&quot;:&quot;Adamiszak_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # ceftaroline fosamil
 
@@ -31,7 +31,7 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Principe_2022 · CL</text><circle cx="331.1" cy="30.0" r="4" fill="#ef6c00"><title>Principe_2022 · CL: 6.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Adamiszak_2025 · CL</text><circle cx="367.0" cy="46.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · CL: 10.27 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adamiszak_2025 · V</text><circle cx="209.4" cy="30.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V: 1.29 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Principe_2022 · V</text><circle cx="417.7" cy="46.0" r="4" fill="#ef6c00"><title>Principe_2022 · V: 20 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Adamiszak_2025 · V1</text><circle cx="422.3" cy="62.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V1: 21.26 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Adamiszak_2025 · V</text><circle cx="209.4" cy="30.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V: 1.29 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Adamiszak_2025 · V1</text><circle cx="422.3" cy="46.0" r="4" fill="#ef6c00"><title>Adamiszak_2025 · V1: 21.26 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -40,7 +40,6 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Adamiszak_2025_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Adamiszak2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 6 | Adamiszak A et al., Do Critically Ill Patients Undergoing C…, Antibiotics (Basel, Switzer… (2025) | [10.3390/antibiotics14040347](https://doi.org/10.3390/antibiotics14040347) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Principe_2022_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Principe2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Principe L et al., Microbiological, Clinical, and PK/PD Fe…, Pharmaceuticals (Basel, Swi… (2022) | [10.3390/ph15040463](https://doi.org/10.3390/ph15040463) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Le_2017_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Le2017_reference.md) | — | 1-compartment (no model) | 0 | Le J et al., Pharmacokinetics of single-dose ceftaro…, Pediatric pulmonology (2017) | [10.1002/ppul.23827](https://doi.org/10.1002/ppul.23827) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Minichmayr_2024_reference](drugs/drug_ceftaroline_fosamil/CeftarolineFosamil_Minichmayr2024_reference.md) | — | 1-compartment (no model) | 0 | Minichmayr IK et al., Impact of Key Components of Intensified…, Clinical pharmacokinetics (2024) | [10.1007/s40262-023-01325-4](https://doi.org/10.1007/s40262-023-01325-4) |
 
@@ -63,13 +62,13 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:35 | 6:24 | 2/2/0 | 2/0/0 | 0/0/0 | 284,631/14,454 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-10-07 10:35 | 6:24 | 1/2/0 | 2/0/0 | 0/0/0 | 284,631/14,454 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 59 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -110,5 +109,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftaroline_fosamil%5D&body=Drug%3A%20ceftaroline_fosamil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ceftaroline_fosamil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftaroline_fosamil%5D&amp;body=Drug%3A%20ceftaroline_fosamil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ceftaroline_fosamil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:30 UTC</sub>

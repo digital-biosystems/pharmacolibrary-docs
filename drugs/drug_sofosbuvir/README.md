@@ -26,7 +26,7 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Rower_2015_2_reference](drugs/drug_sofosbuvir/Sofosbuvir_Rower2015v2_reference.md) | — | 1-compartment (no model) | 2 | Rower JE et al., Validation and Application of a Liquid…, Antimicrobial agents and ch… (2015) | [10.1128/aac.01693-15](https://doi.org/10.1128/aac.01693-15) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Rower_2015_2_reference](drugs/drug_sofosbuvir/Sofosbuvir_Rower2015v2_reference.md) | — | 1-compartment (no model) | 1 | Rower JE et al., Validation and Application of a Liquid…, Antimicrobial agents and ch… (2015) | [10.1128/aac.01693-15](https://doi.org/10.1128/aac.01693-15) |
 
 ## Pharmacodynamics (PD)
 
@@ -306,5 +306,5 @@ Sofosbuvir is a direct-acting antiviral nucleoside analogue used to treat hepati
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsofosbuvir%5D&body=Drug%3A%20sofosbuvir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sofosbuvir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsofosbuvir%5D&amp;body=Drug%3A%20sofosbuvir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sofosbuvir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 03:54 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Artefenomel&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/&quot;},{&quot;label&quot;:&quot;Adoke_2021 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Artefenomel_McCarthy2019_reference&quot;,&quot;label&quot;:&quot;McCarthy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Artefenomel_AbdRahman2020_reference&quot;,&quot;label&quot;:&quot;Abd-Rahman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_AbdRahman2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Artefenomel_McCarthy2020_reference&quot;,&quot;label&quot;:&quot;McCarthy_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abd_Rahman_2024_PRU&quot;,&quot;label&quot;:&quot;Abd-Rahman_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_Abd_Rahman_2024_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCarthy_2016_parasitaemia&quot;,&quot;label&quot;:&quot;McCarthy_2016 \u00b7 parasitaemia&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_McCarthy_2016_parasitaemia.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Artefenomel_McCarthy2019_reference&quot;,&quot;label&quot;:&quot;McCarthy_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/Artefenomel_McCarthy2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Abd_Rahman_2024_PRU&quot;,&quot;label&quot;:&quot;Abd-Rahman_2024 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_Abd_Rahman_2024_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_McCarthy_2016_parasitaemia&quot;,&quot;label&quot;:&quot;McCarthy_2016 \u00b7 parasitaemia&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_artefenomel/pd_McCarthy_2016_parasitaemia.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="Artefenomel" model-id="Artefenomel_Adoke2021_reference" status="rejected" stale="false" population="adults and children with uncomplicated P. falciparum malaria" measured-compound="artefenomel" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,20 +25,19 @@ Adoke Y, Zoleko-Manego R, Ouoba S, Tiono AB, Kaguthi G, Bonzela JE et al. A rand
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted, plus 1 covariate effect.  
+**Parameters:** 2 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="ae_artefenomel criteria_met_for_established_anti_malarial_treatment_a_artefenomel v_artefenomel kabs_artefenomel"></div>
+<div class="pk-prov-rows" hidden data-keys="ae_artefenomel criteria_met_for_established_anti_malarial_treatment_a_artefenomel kabs_artefenomel"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | AE | Ae | 3 |  |
 | criteria_met_for_established_anti_malarial_treatment_a | criteria_met_for_established_anti_malarial_treatment_a | 3 |  |
-| estimated volume of distribution | V | 1.5 | mL |
-| ka, hour−1 | kabs | 0.943 | hour−1 |
+| Ka (h−1) | kabs | 0.18 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artefenomel/Artefenomel_Adoke2021_reference/Artefenomel_Adoke2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,13 +53,13 @@ Adoke Y, Zoleko-Manego R, Ouoba S, Tiono AB, Kaguthi G, Bonzela JE et al. A rand
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**No volume or clearance — not a compartmental population PK model.**
 
-Extracted — artefenomel: Ae 3, V 1.5 mL, kabs 0.943 hour−1.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading ferroquine → ssr97213 (metabolism); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -68,8 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 |---|---|---|---|---|---|---|---|---|
 | AE | `Q91` · Ae | 3 |  |  |  |  | exact (1) | Adoke_2021_table_1:row10:col1, Adoke_2021_table_1:row10:col2, Adoke_2021_table_1:row10:col3, Adoke_2021_table_1:row10:col4, Adoke_2021_table_1:row10:col5, Adoke_2021_table_1:row23:col1, Adoke_2021_table_1:row23:col2, Adoke_2021_table_1:row23:col3, Adoke_2021_table_1:row23:col4, Adoke_2021_table_1:row23:col5 |
 | criteria_met_for_established_anti_malarial_treatment_a | `Q900` · criteria_met_for_established_anti_malarial_treatment_a | 3 |  |  |  |  |  | Adoke_2021_table_1:row32:col1, Adoke_2021_table_1:row32:col2, Adoke_2021_table_1:row32:col3, Adoke_2021_table_1:row32:col4, Adoke_2021_table_1:row32:col5 |
-| estimated volume of distribution | `Q61` · V | 1.5 | mL | 1.5e-06 | m3 | L | review_gapfill (0.7) | Demarta-Gatsi_2023:review |
-| ka, hour−1 | `Q49` · kabs | 0.943 | hour−1 | 0.0002619 | 1/s | 1/h | review_gapfill (0.7) | Abd-Rahman_2020:review |
+| Ka (h−1) | `Q49` · kabs | 0.18 | h−1 | 5e-05 | 1/s | 1/h | review_gapfill (0.7) | McCarthy_2016:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,10 +90,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - dropped unlinked row (NIL): 'Other' — extend the ontology if this is a real PK parameter (source ['Adoke_2021_table_1:row13:col1', 'Adoke_2021_table_1:row13:col2', 'Adoke_2021_table_1:row13:col3', 'Adoke_2021_table_1:row13:col4', 'Adoke_2021_table_1:row13:col5', 'Adoke_2021_table_1:row25:col1', 'Adoke_2021_table_1:row25:col2', 'Adoke_2021_table_1:row25:col3', 'Adoke_2021_table_1:row25:col4', 'Adoke_2021_table_1:row25:col5'])
 - covariate level 'Criteria met for established anti-malarial treatment a' → Q900:criteria_met_for_established_anti_malarial_treatment_a = 3 (additive_shift on Q91)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=artefenomel
-- gap-filled Q61 (V) from Demarta-Gatsi_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Abd-Rahman_2020's review values (primary lacked it)
+- gap-filled Q49 (kabs) from McCarthy_2016's review values (primary lacked it)
 
 ## Validation
 
@@ -129,13 +126,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C2_reference | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Abd-Rahman_2020:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Demarta-Gatsi_2023:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['McCarthy_2016:review'] |
 | C5_unit_missing_Q91 | fail | [mass] |  | ['Adoke_2021_table_1:row10:col1', 'Adoke_2021_table_1:row10:col2', 'Adoke_2021_table_1:row10:col3', 'Adoke_2021_table_1:row10:col4', 'Adoke_2021_table_1:row10:col5', 'Adoke_2021_table_1:row23:col1', 'Adoke_2021_table_1:row23:col2', 'Adoke_2021_table_1:row23:col3', 'Adoke_2021_table_1:row23:col4', 'Adoke_2021_table_1:row23:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.0015 L | ['Demarta-Gatsi_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -158,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bartefenomel%5D%20Artefenomel_Adoke2021_reference&body=Drug%3A%20artefenomel%0ARecord%3A%20Artefenomel_Adoke2021_reference%0APaper%3A%20Adoke_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_artefenomel/Artefenomel_Adoke2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bartefenomel%5D%20Artefenomel_Adoke2021_reference&amp;body=Drug%3A%20artefenomel%0ARecord%3A%20Artefenomel_Adoke2021_reference%0APaper%3A%20Adoke_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_artefenomel%2FArtefenomel_Adoke2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 10:44 UTC</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> No volume or clearance — not a compartmental population PK model.
 
 <div class="pk-model-meta" hidden drug="sumatriptan" model-id="Sumatriptan_Fox2010_reference" status="rejected" stale="false" population="adults with migraine" measured-compound="sumatriptan" parameterization="mechanistic" topology="1C"></div>
 
@@ -22,19 +22,18 @@ Fox AW. Subcutaneous sumatriptan pharmacokinetics: delimiting the monoamine oxid
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_sumatriptan auc_sumatriptan v_sumatriptan"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_sumatriptan auc_sumatriptan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | concentrations | equation variable | 1 | ng/mL |
 | AUC(0-10h) | AUC | 97.4 | ng.hour/mL |
-| total volume | V | 200.0 | μL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sumatriptan/Sumatriptan_Fox2010_reference/Sumatriptan_Fox2010_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -50,25 +49,24 @@ Fox AW. Subcutaneous sumatriptan pharmacokinetics: delimiting the monoamine oxid
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**No volume or clearance — not a compartmental population PK model.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — sumatriptan: AUC 97.4 ng.hour/mL, V 200 μL.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sumatriptan, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| concentrations | `Q900` · equation variable | 1 | ng/mL |  |  | ng/ml | llm (0.6) | Fox_2010:abstract |
-| AUC(0-10h) | `Q88` · AUC | 97.4 | ng.hour/mL |  |  | (h·ng)/ml | exact (1) | Fox_2010:abstract, Fox_2010:abstract |
-| total volume | `Q61` · V | 200.0 | μL | 2e-07 | m3 | L | review_gapfill (0.7) | McConnachie_2023:review |
+| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
+|---|---|---|---|---|---|---|
+| concentrations | `Q900` · equation variable | 1 | ng/mL | ng/ml | llm (0.6) | Fox_2010:abstract |
+| AUC(0-10h) | `Q88` · AUC | 97.4 | ng.hour/mL | (h·ng)/ml | exact (1) | Fox_2010:abstract, Fox_2010:abstract |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ### Unresolved rows _(no Q-code or no value — not parameters)_
@@ -86,7 +84,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from McConnachie_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -132,11 +129,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['McConnachie_2023:review'] |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Fox_2010:abstract', 'Fox_2010:abstract'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.0002 L | ['McConnachie_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -159,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsumatriptan%5D%20Sumatriptan_Fox2010_reference&body=Drug%3A%20sumatriptan%0ARecord%3A%20Sumatriptan_Fox2010_reference%0APaper%3A%20Fox_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sumatriptan/Sumatriptan_Fox2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsumatriptan%5D%20Sumatriptan_Fox2010_reference&amp;body=Drug%3A%20sumatriptan%0ARecord%3A%20Sumatriptan_Fox2010_reference%0APaper%3A%20Fox_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sumatriptan%2FSumatriptan_Fox2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:44 UTC</sub>

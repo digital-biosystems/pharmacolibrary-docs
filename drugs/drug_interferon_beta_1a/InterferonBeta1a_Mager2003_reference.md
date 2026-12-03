@@ -24,18 +24,17 @@ Mager DE, Neuteboom B, Efthymiopoulos C, Munafo A, Jusko WJ. Receptor-mediated p
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="tmax_interferon_beta_1a kabs_interferon_beta_1a"></div>
+<div class="pk-prov-rows" hidden data-keys="tmax_interferon_beta_1a"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Tmax | tmax | 3 | h |
-| Absorption rate constant, h−1 | kabs | 1.08 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_interferon_beta_1a/InterferonBeta1a_Mager2003_reference/InterferonBeta1a_Mager2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -64,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Tmax | `Q56` · tmax | 3 | h | 1.08e+04 | s | h | exact (1) | Mager_2003:abstract |
-| Absorption rate constant, h−1 | `Q49` · kabs | 1.08 | h−1 | 0.0003 | 1/s | 1/h | review_gapfill (0.7) | Savic_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -90,12 +88,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'interferon_beta_1a' — its concentrations stay mass-only
 - molar mass: none found for 'neopterin triphosphate' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- skipped review gap-fill of CL from Savic_2017: its label names a different analyte ('cda') — 'The previous population PK analysis of CdA reported a value for total clearance of 39.3 L/h [4]; however, that analysis was carried out in terminally ill cancer patients, who are likely to have decreased function of vital organs and therefore lower clearance values.'
-- skipped review gap-fill of V from Savic_2017: its label names a different analyte ('cade') — 'Apparent CLNR and volume of distribution for CAde were found to be 653 L/h and 365 L, respectively.'
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Savic_2017's review values (primary lacked it)
-- skipped review gap-fill of TLAG from Savic_2017: its label names a different analyte ('phase') — 'Lag time for phase III, h'
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Mager_2003_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -138,7 +132,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Savic_2017:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Mager_2003:abstract'] |
 | C8_topology | pass |  |  |  |
 
@@ -163,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binterferon_beta_1a%5D%20InterferonBeta1a_Mager2003_reference&body=Drug%3A%20interferon_beta_1a%0ARecord%3A%20InterferonBeta1a_Mager2003_reference%0APaper%3A%20Mager_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_interferon_beta_1a/InterferonBeta1a_Mager2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binterferon_beta_1a%5D%20InterferonBeta1a_Mager2003_reference&amp;body=Drug%3A%20interferon_beta_1a%0ARecord%3A%20InterferonBeta1a_Mager2003_reference%0APaper%3A%20Mager_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_interferon_beta_1a%2FInterferonBeta1a_Mager2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:04 UTC</sub>

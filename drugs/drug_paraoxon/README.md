@@ -26,7 +26,7 @@ Paraoxon is an acetylcholinesterase inhibitor used to treat glaucoma. It is now 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Abbas_1997_reference](drugs/drug_paraoxon/Paraoxon_Abbas1997_reference.md) | — | general linear (no model) | 3 | Abbas R et al., A physiologically based pharmacokinetic…, Toxicology and applied phar… (1997) | [10.1006/taap.1997.8168](https://doi.org/10.1006/taap.1997.8168) |
+| <span class="pk-rf" hidden data-species="fish" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Abbas_1997_reference](drugs/drug_paraoxon/Paraoxon_Abbas1997_reference.md) | — | general linear (no model) | 1 | Abbas R et al., A physiologically based pharmacokinetic…, Toxicology and applied phar… (1997) | [10.1006/taap.1997.8168](https://doi.org/10.1006/taap.1997.8168) |
 
 ## Pharmacodynamics (PD)
 
@@ -159,5 +159,5 @@ _17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparaoxon%5D&body=Drug%3A%20paraoxon%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paraoxon/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparaoxon%5D&amp;body=Drug%3A%20paraoxon%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paraoxon%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 19:17 UTC</sub>

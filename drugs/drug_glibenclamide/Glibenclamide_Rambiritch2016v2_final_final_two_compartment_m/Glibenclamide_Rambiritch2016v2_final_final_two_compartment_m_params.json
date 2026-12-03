@@ -1,0 +1,42 @@
+{
+ "dose_source": "paper",
+ "model_id": "Glibenclamide_Rambiritch2016v2_final_final_two_compartment_m",
+ "molar_masses": {
+  "central.C": 0.49400299999999997
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  2.5,
+  5.0,
+  10.0,
+  20.0
+ ],
+ "parameters": {
+  "Cl": 6e-07,
+  "F": 1.0,
+  "MM": 0.49400299999999997,
+  "Tlag": 0.0,
+  "VdPerKg": 0.00016714285714285716,
+  "VdpPerKg": 0.0009728571428571428,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5e-06,
+  "k12": 1.0666666666666667e-06,
+  "k21": 1.0666666666666667e-06,
+  "ka": 0.00014722222222222223,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 7579.450564308867
+ },
+ "reference_peaks": {
+  "central.C": 8.108509774557589e-05
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

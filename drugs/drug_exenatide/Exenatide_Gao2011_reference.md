@@ -42,8 +42,8 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 | k int (min Ϫ1 ) | kint | 0.00358 | 38 |
 | R tot (nM) | Rtot | 5.17 | nM |
 | F | Fab | 0.507 |  |
-| CL | CL | 0.059 | L/h |
-| ka | kabs | 0.006 | h-1 |
+| linear clearance | CL | 5.06 | l h−1 |
+| absorption rate constant for the initial release (k a ) | kabs | 2.98 | days -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Gao2011_reference/Exenatide_Gao2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,7 +61,7 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q329 unit 38 (dimensionless) vs [length] ** 3 / [mass] / [time]; Q330 unit 38 (dimensionless) vs 1 / [time]; Q334 unit 38 (dimensionless) vs 1 / [time].**
 
-A reported unit could not be converted (kon, koff, kint and Rtot), so that value has no SI equivalent. Extracted — exenatide: V 90.5 ml/kg, kon 0.0794 38, koff 0.015 38, kint 0.00358 38, Rtot 5.17 nM, Fab 0.507, CL 0.059 L/h, kabs 0.006 h-1.
+A reported unit could not be converted (kon, koff, kint and Rtot), so that value has no SI equivalent. Extracted — exenatide: V 90.5 ml/kg, kon 0.0794 38, koff 0.015 38, kint 0.00358 38, Rtot 5.17 nM, Fab 0.507, CL 5.06 l h−1, kabs 2.98 days -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading none → not captured (not captured); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -77,8 +77,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | k int (min Ϫ1 ) | `Q334` · kint | 0.00358 | 38 |  |  | 38 | space_fold (0.95) | tab_0:row7:col2, tab_0:row7:col2 |
 | R tot (nM) | `Q333` · Rtot | 5.17 | nM |  |  | nM | space_fold (0.95) | tab_0:row8:col2 |
 | F | `Q40` · Fab | 0.507 |  |  |  |  | exact (1) | tab_0:row11:col2, tab_0:row11:col2 |
-| CL | `Q22` · CL | 0.059 | L/h | 1.639e-08 | m3/s | L/h | review_gapfill (0.7) | Choi_2025:review |
-| ka | `Q49` · kabs | 0.006 | h-1 | 1.667e-06 | 1/s | 1/h | review_gapfill (0.7) | Choi_2025:review |
+| linear clearance | `Q22` · CL | 5.06 | l h−1 | 1.406e-06 | m3/s | L/h | review_gapfill (0.7) | Cirincione_2017_2:review |
+| absorption rate constant for the initial release (k a ) | `Q49` · kabs | 2.98 | days -1 | 3.449e-05 | 1/s | 1/h | review_gapfill (0.7) | Cirincione_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -97,10 +97,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'V c (ml/kg)' is the general volume)
 - status held at "Needs review" — not promoted
-- gap-filled Q22 (CL) from Choi_2025's review values (primary lacked it)
+- gap-filled Q22 (CL) from Cirincione_2017_2's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Choi_2025's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Cirincione_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - table tab_0: unparsed_numeric_cell
@@ -139,16 +139,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Choi_2025:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Cirincione_2017_2:review'] |
 | C5_dimension_Q329 | fail | [length] ** 3 / [mass] / [time] | 38 (dimensionless) | ['tab_0:row3:col2', 'tab_0:row3:col2'] |
 | C5_dimension_Q330 | fail | 1 / [time] | 38 (dimensionless) | ['tab_0:row5:col2', 'tab_0:row5:col2'] |
 | C5_dimension_Q333 | fail | [mass] / [length] ** 3 | nM ([length]) | ['tab_0:row8:col2'] |
 | C5_dimension_Q334 | fail | 1 / [time] | 38 (dimensionless) | ['tab_0:row7:col2', 'tab_0:row7:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Choi_2025:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Cirincione_2017:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab_0:row2:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.059 | ['Choi_2025:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.06 | ['Cirincione_2017_2:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.059 L/h | ['Choi_2025:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 5.06 L/h | ['Cirincione_2017_2:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 6.33 L | ['tab_0:row2:col2'] |
 
 <details class="legend">
@@ -172,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bexenatide%5D%20Exenatide_Gao2011_reference&body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Gao2011_reference%0APaper%3A%20Gao_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_exenatide/Exenatide_Gao2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bexenatide%5D%20Exenatide_Gao2011_reference&amp;body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Gao2011_reference%0APaper%3A%20Gao_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_exenatide%2FExenatide_Gao2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 09:39 UTC</sub>

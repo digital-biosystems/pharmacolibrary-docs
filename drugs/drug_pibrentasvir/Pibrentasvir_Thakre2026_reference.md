@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;Pibrentasvir&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/&quot;},{&quot;label&quot;:&quot;Thakre_2026 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pibrentasvir_Thakre2026_reference&quot;,&quot;label&quot;:&quot;Thakre_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -6,9 +7,9 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> No value for pibrentasvir's volume of distribution; the covariate scenarios were not simulated (+2 more).
+> The covariate scenarios were not simulated; t3_topology_template (+1 more).
 
-<div class="pk-model-meta" hidden drug="Pibrentasvir" model-id="Pibrentasvir_Thakre2026_reference" status="model_quarantined" stale="false" population="pediatric patients ≥3 to &lt;18 years with chronic HCV infection" measured-compound="pibrentasvir" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="Pibrentasvir" model-id="Pibrentasvir_Thakre2026_reference" status="needs_review" stale="false" population="pediatric patients ≥3 to &lt;18 years with chronic HCV infection" measured-compound="pibrentasvir" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacokinetic Analysis of Glecaprevir and Pibrentasvir in Pediatric Patients ≥ 3 to &lt; 18 Years of Age with Genotypes 1-6 Chronic Hepatitis C Virus (HCV) Infection. Clinical pharmacokinetics (2026).
@@ -24,10 +25,12 @@ Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacok
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
 **Parameters:** 7 extracted, plus 2 covariate effects.  
-**Availability:** Model withheld: a core parameter is unspecified.
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference.svg" alt="Pibrentasvir_Thakre2026_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
@@ -64,9 +67,9 @@ Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacok
 
 ### Reviewer guidance
 
-**No value for pibrentasvir's volume of distribution; the covariate scenarios were not simulated (+2 more).**
+**The covariate scenarios were not simulated; t3_topology_template (+1 more).**
 
-The model was built, but pibrentasvir's volume of distribution had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — pibrentasvir: CL/F 2.17e+03 L/day, V2/F 528 L, Q/F 765 L/day, V3/F 3.75e+03 L, tlag 0.0556 days, Fab 2.47 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\theta$$\end{document}θ, kabs 7.34 1/day.
+The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — pibrentasvir: CL/F 2.17e+03 L/day, V2/F 528 L, Q/F 765 L/day, V3/F 3.75e+03 L, tlag 0.0556 days, Fab 2.47 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\theta$$\end{document}θ, kabs 7.34 1/day.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[absorption factorb].value`: this record has 2.47, the second reading 2.79; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -93,6 +96,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Departures & gaps
 
+**Deviations:**
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `topology_from_parameters`: topology 1C but the record's peripheral parameters describe 2 compartment(s) — built as 2C
+
 **Interpretation flags:**
 - unit_dimension_unknown: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\theta$$\\end{document}θ' (CL/F)
 - unit_dimension_unknown: '\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\theta$$\\end{document}θ' (V2/F)
@@ -111,6 +118,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
+- nonmem_v2_central: 'V2/F (L)a' read as the central volume and 'V3/F (L)a' as the peripheral one (ADVAN4 numbering, no V1/Vc reported)
 
 **Extraction notes:**
 - unparsed cell Tab3:row11:col1 = '10.1 (NA)'
@@ -177,9 +185,10 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=pibrentasvir) | central.C |  | output must be the measured/analyte compartment |
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.375 (6 of 16 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.375 | cross-check contradicted by a second reader: verdict disputed; agreement 0.375 (6 of 16 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
@@ -196,22 +205,71 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_modelica.zip" download>Pibrentasvir_Thakre2026_reference_modelica.zip</a> <span class="pk-size">(5.2 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_fmi.zip" download>Pibrentasvir_Thakre2026_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_matlab.zip" download>Pibrentasvir_Thakre2026_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_matlab_simbio.zip" download>Pibrentasvir_Thakre2026_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_sbml.zip" download>Pibrentasvir_Thakre2026_reference_sbml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_cellml.zip" download>Pibrentasvir_Thakre2026_reference_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 1.113 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 4804 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 4e-05 | kg |
+| input | model | `Cl` | 2.512e-05 | m3/s |
+| input | model | `VdPerKg` | 0.007543 | m3/kg |
+| input | model | `VdpPerKg` | 0.05357 | m3/kg |
+| input | model | `k12` | 8.854e-06 | m3/s |
+| input | model | `k21` | 8.854e-06 | m3/s |
+| input | model | `ka` | 8.495e-05 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `central.C` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Thakre N, Beck D, Saeed AM, Eckert D, Chen MJ, Liu W et al. Population Pharmacokinetic Analysis of Glecaprevir and Pibrentasvir in Pediatric Patients ≥ 3 to &lt; 18 Years of Age with Genotypes 1-6 Chronic Hepatitis C Virus (HCV) Infection. Clinical pharmacokinetics (2026). [doi:10.1007/s40262-026-01637-1](https://doi.org/10.1007/s40262-026-01637-1)
+
+**This record:** Pharmacolibrary, model `Pibrentasvir_Thakre2026_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference>
+
+```bibtex
+@misc{pharmacolibrary_PibrentasvirThakre2026reference,
+  title  = {{Pharmacolibrary model Pibrentasvir_Thakre2026_reference}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference},
+  note   = {Parameters from doi:10.1007/s40262-026-01637-1},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 40 mg, single dose, first-order absorption (ka 0.306 /h, lag 80.1 min, F 1). Doses in the paper: 40, 50 mg.
+
+<dbs-fmusim paramsurl="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference/Pibrentasvir_Thakre2026_reference_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Pibrentasvir_Thakre2026_reference_params.json` · controls `Pibrentasvir_Thakre2026_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpibrentasvir%5D%20Pibrentasvir_Thakre2026_reference&body=Drug%3A%20pibrentasvir%0ARecord%3A%20Pibrentasvir_Thakre2026_reference%0APaper%3A%20Thakre_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pibrentasvir/Pibrentasvir_Thakre2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpibrentasvir%5D%20Pibrentasvir_Thakre2026_reference&amp;body=Drug%3A%20pibrentasvir%0ARecord%3A%20Pibrentasvir_Thakre2026_reference%0APaper%3A%20Thakre_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pibrentasvir%2FPibrentasvir_Thakre2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:22 UTC</sub>

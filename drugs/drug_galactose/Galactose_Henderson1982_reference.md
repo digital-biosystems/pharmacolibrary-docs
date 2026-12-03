@@ -86,6 +86,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'Extrahepatic clearance ... by erythrocyte metabolism' → L/h (from the popPK convention: 'Total clearance is a clearance parameter; standard convention in population PK is L/h.')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=galactose
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Henderson_1982_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -135,7 +137,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q24 | pass | [length] ** 3 / [time] |  | ['Henderson_1982:abstract'] |
 | C5_dimension_Q25 | pass | [length] ** 3 / [time] |  | ['Henderson_1982:abstract'] |
 | C5_dimension_Q72 | pass | [time] |  | ['Henderson_1982:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.3 | ['Henderson_1982:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2 | ['Henderson_1982:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.3 L/h | ['Henderson_1982:abstract'] |
 | C9_phys_window_Q24 | pass | clearance within physiological range | 2 L/h | ['Henderson_1982:abstract'] |
@@ -171,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgalactose%5D%20Galactose_Henderson1982_reference&body=Drug%3A%20galactose%0ARecord%3A%20Galactose_Henderson1982_reference%0APaper%3A%20Henderson_1982%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_galactose/Galactose_Henderson1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgalactose%5D%20Galactose_Henderson1982_reference&amp;body=Drug%3A%20galactose%0ARecord%3A%20Galactose_Henderson1982_reference%0APaper%3A%20Henderson_1982%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_galactose%2FGalactose_Henderson1982_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 00:28 UTC</sub>

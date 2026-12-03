@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;ertapenem&quot;,&quot;href&quot;:&quot;drugs/drug_ertapenem/&quot;},{&quot;label&quot;:&quot;Wittau_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ertapenem_Muangkasem2025_reference&quot;,&quot;label&quot;:&quot;Muangkasem_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ertapenem/Ertapenem_Muangkasem2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ertapenem_Wittau2017_reference&quot;,&quot;label&quot;:&quot;Wittau_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ertapenem/Ertapenem_Wittau2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Ertapenem_Chauzy2022_reference&quot;,&quot;label&quot;:&quot;Chauzy_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ertapenem/Ertapenem_Chauzy2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ertapenem_Wittau2017_reference&quot;,&quot;label&quot;:&quot;Wittau_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ertapenem/Ertapenem_Wittau2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,7 +23,7 @@ Wittau M, Paschke S, Kurlbaum M, Scheele J, Ly NS, Hemper E et al. Population Ph
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference.svg" alt="Ertapenem_Wittau2017_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -31,13 +31,12 @@ Wittau M, Paschke S, Kurlbaum M, Scheele J, Ly NS, Hemper E et al. Population Ph
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_ertapenem vss_ertapenem v_ertapenem"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_ertapenem vss_ertapenem"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | total clearance | CL | 12.3 | liters/h |
 | volume of distribution at steady state | Vss | 57.8 | liters |
-| V (V1+V2) | V | 14.3 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +54,7 @@ Wittau M, Paschke S, Kurlbaum M, Scheele J, Ly NS, Hemper E et al. Population Ph
 
 **cross_check_disputed; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ertapenem: CL 12.3 liters/h, Vss 57.8 liters, V 14.3 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ertapenem: CL 12.3 liters/h, Vss 57.8 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ertapenem, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,7 +66,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | total clearance | `Q22` · CL | 12.3 | liters/h | 3.417e-06 | m3/s | l/h | exact (1) | Wittau_2017:abstract |
 | volume of distribution at steady state | `Q65` · Vss | 57.8 | liters | 0.0578 | m3 | l | llm_corrected (0.6) | Wittau_2017:abstract |
-| V (V1+V2) | `Q61` · V | 14.3 | L | 0.0143 | m3 | L | review_gapfill (0.7) | Chen_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -76,13 +74,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `vss_as_v`: Vss (Q65) used as the distribution volume — no Vc/V reported
+
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'fat-free mass' — extend the ontology if this is a real PK parameter (source ['Wittau_2017:abstract'])
 - dropped value-less row: 'The area under the concentration-time curve (AUC) for ertapenem was 49% lower in subcutaneous tissue and 25% lower in peritoneal fluid than the unbound AUC in plasma.'
 - dropped value-less row: 'equilibration half-life'
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=ertapenem
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Chen_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -127,12 +127,10 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Wittau_2017:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Chen_2024:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Wittau_2017:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 12.3 | ['Wittau_2017:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 12.3 L/h | ['Wittau_2017:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 14.3 L | ['Chen_2024:review'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 57.8 L | ['Wittau_2017:abstract'] |
 
 **Reviewer per-scenario checks:**
@@ -142,9 +140,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=ertapenem) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.2 | cross-check contradicted by a second reader: verdict disputed; agreement 0.2 (2 of 10 compared fields agree, 6 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
@@ -161,12 +159,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_modelica.zip" download>Ertapenem_Wittau2017_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_fmi.zip" download>Ertapenem_Wittau2017_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_matlab.zip" download>Ertapenem_Wittau2017_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_matlab_simbio.zip" download>Ertapenem_Wittau2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_sbml.zip" download>Ertapenem_Wittau2017_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_cellml.zip" download>Ertapenem_Wittau2017_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_modelica.zip" download>Ertapenem_Wittau2017_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_fmi.zip" download>Ertapenem_Wittau2017_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_matlab.zip" download>Ertapenem_Wittau2017_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_matlab_simbio.zip" download>Ertapenem_Wittau2017_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_sbml.zip" download>Ertapenem_Wittau2017_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ertapenem/Ertapenem_Wittau2017_reference/Ertapenem_Wittau2017_reference_cellml.zip" download>Ertapenem_Wittau2017_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
 <p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
@@ -185,7 +183,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.001 | kg |
 | input | model | `Cl` | 3.417e-06 | m3/s |
-| input | model | `VdPerKg` | 0.0002043 | m3/kg |
+| input | model | `VdPerKg` | 0.0008257 | m3/kg |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -223,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bertapenem%5D%20Ertapenem_Wittau2017_reference&body=Drug%3A%20ertapenem%0ARecord%3A%20Ertapenem_Wittau2017_reference%0APaper%3A%20Wittau_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ertapenem/Ertapenem_Wittau2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bertapenem%5D%20Ertapenem_Wittau2017_reference&amp;body=Drug%3A%20ertapenem%0ARecord%3A%20Ertapenem_Wittau2017_reference%0APaper%3A%20Wittau_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ertapenem%2FErtapenem_Wittau2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:54 UTC</sub>

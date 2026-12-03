@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for polymyxin b's clearance; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="polymyxin B" model-id="PolymyxinB_Chen2022_reference" status="model_quarantined" stale="false" population="patients with severe infections" measured-compound="polymyxin_b" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,9 +54,9 @@ Chen N, Guo J, Xie J, Xu M, Hao X, Ma K et al. Population pharmacokinetics of po
 
 ### Reviewer guidance
 
-**No value for polymyxin b's clearance; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The model was built, but polymyxin b's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — polymyxin b: V1 13.4 L, V2 51.6 L, Q 8.78 L/h.
+Extracted — polymyxin b: V1 13.4 L, V2 51.6 L, Q 8.78 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has polymyxin_b, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -216,5 +216,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpolymyxin_b%5D%20PolymyxinB_Chen2022_reference&body=Drug%3A%20polymyxin_b%0ARecord%3A%20PolymyxinB_Chen2022_reference%0APaper%3A%20Chen_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_polymyxin_b/PolymyxinB_Chen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpolymyxin_b%5D%20PolymyxinB_Chen2022_reference&amp;body=Drug%3A%20polymyxin_b%0ARecord%3A%20PolymyxinB_Chen2022_reference%0APaper%3A%20Chen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_polymyxin_b%2FPolymyxinB_Chen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:53 UTC</sub>

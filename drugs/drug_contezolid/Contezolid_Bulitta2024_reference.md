@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;Contezolid&quot;,&quot;href&quot;:&quot;drugs/drug_contezolid/&quot;},{&quot;label&quot;:&quot;Bulitta_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Contezolid_Fu2024_reference&quot;,&quot;label&quot;:&quot;Fu_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_contezolid/Contezolid_Fu2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wu_2020_QTcF&quot;,&quot;label&quot;:&quot;Wu_2020 \u00b7 \u0394QTcF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_contezolid/pd_Wu_2020_QTcF.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
 
 <div class="pk-model-meta" hidden drug="Contezolid" model-id="Contezolid_Bulitta2024_reference" status="needs_review" stale="false" population="healthy adults and patients with ABSSSI" measured-compound="contezolid" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -36,7 +35,7 @@ Bulitta JB, Fang E, Stryjewski ME, Wang W, Atiee GJ, Stark JG et al. Population 
 | label | parameter | value | unit |
 |---|---|---|---|
 | areas under the curve | AUC | 91.9 | mg·h/L |
-| CL | CL | 5.28 | L h−1 |
+| linezolid CL | CL | 101.28 | L/day |
 | volume of distribution (Vd) | V | 45.8 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_contezolid/Contezolid_Bulitta2024_reference/Contezolid_Bulitta2024_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -53,9 +52,9 @@ Bulitta JB, Fang E, Stryjewski ME, Wang W, Atiee GJ, Stark JG et al. Population 
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Fu_2024, Liu_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — contezolid: AUC 91.9 mg·h/L, CL 5.28 L h−1, V 45.8 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Liu_2026) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — contezolid: AUC 91.9 mg·h/L, CL 101 L/day, V 45.8 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has contezolid acefosamil, the second reading contezoild acefosamil (CZA); it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | areas under the curve | `Q88` · AUC | 91.9 | mg·h/L |  |  | (h·mg)/l | llm_confirmed (0.6) | Bulitta_2024:abstract |
-| CL | `Q22` · CL | 5.28 | L h−1 | 1.467e-06 | m3/s | L/h | review_gapfill (0.7) | Fu_2024:review |
+| linezolid CL | `Q22` · CL | 101.28 | L/day | 1.172e-06 | m3/s | L/h | review_gapfill (0.7) | Liu_2026:review |
 | volume of distribution (Vd) | `Q61` · V | 45.8 | L | 0.0458 | m3 | L | review_gapfill (0.7) | Liu_2026:review |
 
 <details class="legend">
@@ -83,7 +82,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - template fit: none — noncompartmental model — not a compartmental parent–metabolite model
 - row roles (LLM): model_class=noncompartmental; 2/2 row label(s) assigned, 2 linked by role; re-tagged contezolid→parent ×3
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Fu_2024's review values (primary lacked it)
+- gap-filled Q22 (CL) from Liu_2026's review values (primary lacked it)
 - gap-filled Q61 (V) from Liu_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
@@ -125,12 +124,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fu_2024:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Liu_2026:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Liu_2026:review'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Bulitta_2024:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.28 | ['Fu_2024:review'] |
+| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 101.3 | ['Liu_2026:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 5.28 L/h | ['Fu_2024:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 4.22 L/h | ['Liu_2026:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 45.8 L | ['Liu_2026:review'] |
 
 <details class="legend">
@@ -164,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcontezolid%5D%20Contezolid_Bulitta2024_reference&body=Drug%3A%20contezolid%0ARecord%3A%20Contezolid_Bulitta2024_reference%0APaper%3A%20Bulitta_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_contezolid/Contezolid_Bulitta2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcontezolid%5D%20Contezolid_Bulitta2024_reference&amp;body=Drug%3A%20contezolid%0ARecord%3A%20Contezolid_Bulitta2024_reference%0APaper%3A%20Bulitta_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_contezolid%2FContezolid_Bulitta2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 10:19 UTC</sub>

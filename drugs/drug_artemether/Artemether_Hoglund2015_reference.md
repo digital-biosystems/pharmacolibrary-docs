@@ -27,13 +27,13 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="n_transit_lumefantrine fab_lumefantrine vmax_lumefantrine equation_variable_lumefantrine cl_artemether kabs_artemether tlag_artemether"></div>
+<div class="pk-prov-rows" hidden data-keys="n_transit_lumefantrine fab_lumefantrine vmax_lumefantrine equation_variable_lumefantrine cl_artemether"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,8 +42,6 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 | MMAX | Vmax | 1 | l |
 | MF50 | equation variable | 62 |  |
 | RSE of between subject variability of the elimination clearance of dihydroartemisinin | CL | 168 | % |
-| ka (h−1) | kabs | 0.0577 | h−1 |
-| Lag time (h) | tlag | 1.31 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemether/Artemether_Hoglund2015_reference/Artemether_Hoglund2015_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +51,7 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -61,7 +59,7 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (n_transit, Fab and CL), so that value has no SI equivalent. Extracted — lumefantrine: n_transit 3 l, Fab 1 l, Vmax 1 l; artemether: CL 168 %, kabs 0.0577 h−1, tlag 1.31 h.
+A reported unit could not be converted (n_transit, Fab and CL), so that value has no SI equivalent. Extracted — lumefantrine: n_transit 3 l, Fab 1 l, Vmax 1 l; artemether: CL 168 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 0.0577, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -76,8 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | MMAX | `Q66` · Vmax | 1 | l | 0.001 | m3 | l | llm (0.6) | tbl3:row8:col1 |
 | MF50 | `Q900` · equation variable | 62 |  |  |  |  | llm (0.6) | tbl3:row9:col1 |
 | RSE of between subject variability of the elimination clearance of dihydroartemisinin | `Q22` · CL | 168 | % |  |  | % | boundary (0.8) | Hoglund_2015:other_prose |
-| ka (h−1) | `Q49` · kabs | 0.0577 | h−1 | 1.603e-05 | 1/s | 1/h | review_gapfill (0.7) | Kloprogge_2015:review |
-| Lag time (h) | `Q83` · tlag | 1.31 | h | 4716 | s | h | review_gapfill (0.7) | Kloprogge_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,8 +94,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - row roles (LLM): model_class=compartmental; 7/7 row label(s) assigned, 5 linked by role; re-tagged parent→lumefantrine ×13
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Kloprogge_2015's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Kloprogge_2015's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell tbl3:row2:col1 = '317 [8.25]'
@@ -171,9 +165,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kloprogge_2015:review'] |
 | C5_dimension_Q66 | pass | [length] ** 3 |  | ['tbl3:row8:col1'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Kloprogge_2015:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] | % | ['Hoglund_2015:other_prose'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 168 | ['Hoglund_2015:other_prose'] |
 | C8_topology | fail |  |  |  |
@@ -199,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bartemether%5D%20Artemether_Hoglund2015_reference&body=Drug%3A%20artemether%0ARecord%3A%20Artemether_Hoglund2015_reference%0APaper%3A%20Hoglund_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_artemether/Artemether_Hoglund2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bartemether%5D%20Artemether_Hoglund2015_reference&amp;body=Drug%3A%20artemether%0ARecord%3A%20Artemether_Hoglund2015_reference%0APaper%3A%20Hoglund_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_artemether%2FArtemether_Hoglund2015_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 05:52 UTC</sub>

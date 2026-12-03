@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A11A&quot;,&quot;href&quot;:&quot;atc/A11A.md&quot;},{&quot;label&quot;:&quot;Iron&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iron_Ekobena2025_reference&quot;,&quot;label&quot;:&quot;Ekobena_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iron/Iron_Ekobena2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Iron_Lv2025_reference&quot;,&quot;label&quot;:&quot;Lv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iron/Iron_Lv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bart_2018_ferritin&quot;,&quot;label&quot;:&quot;Bart_2018 \u00b7 ferritin&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_iron/pd_Bart_2018_ferritin.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # Iron
 
@@ -27,11 +26,8 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q23, Q22 — no SI value to build from</sub> | [Phatruengdet_2022_reference](drugs/drug_iron/Iron_Phatruengdet2022_reference.md) | — | parent + metabolite (no model) | 5 | Phatruengdet T et al., Pharmacokinetic/Pharmacodynamic Determi…, Nanotheranostics (2022) | [10.7150/ntno.63310](https://doi.org/10.7150/ntno.63310) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ekobena_2025_reference](drugs/drug_iron/Iron_Ekobena2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Ekobena P et al., Population pharmacokinetics of bictegra…, The Journal of antimicrobia… (2025) | [10.1093/jac/dkaf297](https://doi.org/10.1093/jac/dkaf297) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q23, Q22 — no SI value to build from</sub> | [Phatruengdet_2022_reference](drugs/drug_iron/Iron_Phatruengdet2022_reference.md) | — | parent + metabolite (no model) | 2 | Phatruengdet T et al., Pharmacokinetic/Pharmacodynamic Determi…, Nanotheranostics (2022) | [10.7150/ntno.63310](https://doi.org/10.7150/ntno.63310) |
 | <span class="pk-rf" hidden data-species="human + animal" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Fan_2025_reference](drugs/drug_iron/Iron_Fan2025_reference.md) | — | nonlinear / manual (no model) | 0 | Fan X et al., A whole-body mechanistic physiologicall…, Drug delivery and translati… (2025) | [10.1007/s13346-024-01675-x](https://doi.org/10.1007/s13346-024-01675-x) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Lv_2025_reference](drugs/drug_iron/Iron_Lv2025_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Lv D et al., Population Pharmacokinetic Modeling Ana…, Drug design, development an… (2025) | [10.2147/dddt.s517282](https://doi.org/10.2147/dddt.s517282) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Xu_2026_reference](drugs/drug_iron/Iron_Xu2026_reference.md) | held back | 2-compartment, oral | 4 | Xu C et al., Modeling, Simulation, and Extrapolation…, Journal of pharmacokinetics… (2026) | [10.1007/s10928-026-10024-z](https://doi.org/10.1007/s10928-026-10024-z) |
 
 ## Pharmacodynamics (PD)
 
@@ -39,7 +35,7 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Angeli_2016_Hepcidin](drugs/drug_iron/pd_Angeli_2016_Hepcidin.md) | serum hepcidin ← iron · indirect response — drug stimulates the production of serum hepcidin | — | Angeli A et al., Joint Model of Iron and Hepcidin During…, The AAPS journal (2016) | [10.1208/s12248-016-9875-4](https://doi.org/10.1208/s12248-016-9875-4) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bart_2018_Pulmonary_vascular_response_to_sustained_hypoxia](drugs/drug_iron/pd_Bart_2018_Pulmonary_vascular_response_to_sustained_hypoxia.md) | Pulmonary vascular response to sustained hypoxia ← iron · direct linear effect | — | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bart_2018_ferritin](drugs/drug_iron/pd_Bart_2018_ferritin.md) | Serum ferritin ← iron · direct linear effect | ▶ model + simulator | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bart_2018_ferritin](drugs/drug_iron/pd_Bart_2018_ferritin.md) | Serum ferritin ← iron · direct linear effect | — | Bart NK et al., Effects of modest iron loading on iron…, Journal of applied physiolo… (2018) | [10.1152/japplphysiol.00339.2018](https://doi.org/10.1152/japplphysiol.00339.2018) |
 
 ## Pharmacogenomics (PGx)
 
@@ -69,13 +65,13 @@ Iron is a mineral supplement classified as an antianemic preparation used to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:30 | 5:50 | 1/4/0 | 3/0/0 | 1/0/3 | 558,074/16,035 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 1 |
+| 2026-10-07 16:30 | 5:50 | 1/1/0 | 3/0/0 | 1/0/3 | 558,074/16,035 | einfracz / qwen3.8-27b | 42 | 10/38 | 36/6 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 5916 matched, 250 returned
 - **screened:** 4  ·  **relevant:** 3
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -376,5 +372,5 @@ _29 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biron%5D&body=Drug%3A%20iron%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iron/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biron%5D&amp;body=Drug%3A%20iron%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iron%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 16:27 UTC</sub>

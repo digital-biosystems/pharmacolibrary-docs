@@ -24,13 +24,13 @@ Wasfi IA, Zorob OM, Boni NS, Hadi AA, Agha BA, Elghazali M. The activity of mixe
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_antipyrine v_f_antipyrine vss_antipyrine v1_antipyrine clb_antipyrine auc_antipyrine kabs_antipyrine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_antipyrine v_f_antipyrine vss_antipyrine v1_antipyrine clb_antipyrine auc_antipyrine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Wasfi IA, Zorob OM, Boni NS, Hadi AA, Agha BA, Elghazali M. The activity of mixe
 | volume of the central compartment of the two-compartment pharmacokinetic model | V1 | 0.386 | l/kg |
 | total body clearances | CLb | 0.148 | l/kg/hr |
 | areas under the curves to infinity | AUC∞ | 171.0 | micrograms.ml.hr |
-| ka | kabs | 5.54 | h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenazone/Phenazone_Wasfi1998_reference/Phenazone_Wasfi1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Wasfi IA, Zorob OM, Boni NS, Hadi AA, Agha BA, Elghazali M. The activity of mixe
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit micrograms.ml.hr ([mass] * [length] ** 3 * [time]) vs [mass] * [time] / [length] ** 3.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenazone: t1/2z 3.25 hr, V/F 0.691 l/kg, Vss 0.659 l/kg, V1 0.386 l/kg, CLb 0.148 l/kg/hr, AUC∞ 171 micrograms.ml.hr, kabs 5.54 h -1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenazone: t1/2z 3.25 hr, V/F 0.691 l/kg, Vss 0.659 l/kg, V1 0.386 l/kg, CLb 0.148 l/kg/hr, AUC∞ 171 micrograms.ml.hr.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has antipyrine, the second reading unknown; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,7 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | volume of the central compartment of the two-compartment pharmacokinetic model | `Q63` · V1 | 0.386 | l/kg | 0.02702 | m3 | l/kg | llm_confirmed (0.6) | Wasfi_1998:abstract, Wasfi_1998:abstract |
 | total body clearances | `Q23` · CLb | 0.148 | l/kg/hr | 2.878e-06 | m3/s | l/(h·kg) | llm_confirmed (0.6) | Wasfi_1998:abstract, Wasfi_1998:abstract |
 | areas under the curves to infinity | `Q17` · AUC∞ | 171.0 | micrograms.ml.hr |  |  | h·µg·ml | llm (0.6) | Wasfi_1998:abstract, Wasfi_1998:abstract |
-| ka | `Q49` · kabs | 5.54 | h -1 | 0.001539 | 1/s | 1/h | review_gapfill (0.7) | Tanaka_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,7 +87,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q49 (kabs) from Tanaka_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wasfi_1998_metadata.yaml (12 record(s)); values are summary statistics, not a fitted model
@@ -140,7 +137,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q17 | fail | [mass] * [time] / [length] ** 3 | micrograms.ml.hr ([mass] * [length] ** 3 * [time]) | ['Wasfi_1998:abstract', 'Wasfi_1998:abstract'] |
 | C5_dimension_Q23 | pass | [length] ** 3 / [time] |  | ['Wasfi_1998:abstract', 'Wasfi_1998:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tanaka_2017:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Wasfi_1998:abstract', 'Wasfi_1998:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Wasfi_1998:abstract', 'Wasfi_1998:abstract'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Wasfi_1998:abstract', 'Wasfi_1998:abstract'] |
@@ -173,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bphenazone%5D%20Phenazone_Wasfi1998_reference&body=Drug%3A%20phenazone%0ARecord%3A%20Phenazone_Wasfi1998_reference%0APaper%3A%20Wasfi_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_phenazone/Phenazone_Wasfi1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenazone%5D%20Phenazone_Wasfi1998_reference&amp;body=Drug%3A%20phenazone%0ARecord%3A%20Phenazone_Wasfi1998_reference%0APaper%3A%20Wasfi_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenazone%2FPhenazone_Wasfi1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:00 UTC</sub>

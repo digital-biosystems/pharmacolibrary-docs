@@ -163,5 +163,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdiltiazem%5D%20pd_Tsui_1998_DBP&body=Drug%3A%20diltiazem%0ARecord%3A%20pd_Tsui_1998_DBP%0APaper%3A%20Tsui_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_diltiazem/pd_Tsui_1998_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdiltiazem%5D%20pd_Tsui_1998_DBP&amp;body=Drug%3A%20diltiazem%0ARecord%3A%20pd_Tsui_1998_DBP%0APaper%3A%20Tsui_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_diltiazem%2Fpd_Tsui_1998_DBP%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [diltiazem](drugs/drug_diltiazem/)</sub>

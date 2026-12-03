@@ -109,6 +109,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - population split: 'smoke cl/f clozapine parameter estimates' subgroup of Reeves_2024 (paper reports 9 populations: age exp cl/f clozapine parameter estimates, age exp cl/fclozapine parameter estimates, base model parameter estimates, ethnic cl/f clozapine parameter estimates, ethnic cl/fclozapine parameter estimates, sex cl/f clozapine parameter estimates, sex cl/fclozapine parameter estimates, smoke cl/f clozapine parameter estimates, smoke cl/fclozapine parameter estimates)
 - row roles: 3 per-group rows of clozapine covariate_effect but 0 reference group(s) — kept as printed
 - row roles (LLM): model_class=compartmental; 22/22 row label(s) assigned, 25 linked by role; re-tagged clozapine→parent ×47, parent→norclozapine ×8, clozapine→norclozapine ×32
+- skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2, 3
@@ -184,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclozapine%5D%20Clozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate&body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate%0APaper%3A%20Reeves_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clozapine/Clozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclozapine%5D%20Clozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate&amp;body=Drug%3A%20clozapine%0ARecord%3A%20Clozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate%0APaper%3A%20Reeves_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clozapine%2FClozapine_Reeves2024_smoke_cl_f_clozapine_parameter_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 11:20 UTC</sub>

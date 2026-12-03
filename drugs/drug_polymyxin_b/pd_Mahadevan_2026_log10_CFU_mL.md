@@ -169,5 +169,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpolymyxin_b%5D%20pd_Mahadevan_2026_log10_CFU_mL&body=Drug%3A%20polymyxin_b%0ARecord%3A%20pd_Mahadevan_2026_log10_CFU_mL%0APaper%3A%20Mahadevan_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_polymyxin_b/pd_Mahadevan_2026_log10_CFU_mL%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpolymyxin_b%5D%20pd_Mahadevan_2026_log10_CFU_mL&amp;body=Drug%3A%20polymyxin_b%0ARecord%3A%20pd_Mahadevan_2026_log10_CFU_mL%0APaper%3A%20Mahadevan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_polymyxin_b%2Fpd_Mahadevan_2026_log10_CFU_mL%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [polymyxin B](drugs/drug_polymyxin_b/)</sub>

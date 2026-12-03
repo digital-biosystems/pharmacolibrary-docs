@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;carbamazepine&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/&quot;},{&quot;label&quot;:&quot;Milovanovic_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carbamazepine_Punyawudho2012_reference&quot;,&quot;label&quot;:&quot;Punyawudho_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Punyawudho2012_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Roberti2021_reference&quot;,&quot;label&quot;:&quot;Roberti_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Roberti2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Banach2015_reference&quot;,&quot;label&quot;:&quot;Banach_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Banach2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Li2021_reference&quot;,&quot;label&quot;:&quot;Li_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Li2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Naik2021_reference&quot;,&quot;label&quot;:&quot;Naik_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Naik2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_TeixeiradaSilva2022_reference&quot;,&quot;label&quot;:&quot;Teixeira-da-Silva_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_TeixeiradaSilva2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Yu2025_reference&quot;,&quot;label&quot;:&quot;Yu_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Yu2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carbamazepine_Punyawudho2012_reference&quot;,&quot;label&quot;:&quot;Punyawudho_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Punyawudho2012_reference.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbamazepine_Roberti2021_reference&quot;,&quot;label&quot;:&quot;Roberti_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carbamazepine/Carbamazepine_Roberti2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,19 +25,18 @@ Milovanovic DD, Milovanovic JR, Radovanovic M, Radosavljevic I, Obradovic S, Jan
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_carbamazepine v_carbamazepine kabs_carbamazepine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_carbamazepine v_carbamazepine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Clearance (L/h) | CL | 0.215 | L/h |
 | V z | V | 1260.0 | L |
-| ka | kabs | 0.873 | /h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +54,7 @@ Milovanovic DD, Milovanovic JR, Radovanovic M, Radosavljevic I, Obradovic S, Jan
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Chan_2023, Kudo_1999) cannot stand in for this paper's evidence. Extracted — carbamazepine: CL 0.215 L/h, V 1.26e+03 L, kabs 0.873 /h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kudo_1999) cannot stand in for this paper's evidence. Extracted — carbamazepine: CL 0.215 L/h, V 1.26e+03 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has carbamazepine, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,7 +66,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | Clearance (L/h) | `Q22` · CL | 0.215 | L/h | 5.972e-08 | m3/s | l/h | exact (1) | j_bjmg-2016-0003_tab_002:row2:col1, j_bjmg-2016-0003_tab_002:row2:col2, j_bjmg-2016-0003_tab_002:row2:col3, j_bjmg-2016-0003_tab_002:row2:col4 |
 | V z | `Q61` · V | 1260.0 | L | 1.26 | m3 | L | review_gapfill (0.7) | Kudo_1999:review |
-| ka | `Q49` · kabs | 0.873 | /h | 0.0002425 | 1/s | 1/h | review_gapfill (0.7) | Chan_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,7 +82,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - gap-filled Q61 (V) from Kudo_1999's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Chan_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -124,7 +121,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['j_bjmg-2016-0003_tab_002:row2:col1', 'j_bjmg-2016-0003_tab_002:row2:col2', 'j_bjmg-2016-0003_tab_002:row2:col3', 'j_bjmg-2016-0003_tab_002:row2:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Chan_2023:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kudo_1999:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.215 | ['j_bjmg-2016-0003_tab_002:row2:col1', 'j_bjmg-2016-0003_tab_002:row2:col2', 'j_bjmg-2016-0003_tab_002:row2:col3', 'j_bjmg-2016-0003_tab_002:row2:col4'] |
 | C8_topology | pass |  |  |  |
@@ -145,32 +141,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_modelica.zip" download>Carbamazepine_Milovanovic2016_reference_modelica.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_fmi.zip" download>Carbamazepine_Milovanovic2016_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_matlab.zip" download>Carbamazepine_Milovanovic2016_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_matlab_simbio.zip" download>Carbamazepine_Milovanovic2016_reference_matlab_simbio.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_sbml.zip" download>Carbamazepine_Milovanovic2016_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference/Carbamazepine_Milovanovic2016_reference_cellml.zip" download>Carbamazepine_Milovanovic2016_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Milovanovic DD, Milovanovic JR, Radovanovic M, Radosavljevic I, Obradovic S, Jankovic S et al. The influence of CYP2C8*3 on carbamazepine serum concentration in epileptic pediatric patients. Balkan journal of medical genetics : BJMG 19(1):21–28 (2016). [doi:10.1515/bjmg-2016-0003](https://doi.org/10.1515/bjmg-2016-0003)
-
-**This record:** Pharmacolibrary, model `Carbamazepine_Milovanovic2016_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference>
-
-```bibtex
-@misc{pharmacolibrary_CarbamazepineMilovanovic2016reference,
-  title  = {{Pharmacolibrary model Carbamazepine_Milovanovic2016_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference},
-  note   = {Parameters from doi:10.1515/bjmg-2016-0003},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -179,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcarbamazepine%5D%20Carbamazepine_Milovanovic2016_reference&body=Drug%3A%20carbamazepine%0ARecord%3A%20Carbamazepine_Milovanovic2016_reference%0APaper%3A%20Milovanovic_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_carbamazepine/Carbamazepine_Milovanovic2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarbamazepine%5D%20Carbamazepine_Milovanovic2016_reference&amp;body=Drug%3A%20carbamazepine%0ARecord%3A%20Carbamazepine_Milovanovic2016_reference%0APaper%3A%20Milovanovic_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_carbamazepine%2FCarbamazepine_Milovanovic2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-09-09 23:46 UTC</sub>

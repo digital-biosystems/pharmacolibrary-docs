@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> cross_check_disputed; x1_cross_check.
+> param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.
 
 <div class="pk-model-meta" hidden drug="cannabinoids" model-id="Cannabinoids_McGilveray2005_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="cannabinoids" parameterization="mechanistic" topology="1C"></div>
 
@@ -54,7 +54,7 @@ McGilveray IJ. Pharmacokinetics of cannabinoids. Pain research & management 10 S
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted.**
 
 Extracted — cannabinoids: CL 0.2 L/kg⋅h, V/F 10 L/kg.
 
@@ -128,15 +128,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.0 (0 of 10 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0 | cross-check agreement 0.0 is below 0.5: verdict partial; agreement 0.0 (0 of 10 compared fields agree, 10 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=cannabinoids) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -214,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcannabinoids%5D%20Cannabinoids_McGilveray2005_reference&body=Drug%3A%20cannabinoids%0ARecord%3A%20Cannabinoids_McGilveray2005_reference%0APaper%3A%20McGilveray_2005%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cannabinoids/Cannabinoids_McGilveray2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcannabinoids%5D%20Cannabinoids_McGilveray2005_reference&amp;body=Drug%3A%20cannabinoids%0ARecord%3A%20Cannabinoids_McGilveray2005_reference%0APaper%3A%20McGilveray_2005%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cannabinoids%2FCannabinoids_McGilveray2005_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-01 20:08 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;ticagrelor&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/&quot;},{&quot;label&quot;:&quot;Amilon_2019 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ticagrelor_strand2019_reference&quot;,&quot;label&quot;:&quot;\u00c5strand_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/Ticagrelor_strand2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ticagrelor_Henrich2021_reference&quot;,&quot;label&quot;:&quot;Henrich_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/Ticagrelor_Henrich2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ticagrelor_Li2016_reference&quot;,&quot;label&quot;:&quot;Li_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/Ticagrelor_Li2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_strand_2019_PRU&quot;,&quot;label&quot;:&quot;\u00c5strand_2019 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/pd_strand_2019_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kathman_2022_PRU&quot;,&quot;label&quot;:&quot;Kathman_2022 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/pd_Kathman_2022_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ticagrelor_strand2019_reference&quot;,&quot;label&quot;:&quot;\u00c5strand_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/Ticagrelor_strand2019_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ticagrelor_Li2016_reference&quot;,&quot;label&quot;:&quot;Li_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/Ticagrelor_Li2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_strand_2019_PRU&quot;,&quot;label&quot;:&quot;\u00c5strand_2019 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/pd_strand_2019_PRU.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kathman_2022_PRU&quot;,&quot;label&quot;:&quot;Kathman_2022 \u00b7 PRU&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ticagrelor/pd_Kathman_2022_PRU.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="ticagrelor" model-id="Ticagrelor_Amilon2019_reference" status="needs_review" stale="false" population="children with sickle cell disease" measured-compound="ticagrelor" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -23,19 +23,17 @@ Amilon C, Niazi M, Berggren A, Åstrand M, Hamrén B. Population Pharmacokinetic
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_ticagrelor v_ticagrelor kabs_ticagrelor tlag_ticagrelor"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_ticagrelor tlag_ticagrelor"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Estimated oral clearances (35 kg patient; median bodyweight) | CL | 22.8 | L/h |
-| Vcent (L) | V | 17.0 | L |
-| ka (1/h) | kabs | 5.95 | 1/h |
 | Absorption lag time prior MI (h) | tlag | 0.48 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticagrelor/Ticagrelor_Amilon2019_reference/Ticagrelor_Amilon2019_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -52,9 +50,9 @@ Amilon C, Niazi M, Berggren A, Åstrand M, Hamrén B. Population Pharmacokinetic
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Henrich_2021, Åstrand_2019) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ticagrelor: CL 22.8 L/h, V 17 L, kabs 5.95 1/h, tlag 0.48 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ticagrelor: CL 22.8 L/h, tlag 0.48 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has mechanistic, the second reading apparent; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,8 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Estimated oral clearances (35 kg patient; median bodyweight) | `Q22` · CL | 22.8 | L/h | 6.333e-06 | m3/s | l/h | exact (1) | Amilon_2019:abstract, Amilon_2019:abstract |
-| Vcent (L) | `Q61` · V | 17.0 | L | 0.017 | m3 | L | review_gapfill (0.7) | Henrich_2021:review |
-| ka (1/h) | `Q49` · kabs | 5.95 | 1/h | 0.001653 | 1/s | 1/h | review_gapfill (0.7) | Henrich_2021:review |
 | Absorption lag time prior MI (h) | `Q83` · tlag | 0.48 | h | 1728 | s | h | review_gapfill (0.7) | Åstrand_2019:review |
 
 <details class="legend">
@@ -84,10 +80,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - template fit: none — other model — not a compartmental parent–metabolite model
 - row roles (LLM): model_class=other; 4/4 row label(s) assigned, 2 linked by role; re-tagged ticagrelor→parent ×3
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Henrich_2021's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Henrich_2021's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Åstrand_2019's review values (primary lacked it)
 
 **Extraction notes:**
@@ -130,13 +124,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Amilon_2019:abstract', 'Amilon_2019:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Henrich_2021:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Henrich_2021:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Åstrand_2019:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 22.8 | ['Amilon_2019:abstract', 'Amilon_2019:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 22.8 L/h | ['Amilon_2019:abstract', 'Amilon_2019:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 17 L | ['Henrich_2021:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -169,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bticagrelor%5D%20Ticagrelor_Amilon2019_reference&body=Drug%3A%20ticagrelor%0ARecord%3A%20Ticagrelor_Amilon2019_reference%0APaper%3A%20Amilon_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ticagrelor/Ticagrelor_Amilon2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticagrelor%5D%20Ticagrelor_Amilon2019_reference&amp;body=Drug%3A%20ticagrelor%0ARecord%3A%20Ticagrelor_Amilon2019_reference%0APaper%3A%20Amilon_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticagrelor%2FTicagrelor_Amilon2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 16:24 UTC</sub>

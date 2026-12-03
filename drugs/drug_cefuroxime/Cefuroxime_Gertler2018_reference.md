@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01D&quot;,&quot;href&quot;:&quot;atc/J01D.md&quot;},{&quot;label&quot;:&quot;cefuroxime&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/&quot;},{&quot;label&quot;:&quot;Gertler_2018 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefuroxime_Gertler2018_reference&quot;,&quot;label&quot;:&quot;Gertler_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cefuroxime_Viberg2006_reference&quot;,&quot;label&quot;:&quot;Viberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Viberg2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Cao2025_reference&quot;,&quot;label&quot;:&quot;Cao_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Cao2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Cefuroxime_Hartman2020_reference&quot;,&quot;label&quot;:&quot;Hartman_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Hartman2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Thorsted_2020_bacterial_killing&quot;,&quot;label&quot;:&quot;Thorsted_2020 \u00b7 bacterial killing&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/pd_Thorsted_2020_bacterial_killing.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cefuroxime_Gertler2018_reference&quot;,&quot;label&quot;:&quot;Gertler_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Cefuroxime_Viberg2006_reference&quot;,&quot;label&quot;:&quot;Viberg_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/Cefuroxime_Viberg2006_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Thorsted_2020_bacterial_killing&quot;,&quot;label&quot;:&quot;Thorsted_2020 \u00b7 bacterial killing&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_cefuroxime/pd_Thorsted_2020_bacterial_killing.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # cefuroxime — `Cefuroxime_Gertler2018_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
-
-<div class="pk-model-meta" hidden drug="cefuroxime" model-id="Cefuroxime_Gertler2018_reference" status="needs_review" stale="false" population="infants and neonates undergoing cardiac surgery" measured-compound="cefuroxime" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="cefuroxime" model-id="Cefuroxime_Gertler2018_reference" status="simulated" stale="false" population="infants and neonates undergoing cardiac surgery" measured-compound="cefuroxime" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al. Pharmacokinetics of cefuroxime in infants and neonates undergoing cardiac surgery. British journal of clinical pharmacology 84(9):2020–2028 (2018).
@@ -21,17 +19,15 @@ Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference.svg" alt="Cefuroxime_Gertler2018_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime cl_cefuroxime v1_cefuroxime q_cefuroxime v2_cefuroxime kabs_cefuroxime"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_cefuroxime cl_cefuroxime v1_cefuroxime q_cefuroxime v2_cefuroxime"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,13 +36,12 @@ Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al
 | central volume of distribution | V1 | 11.25 | l |
 | intercompartmental clearance | Q | 18.19 | l h-1 |
 | peripheral volume | V2 | 17.07 | L |
-| Ka (h−1) | kabs | 9.78 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +51,13 @@ Gertler R, Gruber M, Wiesner G, Grassin-Delyle S, Urien S, Tassani-Prell P et al
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — cefuroxime: Cmax 229 μg ml-1, CL 5.15 l h-1, V1 11.2 l, Q 18.2 l h-1, V2 17.1 L, kabs 9.78 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 9.78, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -73,7 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | central volume of distribution | `Q63` · V1 | 11.25 | l | 0.01125 | m3 | l | boundary_compartment (0.9) | Gertler_2018:abstract |
 | intercompartmental clearance | `Q30` · Q | 18.19 | l h-1 | 5.053e-06 | m3/s | l/h | exact (1) | Gertler_2018:abstract |
 | peripheral volume | `Q64` · V2 | 17.07 | L | 0.01707 | m3 | l | exact (1) | Gertler_2018:abstract |
-| Ka (h−1) | `Q49` · kabs | 9.78 | h−1 | 0.002717 | 1/s | 1/h | review_gapfill (0.7) | Roelofsen_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,14 +76,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
-
 **Interpretation flags:**
 - dropped duplicate Q32 ('peak plasma concentrations of unbound CXM on CPB', value 341) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cefuroxime
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q49 (kabs) from Roelofsen_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Gertler_2018_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -129,7 +119,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Gertler_2018:abstract'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Gertler_2018:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Gertler_2018:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Roelofsen_2022:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Gertler_2018:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Gertler_2018:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.15 | ['Gertler_2018:abstract'] |
@@ -145,9 +134,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=cefuroxime) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | pass |  | verdict partial; agreement 0.727 (8 of 11 compared fields agree, 3 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.727 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -164,15 +153,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_modelica.zip" download>Cefuroxime_Gertler2018_reference_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_fmi.zip" download>Cefuroxime_Gertler2018_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_modelica.zip" download>Cefuroxime_Gertler2018_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_fmi.zip" download>Cefuroxime_Gertler2018_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_matlab.zip" download>Cefuroxime_Gertler2018_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_matlab_simbio.zip" download>Cefuroxime_Gertler2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_sbml.zip" download>Cefuroxime_Gertler2018_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_cellml.zip" download>Cefuroxime_Gertler2018_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_matlab_simbio.zip" download>Cefuroxime_Gertler2018_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_sbml.zip" download>Cefuroxime_Gertler2018_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_cellml.zip" download>Cefuroxime_Gertler2018_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -183,23 +172,21 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.4244 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0005 | kg |
+| input | dosing | `adminMass` | 0.003 | kg |
 | input | model | `Cl` | 1.431e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0001607 | m3/kg |
 | input | model | `VdpPerKg` | 0.0002439 | m3/kg |
 | input | model | `k12` | 5.053e-06 | m3/s |
 | input | model | `k21` | 5.053e-06 | m3/s |
-| input | model | `ka` | 0.002717 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -222,14 +209,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 500 mg, single dose, first-order absorption (ka 9.78 /h, F 0.9). _The paper's dose was not captured; the default is the WHO ATC DDD 500 mg oral (J01DC02) (defined daily dose)._
+**Administration: intravenous** — 3000 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 3000 mg parenteral (J01DC02) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference/Cefuroxime_Gertler2018_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Cefuroxime_Gertler2018_reference_params.json` · controls `Cefuroxime_Gertler2018_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Cefuroxime_Gertler2018_reference_params.json` · controls `Cefuroxime_Gertler2018_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefuroxime%5D%20Cefuroxime_Gertler2018_reference&body=Drug%3A%20cefuroxime%0ARecord%3A%20Cefuroxime_Gertler2018_reference%0APaper%3A%20Gertler_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefuroxime/Cefuroxime_Gertler2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefuroxime%5D%20Cefuroxime_Gertler2018_reference&amp;body=Drug%3A%20cefuroxime%0ARecord%3A%20Cefuroxime_Gertler2018_reference%0APaper%3A%20Gertler_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefuroxime%2FCefuroxime_Gertler2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:04 UTC</sub>

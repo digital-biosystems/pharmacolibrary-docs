@@ -71,5 +71,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthioridazine%5D%20pd_Williams_2004_GlyT1a&body=Drug%3A%20thioridazine%0ARecord%3A%20pd_Williams_2004_GlyT1a%0APaper%3A%20Williams_2004%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_thioridazine/pd_Williams_2004_GlyT1a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthioridazine%5D%20pd_Williams_2004_GlyT1a&amp;body=Drug%3A%20thioridazine%0ARecord%3A%20pd_Williams_2004_GlyT1a%0APaper%3A%20Williams_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_thioridazine%2Fpd_Williams_2004_GlyT1a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [thioridazine](drugs/drug_thioridazine/)</sub>

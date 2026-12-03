@@ -5,11 +5,11 @@
 
 # levodopa — `Levodopa_Westin2011_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No volume or clearance — not a compartmental population PK model.
+> This paper's disposition core is incomplete.
 
-<div class="pk-model-meta" hidden drug="levodopa" model-id="Levodopa_Westin2011_reference" status="rejected" stale="false" population="advanced Parkinson disease patients" measured-compound="levodopa" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="levodopa" model-id="Levodopa_Westin2011_reference" status="needs_review" stale="false" population="advanced Parkinson disease patients" measured-compound="levodopa" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Westin J, Nyholm D, Pålhagen S, Willows T, Groth T, Dougherty M et al. A pharmacokinetic-pharmacodynamic model for duodenal levodopa infusion. Clinical neuropharmacology 34(2):61–65 (2011).
@@ -25,25 +25,27 @@ Westin J, Nyholm D, Pålhagen S, Willows T, Groth T, Dougherty M et al. A pharma
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mat_levodopa tlag_levodopa fab_levodopa"></div>
+<div class="pk-prov-rows" hidden data-keys="mat_levodopa tlag_levodopa fab_levodopa v_levodopa kabs_levodopa"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | mean absorption time | MAT | 28.5 | minutes |
 | lag time | tlag | 2.9 | minutes |
 | bioavailability | Fab | 88 |  |
+| Vb | V | 10.0 | L |
+| ka | kabs | 1.2 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levodopa/Levodopa_Westin2011_reference/Levodopa_Westin2011_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.778). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.778). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,9 +55,9 @@ Westin J, Nyholm D, Pålhagen S, Willows T, Groth T, Dougherty M et al. A pharma
 
 ### Reviewer guidance
 
-**No volume or clearance — not a compartmental population PK model.**
+**This paper's disposition core is incomplete.**
 
-The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Suksai_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levodopa: MAT 28.5 minutes, tlag 2.9 minutes, Fab 88, V 10 L, kabs 1.2 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has levodopa/carbidopa, the second reading levodopa; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -68,6 +70,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | mean absorption time | `Q73` · MAT | 28.5 | minutes | 1710 | s | min | exact (1) | Westin_2011:abstract |
 | lag time | `Q83` · tlag | 2.9 | minutes | 174 | s | min | exact (1) | Westin_2011:abstract |
 | bioavailability | `Q40` · Fab | 88 |  |  |  |  | exact (1) | Westin_2011:abstract |
+| Vb | `Q61` · V | 10.0 | L | 0.01 | m3 | L | review_gapfill (0.7) | Suksai_2026:review |
+| ka | `Q49` · kabs | 1.2 | h−1 | 0.0003333 | 1/s | 1/h | review_gapfill (0.7) | Suksai_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,6 +87,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped PD-category row 'sigmoidicity of the Emax function' → Q325 (Hill, category G11) — pharmacodynamic parameters belong to scholarpd, not the PK model (source ['Westin_2011:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=levodopa
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q61 (V) from Suksai_2026's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Suksai_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Westin_2011_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -116,10 +124,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 3 |  |
-| C0b_disposition_core | fail |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Suksai_2026:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Suksai_2026:review'] |
 | C5_dimension_Q73 | pass | [time] |  | ['Westin_2011:abstract'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Westin_2011:abstract'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 10 L | ['Suksai_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -131,9 +142,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -142,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevodopa%5D%20Levodopa_Westin2011_reference&body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Westin2011_reference%0APaper%3A%20Westin_2011%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levodopa/Levodopa_Westin2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevodopa%5D%20Levodopa_Westin2011_reference&amp;body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Westin2011_reference%0APaper%3A%20Westin_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levodopa%2FLevodopa_Westin2011_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 23:55 UTC</sub>

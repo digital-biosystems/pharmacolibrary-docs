@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for isavuconazole's clearance; t6_deviations (+1 more).
+> model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="isavuconazole" model-id="Isavuconazole_Chen2023_reference" status="model_quarantined" stale="false" population="adults (healthy volunteers and patients with invasive fungal infections)" measured-compound="isavuconazole" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,9 +54,9 @@ Chen N, Wang X, Li Y, Yang P, Huang M, Lu X. Population Pharmacokinetics of Isav
 
 ### Reviewer guidance
 
-**No value for isavuconazole's clearance; t6_deviations (+1 more).**
+**model_quarantined: core parameter(s) left to base-class default: Cl; t6_deviations (+1 more).**
 
-The model was built, but isavuconazole's clearance had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — isavuconazole: V1 50.3 L, Q 33.7 L/h, V2 263 L.
+Extracted — isavuconazole: V1 50.3 L, Q 33.7 L/h, V2 263 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has none, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -208,5 +208,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisavuconazole%5D%20Isavuconazole_Chen2023_reference&body=Drug%3A%20isavuconazole%0ARecord%3A%20Isavuconazole_Chen2023_reference%0APaper%3A%20Chen_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_isavuconazole/Isavuconazole_Chen2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisavuconazole%5D%20Isavuconazole_Chen2023_reference&amp;body=Drug%3A%20isavuconazole%0ARecord%3A%20Isavuconazole_Chen2023_reference%0APaper%3A%20Chen_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isavuconazole%2FIsavuconazole_Chen2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:27 UTC</sub>

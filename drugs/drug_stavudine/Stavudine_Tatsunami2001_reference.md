@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;stavudine&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/&quot;},{&quot;label&quot;:&quot;Tatsunami_2001 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Stavudine_Panhard2007_reference&quot;,&quot;label&quot;:&quot;Panhard_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Panhard2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Stavudine_Sinxadi2010_reference&quot;,&quot;label&quot;:&quot;Sinxadi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Sinxadi2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Stavudine_Jullien2007_reference&quot;,&quot;label&quot;:&quot;Jullien_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Jullien2007_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Stavudine_Jullien2007_reference&quot;,&quot;label&quot;:&quot;Jullien_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Jullien2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Stavudine_Panhard2007_reference&quot;,&quot;label&quot;:&quot;Panhard_2007_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Panhard2007_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Stavudine_Sinxadi2010_reference&quot;,&quot;label&quot;:&quot;Sinxadi_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_stavudine/Stavudine_Sinxadi2010_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +23,13 @@ Tatsunami S, Ito A, Kawata K, Kuwabara R, Yamada K. Determination of pharmacokin
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="tmax_stavudine cmax_stavudine auc_stavudine t1_2z_stavudine"></div>
+<div class="pk-prov-rows" hidden data-keys="tmax_stavudine cmax_stavudine auc_stavudine t1_2z_stavudine kabs_stavudine tlag_stavudine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,6 +37,8 @@ Tatsunami S, Ito A, Kawata K, Kuwabara R, Yamada K. Determination of pharmacokin
 | Cmax | Cmax | 478 | ng/mL |
 | AUC0-infinity | AUC∞ | 1112 | ng x hr/mL |
 | t 1/2 | t1/2z | 1.26 | hr |
+| first-order absorption rate constant | kabs | 11.1 | /h |
+| absorption lag time | tlag | 0.41 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_stavudine/Stavudine_Tatsunami2001_reference/Stavudine_Tatsunami2001_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +56,7 @@ Tatsunami S, Ito A, Kawata K, Kuwabara R, Yamada K. Determination of pharmacokin
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — stavudine: tmax 0.96 hr, Cmax 478 ng/mL, AUC∞ 1.11e+03 ng x hr/mL, t1/2z 1.26 hr.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — stavudine: tmax 0.96 hr, Cmax 478 ng/mL, AUC∞ 1.11e+03 ng x hr/mL, t1/2z 1.26 hr, kabs 11.1 /h, tlag 0.41 h.
 
 Independently confirmed by `gpt-oss-120b`.
 
@@ -68,6 +70,8 @@ Independently confirmed by `gpt-oss-120b`.
 | Cmax | `Q32` · Cmax | 478 | ng/mL | 0.000478 | kg/m3 | ng/ml | exact (1) | Tatsunami_2001:abstract |
 | AUC0-infinity | `Q17` · AUC∞ | 1112 | ng x hr/mL | 4.003 | kg*s/m3 | (h·ng)/ml | llm (0.6) | Tatsunami_2001:abstract |
 | t 1/2 | `Q57` · t1/2z | 1.26 | hr | 4536 | s | h | half_life_rule (0.95) | Tatsunami_2001:abstract |
+| first-order absorption rate constant | `Q49` · kabs | 11.1 | /h | 0.003083 | 1/s | 1/h | review_gapfill (0.7) | Sinxadi_2010:review |
+| absorption lag time | `Q83` · tlag | 0.41 | h | 1476 | s | h | review_gapfill (0.7) | Sinxadi_2010:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +83,10 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=stavudine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Sinxadi_2010's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Sinxadi_2010's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Tatsunami_2001_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -109,8 +117,10 @@ _All readers agree on the compared fields of this record._
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Tatsunami_2001:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Tatsunami_2001:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Sinxadi_2010:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Tatsunami_2001:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tatsunami_2001:abstract'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Sinxadi_2010:review'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -144,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bstavudine%5D%20Stavudine_Tatsunami2001_reference&body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Tatsunami2001_reference%0APaper%3A%20Tatsunami_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_stavudine/Stavudine_Tatsunami2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bstavudine%5D%20Stavudine_Tatsunami2001_reference&amp;body=Drug%3A%20stavudine%0ARecord%3A%20Stavudine_Tatsunami2001_reference%0APaper%3A%20Tatsunami_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_stavudine%2FStavudine_Tatsunami2001_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 04:59 UTC</sub>

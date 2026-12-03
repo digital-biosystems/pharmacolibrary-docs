@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;pazopanib&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/&quot;},{&quot;label&quot;:&quot;Bins_2019 \u00b7 parameter_estimate_rse&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pazopanib_Ozbey2021_reference&quot;,&quot;label&quot;:&quot;Ozbey_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_base&quot;,&quot;label&quot;:&quot;Bins_2019_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_final&quot;,&quot;label&quot;:&quot;Bins_2019_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Attia2023_reference&quot;,&quot;label&quot;:&quot;Attia_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Attia2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Balakirouchenane2020_reference&quot;,&quot;label&quot;:&quot;Balakirouchenane_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Balakirouchenane2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ouerdani_2015_SLD&quot;,&quot;label&quot;:&quot;Ouerdani_2015 \u00b7 SLD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/pd_Ouerdani_2015_SLD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pazopanib_Ozbey2021_reference&quot;,&quot;label&quot;:&quot;Ozbey_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_base&quot;,&quot;label&quot;:&quot;Bins_2019_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_final&quot;,&quot;label&quot;:&quot;Bins_2019_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ouerdani_2015_SLD&quot;,&quot;label&quot;:&quot;Ouerdani_2015 \u00b7 SLD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/pd_Ouerdani_2015_SLD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="pazopanib" model-id="Pazopanib_Bins2019_parameter_estimate_rse" status="needs_review" stale="false" population="cancer patients" measured-compound="pazopanib" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,20 +25,18 @@ Bins S, Huitema ADR, Laven P, Bouazzaoui SE, Yu H, van Erp N et al. Impact of CY
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_pazopanib v_pazopanib kabs_pazopanib tlag_pazopanib"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_pazopanib kabs_pazopanib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance for variant carriers | CL | 0.18 | L/h |
-| volume of distribution in the current analysis | V | 5.05 | L |
-| k a | kabs | 1.8 | 1/h |
-| Tlag | tlag | 0.5 | h |
+| ka | kabs | 0.976 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Bins2019_parameter_estimate_rse/Pazopanib_Bins2019_parameter_estimate_rse_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +52,9 @@ Bins S, Huitema ADR, Laven P, Bouazzaoui SE, Yu H, van Erp N et al. Impact of CY
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Attia_2023, Balakirouchenane_2020) cannot stand in for this paper's evidence. Extracted — pazopanib: CL 0.18 L/h, V 5.05 L, kabs 1.8 1/h, tlag 0.5 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — pazopanib: CL 0.18 L/h, kabs 0.976 h−1.
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of clearance for variant carriers: this record has 0.18, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -67,9 +65,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | clearance for variant carriers | `Q22` · CL | 0.18 | L/h | 5e-08 | m3/s | L/h | boundary (0.8) | Bins_2019:other_prose |
-| volume of distribution in the current analysis | `Q61` · V | 5.05 | L | 0.00505 | m3 | L | review_gapfill (0.7) | Attia_2023:review |
-| k a | `Q49` · kabs | 1.8 | 1/h | 0.0005 | 1/s | 1/h | review_gapfill (0.7) | Balakirouchenane_2020:review |
-| Tlag | `Q83` · tlag | 0.5 | h | 1800 | s | h | review_gapfill (0.7) | Balakirouchenane_2020:review |
+| ka | `Q49` · kabs | 0.976 | h−1 | 0.0002711 | 1/s | 1/h | review_gapfill (0.7) | Ozbey_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,11 +85,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - population split: 'parameter estimate (rse %)' subgroup of Bins_2019 (paper reports 3 populations: base model estimate [rse (%)] [16], final model estimates [rse (%)], parameter estimate (rse %))
-- gap-filled Q61 (V) from Attia_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Balakirouchenane_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Balakirouchenane_2020's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Ozbey_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab4:row1:col1 = 'h−1'
@@ -137,13 +131,10 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Balakirouchenane_2020:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Attia_2023:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Balakirouchenane_2020:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ozbey_2021:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.18 | ['Bins_2019:other_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.18 L/h | ['Bins_2019:other_prose'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 5.05 L | ['Attia_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -176,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpazopanib%5D%20Pazopanib_Bins2019_parameter_estimate_rse&body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Bins2019_parameter_estimate_rse%0APaper%3A%20Bins_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pazopanib/Pazopanib_Bins2019_parameter_estimate_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Bins2019_parameter_estimate_rse&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Bins2019_parameter_estimate_rse%0APaper%3A%20Bins_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Bins2019_parameter_estimate_rse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:37 UTC</sub>

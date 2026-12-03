@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="coagulation factor VII" model-id="CoagulationFactorVii_Rivard1994_reference" status="needs_review" stale="false" population="patients with congenital FVII deficiency" measured-compound="factor VII" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,18 +25,17 @@ Rivard GE, Kovac I, Kunschak M, Thöne P. Clinical study of recovery and half-li
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_factor_vii cl_factor_vii"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_factor_vii"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | half-life | t1/2z | 6.49 | hours |
-| clearance | CL | 5.0 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_coagulation_factor_vii/CoagulationFactorVii_Rivard1994_reference/CoagulationFactorVii_Rivard1994_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,9 +51,9 @@ Rivard GE, Kovac I, Kunschak M, Thöne P. Clinical study of recovery and half-li
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Zenklusen_2024) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — coagulation factor vii: t1/2z 6.49 hours, CL 5 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — coagulation factor vii: t1/2z 6.49 hours.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has factor VII concentrate, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | half-life | `Q57` · t1/2z | 6.49 | hours | 2.336e+04 | s | h | llm (0.6) | Rivard_1994:abstract, Rivard_1994:abstract |
-| clearance | `Q22` · CL | 5.0 | L/h | 1.389e-06 | m3/s | L/h | review_gapfill (0.7) | Zenklusen_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'coagulation_factor_vii' — its concentrations stay mass-only
 - molar mass: none found for 'factor VII' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Zenklusen_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -121,11 +118,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Zenklusen_2024:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Rivard_1994:abstract', 'Rivard_1994:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5 | ['Zenklusen_2024:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 5 L/h | ['Zenklusen_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -158,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcoagulation_factor_vii%5D%20CoagulationFactorVii_Rivard1994_reference&body=Drug%3A%20coagulation_factor_vii%0ARecord%3A%20CoagulationFactorVii_Rivard1994_reference%0APaper%3A%20Rivard_1994%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_coagulation_factor_vii/CoagulationFactorVii_Rivard1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcoagulation_factor_vii%5D%20CoagulationFactorVii_Rivard1994_reference&amp;body=Drug%3A%20coagulation_factor_vii%0ARecord%3A%20CoagulationFactorVii_Rivard1994_reference%0APaper%3A%20Rivard_1994%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_coagulation_factor_vii%2FCoagulationFactorVii_Rivard1994_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 17:55 UTC</sub>

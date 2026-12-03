@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A05B&quot;,&quot;href&quot;:&quot;atc/A05B.md&quot;},{&quot;label&quot;:&quot;ornithine oxoglurate&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine_oxoglurate/&quot;},{&quot;label&quot;:&quot;Le_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;OrnithineOxoglurate_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ornithine_oxoglurate/OrnithineOxoglurate_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,20 +24,18 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_ornithine t1_2z_ornithine cl_ornithine v_ornithine"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_ornithine t1_2z_ornithine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | absorption constant | kabs | 0.028 | min-1 |
 | elimination half-life | t1/2z | 89 | min |
-| lowest creatinine clearance was | CL | 26.0 | mL/min |
-| volume of distribution was | V | 33.2 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ornithine_oxoglurate/OrnithineOxoglurate_Le1997_reference/OrnithineOxoglurate_Le1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +53,7 @@ Le Bricon T, Coudray-Lucas C, Lioret N, Lim SK, Plassart F, Schlegel L et al. Or
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ornithine oxoglurate: kabs 0.028 min-1, t1/2z 89 min, CL 26 mL/min, V 33.2 L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ornithine oxoglurate: kabs 0.028 min-1, t1/2z 89 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ornithine_oxoglurate, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -68,8 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | absorption constant | `Q49` · kabs | 0.028 | min-1 | 0.0004667 | 1/s | 1/min | exact (1) | Le_1997:abstract |
 | elimination half-life | `Q57` · t1/2z | 89 | min | 5340 | s | min | llm (0.6) | Le_1997:abstract |
-| lowest creatinine clearance was | `Q22` · CL | 26.0 | mL/min | 4.333e-07 | m3/s | L/h | review_gapfill (0.7) | Wang_2022:review |
-| volume of distribution was | `Q61` · V | 33.2 | L | 0.0332 | m3 | L | review_gapfill (0.7) | Wang_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,8 +83,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=other; 5/5 row label(s) assigned, 1 linked by role; re-tagged ornithine→parent ×2, ornithine→proline ×1, ornithine→glutamine ×1, ornithine→arginine ×1
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Wang_2022's review values (primary lacked it)
-- gap-filled Q61 (V) from Wang_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -132,14 +125,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Wang_2022:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Le_1997:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Le_1997:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Wang_2022:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 26 | ['Wang_2022:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none', 'none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 1.56 L/h | ['Wang_2022:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 33.2 L | ['Wang_2022:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -162,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bornithine_oxoglurate%5D%20OrnithineOxoglurate_Le1997_reference&body=Drug%3A%20ornithine_oxoglurate%0ARecord%3A%20OrnithineOxoglurate_Le1997_reference%0APaper%3A%20Le_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ornithine_oxoglurate/OrnithineOxoglurate_Le1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bornithine_oxoglurate%5D%20OrnithineOxoglurate_Le1997_reference&amp;body=Drug%3A%20ornithine_oxoglurate%0ARecord%3A%20OrnithineOxoglurate_Le1997_reference%0APaper%3A%20Le_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ornithine_oxoglurate%2FOrnithineOxoglurate_Le1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 15:30 UTC</sub>

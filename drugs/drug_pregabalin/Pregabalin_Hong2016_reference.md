@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;pregabalin&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/&quot;},{&quot;label&quot;:&quot;Hong_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pregabalin_Bae2016_reference&quot;,&quot;label&quot;:&quot;Bae_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/Pregabalin_Bae2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chan_2021_LSR28&quot;,&quot;label&quot;:&quot;Chan_2021 \u00b7 LSR28&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/pd_Chan_2021_LSR28.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Miller_2003_monthly_seizure_frequency&quot;,&quot;label&quot;:&quot;Miller_2003 \u00b7 monthly seizure frequency&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pregabalin/pd_Miller_2003_monthly_seizure_frequency.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -42,8 +41,8 @@ Hong T, Han S, Lee J, Jeon S, Yim DS. Comparison of oral absorption models for p
 | MTTfed | MTT | 0.879 |  | 6.88 |  |
 | NN | n_transit | 3.61 |  | 5.32 |  |
 | CLt/F | CLt/F | 6.25 | L/h | 0.80 |  |
-| u 2 Apparent volume of distribution (L) | V/F | 109.0 | L |  |  |
-| Absorption rate constant (k a ) | kabs | 2.0 | h À1 |  |  |
+| V/F | V/F | 0.5 | L/kg |  |  |
+| k a (/hour) | kabs | 6.07 | /hour |  |  |
 | Lag time (hour) | tlag | 0.495 | hour |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pregabalin/Pregabalin_Hong2016_reference/Pregabalin_Hong2016_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -62,7 +61,7 @@ Hong T, Han S, Lee J, Jeon S, Yim DS. Comparison of oral absorption models for p
 
 **CL and MTT have no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. Extracted — pregabalin: CL 0.511, V2/F 18 L, Q/F 26.5 L/h, V3/F 27 L, MTT 0.879, n_transit 3.61, V/F 109 L, kabs 2 h À1, … (+1).
+Without a unit the value cannot be converted, so the model cannot use it. Extracted — pregabalin: CL 0.511, V2/F 18 L, Q/F 26.5 L/h, V3/F 27 L, MTT 0.879, n_transit 3.61, V/F 0.5 L/kg, kabs 6.07 /hour, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate constant: this record has 2.0, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
@@ -79,8 +78,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | MTTfed | `Q81` · MTT | 0.879 |  |  |  |  | 6.88 | llm (0.6) | t5-dddt-10-3995:row9:col2, t5-dddt-10-3995:row9:col3 |  |
 | NN | `Q311` · n_transit | 3.61 |  |  |  |  | 5.32 | exact (1) | t5-dddt-10-3995:row10:col2, t5-dddt-10-3995:row10:col3 |  |
 | CLt/F | `Q900` · CLt/F | 6.25 | L/h | 1.736e-06 | m3/s |  | 0.80 |  | t5-dddt-10-3995:row3:col2, t5-dddt-10-3995:row3:col3 |  |
-| u 2 Apparent volume of distribution (L) | `Q76` · V/F | 109.0 | L | 0.109 | m3 | L |  | review_gapfill (0.7) | Bae_2016:review |  |
-| Absorption rate constant (k a ) | `Q49` · kabs | 2.0 | h À1 | 0.0005556 | 1/s | 1/h |  | review_gapfill (0.7) | Bae_2016:review |  |
+| V/F | `Q76` · V/F | 0.5 | L/kg | 0.035 | m3 | L |  | review_gapfill (0.7) | Chan_2021:review |  |
+| k a (/hour) | `Q49` · kabs | 6.07 | /hour | 0.001686 | 1/s | 1/h |  | review_gapfill (0.7) | van_2018:review |  |
 | Lag time (hour) | `Q83` · tlag | 0.495 | hour | 1782 | s | h |  | review_gapfill (0.7) | van_2018:review |  |
 
 <details class="legend">
@@ -110,8 +109,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - bound model equation to Q27 (CL/F): CL/F = CLt/F * (CLCR/120)^θCLCR
 - Q27 (CL/F) is equation-defined: value moved to equation-variable 'CLt/F'; equation kept verbatim
-- gap-filled Q76 (V/F) from Bae_2016's review values (primary lacked it)
-- gap-filled Q49 (kabs) from Bae_2016's review values (primary lacked it)
+- gap-filled Q76 (V/F) from Chan_2021's review values (primary lacked it)
+- gap-filled Q49 (kabs) from van_2018's review values (primary lacked it)
 - gap-filled Q83 (tlag) from van_2018's review values (primary lacked it)
 
 **Extraction notes:**
@@ -172,9 +171,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['t5-dddt-10-3995:row3:col2', 't5-dddt-10-3995:row3:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bae_2016:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['van_2018:review'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['t5-dddt-10-3995:row6:col2', 't5-dddt-10-3995:row6:col3'] |
-| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Bae_2016:review'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  | ['Chan_2021:review'] |
 | C5_dimension_Q78 | pass | [length] ** 3 |  | ['t5-dddt-10-3995:row7:col2', 't5-dddt-10-3995:row7:col3'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['t5-dddt-10-3995:row5:col2', 't5-dddt-10-3995:row5:col3'] |
 | C5_dimension_Q83 | pass | [time] |  | ['van_2018:review'] |
@@ -182,7 +181,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_unit_missing_Q81 | fail | [time] |  | ['t5-dddt-10-3995:row9:col2', 't5-dddt-10-3995:row9:col3'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q76 | pass | volume within physiological range | 109 L | ['Bae_2016:review'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 35 L | ['Chan_2021:review'] |
 | C9_phys_window_Q82 | pass | volume within physiological range | 18 L | ['t5-dddt-10-3995:row5:col2', 't5-dddt-10-3995:row5:col3'] |
 
 <details class="legend">
@@ -216,5 +215,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpregabalin%5D%20Pregabalin_Hong2016_reference&body=Drug%3A%20pregabalin%0ARecord%3A%20Pregabalin_Hong2016_reference%0APaper%3A%20Hong_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pregabalin/Pregabalin_Hong2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpregabalin%5D%20Pregabalin_Hong2016_reference&amp;body=Drug%3A%20pregabalin%0ARecord%3A%20Pregabalin_Hong2016_reference%0APaper%3A%20Hong_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pregabalin%2FPregabalin_Hong2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:16 UTC</sub>

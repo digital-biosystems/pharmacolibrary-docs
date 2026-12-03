@@ -55,6 +55,7 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Daratumumab SC plus bortezomib, cyclophosphamide, and dexamethasone, 1st exposure quartiles, % (95% CI) (n = 46)' — extend the ontology if this is a real PK parameter (source ['Luo_2022_table_5:row1:col1', 'Luo_2022_table_5:row1:col2', 'Luo_2022_table_5:row1:col4', 'Luo_2022_table_5:row1:col5', 'Luo_2022_table_5:row1:col7', 'Luo_2022_table_5:row1:col8'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daratumumab
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -106,5 +107,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaratumumab%5D%20Daratumumab_Luo2022_reference&body=Drug%3A%20daratumumab%0ARecord%3A%20Daratumumab_Luo2022_reference%0APaper%3A%20Luo_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daratumumab/Daratumumab_Luo2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaratumumab%5D%20Daratumumab_Luo2022_reference&amp;body=Drug%3A%20daratumumab%0ARecord%3A%20Daratumumab_Luo2022_reference%0APaper%3A%20Luo_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daratumumab%2FDaratumumab_Luo2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-13 13:12 UTC</sub>

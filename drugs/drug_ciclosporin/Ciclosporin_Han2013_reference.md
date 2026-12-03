@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L04A&quot;,&quot;href&quot;:&quot;atc/L04A.md&quot;},{&quot;label&quot;:&quot;ciclosporin&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/&quot;},{&quot;label&quot;:&quot;Han_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ciclosporin_Kauv2025_reference&quot;,&quot;label&quot;:&quot;Kauv_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/Ciclosporin_Kauv2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Albitar_2022_eGFR&quot;,&quot;label&quot;:&quot;Albitar_2022 \u00b7 eGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Albitar_2022_eGFR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_EASI&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 EASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_EASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_o_SCORAD&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 o-SCORAD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_o_SCORAD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Albitar_2022_eGFR&quot;,&quot;label&quot;:&quot;Albitar_2022 \u00b7 eGFR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Albitar_2022_eGFR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_EASI&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 EASI&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_EASI.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Wan_2025_o_SCORAD&quot;,&quot;label&quot;:&quot;Wan_2025 \u00b7 o-SCORAD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ciclosporin/pd_Wan_2025_o_SCORAD.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); t3_topology_template (+1 more).
+> model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="ciclosporin" model-id="Ciclosporin_Han2013_reference" status="model_quarantined" stale="false" population="transplant recipients" measured-compound="cyclosporine" parameterization="apparent" topology="2C"></div>
 
@@ -23,13 +23,13 @@ Han K, Pillai VC, Venkataramanan R. Population pharmacokinetics of cyclosporine 
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_cyclosporine cl_f_cyclosporine v_cyclosporine v_f_cyclosporine kabs_cyclosporine tlag_cyclosporine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_cyclosporine cl_f_cyclosporine v_cyclosporine v_f_cyclosporine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,8 +37,6 @@ Han K, Pillai VC, Venkataramanan R. Population pharmacokinetics of cyclosporine 
 | CL/F (L/h) | CL/F | 53 | L/h |
 | V (L) | V | 94.4 | L |
 | V/F (L) | V/F | 227 | L |
-| ka (h -1 ) | kabs | 1.21 | h -1 |
-| t lag (h) | tlag | 0.25 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +52,9 @@ Han K, Pillai VC, Venkataramanan R. Population pharmacokinetics of cyclosporine 
 
 ### Reviewer guidance
 
-**model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); t3_topology_template (+1 more).**
+**model_quarantined: the record is a 2C model but reports no peripheral parameter (Q, Vp): its parameters fill 1 compartment(s); t3_topology_template (+2 more).**
 
-Extracted — ciclosporin: CL 23.5 L/h, CL/F 53 L/h, V 94.4 L, V/F 227 L, kabs 1.21 h -1, tlag 0.25 h.
+Extracted — ciclosporin: CL 23.5 L/h, CL/F 53 L/h, V 94.4 L, V/F 227 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has cyclosporine, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,8 +68,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CL/F (L/h) | `Q27` · CL/F | 53 | L/h | 1.472e-05 | m3/s | l/h | exact (1) | Han_2013_table_2:row3:col4, Han_2013_table_2:row3:col5, Han_2013_table_2:row3:col7, Han_2013_table_2:row3:col8, Han_2013_table_2:row3:col11, Han_2013_table_2:row3:col12, Han_2013_table_2:row3:col13, Han_2013_table_2:row3:col14, Han_2013_table_2:row3:col15, Han_2013_table_2:row3:col17, Han_2013_table_2:row3:col19, Han_2013_table_2:row3:col20, Han_2013_table_2:row3:col21, Han_2013_table_2:row3:col22, Han_2013_table_2:row3:col23, Han_2013_table_2:row3:col24, Han_2013_table_2:row3:col25, Han_2013_table_2:row3:col26, Han_2013_table_2:row3:col27, Han_2013_table_2:row3:col31, Han_2013_table_2:row3:col32, Han_2013_table_2:row3:col33, Han_2013_table_2:row3:col34, Han_2013_table_2:row3:col38 |
 | V (L) | `Q61` · V | 94.4 | L | 0.0944 | m3 | l | exact (1) | Han_2013_table_2:row4:col2, Han_2013_table_2:row4:col3, Han_2013_table_2:row4:col6, Han_2013_table_2:row4:col28, Han_2013_table_2:row4:col29, Han_2013_table_2:row4:col30, Han_2013_table_2:row4:col35, Han_2013_table_2:row4:col36, Han_2013_table_2:row4:col37 |
 | V/F (L) | `Q76` · V/F | 227 | L | 0.227 | m3 | l | exact (1) | Han_2013_table_2:row5:col5, Han_2013_table_2:row5:col7, Han_2013_table_2:row5:col11, Han_2013_table_2:row5:col12, Han_2013_table_2:row5:col13, Han_2013_table_2:row5:col15, Han_2013_table_2:row5:col17, Han_2013_table_2:row5:col19, Han_2013_table_2:row5:col20, Han_2013_table_2:row5:col21, Han_2013_table_2:row5:col22, Han_2013_table_2:row5:col23, Han_2013_table_2:row5:col24, Han_2013_table_2:row5:col25, Han_2013_table_2:row5:col26, Han_2013_table_2:row5:col27, Han_2013_table_2:row5:col31, Han_2013_table_2:row5:col32, Han_2013_table_2:row5:col33, Han_2013_table_2:row5:col34, Han_2013_table_2:row5:col38 |
-| ka (h -1 ) | `Q49` · kabs | 1.21 | h -1 | 0.0003361 | 1/s | 1/h | review_gapfill (0.7) | Kauv_2025:review |
-| t lag (h) | `Q83` · tlag | 0.25 | h | 900 | s | h | review_gapfill (0.7) | Kauv_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -121,8 +117,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped unlinked row (NIL): 'CMPT' — extend the ontology if this is a real PK parameter (source ['Han_2013_table_2:row1:col1', 'Han_2013_table_2:row1:col2', 'Han_2013_table_2:row1:col3', 'Han_2013_table_2:row1:col5', 'Han_2013_table_2:row1:col7', 'Han_2013_table_2:row1:col9', 'Han_2013_table_2:row1:col11', 'Han_2013_table_2:row1:col12', 'Han_2013_table_2:row1:col13', 'Han_2013_table_2:row1:col14', 'Han_2013_table_2:row1:col15', 'Han_2013_table_2:row1:col17', 'Han_2013_table_2:row1:col18', 'Han_2013_table_2:row1:col19', 'Han_2013_table_2:row1:col20', 'Han_2013_table_2:row1:col21', 'Han_2013_table_2:row1:col22', 'Han_2013_table_2:row1:col23', 'Han_2013_table_2:row1:col24', 'Han_2013_table_2:row1:col25', 'Han_2013_table_2:row1:col26', 'Han_2013_table_2:row1:col27', 'Han_2013_table_2:row1:col28', 'Han_2013_table_2:row1:col29', 'Han_2013_table_2:row1:col30', 'Han_2013_table_2:row1:col31', 'Han_2013_table_2:row1:col32', 'Han_2013_table_2:row1:col33', 'Han_2013_table_2:row1:col34', 'Han_2013_table_2:row1:col35', 'Han_2013_table_2:row1:col37', 'Han_2013_table_2:row1:col38'])
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=cyclosporine
 - structure disagreement: deterministic 2C vs LLM 1C — review compartment count
-- gap-filled Q49 (kabs) from Kauv_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Kauv_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -166,10 +160,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Han_2013_table_2:row2:col1', 'Han_2013_table_2:row2:col2', 'Han_2013_table_2:row2:col3', 'Han_2013_table_2:row2:col6', 'Han_2013_table_2:row2:col16', 'Han_2013_table_2:row2:col28', 'Han_2013_table_2:row2:col29', 'Han_2013_table_2:row2:col30', 'Han_2013_table_2:row2:col35', 'Han_2013_table_2:row2:col36', 'Han_2013_table_2:row2:col37'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Han_2013_table_2:row3:col4', 'Han_2013_table_2:row3:col5', 'Han_2013_table_2:row3:col7', 'Han_2013_table_2:row3:col8', 'Han_2013_table_2:row3:col11', 'Han_2013_table_2:row3:col12', 'Han_2013_table_2:row3:col13', 'Han_2013_table_2:row3:col14', 'Han_2013_table_2:row3:col15', 'Han_2013_table_2:row3:col17', 'Han_2013_table_2:row3:col19', 'Han_2013_table_2:row3:col20', 'Han_2013_table_2:row3:col21', 'Han_2013_table_2:row3:col22', 'Han_2013_table_2:row3:col23', 'Han_2013_table_2:row3:col24', 'Han_2013_table_2:row3:col25', 'Han_2013_table_2:row3:col26', 'Han_2013_table_2:row3:col27', 'Han_2013_table_2:row3:col31', 'Han_2013_table_2:row3:col32', 'Han_2013_table_2:row3:col33', 'Han_2013_table_2:row3:col34', 'Han_2013_table_2:row3:col38'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kauv_2025:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Han_2013_table_2:row4:col2', 'Han_2013_table_2:row4:col3', 'Han_2013_table_2:row4:col6', 'Han_2013_table_2:row4:col28', 'Han_2013_table_2:row4:col29', 'Han_2013_table_2:row4:col30', 'Han_2013_table_2:row4:col35', 'Han_2013_table_2:row4:col36', 'Han_2013_table_2:row4:col37'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Han_2013_table_2:row5:col5', 'Han_2013_table_2:row5:col7', 'Han_2013_table_2:row5:col11', 'Han_2013_table_2:row5:col12', 'Han_2013_table_2:row5:col13', 'Han_2013_table_2:row5:col15', 'Han_2013_table_2:row5:col17', 'Han_2013_table_2:row5:col19', 'Han_2013_table_2:row5:col20', 'Han_2013_table_2:row5:col21', 'Han_2013_table_2:row5:col22', 'Han_2013_table_2:row5:col23', 'Han_2013_table_2:row5:col24', 'Han_2013_table_2:row5:col25', 'Han_2013_table_2:row5:col26', 'Han_2013_table_2:row5:col27', 'Han_2013_table_2:row5:col31', 'Han_2013_table_2:row5:col32', 'Han_2013_table_2:row5:col33', 'Han_2013_table_2:row5:col34', 'Han_2013_table_2:row5:col38'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Kauv_2025:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 23.5 L/h | ['Han_2013_table_2:row2:col1', 'Han_2013_table_2:row2:col2', 'Han_2013_table_2:row2:col3', 'Han_2013_table_2:row2:col6', 'Han_2013_table_2:row2:col16', 'Han_2013_table_2:row2:col28', 'Han_2013_table_2:row2:col29', 'Han_2013_table_2:row2:col30', 'Han_2013_table_2:row2:col35', 'Han_2013_table_2:row2:col36', 'Han_2013_table_2:row2:col37'] |
@@ -185,9 +177,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | pass | C_central (measured=cyclosporine) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | fail | 2C → PK_2C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.6 (6 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.6 | cross-check contradicted by a second reader: verdict disputed; agreement 0.6 (6 of 10 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | skipped |  | 2.785 |  | the transcribed record carries no number for this value |
 
@@ -205,33 +197,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_modelica.zip" download>Ciclosporin_Han2013_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_fmi.zip" download>Ciclosporin_Han2013_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_matlab.zip" download>Ciclosporin_Han2013_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_matlab_simbio.zip" download>Ciclosporin_Han2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_sbml.zip" download>Ciclosporin_Han2013_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_ciclosporin/Ciclosporin_Han2013_reference/Ciclosporin_Han2013_reference_cellml.zip" download>Ciclosporin_Han2013_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Han K, Pillai VC, Venkataramanan R. Population pharmacokinetics of cyclosporine in transplant recipients. The AAPS journal 15(4):901–912 (2013). [doi:10.1208/s12248-013-9500-8](https://doi.org/10.1208/s12248-013-9500-8)
-
-**This record:** Pharmacolibrary, model `Ciclosporin_Han2013_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_ciclosporin/Ciclosporin_Han2013_reference>
-
-```bibtex
-@misc{pharmacolibrary_CiclosporinHan2013reference,
-  title  = {{Pharmacolibrary model Ciclosporin_Han2013_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_ciclosporin/Ciclosporin_Han2013_reference},
-  note   = {Parameters from doi:10.1208/s12248-013-9500-8},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -240,5 +214,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bciclosporin%5D%20Ciclosporin_Han2013_reference&body=Drug%3A%20ciclosporin%0ARecord%3A%20Ciclosporin_Han2013_reference%0APaper%3A%20Han_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ciclosporin/Ciclosporin_Han2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciclosporin%5D%20Ciclosporin_Han2013_reference&amp;body=Drug%3A%20ciclosporin%0ARecord%3A%20Ciclosporin_Han2013_reference%0APaper%3A%20Han_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciclosporin%2FCiclosporin_Han2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 00:01 UTC</sub>

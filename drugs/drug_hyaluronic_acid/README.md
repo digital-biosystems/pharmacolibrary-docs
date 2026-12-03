@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D03A&quot;,&quot;href&quot;:&quot;atc/D03A.md&quot;},{&quot;label&quot;:&quot;hyaluronic acid&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;HyaluronicAcid_Jeon2013_reference&quot;,&quot;label&quot;:&quot;Jeon_2013_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hyaluronic_acid/HyaluronicAcid_Jeon2013_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # hyaluronic acid
 
@@ -23,19 +22,11 @@ Hyaluronic acid is a glycosaminoglycan used to treat osteoarthritis of the knee,
 |---|---|---|---|---|---|---|
 | hyaluronic_acid | metabolite | 776.649 | C28H44N2O23 | DrugBank | [24759](https://pubchem.ncbi.nlm.nih.gov/compound/24759) | Lebel_1989 |
 
-## Start here
-
-> **Jeon_2013_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_hyaluronic_acid/HyaluronicAcid_Jeon2013_reference.md?tab=Simulation) · [record](drugs/drug_hyaluronic_acid/HyaluronicAcid_Jeon2013_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Jeon_2013_reference](drugs/drug_hyaluronic_acid/HyaluronicAcid_Jeon2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Jeon S et al., Saturable human neopterin response to i…, Journal of translational me… (2013) | [10.1186/1479-5876-11-240](https://doi.org/10.1186/1479-5876-11-240) |
 | <span class="pk-rf" hidden data-species="sheep" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lebel_1989_reference](drugs/drug_hyaluronic_acid/HyaluronicAcid_Lebel1989_reference.md) | — | 1-compartment (no model) | 1 | Lebel L et al., A pharmacokinetic model of intravenousl…, Pharmaceutical research (1989) | [10.1023/a:1015982204926](https://doi.org/10.1023/a:1015982204926) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Kim_2021_reference](drugs/drug_hyaluronic_acid/HyaluronicAcid_Kim2021_reference.md) | — | 2-compartment (no model) | 5 | Kim JH et al., Evaluation of Lidocaine and Metabolite…, Pharmaceutics (2021) | [10.3390/pharmaceutics13020203](https://doi.org/10.3390/pharmaceutics13020203) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +40,13 @@ Hyaluronic acid is a glycosaminoglycan used to treat osteoarthritis of the knee,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:09 | 0:04 | 2/1/0 | 0/0/0 | 0/0/0 | 3,940/175 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
+| 2026-11-24 01:09 | 0:04 | 1/0/0 | 0/0/0 | 0/0/0 | 3,940/175 | einfracz / qwen3.8-27b | 13 | 3/10 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 62 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -98,5 +89,5 @@ Hyaluronic acid is a glycosaminoglycan used to treat osteoarthritis of the knee,
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhyaluronic_acid%5D&body=Drug%3A%20hyaluronic_acid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_hyaluronic_acid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhyaluronic_acid%5D&amp;body=Drug%3A%20hyaluronic_acid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hyaluronic_acid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 01:08 UTC</sub>

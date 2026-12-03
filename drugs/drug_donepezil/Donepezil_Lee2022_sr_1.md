@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;donepezil&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/&quot;},{&quot;label&quot;:&quot;Lee_2022 \u00b7 sr_1&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Rolan2025_reference&quot;,&quot;label&quot;:&quot;Rolan_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Rolan2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Donepezil_Lee2022_ir&quot;,&quot;label&quot;:&quot;Lee_2022_ir&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_ir.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Donepezil_Lee2022_sr_1&quot;,&quot;label&quot;:&quot;Lee_2022_sr_1&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Lee2022_sr_1.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Donepezil_Park2025_reference&quot;,&quot;label&quot;:&quot;Park_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_donepezil/Donepezil_Park2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 1.68) (+1 more).
+> The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 9.43) (+1 more).
 
 <div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Lee2022_sr_1" status="needs_review" stale="false" population="Beagle dogs" measured-compound="donepezil" parameterization="apparent" topology="1C"></div>
 
@@ -46,8 +46,8 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 | Vz/F (L) | V/F | 3048.69 | L |
 | CL/F (mL/min) | CL/F | 10210.53 | mL/min |
 | MRT (h) b | MRT | 6.95 | h |
-| Absorption rate constant, /hour | kabs | 2.73 | /hour |
-| Lag time, hours | tlag | 0.54 | hours |
+| Oral Ka (1/h) | kabs | 0.0497 | 1/h |
+| Tlag | tlag | 4.06 | min |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Lee2022_sr_1/Donepezil_Lee2022_sr_1_provenance.json" list="off"></dbs-provenance></details>
 
@@ -63,9 +63,9 @@ Lee DY, Shin S, Kim TH, Shin BS. Establishment of Level a In Vitro-In Vivo Corre
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 1.68) (+1 more).**
+**The model does not reproduce the paper's peak concentration (Cmax); the model does not reproduce the paper's time of the peak (tmax) (paper 1, model 9.43) (+1 more).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax, AUClast and AUC∞), so that value has no SI equivalent. Extracted — donepezil: t1/2z 4.12 h, Cmax 2.06 ng/mL, AUClast 9.03 ng·h/mL, AUC∞ 11.5 ng·h/mL, V/F 3.05e+03 L, CL/F 1.02e+04 mL/min, MRT 6.95 h, kabs 2.73 /hour, … (+1).
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (Cmax, AUClast and AUC∞), so that value has no SI equivalent. Extracted — donepezil: t1/2z 4.12 h, Cmax 2.06 ng/mL, AUClast 9.03 ng·h/mL, AUC∞ 11.5 ng·h/mL, V/F 3.05e+03 L, CL/F 1.02e+04 mL/min, MRT 6.95 h, kabs 0.0497 1/h, … (+1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has donepezil, the second reading unknown; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -82,8 +82,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Vz/F (L) | `Q76` · V/F | 3048.69 | L | 3.049 | m3 | l | exact (1) | Lee_2022_table_3:row6:col2 |
 | CL/F (mL/min) | `Q27` · CL/F | 10210.53 | mL/min | 0.0001702 | m3/s | ml/min | exact (1) | Lee_2022_table_3:row7:col2 |
 | MRT (h) b | `Q53` · MRT | 6.95 | h | 2.502e+04 | s | h | llm_confirmed (0.6) | Lee_2022_table_3:row8:col2 |
-| Absorption rate constant, /hour | `Q49` · kabs | 2.73 | /hour | 0.0007583 | 1/s | 1/h | review_gapfill (0.7) | Bakker_2021:review |
-| Lag time, hours | `Q83` · tlag | 0.54 | hours | 1944 | s | h | review_gapfill (0.7) | Bakker_2021:review |
+| Oral Ka (1/h) | `Q49` · kabs | 0.0497 | 1/h | 1.381e-05 | 1/s | 1/h | review_gapfill (0.7) | Jung_2022:review |
+| Tlag | `Q83` · tlag | 4.06 | min | 243.6 | s | h | review_gapfill (0.7) | Kaikousidis_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -103,8 +103,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - population split: 'sr-1 (n = 3)' subgroup of Lee_2022 (paper reports 5 populations: ir (n = 3), population mean, sr-1 (n = 3), sr-2 (n = 3), sr-3 (n = 3))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bakker_2021's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Bakker_2021's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Jung_2022's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Kaikousidis_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-14-01226-t004:row1:col1 = 'V1'
@@ -166,12 +166,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Lee_2022_table_3:row5:col2'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Lee_2022_table_3:row7:col2'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Lee_2022_table_3:row3:col2'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bakker_2021:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Jung_2022:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['Lee_2022_table_3:row8:col2'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Lee_2022_table_3:row1:col2'] |
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  | ['Lee_2022_table_3:row4:col2'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Lee_2022_table_3:row6:col2'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Bakker_2021:review'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Kaikousidis_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 613 L/h | ['Lee_2022_table_3:row7:col2'] |
@@ -189,14 +189,14 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.1 (2 of 20 compared fields agree, 16 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.1 | cross-check contradicted by a second reader: verdict disputed; agreement 0.1 (2 of 20 compared fields agree, 16 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
-| T1_cmax | reference | skipped |  | 1.216e-06 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | fail | 3.19e-06 | 1.216e-06 | 0.3811 | reported 3.19 ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 7.8e-07 | 1.216e-06 | 1.559 | reported 0.78 ng/mL→SI vs simulated kg/m3 |
-| T1_cmax | reference | skipped | 6.84 | 1.216e-06 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 8.91 | 1.216e-06 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped |  | 1.216e-06 |  | the transcribed record carries no number for this value |
-| T1_tmax | reference | fail | 1 | 1.683 | 1.683 | reported 1.0 h→SI vs simulated h |
-| T1_tmax | reference | pass | 1.5 | 1.683 | 1.122 | reported 1.5 h→SI vs simulated h |
+| T1_cmax | reference | skipped |  | 2.34e-07 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | fail | 3.19e-06 | 2.34e-07 | 0.0733 | reported 3.19 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 7.8e-07 | 2.34e-07 | 0.2999 | reported 0.78 ng/mL→SI vs simulated kg/m3 |
+| T1_cmax | reference | skipped | 6.84 | 2.34e-07 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 8.91 | 2.34e-07 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped |  | 2.34e-07 |  | the transcribed record carries no number for this value |
+| T1_tmax | reference | fail | 1 | 9.427 | 9.427 | reported 1.0 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.5 | 9.427 | 6.285 | reported 1.5 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -232,13 +232,13 @@ The parameters this record sets on the template, in the template's SI units, and
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3795 | kg/mol |
 | input | dosing | `F` | 1 | 1 |
-| input | dosing | `Tlag` | 1944 | s |
+| input | dosing | `Tlag` | 243.6 | s |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 4.562e-06 | kg |
 | input | model | `Cl` | 0.0001702 | m3/s |
 | input | model | `VdPerKg` | 0.04355 | m3/kg |
-| input | model | `ka` | 0.0007583 | 1/s |
+| input | model | `ka` | 1.381e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -267,7 +267,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 4.562 mg, single dose, first-order absorption (ka 2.73 /h, lag 32.4 min, F 1). Doses in the paper: 4.562, 5 mg.
+**Administration: oral** — 4.562 mg, single dose, first-order absorption (ka 0.0497 /h, lag 4.06 min, F 1). Doses in the paper: 4.562, 5 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_donepezil/Donepezil_Lee2022_sr_1/Donepezil_Lee2022_sr_1_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_donepezil/Donepezil_Lee2022_sr_1/Donepezil_Lee2022_sr_1_sim_controls.json"></dbs-fmusim>
 
@@ -276,5 +276,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdonepezil%5D%20Donepezil_Lee2022_sr_1&body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Lee2022_sr_1%0APaper%3A%20Lee_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_donepezil/Donepezil_Lee2022_sr_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Lee2022_sr_1&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Lee2022_sr_1%0APaper%3A%20Lee_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Lee2022_sr_1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:30 UTC</sub>

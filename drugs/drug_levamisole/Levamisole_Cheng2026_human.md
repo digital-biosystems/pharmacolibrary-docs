@@ -27,13 +27,13 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clnorm_levamisole cl_levamisole clb_levamisole q_levamisole kabs_levamisole"></div>
+<div class="pk-prov-rows" hidden data-keys="clnorm_levamisole cl_levamisole clb_levamisole q_levamisole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,7 +41,6 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 | NCAa CL | CL | 0.50 | L/h/kg |
 | mPBPK individual CLb | CLb | 0.228 | L/h/kg |
 | Joint mPBPK CLd | Q | 0.249 | L/h/kg |
-| K a | kabs | 0.8 | h À1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Cheng2026_human/Levamisole_Cheng2026_human_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +58,7 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — levamisole: CLnorm 0.37 L/h/kg, CL 0.5 L/h/kg, CLb 0.228 L/h/kg, Q 0.249 L/h/kg, kabs 0.8 h À1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — levamisole: CLnorm 0.37 L/h/kg, CL 0.5 L/h/kg, CLb 0.228 L/h/kg, Q 0.249 L/h/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of joint mpbpk cld: this record has 0.249, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | NCAa CL | `Q22` · CL | 0.50 | L/h/kg | 9.722e-06 | m3/s | L/h | llm_confirmed (0.6) | Cheng_2026_table_1:row1:col8 |
 | mPBPK individual CLb | `Q23` · CLb | 0.228 | L/h/kg | 4.433e-06 | m3/s | L/h | llm_confirmed (0.6) | Cheng_2026_table_1:row5:col8 |
 | Joint mPBPK CLd | `Q30` · Q | 0.249 | L/h/kg | 4.842e-06 | m3/s | L/h | llm_confirmed (0.6) | Cheng_2026_table_1:row7:col8 |
-| K a | `Q49` · kabs | 0.8 | h À1 | 0.0002222 | 1/s | 1/h | review_gapfill (0.7) | Veltkamp_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,7 +91,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - population split: 'human(70)' subgroup of Cheng_2026 (paper reports 15 populations: chicken, chicken(4.5), dog, dog(20.7), duck, duck(2.5), goat, goat(18), human(70), pig, pig(39.2), rabbit, rabbit(3), sheep, sheep(26))
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Veltkamp_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - transposed table Cheng_2026_table_1: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
@@ -139,8 +136,7 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q23 | pass | [length] ** 3 / [time] |  | ['Cheng_2026_table_1:row5:col8'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Cheng_2026_table_1:row7:col8'] |
 | C5_dimension_Q354 | pass | [length] ** 3 / [time] |  | ['Cheng_2026_table_1:row0:col8'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Veltkamp_2024:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.5 | ['Cheng_2026_table_1:row1:col8'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.228 | ['Cheng_2026_table_1:row5:col8'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 35 L/h | ['Cheng_2026_table_1:row1:col8'] |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 16 L/h | ['Cheng_2026_table_1:row5:col8'] |
@@ -176,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevamisole%5D%20Levamisole_Cheng2026_human&body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Cheng2026_human%0APaper%3A%20Cheng_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levamisole/Levamisole_Cheng2026_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamisole%5D%20Levamisole_Cheng2026_human&amp;body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Cheng2026_human%0APaper%3A%20Cheng_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamisole%2FLevamisole_Cheng2026_human%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 10:28 UTC</sub>

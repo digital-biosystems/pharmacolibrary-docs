@@ -82,6 +82,8 @@ Independently confirmed by `gpt-oss-120b`.
 - implicit units: 'AUC0-t Steady state' → μg·h/ml (from the paper text: 'The paper text in the Discussion section states: "...predicted to be as low as 0.78 g/ml for C max and 3.36 g • h/ml for')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=telbivudine
 - population split: 'emax estimate' subgroup of Zhou_2006 (paper reports 2 populations: emax estimate, epk50 estimate)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - table Zhou_2006_table_3: units_need_context
@@ -139,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btelbivudine%5D%20Telbivudine_Zhou2006_emax_estimate&body=Drug%3A%20telbivudine%0ARecord%3A%20Telbivudine_Zhou2006_emax_estimate%0APaper%3A%20Zhou_2006%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_telbivudine/Telbivudine_Zhou2006_emax_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btelbivudine%5D%20Telbivudine_Zhou2006_emax_estimate&amp;body=Drug%3A%20telbivudine%0ARecord%3A%20Telbivudine_Zhou2006_emax_estimate%0APaper%3A%20Zhou_2006%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_telbivudine%2FTelbivudine_Zhou2006_emax_estimate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 16:04 UTC</sub>

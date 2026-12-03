@@ -24,13 +24,13 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2ka_n_acetylcysteine fab_n_acetylcysteine v2_n_acetylcysteine v3_n_acetylcysteine q3_n_acetylcysteine kabs_n_acetylcysteine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2ka_n_acetylcysteine fab_n_acetylcysteine v2_n_acetylcysteine v3_n_acetylcysteine q3_n_acetylcysteine"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -39,7 +39,6 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 | V20 | V2 | 12.0 | L | 2.0 |  |
 | V3 (L) | V3 | 8.62 | L | 0.98 | 52.1 (7.7% RSE) |
 | Q3 (L/h) | Q3 | 43.8 | L/h | 6.46 | 55.2 (10.3% RSE) |
-| tvka | kabs | 0.14 | h−1 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_acetylcysteine/Acetylcysteine_Teder2021_reference/Acetylcysteine_Teder2021_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -49,7 +48,7 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -57,7 +56,7 @@ Teder K, Maddison L, Soeorg H, Meos A, Karjagin J. The Pharmacokinetic Profile a
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (t1/2ka  and Fab), so that value has no SI equivalent. Extracted — acetylcysteine: t1/2ka 0.33 Standard Error, Fab -2.03 Standard Error, V2 12 L, V3 8.62 L, Q3 43.8 L/h, kabs 0.14 h−1.
+A reported unit could not be converted (t1/2ka  and Fab), so that value has no SI equivalent. Extracted — acetylcysteine: t1/2ka 0.33 Standard Error, Fab -2.03 Standard Error, V2 12 L, V3 8.62 L, Q3 43.8 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has N-acetylcysteine, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,7 +71,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | V20 | `Q64` · V2 | 12.0 | L | 0.012 | m3 | L | 2.0 | llm (0.6) | medicina-57-01218-t004:row12:col1 |  |
 | V3 (L) | `Q77` · V3 | 8.62 | L | 0.00862 | m3 | l | 0.98 | exact (1) | medicina-57-01218-t004:row17:col1 | 52.1 (7.7% RSE) |
 | Q3 (L/h) | `Q308` · Q3 | 43.8 | L/h | 1.217e-05 | m3/s | l/h | 6.46 | exact (1) | medicina-57-01218-t004:row18:col1 | 55.2 (10.3% RSE) |
-| tvka | `Q49` · kabs | 0.14 | h−1 | 3.889e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Petkova_2022:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -112,7 +110,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Petkova_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 4
@@ -156,7 +153,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['medicina-57-01218-t004:row18:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Petkova_2022:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['medicina-57-01218-t004:row12:col1'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['medicina-57-01218-t004:row17:col1'] |
 | C5_unit_missing_Q95 | fail | [time] | Standard Error | ['medicina-57-01218-t004:row8:col1'] |
@@ -184,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bacetylcysteine%5D%20Acetylcysteine_Teder2021_reference&body=Drug%3A%20acetylcysteine%0ARecord%3A%20Acetylcysteine_Teder2021_reference%0APaper%3A%20Teder_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_acetylcysteine/Acetylcysteine_Teder2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetylcysteine%5D%20Acetylcysteine_Teder2021_reference&amp;body=Drug%3A%20acetylcysteine%0ARecord%3A%20Acetylcysteine_Teder2021_reference%0APaper%3A%20Teder_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acetylcysteine%2FAcetylcysteine_Teder2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 22:28 UTC</sub>

@@ -23,19 +23,17 @@ Sabo JP, Lamson MJ, Leitz G, Yong CL, MacGregor TR. Pharmacokinetics of nevirapi
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_f_lamivudine kabs_lamivudine tlag_lamivudine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_f_lamivudine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL/F | CL/F | 3.3 | L/hour |
-| Ka,AM | kabs | 0.397 | h−1 |
-| LAGAM | tlag | 0.825 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Sabo2000_reference/Lamivudine_Sabo2000_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +51,7 @@ Sabo JP, Lamson MJ, Leitz G, Yong CL, MacGregor TR. Pharmacokinetics of nevirapi
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lamivudine: CL/F 3.3 L/hour, kabs 0.397 h−1, tlag 0.825 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — lamivudine: CL/F 3.3 L/hour.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 95% confidence interval lower: this record has none, the second reading 2.9; it also differs on 2 more fields. That field does not shape the model.
 
@@ -64,8 +62,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | CL/F | `Q27` · CL/F | 3.3 | L/hour | 9.167e-07 | m3/s | l/h | exact (1) | Sabo_2000:abstract, Sabo_2000:abstract |
-| Ka,AM | `Q49` · kabs | 0.397 | h−1 | 0.0001103 | 1/s | 1/h | review_gapfill (0.7) | Wang_2020:review |
-| LAGAM | `Q83` · tlag | 0.825 | h | 2970 | s | h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,8 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Wang_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Sabo_2000_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -121,8 +115,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Sabo_2000:abstract', 'Sabo_2000:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 3.3 L/h | ['Sabo_2000:abstract', 'Sabo_2000:abstract'] |
@@ -158,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blamivudine%5D%20Lamivudine_Sabo2000_reference&body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Sabo2000_reference%0APaper%3A%20Sabo_2000%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lamivudine/Lamivudine_Sabo2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Sabo2000_reference&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Sabo2000_reference%0APaper%3A%20Sabo_2000%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Sabo2000_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 13:08 UTC</sub>

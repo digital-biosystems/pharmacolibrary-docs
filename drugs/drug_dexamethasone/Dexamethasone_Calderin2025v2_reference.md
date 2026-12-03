@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 2.75e-05, model 3.57e-07).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 2.75e-05, model 1.55e-05).
 
 <div class="pk-model-meta" hidden drug="dexamethasone" model-id="Dexamethasone_Calderin2025v2_reference" status="needs_review" stale="false" population="adults with HIV-associated tuberculosis meningitis" measured-compound="dexamethasone" parameterization="apparent" topology="1C"></div>
 
@@ -39,7 +39,7 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 |---|---|---|---|
 | V/F | V/F | 26.6 | L |
 | CL/F | CL/F | 131 | L/h |
-| K a | kabs | 0.773 | day -1 |
+| k a | kabs | 2.95 | h -1 |
 | t lag (h) | tlag | 0.29 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_provenance.json" list="off"></dbs-provenance></details>
@@ -56,9 +56,9 @@ Calderin JM, Resendiz-Galvan JE, Abdelgawad N, Davis A, Stek C, Wiesner L et al.
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 2.75e-05, model 3.57e-07).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 2.75e-05, model 1.55e-05).**
 
-Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — dexamethasone: V/F 26.6 L, CL/F 131 L/h, kabs 0.773 day -1, tlag 0.29 h.
+Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — dexamethasone: V/F 26.6 L, CL/F 131 L/h, kabs 2.95 h -1, tlag 0.29 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 0.773, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -70,7 +70,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | V/F | `Q76` · V/F | 26.6 | L | 0.0266 | m3 | L | exact (1) | Calderin_2025_2:other_prose |
 | CL/F | `Q27` · CL/F | 131 | L/h | 3.639e-05 | m3/s | L/h | exact (1) | Calderin_2025_2:other_prose |
-| K a | `Q49` · kabs | 0.773 | day -1 | 8.947e-06 | 1/s | 1/h | review_gapfill (0.7) | Luo_2022:review |
+| k a | `Q49` · kabs | 2.95 | h -1 | 0.0008194 | 1/s | 1/h | review_gapfill (0.7) | Yu_2026:review |
 | t lag (h) | `Q83` · tlag | 0.29 | h | 1044 | s | h | review_gapfill (0.7) | Świerczek_2023:review |
 
 <details class="legend">
@@ -97,7 +97,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Luo_2022's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Yu_2026's review values (primary lacked it)
 - gap-filled Q83 (tlag) from Świerczek_2023's review values (primary lacked it)
 
 **Extraction notes:**
@@ -134,7 +134,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Luo_2022:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yu_2026:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Świerczek_2023:review'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -153,8 +153,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.778 (7 of 9 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | a second reader did not contradict the extraction |
-| T1_cmax | reference | fail | 2.75e-05 | 3.57e-07 | 0.013 | reported 0.0275 mg/L→SI vs simulated kg/m3 |
-| T1_cmax | reference | fail | 3.47e-05 | 3.57e-07 | 0.0103 | reported 0.0347 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 2.75e-05 | 1.545e-05 | 0.5619 | reported 0.0275 mg/L→SI vs simulated kg/m3 |
+| T1_cmax | reference | fail | 3.47e-05 | 1.545e-05 | 0.4453 | reported 0.0347 mg/L→SI vs simulated kg/m3 |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -170,11 +170,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_modelica.zip" download>Dexamethasone_Calderin2025v2_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_modelica.zip" download>Dexamethasone_Calderin2025v2_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
 <tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_fmi.zip" download>Dexamethasone_Calderin2025v2_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_matlab.zip" download>Dexamethasone_Calderin2025v2_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_matlab.zip" download>Dexamethasone_Calderin2025v2_reference_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_matlab_simbio.zip" download>Dexamethasone_Calderin2025v2_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_sbml.zip" download>Dexamethasone_Calderin2025v2_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_sbml.zip" download>Dexamethasone_Calderin2025v2_reference_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_cellml.zip" download>Dexamethasone_Calderin2025v2_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
@@ -196,7 +196,7 @@ The parameters this record sets on the template, in the template's SI units, and
 | input | dosing | `adminMass` | 1.5e-06 | kg |
 | input | model | `Cl` | 3.639e-05 | m3/s |
 | input | model | `VdPerKg` | 0.00038 | m3/kg |
-| input | model | `ka` | 8.947e-06 | 1/s |
+| input | model | `ka` | 0.0008194 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
@@ -225,7 +225,7 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 1.5 mg, single dose, first-order absorption (ka 0.0322 /h, lag 17.4 min, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 1.5 mg oral (H02AB02) (defined daily dose)._
+**Administration: oral** — 1.5 mg, single dose, first-order absorption (ka 2.95 /h, lag 17.4 min, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 1.5 mg oral (H02AB02) (defined daily dose)._
 
 <dbs-fmusim paramsurl="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference/Dexamethasone_Calderin2025v2_reference_sim_controls.json"></dbs-fmusim>
 
@@ -234,5 +234,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdexamethasone%5D%20Dexamethasone_Calderin2025v2_reference&body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Calderin2025v2_reference%0APaper%3A%20Calderin_2025_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Calderin2025v2_reference&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Calderin2025v2_reference%0APaper%3A%20Calderin_2025_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexamethasone%2FDexamethasone_Calderin2025v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 00:16 UTC</sub>

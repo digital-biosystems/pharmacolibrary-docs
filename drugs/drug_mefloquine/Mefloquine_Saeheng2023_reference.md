@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;mefloquine&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/&quot;},{&quot;label&quot;:&quot;Saeheng_2023 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_CherkaouiRbati2023_reference&quot;,&quot;label&quot;:&quot;Cherkaoui-Rbati_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_CherkaouiRbati2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Mefloquine_Rattanapunya2015_reference&quot;,&quot;label&quot;:&quot;Rattanapunya_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rattanapunya2015_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Mefloquine_Rufener2018_reference&quot;,&quot;label&quot;:&quot;Rufener_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_mefloquine/Mefloquine_Rufener2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="ktr_mefloquine v_mefloquine kel_mefloquine frel_mefloquine equation_variable_mefloquine kabs_mefloquine tlag_mefloquine"></div>
+<div class="pk-prov-rows" hidden data-keys="ktr_mefloquine v_mefloquine kel_mefloquine frel_mefloquine equation_variable_mefloquine kabs_mefloquine"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -41,7 +41,6 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 | Ro_pop | Frel | 10600000 |  | 19.4 |
 | A | equation variable | 161 |  | 45.4 |
 | absorption rate constant | kabs | 0.28 | h⁻¹ |  |
-| T lag,1 | tlag | 0.147 | h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mefloquine/Mefloquine_Saeheng2023_reference/Mefloquine_Saeheng2023_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +58,7 @@ Saeheng T, Na-Bangchang K. Prediction of improved antimalarial chemotherapy of a
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Extracted — mefloquine: ktr 9.83 1/h, V 1.62e+05 L, kel 0.0029 1/h, Frel 1.06e+07, kabs 0.28 h⁻¹, tlag 0.147 h.
+Extracted — mefloquine: ktr 9.83 1/h, V 1.62e+05 L, kel 0.0029 1/h, Frel 1.06e+07, kabs 0.28 h⁻¹.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aparasite: this record has none, the second reading 192000; it also differs on 4 more fields. That field does not shape the model.
 
@@ -75,7 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Ro_pop | `Q87` · Frel | 10600000 |  |  |  |  | 19.4 | llm (0.6) | Saeheng_2023_table_p6_1:row4:col1, Saeheng_2023_table_p6_1:row4:col2, Saeheng_2023_table_p6_1:row4:col3, Saeheng_2023_table_p6_1:row4:col4, Saeheng_2023_table_p6_1:row4:col5, Saeheng_2023_table_p6_1:row4:col6 |
 | A | `Q900` · equation variable | 161 |  |  |  |  | 45.4 | llm (0.6) | Saeheng_2023_table_p6_1:row8:col1, Saeheng_2023_table_p6_1:row8:col2, Saeheng_2023_table_p6_1:row8:col3, Saeheng_2023_table_p6_1:row8:col4, Saeheng_2023_table_p6_1:row8:col5, Saeheng_2023_table_p6_1:row8:col6 |
 | absorption rate constant | `Q49` · kabs | 0.28 | h⁻¹ | 7.778e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Mim_2026:review |
-| T lag,1 | `Q83` · tlag | 0.147 | h | 529.2 | s | h |  | review_gapfill (0.7) | Cherkaoui-Rbati_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -102,7 +100,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 - gap-filled Q49 (kabs) from Mim_2026's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Cherkaoui-Rbati_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -145,7 +142,6 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Saeheng_2023_table_p6_1:row3:col1', 'Saeheng_2023_table_p6_1:row3:col2', 'Saeheng_2023_table_p6_1:row3:col3', 'Saeheng_2023_table_p6_1:row3:col4', 'Saeheng_2023_table_p6_1:row3:col5', 'Saeheng_2023_table_p6_1:row3:col6'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Mim_2026:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Saeheng_2023_table_p6_1:row2:col1', 'Saeheng_2023_table_p6_1:row2:col2', 'Saeheng_2023_table_p6_1:row2:col3', 'Saeheng_2023_table_p6_1:row2:col4', 'Saeheng_2023_table_p6_1:row2:col5', 'Saeheng_2023_table_p6_1:row2:col6'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Cherkaoui-Rbati_2023:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | fail | volume within physiological range | 1.62e+05 L | ['Saeheng_2023_table_p6_1:row2:col1', 'Saeheng_2023_table_p6_1:row2:col2', 'Saeheng_2023_table_p6_1:row2:col3', 'Saeheng_2023_table_p6_1:row2:col4', 'Saeheng_2023_table_p6_1:row2:col5', 'Saeheng_2023_table_p6_1:row2:col6'] |
 
@@ -170,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmefloquine%5D%20Mefloquine_Saeheng2023_reference&body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Saeheng2023_reference%0APaper%3A%20Saeheng_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mefloquine/Mefloquine_Saeheng2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmefloquine%5D%20Mefloquine_Saeheng2023_reference&amp;body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Saeheng2023_reference%0APaper%3A%20Saeheng_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mefloquine%2FMefloquine_Saeheng2023_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:25 UTC</sub>

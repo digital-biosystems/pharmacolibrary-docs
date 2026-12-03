@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;carboplatin&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/&quot;},{&quot;label&quot;:&quot;Jeon_2026 \u00b7 reference_2_15&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carboplatin_Bguin2024_reference&quot;,&quot;label&quot;:&quot;B\u00e9guin_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Bguin2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_1_14&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_1_14&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_1_14.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_2_15&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_2_15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_3_16&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_3_16&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_3_16.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Terranova2021_reference&quot;,&quot;label&quot;:&quot;Terranova_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Terranova2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Brandon2026_reference&quot;,&quot;label&quot;:&quot;Brandon_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Brandon2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Centanni2024_reference&quot;,&quot;label&quot;:&quot;Centanni_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Centanni2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Schneider2025_reference&quot;,&quot;label&quot;:&quot;Schneider_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Schneider2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_VarelaGonzlezAller2025_reference&quot;,&quot;label&quot;:&quot;Varela-Gonz\u00e1lez-Aller_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_VarelaGonzlezAller2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_B_guin_2024_Platelet_reduction_2&quot;,&quot;label&quot;:&quot;B\u00e9guin_2024 \u00b7 Platelet reduction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/pd_B_guin_2024_Platelet_reduction_2.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carboplatin_Bguin2024_reference&quot;,&quot;label&quot;:&quot;B\u00e9guin_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Bguin2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_2_15&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_2_15&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_1_14&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_1_14&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_1_14.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carboplatin_Jeon2026_reference_3_16&quot;,&quot;label&quot;:&quot;Jeon_2026_reference_3_16&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_3_16.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_B_guin_2024_Platelet_reduction_2&quot;,&quot;label&quot;:&quot;B\u00e9guin_2024 \u00b7 Platelet reduction&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_carboplatin/pd_B_guin_2024_Platelet_reduction_2.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # carboplatin — `Carboplatin_Jeon2026_reference_2_15`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
-
-<div class="pk-model-meta" hidden drug="carboplatin" model-id="Carboplatin_Jeon2026_reference_2_15" status="needs_review" stale="false" population="adult breast cancer patients with preserved renal function" measured-compound="carboplatin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="carboplatin" model-id="Carboplatin_Jeon2026_reference_2_15" status="simulated" stale="false" population="adult breast cancer patients with preserved renal function" measured-compound="carboplatin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modification for Optimized Carboplatin Dosing in Breast Cancer with Preserved Renal Function. Pharmaceutics 18(4):398 (2026).
@@ -21,17 +19,15 @@ Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modific
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15.svg" alt="Carboplatin_Jeon2026_reference_2_15 diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin kabs_carboplatin tlag_carboplatin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_carboplatin v1_carboplatin v2_carboplatin q_carboplatin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,14 +35,12 @@ Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modific
 | V 1 (L) | V1 | 14.4 | L |
 | V 2 (L) | V2 | 24.8 | L |
 | Q (L/h) | Q | 1.22 | L/h |
-| Ka | kabs | 0.26 | 1/hr |
-| LAGT | tlag | 0.058 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +50,11 @@ Jeon J, Jeon J, Dang HT, Choi EH, Kang SY, Yun HY et al. Calvert Formula Modific
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
-
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — carboplatin: CL 6.99 L/h, V1 14.4 L, V2 24.8 L, Q 1.22 L/h, kabs 0.26 1/hr, tlag 0.058 h.
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
 A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of ka: this record has 0.26, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -72,8 +64,6 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 | V 1 (L) | `Q63` · V1 | 14.4 | L | 0.0144 | m3 | l | space_fold (0.95) | pharmaceutics-18-00398-t001:row3:col3, pharmaceutics-18-00398-t001:row3:col4 |
 | V 2 (L) | `Q64` · V2 | 24.8 | L | 0.0248 | m3 | l | space_fold (0.95) | pharmaceutics-18-00398-t001:row4:col3, pharmaceutics-18-00398-t001:row4:col4 |
 | Q (L/h) | `Q30` · Q | 1.22 | L/h | 3.389e-07 | m3/s | l/h | exact (1) | pharmaceutics-18-00398-t001:row5:col3, pharmaceutics-18-00398-t001:row5:col4 |
-| Ka | `Q49` · kabs | 0.26 | 1/hr | 7.222e-05 | 1/s | 1/h | review_gapfill (0.7) | Yang_2025:review |
-| LAGT | `Q83` · tlag | 0.058 | h | 208.8 | s | h | review_gapfill (0.7) | Centanni_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,15 +72,10 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['F']
-
 **Interpretation flags:**
 - column 'reference 2 [15]' classified 'other' by the LLM but kept: the deterministic diagnostic-column test disagrees (a stratum column is a value column, not a statistic)
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=carboplatin
 - population split: 'reference 2 [15]' subgroup of Jeon_2026 (paper reports 3 populations: reference 1 [14], reference 2 [15], reference 3 [16])
-- gap-filled Q49 (kabs) from Yang_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Centanni_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-18-00398-t001:row2:col7 = '7.91 [7.07–8.84]'
@@ -132,10 +117,8 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-18-00398-t001:row2:col3', 'pharmaceutics-18-00398-t001:row2:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-18-00398-t001:row5:col3', 'pharmaceutics-18-00398-t001:row5:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yang_2025:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['pharmaceutics-18-00398-t001:row3:col3', 'pharmaceutics-18-00398-t001:row3:col4'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['pharmaceutics-18-00398-t001:row4:col3', 'pharmaceutics-18-00398-t001:row4:col4'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Centanni_2024:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 6.99 | ['pharmaceutics-18-00398-t001:row2:col3', 'pharmaceutics-18-00398-t001:row2:col4'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 6.99 L/h | ['pharmaceutics-18-00398-t001:row2:col3', 'pharmaceutics-18-00398-t001:row2:col4'] |
@@ -149,9 +132,9 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=carboplatin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | pass |  | verdict partial; agreement 0.8 (8 of 10 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (qwen3.8-27b) | 0.8 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -168,15 +151,15 @@ Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_modelica.zip" download>Carboplatin_Jeon2026_reference_2_15_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_fmi.zip" download>Carboplatin_Jeon2026_reference_2_15_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_matlab.zip" download>Carboplatin_Jeon2026_reference_2_15_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_matlab_simbio.zip" download>Carboplatin_Jeon2026_reference_2_15_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_sbml.zip" download>Carboplatin_Jeon2026_reference_2_15_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_modelica.zip" download>Carboplatin_Jeon2026_reference_2_15_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_fmi.zip" download>Carboplatin_Jeon2026_reference_2_15_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_2C.fmu" download>PK_2C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_matlab.zip" download>Carboplatin_Jeon2026_reference_2_15_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_matlab_simbio.zip" download>Carboplatin_Jeon2026_reference_2_15_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_sbml.zip" download>Carboplatin_Jeon2026_reference_2_15_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_cellml.zip" download>Carboplatin_Jeon2026_reference_2_15_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -187,23 +170,21 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3713 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 208.8 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0001 | kg |
+| input | dosing | `adminMass` | 1e-05 | kg |
 | input | model | `Cl` | 1.942e-06 | m3/s |
 | input | model | `VdPerKg` | 0.0002057 | m3/kg |
 | input | model | `VdpPerKg` | 0.0003543 | m3/kg |
 | input | model | `k12` | 3.389e-07 | m3/s |
 | input | model | `k21` | 3.389e-07 | m3/s |
-| input | model | `ka` | 7.222e-05 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -226,14 +207,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.26 /h, lag 3.48 min, F 0.9). _The paper's dose was not captured; the simulator's default is used._
+**Administration: intravenous** — 10 mg infusion over 10 min, single dose. _The paper's dose was not captured; the simulator's default is used._
 
-<dbs-fmusim paramsurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_params.json" metaurl="assets/fmu/PK_2C.vr.json" wasmurl="assets/fmu/PK_2C.js" controlsurl="drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15/Carboplatin_Jeon2026_reference_2_15_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Carboplatin_Jeon2026_reference_2_15_params.json` · controls `Carboplatin_Jeon2026_reference_2_15_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C` · parameters `Carboplatin_Jeon2026_reference_2_15_params.json` · controls `Carboplatin_Jeon2026_reference_2_15_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcarboplatin%5D%20Carboplatin_Jeon2026_reference_2_15&body=Drug%3A%20carboplatin%0ARecord%3A%20Carboplatin_Jeon2026_reference_2_15%0APaper%3A%20Jeon_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_carboplatin/Carboplatin_Jeon2026_reference_2_15%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarboplatin%5D%20Carboplatin_Jeon2026_reference_2_15&amp;body=Drug%3A%20carboplatin%0ARecord%3A%20Carboplatin_Jeon2026_reference_2_15%0APaper%3A%20Jeon_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_carboplatin%2FCarboplatin_Jeon2026_reference_2_15%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:39 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B05X&quot;,&quot;href&quot;:&quot;atc/B05X.md&quot;},{&quot;label&quot;:&quot;Arginine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Arginine_Guo2023_reference&quot;,&quot;label&quot;:&quot;Guo_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Guo2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Camargo2025_reference&quot;,&quot;label&quot;:&quot;Camargo_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Camargo2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Henninger2026_reference&quot;,&quot;label&quot;:&quot;Henninger_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Henninger2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Arginine_Yu2025_reference&quot;,&quot;label&quot;:&quot;Yu_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_arginine/Arginine_Yu2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Arginine
 
@@ -22,29 +21,19 @@ Arginine is an amino acid that acts as an intravenous solution additive and a de
 |---|---|---|---|---|---|---|
 | arginine | parent | 174.204 | C6H14N4O2 | PubChem | [6322](https://pubchem.ncbi.nlm.nih.gov/compound/6322) | Wang_2018 |
 
-## Start here
-
-> **Guo_2023_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_arginine/Arginine_Guo2023_reference.md?tab=Simulation) · [record](drugs/drug_arginine/Arginine_Guo2023_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Guo_2023_reference](drugs/drug_arginine/Arginine_Guo2023_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Guo C et al., PK/PD model-informed dose selection for…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12882](https://doi.org/10.1002/psp4.12882) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Camargo_2025_reference](drugs/drug_arginine/Arginine_Camargo2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Camargo S et al., Complexed Linalool with Beta-Cyclodextr…, Pharmaceuticals (Basel, Swi… (2025) | [10.3390/ph19010037](https://doi.org/10.3390/ph19010037) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Henninger_2026_reference](drugs/drug_arginine/Arginine_Henninger2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Henninger RH et al., Translational Pharmacokinetic-Pharmacod…, Clinical and translational… (2026) | [10.1111/cts.70535](https://doi.org/10.1111/cts.70535) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Wang_2018_reference](drugs/drug_arginine/Arginine_Wang2018_reference.md) | — | general linear (no model) | 3 | Wang J et al., Population pharmacokinetics of arginine…, Xenobiotica; the fate of fo… (2018) | [10.1080/00498254.2017.1370745](https://doi.org/10.1080/00498254.2017.1370745) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Yu_2025_reference](drugs/drug_arginine/Arginine_Yu2025_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Yu H et al., Predicting Vancomycin Clearance in Neon…, Clinical and translational… (2025) | [10.1111/cts.70293](https://doi.org/10.1111/cts.70293) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Wang_2018_reference](drugs/drug_arginine/Arginine_Wang2018_reference.md) | — | general linear (no model) | 1 | Wang J et al., Population pharmacokinetics of arginine…, Xenobiotica; the fate of fo… (2018) | [10.1080/00498254.2017.1370745](https://doi.org/10.1080/00498254.2017.1370745) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Pereira_2024_ARGS](drugs/drug_arginine/pd_Pereira_2024_ARGS.md) | ARGS ← M6495 · indirect response — drug inhibits the production of ARGS | — | Pereira JNS et al., Translational pharmacokinetic and pharm…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09958-z](https://doi.org/10.1007/s10928-024-09958-z) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1989_C_peptide](drugs/drug_arginine/pd_van_1989_C_peptide.md) | plasma C-peptide secretion ← arginine · direct Emax (saturable) effect | — | van Haeften TW et al., Dose-response characteristics for argin…, The Journal of clinical end… (1989) | [10.1210/jcem-69-5-1059](https://doi.org/10.1210/jcem-69-5-1059) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_1989_insulin](drugs/drug_arginine/pd_van_1989_insulin.md) | insulin secretion ← arginine · direct Emax (saturable) effect | — | van Haeften TW et al., Dose-response characteristics for argin…, The Journal of clinical end… (1989) | [10.1210/jcem-69-5-1059](https://doi.org/10.1210/jcem-69-5-1059) |
-| <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">monkey</span> | [Pereira_2024_ARGS](drugs/drug_arginine/pd_Pereira_2024_ARGS.md) | ARGS ← M6495 · indirect response — drug inhibits the production of ARGS | model (no simulator) | Pereira JNS et al., Translational pharmacokinetic and pharm…, Journal of pharmacokinetics… (2024) | [10.1007/s10928-024-09958-z](https://doi.org/10.1007/s10928-024-09958-z) |
 
 ## Pharmacogenomics (PGx)
 
@@ -72,13 +61,13 @@ Arginine is an amino acid that acts as an intravenous solution additive and a de
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 00:11 | 21:44 | 1/4/0 | 2/1/0 | 0/0/2 | 549,081/43,939 | ollama / qwen3.8:27b-mtp-q8_0 | 41 | 9/33 | 41/0 | 0 |
+| 2026-10-06 00:11 | 21:44 | 0/1/0 | 3/0/0 | 0/0/2 | 549,081/43,939 | ollama / qwen3.8:27b-mtp-q8_0 | 41 | 9/33 | 41/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5210 matched, 122 returned
 - **screened:** 25  ·  **relevant:** 1
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -229,5 +218,5 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Barginine%5D&body=Drug%3A%20arginine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_arginine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Barginine%5D&amp;body=Drug%3A%20arginine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_arginine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 23:54 UTC</sub>

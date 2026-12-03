@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02B&quot;,&quot;href&quot;:&quot;atc/N02B.md&quot;},{&quot;label&quot;:&quot;metamizole sodium&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;MetamizoleSodium_Ekobena2025_reference&quot;,&quot;label&quot;:&quot;Ekobena_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_metamizole_sodium/MetamizoleSodium_Ekobena2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;MetamizoleSodium_Stoschus2025_reference&quot;,&quot;label&quot;:&quot;Stoschus_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_metamizole_sodium/MetamizoleSodium_Stoschus2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # metamizole sodium
 
@@ -33,8 +32,6 @@ Metamizole sodium is an analgesic and antipyretic drug belonging to the pyrazolo
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Blaser_2021_metamizole](drugs/drug_metamizole_sodium/MetamizoleSodium_Blaser2021_metamizole.md) | — | general linear (no model) | 15 | Blaser LS et al., Comparative Effects of Metamizole (Dipy…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.620635](https://doi.org/10.3389/fphar.2021.620635) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ naproxen](drugs/drug_metamizole_sodium/MetamizoleSodium_Blaser2021_naproxen.md) | — | general linear (no model) | 8 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_metamizole_sodium/MetamizoleSodium_Blaser2021_reference.md) | — | general linear (no model) | 7 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ekobena_2025_reference](drugs/drug_metamizole_sodium/MetamizoleSodium_Ekobena2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Ekobena P et al., Population pharmacokinetics of bictegra…, The Journal of antimicrobia… (2025) | [10.1093/jac/dkaf297](https://doi.org/10.1093/jac/dkaf297) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Stoschus_2025_reference](drugs/drug_metamizole_sodium/MetamizoleSodium_Stoschus2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Stoschus M et al., Optimizing phenobarbital dosing in crit…, Epilepsia (2025) | [10.1111/epi.18517](https://doi.org/10.1111/epi.18517) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wehrfritz_2026_reference](drugs/drug_metamizole_sodium/MetamizoleSodium_Wehrfritz2026_reference.md) | — | general linear (no model) | 0 | Wehrfritz A et al., A clinical case and pharmacokinetic ana…, SAGE open medical case repo… (2026) | [10.1177/2050313X261439208](https://doi.org/10.1177/2050313X261439208) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Ziesenitz_2019_reference](drugs/drug_metamizole_sodium/MetamizoleSodium_Ziesenitz2019_reference.md) | — | 1-compartment (no model) | 1 | Ziesenitz VC et al., Dose evaluation of intravenous metamizo…, European journal of clinica… (2019) | [10.1007/s00228-019-02720-2](https://doi.org/10.1007/s00228-019-02720-2) |
 
@@ -69,13 +66,13 @@ Metamizole sodium is an analgesic and antipyretic drug belonging to the pyrazolo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 12:13 | 19:16 | 0/7/0 | 1/0/0 | 0/0/1 | 471,698/34,108 | einfracz / qwen3.8-27b | 32 | 5/30 | 26/3 | 0 |
+| 2026-10-22 12:13 | 19:16 | 0/5/0 | 1/0/0 | 0/0/1 | 471,698/34,108 | einfracz / qwen3.8-27b | 32 | 5/30 | 26/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 150 matched, 106 returned
 - **screened:** 5  ·  **relevant:** 4
-- **records:** 7  ·  extracted 0  ·  needs review 0  ·  rejected 7  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -213,5 +210,5 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmetamizole_sodium%5D&body=Drug%3A%20metamizole_sodium%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_metamizole_sodium/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetamizole_sodium%5D&amp;body=Drug%3A%20metamizole_sodium%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metamizole_sodium%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-22 11:57 UTC</sub>

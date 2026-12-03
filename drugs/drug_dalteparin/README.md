@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;dalteparin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dalteparin_Schoemaker1996_reference&quot;,&quot;label&quot;:&quot;Schoemaker_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Dalteparin_Schoemaker1996_reference&quot;,&quot;label&quot;:&quot;Schoemaker_1996_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # dalteparin
 
@@ -16,13 +16,13 @@ Dalteparin is a low molecular weight heparin used to treat conditions such as he
 
 ## Start here
 
-> **Schoemaker_1996_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md?tab=Simulation) · [record](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md)
+> **Schoemaker_1996_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md?tab=Simulation) · [record](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Schoemaker_1996 · CL</text><circle cx="416.2" cy="30.0" r="4" fill="#78909c"><title>Schoemaker_1996 · CL: 1.962 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Damle_2021 · CL/F</text><circle cx="359.4" cy="46.0" r="4" fill="#ef6c00"><title>Damle_2021 · CL/F: 0.929 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Damle_2021 · V/F</text><circle cx="489.6" cy="30.0" r="4" fill="#ef6c00"><title>Damle_2021 · V/F: 7.18 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Schoemaker_1996 · V1</text><circle cx="428.4" cy="46.0" r="4" fill="#78909c"><title>Schoemaker_1996 · V1: 4.8 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Schoemaker_1996 · CL</text><circle cx="416.2" cy="30.0" r="4" fill="#ef6c00"><title>Schoemaker_1996 · CL: 1.962 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Damle_2021 · CL/F</text><circle cx="359.4" cy="46.0" r="4" fill="#ef6c00"><title>Damle_2021 · CL/F: 0.929 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Damle_2021 · V/F</text><circle cx="489.6" cy="30.0" r="4" fill="#ef6c00"><title>Damle_2021 · V/F: 7.18 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Schoemaker_1996 · V1</text><circle cx="428.4" cy="46.0" r="4" fill="#ef6c00"><title>Schoemaker_1996 · V1: 4.8 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -30,8 +30,8 @@ Dalteparin is a low molecular weight heparin used to treat conditions such as he
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Schoemaker_1996_reference](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Schoemaker RC et al., Estimating impossible curves using NONM…, British journal of clinical… (1996) | [10.1046/j.1365-2125.1996.04231.x](https://doi.org/10.1046/j.1365-2125.1996.04231.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Damle_2021_reference](drugs/drug_dalteparin/Dalteparin_Damle2021_reference.md) | held back | 1-compartment, oral | 3 | Damle B et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1716](https://doi.org/10.1002/jcph.1716) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Schoemaker_1996_reference](drugs/drug_dalteparin/Dalteparin_Schoemaker1996_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Schoemaker RC et al., Estimating impossible curves using NONM…, British journal of clinical… (1996) | [10.1046/j.1365-2125.1996.04231.x](https://doi.org/10.1046/j.1365-2125.1996.04231.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [van_2022_reference](drugs/drug_dalteparin/Dalteparin_van2022_reference.md) | — | general linear (no model) | 0 | van der Heijden CDCC et al., Effects of dalteparin on anti-Xa activi…, British journal of clinical… (2022) | [10.1111/bcp.15208](https://doi.org/10.1111/bcp.15208) |
 
 <details class="legend">
@@ -52,7 +52,7 @@ Dalteparin is a low molecular weight heparin used to treat conditions such as he
 
 - **PubMed hits:** 14 matched, 14 returned
 - **screened:** 5  ·  **relevant:** 3
-- **records:** 3  ·  extracted 1  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -85,5 +85,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdalteparin%5D&body=Drug%3A%20dalteparin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dalteparin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdalteparin%5D&amp;body=Drug%3A%20dalteparin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dalteparin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 14:09 UTC</sub>

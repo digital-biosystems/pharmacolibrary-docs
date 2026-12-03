@@ -26,13 +26,13 @@ Vásquez-Bahena DA, Salazar-Morales UE, Ortiz MI, Castañeda-Hernández G, Troc�
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_lumiracoxib kd_lumiracoxib ktr_lumiracoxib v_lumiracoxib kabs_lumiracoxib frel_lumiracoxib"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_lumiracoxib kd_lumiracoxib ktr_lumiracoxib v_lumiracoxib kabs_lumiracoxib frel_lumiracoxib cl_lumiracoxib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,6 +42,7 @@ Vásquez-Bahena DA, Salazar-Morales UE, Ortiz MI, Castañeda-Hernández G, Troc�
 | Vc (L) | V | 39 | L |
 | kA (h -1 ) | kabs | 92 | h -1 |
 | F rel | Frel | 18 |  |
+| CL (L•h -1 ) | CL | 0.16 | L•h -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_experiment_i_and_ii/Lumiracoxib_VsquezBahena20102_experiment_i_and_ii_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +60,7 @@ Vásquez-Bahena DA, Salazar-Morales UE, Ortiz MI, Castañeda-Hernández G, Troc�
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q331 unit h -1 (1 / [time]) vs [mass] / [length] ** 3; Q306 unit s ([time]) vs 1 / [time].**
 
-A reported unit could not be converted (equation variable, KD and ktr), so that value has no SI equivalent. Extracted — lumiracoxib: KD 0.89 h -1, ktr 13 s, V 39 L, kabs 92 h -1, Frel 18.
+A reported unit could not be converted (equation variable, KD and ktr), so that value has no SI equivalent. Extracted — lumiracoxib: KD 0.89 h -1, ktr 13 s, V 39 L, kabs 92 h -1, Frel 18, CL 0.16 L•h -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has lumiracoxib, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,6 +76,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Vc (L) | `Q61` · V | 39 | L | 0.039 | m3 | l | exact (1) | Vásquez-Bahena_2010_2_table_1:row1:col8 |
 | kA (h -1 ) | `Q49` · kabs | 92 | h -1 | 0.02556 | 1/s | 1/h | exact (1) | Vásquez-Bahena_2010_2_table_1:row4:col8 |
 | F rel | `Q87` · Frel | 18 |  |  |  |  | exact (1) | Vásquez-Bahena_2010_2_table_1:row6:col9 |
+| CL (L•h -1 ) | `Q22` · CL | 0.16 | L•h -1 | 4.444e-08 | m3/s | L/h | review_gapfill (0.7) | Vásquez-Bahena_2010_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,6 +100,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'Vc (L)' is the general volume)
 - status held at "Needs review" — not promoted
 - population split: 'experiment i and ii' subgroup of Vásquez-Bahena_2010_2 (paper reports 3 populations: estimate, experiment i, experiment i and ii)
+- gap-filled Q22 (CL) from Vásquez-Bahena_2010_2's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -142,14 +145,17 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
-| C0_has_structural_params | pass |  | 5 |  |
+| C0_has_structural_params | pass |  | 6 |  |
 | C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Vásquez-Bahena_2010_2:review'] |
 | C5_dimension_Q306 | fail | 1 / [time] | s ([time]) | ['tab_2:row8:col2', 'tab_2:row8:col3', 'tab_2:row8:col4'] |
 | C5_dimension_Q331 | fail | [mass] / [length] ** 3 | h -1 (1 / [time]) | ['tab_2:row6:col3'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Vásquez-Bahena_2010_2_table_1:row4:col8'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Vásquez-Bahena_2010_2_table_1:row1:col8'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.16 | ['Vásquez-Bahena_2010_2:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.16 L/h | ['Vásquez-Bahena_2010_2:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 39 L | ['Vásquez-Bahena_2010_2_table_1:row1:col8'] |
 
 <details class="legend">
@@ -173,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blumiracoxib%5D%20Lumiracoxib_VsquezBahena20102_experiment_i_and_ii&body=Drug%3A%20lumiracoxib%0ARecord%3A%20Lumiracoxib_VsquezBahena20102_experiment_i_and_ii%0APaper%3A%20V%C3%A1squez-Bahena_2010_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lumiracoxib/Lumiracoxib_VsquezBahena20102_experiment_i_and_ii%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumiracoxib%5D%20Lumiracoxib_VsquezBahena20102_experiment_i_and_ii&amp;body=Drug%3A%20lumiracoxib%0ARecord%3A%20Lumiracoxib_VsquezBahena20102_experiment_i_and_ii%0APaper%3A%20V%C3%A1squez-Bahena_2010_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumiracoxib%2FLumiracoxib_VsquezBahena20102_experiment_i_and_ii%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:54 UTC</sub>

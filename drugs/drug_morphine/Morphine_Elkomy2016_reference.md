@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;morphine&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/&quot;},{&quot;label&quot;:&quot;Elkomy_2016 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Morphine_Bragg1995_reference&quot;,&quot;label&quot;:&quot;Bragg_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bragg1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Juul2016_reference&quot;,&quot;label&quot;:&quot;Juul_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Juul2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Romberg2004_reference&quot;,&quot;label&quot;:&quot;Romberg_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Romberg2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Venkatasubramanian2014_reference&quot;,&quot;label&quot;:&quot;Venkatasubramanian_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Venkatasubramanian2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Bardol2025_reference&quot;,&quot;label&quot;:&quot;Bardol_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bardol2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Morphine_Bragg1995_reference&quot;,&quot;label&quot;:&quot;Bragg_1995_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Bragg1995_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Juul2016_reference&quot;,&quot;label&quot;:&quot;Juul_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Juul2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Romberg2004_reference&quot;,&quot;label&quot;:&quot;Romberg_2004_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Romberg2004_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Morphine_Venkatasubramanian2014_reference&quot;,&quot;label&quot;:&quot;Venkatasubramanian_2014_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_morphine/Morphine_Venkatasubramanian2014_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([length]) vs [mass] / [length] ** 3; Q3 unit nM ([length]) vs [length] ** 3 / [time] / [mass]; Q1 unit nM ([length]) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.
+> C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([length]) vs [mass] / [length] ** 3; Q3 unit nM ([length]) vs [length] ** 3 / [mass] / [time]; Q1 unit nM ([length]) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="morphine" model-id="Morphine_Elkomy2016_reference" status="rejected" stale="false" population="infants and children after congenital heart surgery" measured-compound="morphine" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -47,7 +47,7 @@ Elkomy MH, Drover DR, Glotzbach KL, Galinkin JL, Frymoyer A, Su F et al. Pharmac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.45). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.773). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,11 +57,11 @@ Elkomy MH, Drover DR, Glotzbach KL, Galinkin JL, Frymoyer A, Su F et al. Pharmac
 
 ### Reviewer guidance
 
-**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([length]) vs [mass] / [length] ** 3; Q3 unit nM ([length]) vs [length] ** 3 / [time] / [mass]; Q1 unit nM ([length]) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.**
+**C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q32 unit nM ([length]) vs [mass] / [length] ** 3; Q3 unit nM ([length]) vs [length] ** 3 / [mass] / [time]; Q1 unit nM ([length]) vs [mass] / [length] ** 3; c8 unreachable/orphan compartment or unlinked metabolite.**
 
 A reported unit could not be converted (CLint and Km), so that value has no SI equivalent. Extracted — morphine: CL 8.7 L/h, V1 18.7 L, Q 0.88 L/h, V2 25.2 L; M6G: kabs 0.24 h⁻¹, Km 21.9 nM; M3G: CLint 40.4 nM.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has morphine → m3g (metabolism); morphine → m6g (metabolism), the second reading morphine → morphine-3-glucuronide (metabolism); morphine → morphine-6-glucuronide (metabolism); it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of θcld: this record has 0.88, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -129,23 +129,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.45 (9/20 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.773 (17/22 fields) | 5 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['morphine', 'm3g', 'metabolism'], ['morphine', 'm6g', 'metabolism']] | [['morphine', 'morphine-3-glucuronide', 'metabolism'], ['morphine', 'morphine-6-glucuronide', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cint,50, m3g]` | 40.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cint,50, m3g]` |  | 40.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cint,50, m6g]` | 21.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cint,50, m6g]` |  | 21.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cint,50, m6g].parameter_id` | Q1 | Q3 | mismatch |
 | `gpt-oss-120b` | `parameters[θcld]` | 0.88 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[θkint, m3g]` |  | 0.30 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θkint, m6g]` | 0.24 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θkint, m6g]` |  | 0.24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θmmax, m3g]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θmmax, m6g]` |  | 109 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θkint, m6g].parameter_id` | Q49 | Q334 | mismatch |
+| `gpt-oss-120b` | `parameters[θmmax, m3g].parameter_id` | Q32 | Q1 | mismatch |
 
 </details>
 
@@ -164,7 +158,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q1 | fail | [mass] / [length] ** 3 | nM ([length]) | ['Elkomy_2016_table_p5_1:row17:col2'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Elkomy_2016_table_p5_1:row2:col1', 'Elkomy_2016_table_p5_1:row2:col2'] |
-| C5_dimension_Q3 | fail | [length] ** 3 / [time] / [mass] | nM ([length]) | ['Elkomy_2016_table_p5_1:row16:col2'] |
+| C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | nM ([length]) | ['Elkomy_2016_table_p5_1:row16:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Elkomy_2016_table_p5_1:row6:col1', 'Elkomy_2016_table_p5_1:row6:col2'] |
 | C5_dimension_Q32 | fail | [mass] / [length] ** 3 | nM ([length]) | ['Elkomy_2016_table_p5_1:row13:col1'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Elkomy_2016_table_p5_1:row11:col2'] |
@@ -197,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmorphine%5D%20Morphine_Elkomy2016_reference&body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Elkomy2016_reference%0APaper%3A%20Elkomy_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_morphine/Morphine_Elkomy2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Elkomy2016_reference&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Elkomy2016_reference%0APaper%3A%20Elkomy_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Elkomy2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 07:12 UTC</sub>

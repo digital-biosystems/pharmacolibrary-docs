@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M03A&quot;,&quot;href&quot;:&quot;atc/M03A.md&quot;},{&quot;label&quot;:&quot;pancuronium&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/&quot;},{&quot;label&quot;:&quot;Cronnelly_1983 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pancuronium_Bienert2020_reference&quot;,&quot;label&quot;:&quot;Bienert_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Bienert2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pancuronium_Rantanen2026_reference&quot;,&quot;label&quot;:&quot;Rantanen_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Rantanen2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pancuronium_Roch2011_reference&quot;,&quot;label&quot;:&quot;Roch_2011_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pancuronium/Pancuronium_Roch2011_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="pancuronium" model-id="Pancuronium_Cronnelly1983_reference" status="needs_review" stale="false" population="anesthetized ASA class I or II patients" measured-compound="vecuronium and pancuronium" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,19 +22,18 @@ Cronnelly R, Fisher DM, Miller RD, Gencarelli P, Nguyen-Gruenke L, Castagnoli N.
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_vecuronium_and_pancuronium t1_2z_vecuronium_and_pancuronium v_vecuronium_and_pancuronium"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_vecuronium_and_pancuronium t1_2z_vecuronium_and_pancuronium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 5.2 | L/h |
 | elimination half-life | t1/2z | 71 | min |
-| Typical V (L) | V | 27.1 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pancuronium/Pancuronium_Cronnelly1983_reference/Pancuronium_Cronnelly1983_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +49,9 @@ Cronnelly R, Fisher DM, Miller RD, Gencarelli P, Nguyen-Gruenke L, Castagnoli N.
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Rantanen_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is pancuronium's own; they describe vecuronium and pancuronium. Extracted — vecuronium and pancuronium: CL 5.2 L/h, t1/2z 71 min, V 27.1 L.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is pancuronium's own; they describe vecuronium and pancuronium. Extracted — vecuronium and pancuronium: CL 5.2 L/h, t1/2z 71 min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vecuronium and pancuronium, the second reading pancuronium; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | clearance | `Q22` · CL | 5.2 | L/h | 1.444e-06 | m3/s | L/h | exact (1) | Cronnelly_1983:abstract, Cronnelly_1983:abstract |
 | elimination half-life | `Q57` · t1/2z | 71 | min | 4260 | s | min | llm (0.6) | Cronnelly_1983:abstract, Cronnelly_1983:abstract |
-| Typical V (L) | `Q61` · V | 27.1 | L | 0.0271 | m3 | L | review_gapfill (0.7) | Rantanen_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,7 +79,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: no plausible PubChem entry for 'vecuronium and pancuronium' ('vecuronium and pancuronium') — left in mass units
 - molar mass: none found for 'vecuronium and pancuronium' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Rantanen_2026's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -127,11 +123,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Cronnelly_1983:abstract', 'Cronnelly_1983:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Cronnelly_1983:abstract', 'Cronnelly_1983:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Rantanen_2026:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.2 | ['Cronnelly_1983:abstract', 'Cronnelly_1983:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 5.2 L/h | ['Cronnelly_1983:abstract', 'Cronnelly_1983:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 27.1 L | ['Rantanen_2026:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -164,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpancuronium%5D%20Pancuronium_Cronnelly1983_reference&body=Drug%3A%20pancuronium%0ARecord%3A%20Pancuronium_Cronnelly1983_reference%0APaper%3A%20Cronnelly_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pancuronium/Pancuronium_Cronnelly1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpancuronium%5D%20Pancuronium_Cronnelly1983_reference&amp;body=Drug%3A%20pancuronium%0ARecord%3A%20Pancuronium_Cronnelly1983_reference%0APaper%3A%20Cronnelly_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pancuronium%2FPancuronium_Cronnelly1983_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 02:27 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V04C&quot;,&quot;href&quot;:&quot;atc/V04C.md&quot;},{&quot;label&quot;:&quot;Inulin&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Inulin_Duong2021_reference&quot;,&quot;label&quot;:&quot;Duong_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_inulin/Inulin_Duong2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Inulin
 
@@ -19,8 +18,7 @@ Inulin is a diagnostic agent used to assess renal function and ureteral injuries
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="cat" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Haller_2003_reference](drugs/drug_inulin/Inulin_Haller2003_reference.md) | — | 1-compartment (no model) | 1 | Haller M et al., Single-injection inulin clearance for r…, Journal of feline medicine… (2003) | [10.1016/S1098-612X(03)00005-6](https://doi.org/10.1016/S1098-612X(03)00005-6) |
-| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Hwang_2021_reference](drugs/drug_inulin/Inulin_Hwang2021_reference.md) | — | 1-compartment (no model) | 2 | Hwang SK et al., Novel in vivo and ex vivo hybrid in viv…, Journal of pharmacological… (2021) | [10.1016/j.vascn.2021.107084](https://doi.org/10.1016/j.vascn.2021.107084) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Duong_2021_reference](drugs/drug_inulin/Inulin_Duong2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Duong A et al., Aminoglycosides in the Intensive Care U…, Antibiotics (Basel, Switzer… (2021) | [10.3390/antibiotics10050507](https://doi.org/10.3390/antibiotics10050507) |
+| <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Hwang_2021_reference](drugs/drug_inulin/Inulin_Hwang2021_reference.md) | — | 1-compartment (no model) | 1 | Hwang SK et al., Novel in vivo and ex vivo hybrid in viv…, Journal of pharmacological… (2021) | [10.1016/j.vascn.2021.107084](https://doi.org/10.1016/j.vascn.2021.107084) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -34,13 +32,13 @@ Inulin is a diagnostic agent used to assess renal function and ureteral injuries
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:01 | 0:04 | 2/1/0 | 0/0/0 | 0/0/0 | 4,084/158 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
+| 2026-11-23 23:01 | 0:04 | 1/1/0 | 0/0/0 | 0/0/0 | 4,084/158 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 359 matched, 85 returned
 - **screened:** 4  ·  **relevant:** 2
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -204,5 +202,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binulin%5D&body=Drug%3A%20inulin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_inulin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binulin%5D&amp;body=Drug%3A%20inulin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_inulin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 22:54 UTC</sub>

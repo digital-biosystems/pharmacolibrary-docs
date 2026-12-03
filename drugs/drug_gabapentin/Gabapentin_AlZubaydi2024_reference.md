@@ -132,7 +132,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['pharmaceutics-16-01514-t002:row2:col1', 'pharmaceutics-16-01514-t002:row2:col2'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['pharmaceutics-16-01514-t002:row3:col1'] |
 | C5_unit_missing_Q24 | fail | [length] ** 3 / [time] |  | ['pharmaceutics-16-01514-t002:row5:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.73 | ['pharmaceutics-16-01514-t002:row4:col1'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | -0.89 | ['pharmaceutics-16-01514-t002:row5:col1'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 5.73 L/h | ['pharmaceutics-16-01514-t002:row4:col1'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 44.6 L | ['pharmaceutics-16-01514-t002:row3:col1'] |
@@ -158,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20Gabapentin_AlZubaydi2024_reference&body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_AlZubaydi2024_reference%0APaper%3A%20Al-Zubaydi_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gabapentin/Gabapentin_AlZubaydi2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20Gabapentin_AlZubaydi2024_reference&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_AlZubaydi2024_reference%0APaper%3A%20Al-Zubaydi_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gabapentin%2FGabapentin_AlZubaydi2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:11 UTC</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="vecuronium" model-id="Vecuronium_Xue1998_reference" status="needs_review" stale="false" population="adult patients undergoing elective plastic surgery" measured-compound="vecuronium" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,19 +23,18 @@ Xue FS, An G, Liao X, Zou Q, Luo LK. The pharmacokinetics of vecuronium in male 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium cl_vecuronium"></div>
+<div class="pk-prov-rows" hidden data-keys="v_vecuronium vss_vecuronium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of the central compartment | V | 39.6 | mL/kg |
 | volume of distribution at steady state | Vss | 164.8 | mL/kg |
-| CL | CL | 3.02 | L/h/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vecuronium/Vecuronium_Xue1998_reference/Vecuronium_Xue1998_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,9 +50,9 @@ Xue FS, An G, Liao X, Zou Q, Luo LK. The pharmacokinetics of vecuronium in male 
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only volume was extracted — no clearance.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Hammer_2008) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vecuronium: V 39.6 mL/kg, Vss 165 mL/kg, CL 3.02 L/h/kg.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — vecuronium: V 39.6 mL/kg, Vss 165 mL/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vecuronium, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | volume of the central compartment | `Q61` · V | 39.6 | mL/kg | 0.002772 | m3 | ml/kg | exact (1) | Xue_1998:abstract |
 | volume of distribution at steady state | `Q65` · Vss | 164.8 | mL/kg | 0.01154 | m3 | ml/kg | llm_corrected (0.6) | Xue_1998:abstract |
-| CL | `Q22` · CL | 3.02 | L/h/kg | 5.872e-05 | m3/s | L/h | review_gapfill (0.7) | Hammer_2008:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,7 +76,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=vecuronium
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'volume of the central compartment' is the general volume)
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Hammer_2008's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -121,12 +118,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Hammer_2008:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Xue_1998:abstract'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Xue_1998:abstract'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.02 | ['Hammer_2008:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 211 L/h | ['Hammer_2008:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 2.77 L | ['Xue_1998:abstract'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 11.5 L | ['Xue_1998:abstract'] |
 
@@ -161,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvecuronium%5D%20Vecuronium_Xue1998_reference&body=Drug%3A%20vecuronium%0ARecord%3A%20Vecuronium_Xue1998_reference%0APaper%3A%20Xue_1998%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vecuronium/Vecuronium_Xue1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvecuronium%5D%20Vecuronium_Xue1998_reference&amp;body=Drug%3A%20vecuronium%0ARecord%3A%20Vecuronium_Xue1998_reference%0APaper%3A%20Xue_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vecuronium%2FVecuronium_Xue1998_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 03:19 UTC</sub>

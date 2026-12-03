@@ -23,9 +23,9 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference.svg" alt="Phenylbutazone_Kadir1997_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -33,7 +33,7 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_phenylbutazone t1_2_phenylbutazone t1_2z_phenylbutazone fab_phenylbutazone kabs_phenylbutazone tlag_phenylbutazone"></div>
+<div class="pk-prov-rows" hidden data-keys="v_phenylbutazone t1_2_phenylbutazone t1_2z_phenylbutazone fab_phenylbutazone"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,8 +41,6 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 | distribution half-life | t1/2β | 0.43 | h |
 | elimination half-life | t1/2z | 12.51 | h |
 | bioavailability | Fab | 97 | % |
-| k a | kabs | 1.32 | 1/h |
-| t lag | tlag | 0.45 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +58,7 @@ Kadir A, Ali BH, al Hadrami G, Bashir AK, Landoni MF, Lees P. Phenylbutazone pha
 
 **cross_check_disputed; x1_cross_check.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenylbutazone: V 0.174 l.kg-1, t1/2β 0.43 h, t1/2z 12.5 h, Fab 97 %, kabs 1.32 1/h, tlag 0.45 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — phenylbutazone: V 0.174 l.kg-1, t1/2β 0.43 h, t1/2z 12.5 h, Fab 97 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of bioavailability: this record has 97, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,8 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | distribution half-life | `Q60` · t1/2β | 0.43 | h | 1548 | s | h | llm (0.6) | Kadir_1997:abstract |
 | elimination half-life | `Q57` · t1/2z | 12.51 | h | 4.504e+04 | s | h | llm (0.6) | Kadir_1997:abstract |
 | bioavailability | `Q40` · Fab | 97 | % |  |  |  | exact (1) | Kadir_1997:abstract |
-| k a | `Q49` · kabs | 1.32 | 1/h | 0.0003667 | 1/s | 1/h | review_gapfill (0.7) | Ekstrand_2026:review |
-| t lag | `Q83` · tlag | 0.45 | h | 1620 | s | h | review_gapfill (0.7) | Ekstrand_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -93,8 +89,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Ekstrand_2026's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Ekstrand_2026's review values (primary lacked it)
 - derived CL=0.674863 L/h from ln2/t½z × V = CL (Q57 × Q61); not separately reported
 
 **Extraction notes:**
@@ -137,11 +131,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ekstrand_2026:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Kadir_1997:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Kadir_1997:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kadir_1997:abstract'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Ekstrand_2026:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q61 | pass | volume within physiological range | 12.2 L | ['Kadir_1997:abstract'] |
 
@@ -153,8 +145,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_derived_parameters | pass | 1 deterministic parameter derivation(s) emitted | derived values and bindings match the report |  | rate-derived clearance must be the value the Modelica model uses |
 | T3_output_variable | pass | C_central (measured=phenylbutazone) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage | pass | 1 scholar param(s) emitted or defaulted | 1 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.467 (7 of 15 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.467 | cross-check contradicted by a second reader: verdict disputed; agreement 0.467 (7 of 15 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
@@ -172,15 +164,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_modelica.zip" download>Phenylbutazone_Kadir1997_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_fmi.zip" download>Phenylbutazone_Kadir1997_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_matlab.zip" download>Phenylbutazone_Kadir1997_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_modelica.zip" download>Phenylbutazone_Kadir1997_reference_modelica.zip</a> <span class="pk-size">(4.6 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_fmi.zip" download>Phenylbutazone_Kadir1997_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_matlab.zip" download>Phenylbutazone_Kadir1997_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 <tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_matlab_simbio.zip" download>Phenylbutazone_Kadir1997_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
 <tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_sbml.zip" download>Phenylbutazone_Kadir1997_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_cellml.zip" download>Phenylbutazone_Kadir1997_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_cellml.zip" download>Phenylbutazone_Kadir1997_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -191,20 +183,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 0.3084 | kg/mol |
-| input | dosing | `F` | 97 | 1 |
-| input | dosing | `Tlag` | 1620 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
 | input | dosing | `adminMass` | 0.0003 | kg |
 | input | model | `Cl` | 1.875e-07 | m3/s |
 | input | model | `VdPerKg` | 0.000174 | m3/kg |
-| input | model | `ka` | 0.0003667 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -227,14 +217,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 300 mg, single dose, first-order absorption (ka 1.32 /h, lag 27 min, F 97). _The paper's dose was not captured; the default is the WHO ATC DDD 300 mg oral (M01AA01) (defined daily dose)._
+**Administration: intravenous** — 300 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 300 mg parenteral (M01AA01) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference/Phenylbutazone_Kadir1997_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Phenylbutazone_Kadir1997_reference_params.json` · controls `Phenylbutazone_Kadir1997_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Phenylbutazone_Kadir1997_reference_params.json` · controls `Phenylbutazone_Kadir1997_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bphenylbutazone%5D%20Phenylbutazone_Kadir1997_reference&body=Drug%3A%20phenylbutazone%0ARecord%3A%20Phenylbutazone_Kadir1997_reference%0APaper%3A%20Kadir_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_phenylbutazone/Phenylbutazone_Kadir1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenylbutazone%5D%20Phenylbutazone_Kadir1997_reference&amp;body=Drug%3A%20phenylbutazone%0ARecord%3A%20Phenylbutazone_Kadir1997_reference%0APaper%3A%20Kadir_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenylbutazone%2FPhenylbutazone_Kadir1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 01:55 UTC</sub>

@@ -24,13 +24,13 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 3 covariate effects.  
+**Parameters:** 3 extracted, plus 3 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mw_felodipine fu_felodipine kcat_cyp3a4_felodipine cl_dehydrofelodipine theta_q1_cyp3a4_felodipine theta_cl_cyp3a4_dehydrofelodipine tlag_felodipine"></div>
+<div class="pk-prov-rows" hidden data-keys="mw_felodipine fu_felodipine kcat_cyp3a4_felodipine cl_dehydrofelodipine theta_q1_cyp3a4_felodipine theta_cl_cyp3a4_dehydrofelodipine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 | CL-hepatic | CL | 2.76 | L/h |
 | theta_q1_cyp3a4 | theta_q1_cyp3a4 | 2.81 |  |
 | theta_cl_cyp3a4 | theta_cl_cyp3a4 | 35.74 |  |
-| tlag (h) | tlag | 0.4 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_felodipine/Felodipine_Fuhr2022_reference/Felodipine_Fuhr2022_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (MW), so that value has no SI equivalent. Extracted — felodipine: MW 384 g/mol, fu 0.36, tlag 0.4 h; dehydrofelodipine: CL 2.76 L/h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (MW), so that value has no SI equivalent. Extracted — felodipine: MW 384 g/mol, fu 0.36; dehydrofelodipine: CL 2.76 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cellular permeability: this record has none, the second reading 0.42; it also differs on 8 more fields. That field does not shape the model.
 
@@ -74,7 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | CL-hepatic | `Q22` · CL | 2.76 | L/h | 7.667e-07 | m3/s | L/h | exact (1) | pharmaceutics-14-01474-t002:row26:col1, pharmaceutics-14-01474-t002:row26:col2 |
 | theta_q1_cyp3a4 | `Q900` · theta_q1_cyp3a4 | 2.81 |  |  |  |  |  | pharmaceutics-14-01474-t002:row9:col2, pharmaceutics-14-01474-t002:row9:col3 |
 | theta_cl_cyp3a4 | `Q900` · theta_cl_cyp3a4 | 35.74 |  |  |  |  |  | pharmaceutics-14-01474-t002:row25:col1, pharmaceutics-14-01474-t002:row25:col2 |
-| tlag (h) | `Q83` · tlag | 0.4 | h | 1440 | s | h | review_gapfill (0.7) | Kim_2014:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -105,7 +103,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - row roles (LLM): model_class=pbpk; 16/16 row label(s) assigned, 4 linked by role; re-tagged parent→dehydrofelodipine ×4
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q83 (tlag) from Kim_2014's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell pharmaceutics-14-01474-t002:row2:col4 = '[78]'
@@ -166,7 +163,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C2_reference | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['pharmaceutics-14-01474-t002:row26:col1', 'pharmaceutics-14-01474-t002:row26:col2'] |
 | C5_dimension_Q374 | pass | [mass] / [substance] |  | ['pharmaceutics-14-01474-t002:row2:col2', 'pharmaceutics-14-01474-t002:row2:col3', 'pharmaceutics-14-01474-t002:row18:col2', 'pharmaceutics-14-01474-t002:row18:col3'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Kim_2014:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.76 | ['pharmaceutics-14-01474-t002:row26:col1', 'pharmaceutics-14-01474-t002:row26:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.76 L/h | ['pharmaceutics-14-01474-t002:row26:col1', 'pharmaceutics-14-01474-t002:row26:col2'] |
@@ -202,5 +198,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfelodipine%5D%20Felodipine_Fuhr2022_reference&body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Fuhr2022_reference%0APaper%3A%20Fuhr_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_felodipine/Felodipine_Fuhr2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfelodipine%5D%20Felodipine_Fuhr2022_reference&amp;body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Fuhr2022_reference%0APaper%3A%20Fuhr_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_felodipine%2FFelodipine_Fuhr2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 03:12 UTC</sub>

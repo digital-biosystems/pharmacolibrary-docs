@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B05A&quot;,&quot;href&quot;:&quot;atc/B05A.md&quot;},{&quot;label&quot;:&quot;hydroxyethylstarch&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyethylstarch/&quot;},{&quot;label&quot;:&quot;Asskali_1999 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydroxyethylstarch_Yamakage2012_reference&quot;,&quot;label&quot;:&quot;Yamakage_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Yamakage2012_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydroxyethylstarch_Haefliger2025_reference&quot;,&quot;label&quot;:&quot;Haefliger_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Haefliger2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Hydroxyethylstarch_Singh2022_reference&quot;,&quot;label&quot;:&quot;Singh_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Singh2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Hydroxyethylstarch_Yamakage2012_reference&quot;,&quot;label&quot;:&quot;Yamakage_2012_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Yamakage2012_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="hydroxyethylstarch" model-id="Hydroxyethylstarch_Asskali1999_reference" status="needs_review" stale="false" population="healthy volunteers" measured-compound="hydroxyethylstarch" parameterization="mechanistic" topology="1C"></div>
 
@@ -23,19 +23,18 @@ Asskali F, Förster H. [The accumulation of different substituted hydroxyethyl s
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_hydroxyethylstarch cl_hydroxyethylstarch v_hydroxyethylstarch"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_hydroxyethylstarch cl_hydroxyethylstarch"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | T1/2 | t1/2z | 20 | h |
 | Plasma clearance | CL | 4.86 | ml/min |
-| V | V | 21.7 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -51,11 +50,11 @@ Asskali F, Förster H. [The accumulation of different substituted hydroxyethyl s
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Haefliger_2025) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — hydroxyethylstarch: t1/2z 20 h, CL 4.86 ml/min, V 21.7 L.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — hydroxyethylstarch: t1/2z 20 h, CL 4.86 ml/min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has hydroxyethylstarch, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has hydroxyethylstarch, the second reading hydroxyethyl starch; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | T1/2 | `Q57` · t1/2z | 20 | h | 7.2e+04 | s | h | exact (1) | Asskali_1999:abstract, Asskali_1999:abstract |
 | Plasma clearance | `Q22` · CL | 4.86 | ml/min | 8.1e-08 | m3/s | ml/min | llm_confirmed (0.6) | Asskali_1999:abstract, Asskali_1999:abstract |
-| V | `Q61` · V | 21.7 | L | 0.0217 | m3 | L | review_gapfill (0.7) | Haefliger_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=hydroxyethylstarch
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Haefliger_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -100,8 +97,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[plasma clearance]` | 4.86 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2 was prolonged for]` |  | 20 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` | 20 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | hydroxyethylstarch | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | hydroxyethylstarch | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | hydroxyethylstarch | hydroxyethyl starch | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | hydroxyethylstarch | hydroxyethyl starch | mismatch |
 
 </details>
 
@@ -120,11 +117,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Asskali_1999:abstract', 'Asskali_1999:abstract'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Asskali_1999:abstract', 'Asskali_1999:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Haefliger_2025:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.86 | ['Asskali_1999:abstract', 'Asskali_1999:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.292 L/h | ['Asskali_1999:abstract', 'Asskali_1999:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 21.7 L | ['Haefliger_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -140,32 +135,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_modelica.zip" download>Hydroxyethylstarch_Asskali1999_reference_modelica.zip</a> <span class="pk-size">(3.6 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_fmi.zip" download>Hydroxyethylstarch_Asskali1999_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_matlab.zip" download>Hydroxyethylstarch_Asskali1999_reference_matlab.zip</a> <span class="pk-size">(3.4 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_matlab_simbio.zip" download>Hydroxyethylstarch_Asskali1999_reference_matlab_simbio.zip</a> <span class="pk-size">(2.8 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_sbml.zip" download>Hydroxyethylstarch_Asskali1999_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference/Hydroxyethylstarch_Asskali1999_reference_cellml.zip" download>Hydroxyethylstarch_Asskali1999_reference_cellml.zip</a> <span class="pk-size">(3.0 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Asskali F, Förster H. [The accumulation of different substituted hydroxyethyl starches (HES) following repeated infusions in healthy volunteers]. Anasthesiologie, Intensivmedizin, Notfallmedizin, Schmerztherapie : AINS 34(9):537–541 (1999). [doi:10.1055/s-1999-208](https://doi.org/10.1055/s-1999-208)
-
-**This record:** Pharmacolibrary, model `Hydroxyethylstarch_Asskali1999_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference>
-
-```bibtex
-@misc{pharmacolibrary_HydroxyethylstarchAsskali1999reference,
-  title  = {{Pharmacolibrary model Hydroxyethylstarch_Asskali1999_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference},
-  note   = {Parameters from doi:10.1055/s-1999-208},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -174,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bhydroxyethylstarch%5D%20Hydroxyethylstarch_Asskali1999_reference&body=Drug%3A%20hydroxyethylstarch%0ARecord%3A%20Hydroxyethylstarch_Asskali1999_reference%0APaper%3A%20Asskali_1999%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_hydroxyethylstarch/Hydroxyethylstarch_Asskali1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxyethylstarch%5D%20Hydroxyethylstarch_Asskali1999_reference&amp;body=Drug%3A%20hydroxyethylstarch%0ARecord%3A%20Hydroxyethylstarch_Asskali1999_reference%0APaper%3A%20Asskali_1999%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxyethylstarch%2FHydroxyethylstarch_Asskali1999_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 22:50 UTC</sub>

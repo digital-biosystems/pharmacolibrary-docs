@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;pazopanib&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/&quot;},{&quot;label&quot;:&quot;Centanni_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pazopanib_Ozbey2021_reference&quot;,&quot;label&quot;:&quot;Ozbey_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_base&quot;,&quot;label&quot;:&quot;Bins_2019_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_final&quot;,&quot;label&quot;:&quot;Bins_2019_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Attia2023_reference&quot;,&quot;label&quot;:&quot;Attia_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Attia2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Balakirouchenane2020_reference&quot;,&quot;label&quot;:&quot;Balakirouchenane_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Balakirouchenane2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ouerdani_2015_SLD&quot;,&quot;label&quot;:&quot;Ouerdani_2015 \u00b7 SLD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/pd_Ouerdani_2015_SLD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pazopanib_Ozbey2021_reference&quot;,&quot;label&quot;:&quot;Ozbey_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Ozbey2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_base&quot;,&quot;label&quot;:&quot;Bins_2019_base&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_base.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Pazopanib_Bins2019_final&quot;,&quot;label&quot;:&quot;Bins_2019_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/Pazopanib_Bins2019_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Ouerdani_2015_SLD&quot;,&quot;label&quot;:&quot;Ouerdani_2015 \u00b7 SLD&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_pazopanib/pd_Ouerdani_2015_SLD.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.
 
 <div class="pk-model-meta" hidden drug="pazopanib" model-id="Pazopanib_Centanni2024_reference" status="rejected" stale="false" population="pediatric patients aged 2 years and older" measured-compound="pazopanib" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -25,22 +25,19 @@ Centanni M, Zaher O, Elhad D, Karlsson MO, Friberg LE. Physiologically-based pha
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted, plus 1 covariate effect.  
+**Parameters:** 3 extracted, plus 1 covariate effect.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="mw_sunitinib fu_sunitinib cl_pazopanib v_pazopanib kabs_pazopanib tlag_pazopanib"></div>
+<div class="pk-prov-rows" hidden data-keys="mw_sunitinib fu_sunitinib kabs_pazopanib"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | MW | MW | 437.53 | g/mol |
 | Fraction unbound | fu | 0.001 |  |
-| systemic clearance in the current analysis | CL | 0.0186 | L/h |
-| volume of distribution in the current analysis | V | 5.05 | L |
-| k a | kabs | 1.8 | 1/h |
-| Tlag | tlag | 0.5 | h |
+| ka | kabs | 0.976 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Centanni2024_reference/Pazopanib_Centanni2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,9 +53,9 @@ Centanni M, Zaher O, Elhad D, Karlsson MO, Friberg LE. Physiologically-based pha
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**No volume or clearance — not a compartmental population PK model; c8 unreachable/orphan compartment or unlinked metabolite.**
 
-A reported unit could not be converted (MW), so that value has no SI equivalent. Extracted — sunitinib: MW 438 g/mol, fu 0.001; pazopanib: CL 0.0186 L/h, V 5.05 L, kabs 1.8 1/h, tlag 0.5 h.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. A reported unit could not be converted (MW), so that value has no SI equivalent. Extracted — sunitinib: MW 438 g/mol, fu 0.001; pazopanib: kabs 0.976 h−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has imatinib → n-desmethyl-imatinib (ndmi) (metabolism); sunitinib → su12662 (metabolism), the second reading imatinib → n-desmethyl-imatinib (metabolism); sunitinib → su12662 (metabolism); it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -70,10 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 |---|---|---|---|---|---|---|---|---|
 | MW | `Q374` · MW | 437.53 | g/mol |  |  | g/mol | exact (1) | Tab2:row1:col6 |
 | Fraction unbound | `Q46` · fu | 0.001 |  |  |  |  | exact (1) | Tab2:row21:col6 |
-| systemic clearance in the current analysis | `Q22` · CL | 0.0186 | L/h | 5.167e-09 | m3/s | L/h | review_gapfill (0.7) | Attia_2023:review |
-| volume of distribution in the current analysis | `Q61` · V | 5.05 | L | 0.00505 | m3 | L | review_gapfill (0.7) | Attia_2023:review |
-| k a | `Q49` · kabs | 1.8 | 1/h | 0.0005 | 1/s | 1/h | review_gapfill (0.7) | Balakirouchenane_2020:review |
-| Tlag | `Q83` · tlag | 0.5 | h | 1800 | s | h | review_gapfill (0.7) | Balakirouchenane_2020:review |
+| ka | `Q49` · kabs | 0.976 | h−1 | 0.0002711 | 1/s | 1/h | review_gapfill (0.7) | Ozbey_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -103,12 +97,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - row roles (LLM): model_class=pbpk; 22/22 row label(s) assigned, 3 linked by role; re-tagged SU12662→sunitinib ×8, imatinib→sunitinib ×10, parent→sunitinib ×19, pazopanib→sunitinib ×8, parent→imatinib ×6, parent→N-desmethyl-imatinib (NDMI) ×6, parent→SU12662 ×6
 - molar mass: none of 1 PubChem candidate(s) is 'SU12662' (LLM) — left in mass units
 - molar mass: none found for 'SU12662' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Attia_2023's review values (primary lacked it)
-- gap-filled Q61 (V) from Attia_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Balakirouchenane_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Balakirouchenane_2020's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Ozbey_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell Tab2:row1:col7 = '[34, 58, 59]'
@@ -170,16 +161,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
-| C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Attia_2023:review'] |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q374 | pass | [mass] / [substance] |  | ['Tab2:row1:col6'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Balakirouchenane_2020:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Attia_2023:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Balakirouchenane_2020:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0186 | ['Attia_2023:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Ozbey_2021:review'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0186 L/h | ['Attia_2023:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 5.05 L | ['Attia_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -202,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpazopanib%5D%20Pazopanib_Centanni2024_reference&body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Centanni2024_reference%0APaper%3A%20Centanni_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pazopanib/Pazopanib_Centanni2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Centanni2024_reference&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Centanni2024_reference%0APaper%3A%20Centanni_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Centanni2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:38 UTC</sub>

@@ -1,15 +1,14 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A02B&quot;,&quot;href&quot;:&quot;atc/A02B.md&quot;},{&quot;label&quot;:&quot;rifabutin&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/&quot;},{&quot;label&quot;:&quot;Semere_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rifabutin_Bentley2021_reference&quot;,&quot;label&quot;:&quot;Bentley_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/Rifabutin_Bentley2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Ding2022_reference&quot;,&quot;label&quot;:&quot;Ding_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/Rifabutin_Ding2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rifabutin_Thoueille2023_reference&quot;,&quot;label&quot;:&quot;Thoueille_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/Rifabutin_Thoueille2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chang_2023_CFU_lung&quot;,&quot;label&quot;:&quot;Chang_2023 \u00b7 CFU/lung&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/pd_Chang_2023_CFU_lung.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Chang_2023_2_CFU_lung&quot;,&quot;label&quot;:&quot;Chang_2023_2 \u00b7 CFU/lung&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_rifabutin/pd_Chang_2023_2_CFU_lung.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # rifabutin — `Rifabutin_Semere2024_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="rifabutin" model-id="Rifabutin_Semere2024_reference" status="rejected" stale="false" population="HIV/TB co-infected children" measured-compound="rifabutin" parameterization="mechanistic" topology="parent_metabolite"></div>
+<div class="pk-model-meta" hidden drug="rifabutin" model-id="Rifabutin_Semere2024_reference" status="needs_review" stale="false" population="HIV/TB co-infected children" measured-compound="rifabutin" parameterization="mechanistic" topology="parent_metabolite"></div>
 
 ## Citation
 Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L et al. Population pharmacokinetics of rifabutin among HIV/TB co-infected children on lopinavir/ritonavir-based antiretroviral therapy. Antimicrobial agents and chemotherapy 68(8):e0035424 (2024).
@@ -25,26 +24,23 @@ Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L e
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_rifabutin v_rifabutin kabs_rifabutin tlag_rifabutin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_rifabutin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance conversion | CL | 16.2 | L/h |
-| volume | V | 0.135 | L |
-| Ka | kabs | 0.16 | h−1 |
-| LAGAM | tlag | 0.825 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rifabutin/Rifabutin_Semere2024_reference/Rifabutin_Semere2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.158). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,22 +50,19 @@ Semere Gebreyesus M, Wasmann RE, McIlleron H, Oladokun R, Okonkwo P, Wiesner L e
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Only clearance was extracted — no volume.**
 
-Extracted — rifabutin: CL 16.2 L/h, V 0.135 L, kabs 0.16 h−1, tlag 0.825 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — rifabutin: CL 16.2 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rifabutin, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has rifabutin → des-rifabutin (metabolism), the second reading none; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | clearance conversion | `Q22` · CL | 16.2 | L/h | 4.5e-06 | m3/s | L/h | boundary (0.8) | Semere_2024:other_prose |
-| volume | `Q61` · V | 0.135 | L | 0.000135 | m3 | L | review_gapfill (0.7) | Chapagain_2022:review |
-| Ka | `Q49` · kabs | 0.16 | h−1 | 4.444e-05 | 1/s | 1/h | review_gapfill (0.7) | Bentley_2021:review |
-| LAGAM | `Q83` · tlag | 0.825 | h | 2970 | s | h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -109,11 +102,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - template fit: none — only the metabolite is modelled — no parent compartment
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 22/22 row label(s) assigned, 19 linked by role; re-tagged parent→des-rifabutin ×10
-- gap-filled Q61 (V) from Chapagain_2022's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Bentley_2021's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell T2:row2:col1 = '13.6 (8.77–18.8)'
@@ -150,20 +140,28 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.111 (1/9 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.158 (3/19 fields) | 16 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>16 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['rifabutin', 'des-rifabutin', 'metabolism']] | [['rifabutin', '25-o-desacetyl rifabutin', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[bioavailability, f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[bioavailability, f]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `model.bioavailability.theta` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['rifabutin', 'des-rifabutin', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[absorption lag time, lag]` |  | 0.544 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate constant, ka]` |  | 1.27 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[bioavailability, f].rse_percent` | 15.4 |  | mismatch |
+| `gpt-oss-120b` | `parameters[bioavailability, f].value` |  | 1 | mismatch |
+| `gpt-oss-120b` | `parameters[central volume of distribution, vc,p (l)c]` |  | 185 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance conversion (aadac pathway) (l/h)c]` |  | 16.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clearance conversion]` | 16.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance conversion]` |  | 16.2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[zwfa effect (each point below -3) on bioavailabilityd]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | rifabutin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | rifabutin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[intercompartmental clearance, qp (l/h)c]` |  | 25.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lpv/r effect on des-rifabutin clearance]` |  | -76.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[peripheral volume of distribution, vp,p (l)c]` |  | 232 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_cyp3a4]` |  | 13.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_ratio_cyp3a4]` |  | -100 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_kabs_age]` |  | -72.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[zwfa effect (each point below -3) on bioavailabilityd]` |  | -26.0 | only_one_extracted |
 
 </details>
 
@@ -180,13 +178,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Bentley_2021:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Chapagain_2022:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 16.2 | ['Semere_2024:other_prose'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 16.2 L/h | ['Semere_2024:other_prose'] |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.135 L | ['Chapagain_2022:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -198,9 +192,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -209,5 +213,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brifabutin%5D%20Rifabutin_Semere2024_reference&body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Semere2024_reference%0APaper%3A%20Semere_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rifabutin/Rifabutin_Semere2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifabutin%5D%20Rifabutin_Semere2024_reference&amp;body=Drug%3A%20rifabutin%0ARecord%3A%20Rifabutin_Semere2024_reference%0APaper%3A%20Semere_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifabutin%2FRifabutin_Semere2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 11:47 UTC</sub>

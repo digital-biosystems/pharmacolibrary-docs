@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B02B&quot;,&quot;href&quot;:&quot;atc/B02B.md&quot;},{&quot;label&quot;:&quot;von Willebrand factor&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/&quot;},{&quot;label&quot;:&quot;Bukkems_2021 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;VonWillebrandFactor_Al2025_final&quot;,&quot;label&quot;:&quot;Al_2025_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Al2025_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;VonWillebrandFactor_Zhu2020_reference&quot;,&quot;label&quot;:&quot;Zhu_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Zhu2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;VonWillebrandFactor_Schning2026_reference&quot;,&quot;label&quot;:&quot;Sch\u00f6ning_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Schning2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;VonWillebrandFactor_Valke2024_reference&quot;,&quot;label&quot;:&quot;Valke_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Valke2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;VonWillebrandFactor_Wong2025_reference&quot;,&quot;label&quot;:&quot;Wong_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Wong2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NPPH&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NPPH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NPPH.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NTP&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NTP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NTP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NTPH&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NTPH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NTPH.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;VonWillebrandFactor_Al2025_final&quot;,&quot;label&quot;:&quot;Al_2025_final&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/VonWillebrandFactor_Al2025_final.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NPPH&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NPPH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NPPH.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NTP&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NTP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NTP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Valke_2024_NTPH&quot;,&quot;label&quot;:&quot;Valke_2024 \u00b7 NTPH&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_von_willebrand_factor/pd_Valke_2024_NTPH.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,26 +27,25 @@ Bukkems LH, Heijdra JM, de Jager NCB, Hazendonk HCAM, Fijnvandraat K, Meijer K e
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor vnorm_von_willebrand_factor v_von_willebrand_factor kabs_von_willebrand_factor"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_von_willebrand_factor vnorm_von_willebrand_factor v_von_willebrand_factor"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
 | CL FVIII, mL/70 kg/h | CL | 39.1 |  | 11.3 (None% RSE) |
 | V FVIII, mL/70 kg | Vnorm | 7.3 |  |  |
-| Vd value | V | 6490.0 | mL/70 kg |  |
-| Absorption rate constant (kapop) [h−1] | kabs | 0.5 | h−1 |  |
+| FVIII V, dL | V | 32.9 | dL |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_von_willebrand_factor/VonWillebrandFactor_Bukkems2021_final/VonWillebrandFactor_Bukkems2021_final_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,9 +57,9 @@ Bukkems LH, Heijdra JM, de Jager NCB, Hazendonk HCAM, Fijnvandraat K, Meijer K e
 
 **This paper's disposition core is incomplete; cL and Vnorm have no unit.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Al_2025, Schöning_2026) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — von willebrand factor: CL 39.1, Vnorm 7.3, V 6.49e+03 mL/70 kg, kabs 0.5 h−1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Bauer_2023) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — von willebrand factor: CL 39.1, Vnorm 7.3, V 32.9 dL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has VWF/FVIII concentrate, the second reading VWF/FVIII concentrate (Humate P/Haemate P); it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has VWF/FVIII concentrate, the second reading VWF; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -70,8 +69,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|---|
 | CL FVIII, mL/70 kg/h | `Q22` · CL | 39.1 |  |  |  |  | llm_confirmed (0.6) | tab_1:row2:col2, tab_1:row2:col3, tab_1:row2:col4, tab_1:row2:col6 | 11.3 (None% RSE) |
 | V FVIII, mL/70 kg | `Q352` · Vnorm | 7.3 |  |  |  |  | llm (0.6) | tab_1:row3:col2, tab_1:row3:col3, tab_1:row3:col4, tab_1:row3:col6 |  |
-| Vd value | `Q61` · V | 6490.0 | mL/70 kg | 0.00649 | m3 | L | review_gapfill (0.7) | Al_2025:review |  |
-| Absorption rate constant (kapop) [h−1] | `Q49` · kabs | 0.5 | h−1 | 0.0001389 | 1/s | 1/h | review_gapfill (0.7) | Schöning_2026:review |  |
+| FVIII V, dL | `Q61` · V | 32.9 | dL | 0.00329 | m3 | L | review_gapfill (0.7) | Bauer_2023:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -95,10 +93,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped unlinked row (NIL): 'VWD type 3 on CL FVIII' — extend the ontology if this is a real PK parameter (source ['tab_1:row28:col3', 'tab_1:row28:col4', 'tab_1:row28:col6'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=von Willebrand factor
 - model-stage split: 'final model' is the final model of Bukkems_2021 (paper reports 2 stages: final model, structural model); same population, different model-building step
-- gap-filled Q61 (V) from Al_2025's review values (primary lacked it)
+- gap-filled Q61 (V) from Bauer_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Schöning_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell tab_1:row16:col6 = '22.9 to 60.3'
@@ -112,18 +109,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (4/10 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.111 (1/9 fields) | 8 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption rate constant (kapop) [h-1]]` | 0.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[baseline fviii]` |  | 15.0 | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [] | [['vwf', 'fviii', 'inhibition']] | mismatch |
+| `gpt-oss-120b` | `parameters[baseline fviii]` |  | 0.64 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl fviii, ml/70].value` | 39.1 | 1188 | mismatch |
+| `gpt-oss-120b` | `parameters[fviii v]` | 32.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v fviii, ml/70 kg].parameter_id` | Q352 | Q61 | mismatch |
-| `gpt-oss-120b` | `parameters[vd value]` | 6490.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | VWF/FVIII concentrate | VWF/FVIII concentrate (Humate P/Haemate P) | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | von Willebrand factor | VWF:Act | mismatch |
+| `gpt-oss-120b` | `parameters[v fviii, ml/70 kg].value` | 7.3 | 4414 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | VWF/FVIII concentrate | VWF | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | VWF:Act | VWF | mismatch |
 
 </details>
 
@@ -140,13 +139,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Schöning_2026:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Al_2025:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Bauer_2023:review'] |
 | C5_unit_missing_Q22 | fail | [length] ** 3 / [time] |  | ['tab_1:row2:col2', 'tab_1:row2:col3', 'tab_1:row2:col4', 'tab_1:row2:col6'] |
 | C5_unit_missing_Q352 | fail | [length] ** 3 |  | ['tab_1:row3:col2', 'tab_1:row3:col3', 'tab_1:row3:col4', 'tab_1:row3:col6'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 39.1 | ['tab_1:row2:col2', 'tab_1:row2:col3', 'tab_1:row2:col4', 'tab_1:row2:col6'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 6.49 L | ['Al_2025:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 3.29 L | ['Bauer_2023:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -179,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvon_willebrand_factor%5D%20VonWillebrandFactor_Bukkems2021_final&body=Drug%3A%20von_willebrand_factor%0ARecord%3A%20VonWillebrandFactor_Bukkems2021_final%0APaper%3A%20Bukkems_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_von_willebrand_factor/VonWillebrandFactor_Bukkems2021_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvon_willebrand_factor%5D%20VonWillebrandFactor_Bukkems2021_final&amp;body=Drug%3A%20von_willebrand_factor%0ARecord%3A%20VonWillebrandFactor_Bukkems2021_final%0APaper%3A%20Bukkems_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_von_willebrand_factor%2FVonWillebrandFactor_Bukkems2021_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-05 20:06 UTC</sub>

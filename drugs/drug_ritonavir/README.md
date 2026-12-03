@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;ritonavir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ritonavir_Agyeman2026_reference&quot;,&quot;label&quot;:&quot;Agyeman_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Agyeman2026_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Alvarez2021_reference&quot;,&quot;label&quot;:&quot;Alvarez_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Alvarez2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Calderin2026_reference&quot;,&quot;label&quot;:&quot;Calderin_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Calderin2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ritonavir_Tikiso2022_reference&quot;,&quot;label&quot;:&quot;Tikiso_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ritonavir/Ritonavir_Tikiso2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # ritonavir
 
@@ -23,28 +22,11 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 |---|---|---|---|---|---|---|
 | ritonavir | parent | 720.944 | C37H48N6O5S2 | DrugBank | [392622](https://pubchem.ncbi.nlm.nih.gov/compound/392622) | Kengo_2025 |
 
-## Start here
-
-> **Agyeman_2026_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_ritonavir/Ritonavir_Agyeman2026_reference.md?tab=Simulation) · [record](drugs/drug_ritonavir/Ritonavir_Agyeman2026_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Agyeman_2026 · CL/F</text><circle cx="273.3" cy="30.0" r="4" fill="#78909c"><title>Agyeman_2026 · CL/F: 1.73 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Alvarez_2021 · CL/F</text><circle cx="430.9" cy="46.0" r="4" fill="#ef6c00"><title>Alvarez_2021 · CL/F: 4.88 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Agyeman_2026 · V/F</text><circle cx="310.5" cy="30.0" r="4" fill="#78909c"><title>Agyeman_2026 · V/F: 22.1 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Alvarez_2021 · V/F</text><circle cx="531.9" cy="46.0" r="4" fill="#ef6c00"><title>Alvarez_2021 · V/F: 94.8 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Agyeman_2026_reference](drugs/drug_ritonavir/Ritonavir_Agyeman2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Agyeman AA et al., Population pharmacokinetic/pharmacodyna…, British journal of clinical… (2026) | [10.1002/bcp.70507](https://doi.org/10.1002/bcp.70507) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Alvarez_2021_reference](drugs/drug_ritonavir/Ritonavir_Alvarez2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Alvarez JC et al., Population pharmacokinetics of lopinavi…, European journal of clinica… (2021) | [10.1007/s00228-020-03020-w](https://doi.org/10.1007/s00228-020-03020-w) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Kengo_2025_reference](drugs/drug_ritonavir/Ritonavir_Kengo2025_reference.md) | — | 1-compartment (no model) | 1 | Kengo A et al., Model-based evaluation of the interacti…, British journal of clinical… (2025) | [10.1002/bcp.70195](https://doi.org/10.1002/bcp.70195) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Calderin_2025_reference](drugs/drug_ritonavir/Ritonavir_Calderin2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Calderin JM et al., Pharmacokinetics of dexamethasone in tu…, medRxiv : the preprint serv… (2025) | [10.1101/2025.07.14.25331510](https://doi.org/10.1101/2025.07.14.25331510) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Calderin_2026_reference](drugs/drug_ritonavir/Ritonavir_Calderin2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Calderin JM et al., Pharmacokinetics of Dexamethasone in Tu…, Clinical infectious disease… (2026) | [10.1093/cid/ciaf642](https://doi.org/10.1093/cid/ciaf642) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Tikiso_2022_reference](drugs/drug_ritonavir/Ritonavir_Tikiso2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Tikiso T et al., Population pharmacokinetics of ethambut…, The Journal of antimicrobia… (2022) | [10.1093/jac/dkac127](https://doi.org/10.1093/jac/dkac127) |
 
 ## Pharmacodynamics (PD)
 
@@ -64,13 +46,13 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:23 | 0:04 | 3/3/0 | 0/1/0 | 0/0/0 | 3,933/171 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-11-24 03:23 | 0:04 | 1/0/0 | 0/1/0 | 0/0/0 | 3,933/171 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 302 matched, 20 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 6  ·  extracted 1  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -111,5 +93,5 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Britonavir%5D&body=Drug%3A%20ritonavir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ritonavir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 16:45 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Britonavir%5D&amp;body=Drug%3A%20ritonavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ritonavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-10-07 17:02 UTC</sub>

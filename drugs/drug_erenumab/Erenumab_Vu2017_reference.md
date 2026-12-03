@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02C&quot;,&quot;href&quot;:&quot;atc/N02C.md&quot;},{&quot;label&quot;:&quot;erenumab&quot;,&quot;href&quot;:&quot;drugs/drug_erenumab/&quot;},{&quot;label&quot;:&quot;Vu_2017 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Erenumab_FiedlerKelly2019_reference&quot;,&quot;label&quot;:&quot;Fiedler-Kelly_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erenumab/Erenumab_FiedlerKelly2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Erenumab_Kielbasa2019_reference&quot;,&quot;label&quot;:&quot;Kielbasa_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_erenumab/Erenumab_Kielbasa2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vu_2017_DBF&quot;,&quot;label&quot;:&quot;Vu_2017 \u00b7 DBF&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_erenumab/pd_Vu_2017_DBF.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +24,13 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_erenumab q_erenumab v2_erenumab kabs_erenumab fab_erenumab kd_erenumab kint_erenumab cl_erenumab"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_erenumab q_erenumab v2_erenumab kabs_erenumab fab_erenumab kd_erenumab kint_erenumab"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -42,7 +41,6 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 | Bioavailability (F) | Fab | 74 | F |  |
 | Binding affinity (Kss) | KD | 18.8 | ng/mL |  |
 | Internalization rate (kint) | kint | 0.0345 | 1/day | 42.3 (None% RSE) |
-| central CL | CL | 0.0902 | L/d |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_erenumab/Erenumab_Vu2017_reference/Erenumab_Vu2017_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +58,7 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q49 unit ka ([time]) vs 1 / [time].**
 
-A reported unit could not be converted (kabs, Fab and KD), so that value has no SI equivalent. Extracted — erenumab: V1 4.27 L, Q 3.34 L/day, V2 2.73 L, kabs 0.432 ka, Fab 74 F, KD 18.8 ng/mL, kint 0.0345 1/day, CL 0.0902 L/d.
+A reported unit could not be converted (kabs, Fab and KD), so that value has no SI equivalent. Extracted — erenumab: V1 4.27 L, Q 3.34 L/day, V2 2.73 L, kabs 0.432 ka, Fab 74 F, KD 18.8 ng/mL, kint 0.0345 1/day.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of central cl: this record has 0.0902, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Bioavailability (F) | `Q40` · Fab | 74 | F |  |  |  | exact (1) | Tab3:row6:col2 |  |
 | Binding affinity (Kss) | `Q331` · KD | 18.8 | ng/mL |  |  | ng/mL | exact (1) | Tab3:row9:col2 |  |
 | Internalization rate (kint) | `Q334` · kint | 0.0345 | 1/day | 3.993e-07 | 1/s | 1/h | llm (0.6) | Tab3:row10:col1, Tab3:row10:col2 | 42.3 (None% RSE) |
-| central CL | `Q22` · CL | 0.0902 | L/d | 1.044e-09 | m3/s | L/h | review_gapfill (0.7) | Fiedler-Kelly_2019:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -107,7 +104,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'erenumab' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Fiedler-Kelly_2019's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -162,16 +158,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 7 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Fiedler-Kelly_2019:review'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Tab3:row3:col2'] |
 | C5_dimension_Q331 | pass | [mass] / [length] ** 3 |  | ['Tab3:row9:col2'] |
 | C5_dimension_Q334 | pass | 1 / [time] |  | ['Tab3:row10:col1', 'Tab3:row10:col2'] |
 | C5_dimension_Q49 | fail | 1 / [time] | ka ([time]) | ['Tab3:row5:col1', 'Tab3:row5:col2'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tab3:row2:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tab3:row4:col2'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.0902 | ['Fiedler-Kelly_2019:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00376 L/h | ['Fiedler-Kelly_2019:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.27 L | ['Tab3:row2:col2'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.73 L | ['Tab3:row4:col2'] |
 
@@ -196,5 +189,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Berenumab%5D%20Erenumab_Vu2017_reference&body=Drug%3A%20erenumab%0ARecord%3A%20Erenumab_Vu2017_reference%0APaper%3A%20Vu_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_erenumab/Erenumab_Vu2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Berenumab%5D%20Erenumab_Vu2017_reference&amp;body=Drug%3A%20erenumab%0ARecord%3A%20Erenumab_Vu2017_reference%0APaper%3A%20Vu_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_erenumab%2FErenumab_Vu2017_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:34 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;natalizumab&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/&quot;},{&quot;label&quot;:&quot;van_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Natalizumab_Moes2022_reference&quot;,&quot;label&quot;:&quot;Moes_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/Natalizumab_Moes2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Natalizumab_Quan2025_reference&quot;,&quot;label&quot;:&quot;Quan_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/Natalizumab_Quan2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Natalizumab_Rosario2017_reference&quot;,&quot;label&quot;:&quot;Rosario_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/Natalizumab_Rosario2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Natalizumab_Wang2022_reference&quot;,&quot;label&quot;:&quot;Wang_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_natalizumab/Natalizumab_Wang2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +24,13 @@ van den Berg SPH, Toorop AA, Hooijberg F, Wolbink G, Voelkner NMF, Gelissen LMY 
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted, plus 2 covariate effects.  
+**Parameters:** 6 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_natalizumab v1_natalizumab v2_natalizumab q_natalizumab vmax_natalizumab km_natalizumab theta_q319_wt_natalizumab theta_q319_wt_natalizumab_2 kabs_natalizumab tlag_natalizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_natalizumab v1_natalizumab v2_natalizumab q_natalizumab vmax_natalizumab km_natalizumab theta_q319_wt_natalizumab theta_q319_wt_natalizumab_2"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -43,8 +42,6 @@ van den Berg SPH, Toorop AA, Hooijberg F, Wolbink G, Voelkner NMF, Gelissen LMY 
 | Concentration at half Vmax (Km, mg/L) | Km | 0.875 | mg/L |  |
 | theta_q319_wt | theta_q319_wt | 0.6 |  |  |
 | theta_q319_wt | theta_q319_wt | 0.26 |  |  |
-| absorption rate constant of the SC formulation | kabs | 0.213 | /day |  |
-| Lag | tlag | 2.61 | h |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_natalizumab/Natalizumab_van2025_reference/Natalizumab_van2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +59,7 @@ van den Berg SPH, Toorop AA, Hooijberg F, Wolbink G, Voelkner NMF, Gelissen LMY 
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q66 unit mg/d ([mass] / [time]) vs [mass] / [time].**
 
-A reported unit could not be converted (Vmax and Km), so that value has no SI equivalent. Extracted — natalizumab: CL 0.164 L/d, V1 3.48 L, V2 3.48 L, Q 0.4 L/d, Vmax 2.86 mg/d, Km 0.875 mg/L, kabs 0.213 /day, tlag 2.61 h.
+A reported unit could not be converted (Vmax and Km), so that value has no SI equivalent. Extracted — natalizumab: CL 0.164 L/d, V1 3.48 L, V2 3.48 L, Q 0.4 L/d, Vmax 2.86 mg/d, Km 0.875 mg/L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has natalizumab, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -80,8 +77,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | Concentration at half Vmax (Km, mg/L) | `Q1` · Km | 0.875 | mg/L |  |  | mg/l | llm_corrected (0.6) | psp470014-tbl-0002:row7:col1, psp470014-tbl-0002:row7:col2 |  |
 | theta_q319_wt | `Q900` · theta_q319_wt | 0.6 |  |  |  |  |  | psp470014-tbl-0002:row8:col1, psp470014-tbl-0002:row8:col2 |  |
 | theta_q319_wt | `Q900` · theta_q319_wt | 0.26 |  |  |  |  |  | psp470014-tbl-0002:row9:col1, psp470014-tbl-0002:row9:col2 |  |
-| absorption rate constant of the SC formulation | `Q49` · kabs | 0.213 | /day | 2.465e-06 | 1/s | 1/h | review_gapfill (0.7) | Moein_2025:review |  |
-| Lag | `Q83` · tlag | 2.61 | h | 9396 | s | h | review_gapfill (0.7) | Wang_2020:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -101,8 +96,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'natalizumab' — its concentrations stay mass-only
-- gap-filled Q49 (kabs) from Moein_2025's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell psp470014-tbl-0002:row2:col3 = '0.164 (0.155, 0.173)'
@@ -155,11 +148,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['psp470014-tbl-0002:row7:col1', 'psp470014-tbl-0002:row7:col2'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['psp470014-tbl-0002:row2:col1', 'psp470014-tbl-0002:row2:col2'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['psp470014-tbl-0002:row5:col1', 'psp470014-tbl-0002:row5:col2', 'psp470014-tbl-0002:row5:col3'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Moein_2025:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['psp470014-tbl-0002:row3:col1', 'psp470014-tbl-0002:row3:col2'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['psp470014-tbl-0002:row4:col1', 'psp470014-tbl-0002:row4:col2'] |
 | C5_dimension_Q66 | fail | [mass] / [time] | mg/d ([mass] / [time]) | ['psp470014-tbl-0002:row6:col1', 'psp470014-tbl-0002:row6:col2'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.164 | ['psp470014-tbl-0002:row2:col1', 'psp470014-tbl-0002:row2:col2'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.00683 L/h | ['psp470014-tbl-0002:row2:col1', 'psp470014-tbl-0002:row2:col2'] |
@@ -187,5 +178,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnatalizumab%5D%20Natalizumab_van2025_reference&body=Drug%3A%20natalizumab%0ARecord%3A%20Natalizumab_van2025_reference%0APaper%3A%20van_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_natalizumab/Natalizumab_van2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnatalizumab%5D%20Natalizumab_van2025_reference&amp;body=Drug%3A%20natalizumab%0ARecord%3A%20Natalizumab_van2025_reference%0APaper%3A%20van_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_natalizumab%2FNatalizumab_van2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:57 UTC</sub>

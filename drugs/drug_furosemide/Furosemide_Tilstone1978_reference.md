@@ -1,15 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03C&quot;,&quot;href&quot;:&quot;atc/C03C.md&quot;},{&quot;label&quot;:&quot;furosemide&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/&quot;},{&quot;label&quot;:&quot;Tilstone_1978 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Furosemide_Kodati2017_reference&quot;,&quot;label&quot;:&quot;Kodati_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Kodati2017_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Hornik2025_reference&quot;,&quot;label&quot;:&quot;Hornik_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Hornik2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Knych2018_reference&quot;,&quot;label&quot;:&quot;Knych_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Knych2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Randell2026_reference&quot;,&quot;label&quot;:&quot;Randell_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Randell2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Tilstone1978_reference&quot;,&quot;label&quot;:&quot;Tilstone_1978_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Tilstone1978_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Furosemide_Min2025_reference&quot;,&quot;label&quot;:&quot;Min_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Min2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Miura2026_reference&quot;,&quot;label&quot;:&quot;Miura_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Miura2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Ravix2025_reference&quot;,&quot;label&quot;:&quot;Ravix_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Ravix2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Xia2026_reference&quot;,&quot;label&quot;:&quot;Xia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Xia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Yata2026_reference&quot;,&quot;label&quot;:&quot;Yata_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Yata2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_ma2015_reference&quot;,&quot;label&quot;:&quot;\u0160\u00edma_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_ma2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Neelands_1999_GABAR&quot;,&quot;label&quot;:&quot;Neelands_1999 \u00b7 GABAR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/pd_Neelands_1999_GABAR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Furosemide_Hornik2025_reference&quot;,&quot;label&quot;:&quot;Hornik_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Hornik2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Knych2018_reference&quot;,&quot;label&quot;:&quot;Knych_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Knych2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Kodati2017_reference&quot;,&quot;label&quot;:&quot;Kodati_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Kodati2017_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Furosemide_Randell2026_reference&quot;,&quot;label&quot;:&quot;Randell_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/Furosemide_Randell2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Neelands_1999_GABAR&quot;,&quot;label&quot;:&quot;Neelands_1999 \u00b7 GABAR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_furosemide/pd_Neelands_1999_GABAR.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # furosemide — `Furosemide_Tilstone1978_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> cross_check_disputed; x1_cross_check.
+> C8 unreachable/orphan compartment or unlinked metabolite.
 
-<div class="pk-model-meta" hidden drug="furosemide" model-id="Furosemide_Tilstone1978_reference" status="needs_review" stale="false" population="normal volunteers and patients with renal failure" measured-compound="furosemide" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="furosemide" model-id="Furosemide_Tilstone1978_reference" status="rejected" stale="false" population="normal volunteers and patients with renal failure" measured-compound="furosemide" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology and therapeutics 23(6):644–650 (1978).
@@ -21,17 +21,15 @@ Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
-**Availability:** Model and browser simulation available in **Models** and **Simulation**.
-
-<figure class="pk-models-diagram"><img src="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference.svg" alt="Furosemide_Tilstone1978_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
+**Parameters:** 5 extracted.  
+**Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_furosemide v1_furosemide v2_furosemide t1_2z_furosemide fab_furosemide q_furosemide kabs_furosemide"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_furosemide v1_furosemide v2_furosemide t1_2z_furosemide fab_furosemide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,14 +38,12 @@ Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology
 | volume of the peripheral compartment | V2 | 2.48 | L |
 | half-life | t1/2z | 0.8 | hr |
 | bioavailability of 500-mg tablets of furosemide | Fab | 43.4 | % |
-| Q | Q | 0.63 | L/h |
-| Ka (h−1) | kabs | 4.51 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.118). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.118). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,9 +53,9 @@ Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology
 
 ### Reviewer guidance
 
-**cross_check_disputed; x1_cross_check.**
+**C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — furosemide: CL 1.53 ml/min/kg, V1 2.61 L, V2 2.48 L, t1/2z 0.8 hr, Fab 43.4 %, Q 0.63 L/h, kabs 4.51 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — furosemide: CL 1.53 ml/min/kg, V1 2.61 L, V2 2.48 L, t1/2z 0.8 hr, Fab 43.4 %.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has furosemide, the second reading unknown; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -74,8 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | volume of the peripheral compartment | `Q64` · V2 | 2.48 | L | 0.00248 | m3 | l | exact (1) | Tilstone_1978:abstract |
 | half-life | `Q57` · t1/2z | 0.8 | hr | 2880 | s | h | llm (0.6) | Tilstone_1978:abstract |
 | bioavailability of 500-mg tablets of furosemide | `Q40` · Fab | 43.4 | % |  |  |  | llm_confirmed (0.6) | Tilstone_1978:abstract |
-| Q | `Q30` · Q | 0.63 | L/h | 1.75e-07 | m3/s | L/h | review_gapfill (0.7) | Ravix_2025:review |
-| Ka (h−1) | `Q49` · kabs | 4.51 | h−1 | 0.001253 | 1/s | 1/h | review_gapfill (0.7) | Miura_2026:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,17 +78,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['Tlag']
-
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'absorbed' — extend the ontology if this is a real PK parameter (source ['Tilstone_1978:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=furosemide
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q30 (Q) from Ravix_2025's review values (primary lacked it)
-- gap-filled Q49 (kabs) from Miura_2026's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Tilstone_1978_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -144,28 +133,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Tilstone_1978:abstract'] |
-| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Ravix_2025:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Miura_2026:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Tilstone_1978:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Tilstone_1978:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Tilstone_1978:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.53 | ['Tilstone_1978:abstract'] |
-| C8_topology | pass |  |  |  |
+| C8_topology | fail |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 6.43 L/h | ['Tilstone_1978:abstract'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 2.61 L | ['Tilstone_1978:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 2.48 L | ['Tilstone_1978:abstract'] |
-
-**Reviewer per-scenario checks:**
-
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=furosemide) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.118 (2 of 17 compared fields agree, 12 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.118 | cross-check contradicted by a second reader: verdict disputed; agreement 0.118 (2 of 17 compared fields agree, 12 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -177,76 +152,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_modelica.zip" download>Furosemide_Tilstone1978_reference_modelica.zip</a> <span class="pk-size">(4.5 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_fmi.zip" download>Furosemide_Tilstone1978_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_matlab.zip" download>Furosemide_Tilstone1978_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_matlab_simbio.zip" download>Furosemide_Tilstone1978_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_sbml.zip" download>Furosemide_Tilstone1978_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_cellml.zip" download>Furosemide_Tilstone1978_reference_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-</tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
-</div></div>
-
-## Model interface
-
-The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
-
-| direction | role | name | value | unit (SI) |
-|---|---|---|---|---|
-| input | compound | `MM` | 0.3307 | kg/mol |
-| input | dosing | `F` | 43.4 | 1 |
-| input | dosing | `Tlag` | 0 | s |
-| input | dosing | `adminCount` | 1 | 1 |
-| input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 4e-05 | kg |
-| input | model | `Cl` | 1.785e-06 | m3/s |
-| input | model | `VdPerKg` | 3.729e-05 | m3/kg |
-| input | model | `VdpPerKg` | 3.543e-05 | m3/kg |
-| input | model | `k12` | 1.75e-07 | m3/s |
-| input | model | `k21` | 1.75e-07 | m3/s |
-| input | model | `ka` | 0.001253 | 1/s |
-| input | subject | `weight` | 70 | kg |
-| output | concentration | `central.C` |  | kg/m3 |
-
-## Tested with
-
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
-- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
-- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
-
-## How to cite
-
-**Source paper** (the parameters are its): Tilstone WJ, Fine A. Furosemide kinetics in renal failure. Clinical pharmacology and therapeutics 23(6):644–650 (1978). [doi:10.1002/cpt1978236644](https://doi.org/10.1002/cpt1978236644)
-
-**This record:** Pharmacolibrary, model `Furosemide_Tilstone1978_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_furosemide/Furosemide_Tilstone1978_reference>
-
-```bibtex
-@misc{pharmacolibrary_FurosemideTilstone1978reference,
-  title  = {{Pharmacolibrary model Furosemide_Tilstone1978_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_furosemide/Furosemide_Tilstone1978_reference},
-  note   = {Parameters from doi:10.1002/cpt1978236644},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 40 mg, single dose, first-order absorption (ka 4.51 /h, F 43.4). _The paper's dose was not captured; the default is the WHO ATC DDD 40 mg oral (C03CA01) (defined daily dose)._
-
-<dbs-fmusim paramsurl="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_furosemide/Furosemide_Tilstone1978_reference/Furosemide_Tilstone1978_reference_sim_controls.json"></dbs-fmusim>
-
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Furosemide_Tilstone1978_reference_params.json` · controls `Furosemide_Tilstone1978_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfurosemide%5D%20Furosemide_Tilstone1978_reference&body=Drug%3A%20furosemide%0ARecord%3A%20Furosemide_Tilstone1978_reference%0APaper%3A%20Tilstone_1978%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_furosemide/Furosemide_Tilstone1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfurosemide%5D%20Furosemide_Tilstone1978_reference&amp;body=Drug%3A%20furosemide%0ARecord%3A%20Furosemide_Tilstone1978_reference%0APaper%3A%20Tilstone_1978%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_furosemide%2FFurosemide_Tilstone1978_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 18:19 UTC</sub>

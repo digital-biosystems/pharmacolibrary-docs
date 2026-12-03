@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D01A&quot;,&quot;href&quot;:&quot;atc/D01A.md&quot;},{&quot;label&quot;:&quot;fluconazole&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/&quot;},{&quot;label&quot;:&quot;Vuong_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluconazole_Matsuno2024_reference&quot;,&quot;label&quot;:&quot;Matsuno_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluconazole_Comisar2025_reference&quot;,&quot;label&quot;:&quot;Comisar_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Comisar2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluconazole_Matsuno2024_reference&quot;,&quot;label&quot;:&quot;Matsuno_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +23,13 @@ Vuong ML, Elkayal O, Van Daele R, Alffenaar JC, Stocker SL, Roberts JA et al. A 
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_crrt_fluconazole v1_fluconazole q_fluconazole v2_fluconazole cl_fluconazole kabs_fluconazole"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_crrt_fluconazole v1_fluconazole q_fluconazole v2_fluconazole cl_fluconazole"></div>
 
 | label | parameter | value | unit | RSE% |
 |---|---|---|---|---|
@@ -38,7 +38,6 @@ Vuong ML, Elkayal O, Van Daele R, Alffenaar JC, Stocker SL, Roberts JA et al. A 
 | Q (L/h) | Q | 13.5 | L/h | 32.8 |
 | Vp (L) | V2 | 8.66 | L | 32.9 |
 | total body Clearance (CLT) | CL | 1.18 | L/h |  |
-| ka | kabs | 3.86 | h−1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Vuong2026_reference/Fluconazole_Vuong2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +55,7 @@ Vuong ML, Elkayal O, Van Daele R, Alffenaar JC, Stocker SL, Roberts JA et al. A 
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Comisar_2025, Matsuno_2024) cannot stand in for this paper's evidence. Extracted — fluconazole: CL_CRRT 1.56 L/h, V1 38.7 L, Q 13.5 L/h, V2 8.66 L, CL 1.18 L/h, kabs 3.86 h−1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Matsuno_2024) cannot stand in for this paper's evidence. Extracted — fluconazole: CL_CRRT 1.56 L/h, V1 38.7 L, Q 13.5 L/h, V2 8.66 L, CL 1.18 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cloff-crrt: this record has none, the second reading 0.633; it also differs on 2 more fields. That field does not shape the model.
 
@@ -71,7 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q (L/h) | `Q30` · Q | 13.5 | L/h | 3.75e-06 | m3/s | l/h | 32.8 | exact (1) | tab_0:row7:col1 |
 | Vp (L) | `Q64` · V2 | 8.66 | L | 0.00866 | m3 | l | 32.9 | exact (1) | tab_0:row8:col1 |
 | total body Clearance (CLT) | `Q22` · CL | 1.18 | L/h | 3.278e-07 | m3/s | L/h |  | review_gapfill (0.7) | Matsuno_2024:review |
-| ka | `Q49` · kabs | 3.86 | h−1 | 0.001072 | 1/s | 1/h |  | review_gapfill (0.7) | Comisar_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -85,7 +83,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped duplicate Q357 ('CLoff-CRRT (L/h)', value '0.633') — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=fluconazole
 - gap-filled Q22 (CL) from Matsuno_2024's review values (primary lacked it)
-- gap-filled Q49 (kabs) from Comisar_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell tab_0:row2:col2 = '1.56 (1.25-1.87)'
@@ -137,7 +134,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Matsuno_2024:review'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['tab_0:row7:col1'] |
 | C5_dimension_Q357 | pass | [length] ** 3 / [time] |  | ['tab_0:row2:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Comisar_2025:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['tab_0:row5:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['tab_0:row8:col1'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.18 | ['Matsuno_2024:review'] |
@@ -177,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluconazole%5D%20Fluconazole_Vuong2026_reference&body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Vuong2026_reference%0APaper%3A%20Vuong_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fluconazole/Fluconazole_Vuong2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Vuong2026_reference&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Vuong2026_reference%0APaper%3A%20Vuong_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluconazole%2FFluconazole_Vuong2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:53 UTC</sub>

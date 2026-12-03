@@ -99,6 +99,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped unlinked row (NIL): 'SEV' — extend the ontology if this is a real PK parameter (source ['Hempel_2003_table_p3_1:row0:col9', 'Hempel_2003_table_p3_1:row2:col9', 'Hempel_2003_table_p3_1:row3:col9', 'Hempel_2003_table_p3_1:row4:col9', 'Hempel_2003_table_p3_1:row5:col9', 'Hempel_2003_table_p3_1:row6:col9', 'Hempel_2003_table_p3_1:row7:col9', 'Hempel_2003_table_p3_1:row8:col9', 'Hempel_2003_table_p3_1:row9:col9', 'Hempel_2003_table_p3_1:row10:col9', 'Hempel_2003_table_p3_1:row11:col9', 'Hempel_2003_table_p3_1:row12:col9', 'Hempel_2003_table_p3_1:row13:col9', 'Hempel_2003_table_p3_1:row14:col9'])
 - implicit units: 'SECL' — the LLM proposed 'mL/min/kg', whose dimension does not fit Q1; left unset
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=daunorubicin
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - transposed table Hempel_2003_table_p3_1: logical view retains original source coordinates
@@ -174,5 +176,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdaunorubicin%5D%20Daunorubicin_Hempel2003_reference&body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_Hempel2003_reference%0APaper%3A%20Hempel_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_daunorubicin/Daunorubicin_Hempel2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaunorubicin%5D%20Daunorubicin_Hempel2003_reference&amp;body=Drug%3A%20daunorubicin%0ARecord%3A%20Daunorubicin_Hempel2003_reference%0APaper%3A%20Hempel_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daunorubicin%2FDaunorubicin_Hempel2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 12:40 UTC</sub>

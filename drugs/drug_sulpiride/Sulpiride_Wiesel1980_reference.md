@@ -23,13 +23,13 @@ Wiesel FA, Alfredsson G, Ehrnebo M, Sedvall G. The pharmacokinetics of intraveno
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v_sulpiride cl_sulpiride t1_2z_sulpiride clr_sulpiride fe_sulpiride fab_sulpiride"></div>
+<div class="pk-prov-rows" hidden data-keys="v_sulpiride cl_sulpiride t1_2z_sulpiride clr_sulpiride fe_sulpiride fab_sulpiride kabs_sulpiride tlag_sulpiride"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,6 +39,8 @@ Wiesel FA, Alfredsson G, Ehrnebo M, Sedvall G. The pharmacokinetics of intraveno
 | mean renal clearance | CLR | 310 | ml/min |
 | recovery of unchanged drug in urine following oral administration | fe | 15 | % of the dose |
 | bioavailability determined from combined plasma and urine data | Fab | 27 |  |
+| Ka1,sul | kabs | 1.66 | h−1 |
+| Tlag | tlag | 1.5 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sulpiride/Sulpiride_Wiesel1980_reference/Sulpiride_Wiesel1980_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +58,7 @@ Wiesel FA, Alfredsson G, Ehrnebo M, Sedvall G. The pharmacokinetics of intraveno
 
 **The clearance plausibility check could not be computed.**
 
-The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — sulpiride: V 2.72 l/kg, CL 415 ml/min, t1/2z 5.3 h, CLR 310 ml/min, fe 15 % of the dose, Fab 27.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — sulpiride: V 2.72 l/kg, CL 415 ml/min, t1/2z 5.3 h, CLR 310 ml/min, fe 15 % of the dose, Fab 27, kabs 1.66 h−1, tlag 1.5 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of half-life of urinary excretion rates of unchanged sulpiride: this record has none, the second reading 7.15; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -72,6 +74,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | mean renal clearance | `Q26` · CLR | 310 | ml/min | 5.167e-06 | m3/s | ml/min | llm_confirmed (0.6) | Wiesel_1980:abstract, Wiesel_1980:abstract |
 | recovery of unchanged drug in urine following oral administration | `Q44` · fe | 15 | % of the dose | 0.15 |  | %·dose·of·the | llm (0.6) | Wiesel_1980:abstract |
 | bioavailability determined from combined plasma and urine data | `Q40` · Fab | 27 |  |  |  |  | llm_confirmed (0.6) | Wiesel_1980:abstract |
+| Ka1,sul | `Q49` · kabs | 1.66 | h−1 | 0.0004611 | 1/s | 1/h | review_gapfill (0.7) | Yao_2019:review |
+| Tlag | `Q83` · tlag | 1.5 | h | 5400 | s | h | review_gapfill (0.7) | Yao_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -88,6 +92,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Yao_2019's review values (primary lacked it)
+- gap-filled Q83 (tlag) from Yao_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Wiesel_1980_metadata.yaml (9 record(s)); values are summary statistics, not a fitted model
@@ -126,8 +134,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Wiesel_1980:abstract'] |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Wiesel_1980:abstract', 'Wiesel_1980:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Yao_2019:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Wiesel_1980:abstract'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Wiesel_1980:abstract'] |
+| C5_dimension_Q83 | pass | [time] |  | ['Yao_2019:review'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 415 | ['Wiesel_1980:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 24.9 L/h | ['Wiesel_1980:abstract'] |
@@ -164,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsulpiride%5D%20Sulpiride_Wiesel1980_reference&body=Drug%3A%20sulpiride%0ARecord%3A%20Sulpiride_Wiesel1980_reference%0APaper%3A%20Wiesel_1980%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sulpiride/Sulpiride_Wiesel1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsulpiride%5D%20Sulpiride_Wiesel1980_reference&amp;body=Drug%3A%20sulpiride%0ARecord%3A%20Sulpiride_Wiesel1980_reference%0APaper%3A%20Wiesel_1980%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sulpiride%2FSulpiride_Wiesel1980_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 06:44 UTC</sub>

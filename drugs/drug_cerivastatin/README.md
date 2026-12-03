@@ -26,7 +26,7 @@ Cerivastatin is a synthetic statin used to treat conditions such as arterioscler
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Mück_1997_reference](drugs/drug_cerivastatin/Cerivastatin_Mck1997_reference.md) | — | 1-compartment (no model) | 3 | Mück W et al., Absolute and relative bioavailability o…, International journal of cl… (1997) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Mück_1997_reference](drugs/drug_cerivastatin/Cerivastatin_Mck1997_reference.md) | — | 1-compartment (no model) | 2 | Mück W et al., Absolute and relative bioavailability o…, International journal of cl… (1997) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -53,13 +53,13 @@ Cerivastatin is a synthetic statin used to treat conditions such as arterioscler
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:29 | 17:28 | 1/0/0 | 0/0/0 | 0/0/1 | 411,659/15,723 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 2/9 | 12/2 | 0 |
+| 2026-10-07 11:29 | 17:28 | 0/1/0 | 0/0/0 | 0/0/1 | 411,659/15,723 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 2/9 | 12/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 168 matched, 104 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -151,5 +151,5 @@ _21 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcerivastatin%5D&body=Drug%3A%20cerivastatin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cerivastatin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcerivastatin%5D&amp;body=Drug%3A%20cerivastatin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cerivastatin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 11:19 UTC</sub>

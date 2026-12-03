@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D08A&quot;,&quot;href&quot;:&quot;atc/D08A.md&quot;},{&quot;label&quot;:&quot;iodine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Iodine_Samukawa2017_reference&quot;,&quot;label&quot;:&quot;Samukawa_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_iodine/Iodine_Samukawa2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # iodine
 
@@ -20,7 +19,6 @@ Iodine is an antiseptic and disinfectant used to treat skin conditions. It is ad
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kirchner_1994_reference](drugs/drug_iodine/Iodine_Kirchner1994_reference.md) | — | general linear (no model) | 0 | Kirchner G, Transport of iodine and cesium via the…, Health physics (1994) | [10.1097/00004032-199406000-00005](https://doi.org/10.1097/00004032-199406000-00005) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Samukawa_2017_reference](drugs/drug_iodine/Iodine_Samukawa2017_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Samukawa Y et al., Mechanism-Based Pharmacokinetic-Pharmac…, Biological & pharmaceutical… (2017) | [10.1248/bpb.b16-00998](https://doi.org/10.1248/bpb.b16-00998) |
 
 ## Pharmacodynamics (PD)
 
@@ -41,13 +39,13 @@ Iodine is an antiseptic and disinfectant used to treat skin conditions. It is ad
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:04 | 14:57 | 0/2/0 | 2/0/0 | 0/0/0 | 1,531,840/80,409 | einfracz / qwen3.8-27b | 89 | 14/80 | 81/8 | 0 |
+| 2026-10-07 22:04 | 14:57 | 0/1/0 | 2/0/0 | 0/0/0 | 1,531,840/80,409 | einfracz / qwen3.8-27b | 89 | 14/80 | 81/8 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3349 matched, 279 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -385,5 +383,5 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Biodine%5D&body=Drug%3A%20iodine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_iodine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Biodine%5D&amp;body=Drug%3A%20iodine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_iodine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 21:52 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L03A&quot;,&quot;href&quot;:&quot;atc/L03A.md&quot;},{&quot;label&quot;:&quot;oprelvekin&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/&quot;},{&quot;label&quot;:&quot;Kheifetz_2014 \u00b7 3_comp_pe_model&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_1_comp_pe_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_1_comp_pe_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_1_comp_pe_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_2_comp_ce_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_2_comp_ce_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_1_comp_pe_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_1_comp_pe_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_1_comp_pe_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oprelvekin_Kheifetz2014_2_comp_ce_model&quot;,&quot;label&quot;:&quot;Kheifetz_2014_2_comp_ce_model&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_2_comp_ce_model.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,15 +23,15 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 ## Model
 
-**Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
+**Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin v3_oprelvekin equation_variable_oprelvekin kabs_oprelvekin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_oprelvekin v1_oprelvekin q_oprelvekin v2_oprelvekin v3_oprelvekin equation_variable_oprelvekin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -41,7 +41,6 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 | V₂, l | V2 | 11.5 | l |
 | V₃, l | V3 | 4e080 | l |
 | b | equation variable | 0.025 |  |
-| ka (1/h) | kabs | 0.152 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +58,7 @@ Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inf
 
 **model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: k13, k31; t3_topology_template (+1 more).**
 
-Extracted — oprelvekin: CL 14.6 l·h⁻¹, V1 4.91 l, Q 0.465 l·h⁻¹, V2 11.5 l, V3 4e+80 l, kabs 0.152 1/h.
+Extracted — oprelvekin: CL 14.6 l·h⁻¹, V1 4.91 l, Q 0.465 l·h⁻¹, V2 11.5 l, V3 4e+80 l.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has 0.025, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -75,7 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | V₂, l | `Q64` · V2 | 11.5 | l | 0.0115 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row5:col13, Kheifetz_2014_table_p3_1:row5:col14 |
 | V₃, l | `Q77` · V3 | 4e080 | l | 4e+77 | m3 | l | exact (1) | Kheifetz_2014_table_p3_1:row7:col13 |
 | b | `Q900` · equation variable | 0.025 |  |  |  |  | llm (0.6) | Kheifetz_2014_table_p3_1:row9:col13, Kheifetz_2014_table_p3_1:row9:col14 |
-| ka (1/h) | `Q49` · kabs | 0.152 | 1/h | 4.222e-05 | 1/s | 1/h | review_gapfill (0.7) | Myzithras_2022:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -92,7 +90,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 - population split: '3 comp. pe model' subgroup of Kheifetz_2014 (paper reports 4 populations: 1 comp. pe model, 2 comp. ce model, 2 comp. pe model, 3 comp. pe model)
 - molar mass: none found for 'oprelvekin' — its concentrations stay mass-only
-- gap-filled Q49 (kabs) from Myzithras_2022's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -131,7 +128,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row2:col13', 'Kheifetz_2014_table_p3_1:row2:col14'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Kheifetz_2014_table_p3_1:row4:col13', 'Kheifetz_2014_table_p3_1:row4:col14'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Myzithras_2022:review'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row3:col13', 'Kheifetz_2014_table_p3_1:row3:col14'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row5:col13', 'Kheifetz_2014_table_p3_1:row5:col14'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['Kheifetz_2014_table_p3_1:row7:col13'] |
@@ -148,8 +144,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=oprelvekin) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.818 (9 of 11 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.818 | a second reader did not contradict the extraction |
 | T1_t_half_terminal | reference | skipped |  | 4.557 |  | the transcribed record carries no number for this value |
@@ -168,33 +164,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_modelica.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_fmi.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_fmi.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_matlab.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_matlab.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_matlab_simbio.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_sbml.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_sbml.zip</a> <span class="pk-size">(2.8 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model/Oprelvekin_Kheifetz2014_3_comp_pe_model_cellml.zip" download>Oprelvekin_Kheifetz2014_3_comp_pe_model_cellml.zip</a> <span class="pk-size">(3.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Kheifetz Y, Elishmereni M, Agur Z. Complex pattern of interleukin-11-induced inflammation revealed by mathematically modeling the dynamics of C-reactive protein. Journal of pharmacokinetics and pharmacodynamics 41(5):479–491 (2014). [doi:10.1007/s10928-014-9383-z](https://doi.org/10.1007/s10928-014-9383-z)
-
-**This record:** Pharmacolibrary, model `Oprelvekin_Kheifetz2014_3_comp_pe_model`. <https://pharmacolibrary.github.io/#/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model>
-
-```bibtex
-@misc{pharmacolibrary_OprelvekinKheifetz20143comppemodel,
-  title  = {{Pharmacolibrary model Oprelvekin_Kheifetz2014_3_comp_pe_model}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model},
-  note   = {Parameters from doi:10.1007/s10928-014-9383-z},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -203,5 +181,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boprelvekin%5D%20Oprelvekin_Kheifetz2014_3_comp_pe_model&body=Drug%3A%20oprelvekin%0ARecord%3A%20Oprelvekin_Kheifetz2014_3_comp_pe_model%0APaper%3A%20Kheifetz_2014%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oprelvekin/Oprelvekin_Kheifetz2014_3_comp_pe_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boprelvekin%5D%20Oprelvekin_Kheifetz2014_3_comp_pe_model&amp;body=Drug%3A%20oprelvekin%0ARecord%3A%20Oprelvekin_Kheifetz2014_3_comp_pe_model%0APaper%3A%20Kheifetz_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oprelvekin%2FOprelvekin_Kheifetz2014_3_comp_pe_model%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 23:05 UTC</sub>

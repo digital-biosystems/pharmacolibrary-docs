@@ -139,7 +139,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'] |
 | C5_unit_missing_Q23 | fail | [length] ** 3 / [time] | males | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.65 | ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.38 | ['bcp12951-tbl-0002:row4:col3', 'bcp12951-tbl-0002:row4:col4', 'bcp12951-tbl-0002:row4:col5', 'bcp12951-tbl-0002:row4:col6', 'bcp12951-tbl-0002:row4:col7'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 3.65 L/h | ['bcp12951-tbl-0002:row3:col3', 'bcp12951-tbl-0002:row3:col4', 'bcp12951-tbl-0002:row3:col5', 'bcp12951-tbl-0002:row3:col6', 'bcp12951-tbl-0002:row3:col7'] |
 
@@ -174,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btopiramate%5D%20Topiramate_Majid2016_reference&body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Majid2016_reference%0APaper%3A%20Majid_2016%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_topiramate/Topiramate_Majid2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btopiramate%5D%20Topiramate_Majid2016_reference&amp;body=Drug%3A%20topiramate%0ARecord%3A%20Topiramate_Majid2016_reference%0APaper%3A%20Majid_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_topiramate%2FTopiramate_Majid2016_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-09-26 10:41 UTC</sub>

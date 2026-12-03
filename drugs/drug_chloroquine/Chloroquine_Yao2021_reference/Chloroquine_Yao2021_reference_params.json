@@ -4,7 +4,7 @@
  "molar_masses": {
   "central.C": 0.319872
  },
- "note": "Values for the shared PK_1C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
  "observables": [
   "central.C"
  ],
@@ -29,20 +29,23 @@
   "F": 1.0,
   "MM": 0.319872,
   "Tlag": 536.4,
-  "VdPerKg": 0.0022285714285714287,
+  "VdPerKg": 0.05185714285714286,
+  "VdpPerKg": 0.07314285714285715,
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.0005,
+  "k12": 1.6305555555555556e-05,
+  "k21": 1.6305555555555556e-05,
   "ka": 0.00015527777777777778,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 10935.62459342811
+  "central.C": 21989.57915831663
  },
  "reference_peaks": {
-  "central.C": 0.001768080689939681
+  "central.C": 0.0001191404649888676
  },
  "stop_time": 86400.0,
- "template": "PK_1C_enteral",
- "template_fmu": "PK_1C_enteral.fmu"
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
 }

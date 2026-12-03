@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> This paper's disposition core is incomplete.
+> Only clearance was extracted — no volume.
 
 <div class="pk-model-meta" hidden drug="mosunetuzumab" model-id="Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan" status="needs_review" stale="false" population="Chinese patients with relapsed or refractory follicular lymphoma" measured-compound="mosunetuzumab" parameterization="mechanistic" topology="1C"></div>
 
@@ -24,13 +24,13 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_mosunetuzumab tmax_mosunetuzumab cmax_mosunetuzumab auct_mosunetuzumab cl_mosunetuzumab"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_mosunetuzumab tmax_mosunetuzumab cmax_mosunetuzumab auct_mosunetuzumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -38,7 +38,6 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 | Tmax (day) | tmax | 86 | day |
 | Cmax (μg/mL) | Cmax | 86 | μg/mL |
 | AUC0–42 (day·μg/mL) | AUCt | 81 | day·μg/mL |
-| linear CL estimate | CL | 0.725 | L/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mosunetuzumab/Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan/Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,9 +53,9 @@ Li J, Liao MZ, Wilkins J, Penuel E, Wang B, Vadhavkar S et al. Ethnic Sensitivit
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**Only clearance was extracted — no volume.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Jamois_2025) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — mosunetuzumab: t1/2z 81 day, tmax 86 day, Cmax 86 μg/mL, AUCt 81 day·μg/mL, CL 0.725 L/day.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Cmax and AUCt), so that value has no SI equivalent. Extracted — mosunetuzumab: t1/2z 81 day, tmax 86 day, Cmax 86 μg/mL, AUCt 81 day·μg/mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of linear cl estimate: this record has 0.725, the second reading none. That field does not shape the model.
 
@@ -70,7 +69,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Tmax (day) | `Q56` · tmax | 86 | day | 7.43e+06 | s | d | exact (1) | Li_2025_table_2:row2:col5 |
 | Cmax (μg/mL) | `Q32` · Cmax | 86 | μg/mL |  |  | µg/ml | exact (1) | Li_2025_table_2:row3:col5 |
 | AUC0–42 (day·μg/mL) | `Q19` · AUCt | 81 | day·μg/mL |  |  | (d·µg)/ml | llm (0.6) | Li_2025_table_2:row4:col5 |
-| linear CL estimate | `Q22` · CL | 0.725 | L/day | 8.391e-09 | m3/s | L/h | review_gapfill (0.7) | Jamois_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,7 +81,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=mosunetuzumab
 - population split: 'global study go29781 group b dose expansion cohort patients with r/r fl (n = 90)' subgroup of Li_2025 (paper reports 3 populations: china study yo43555 (n = 17), global study go29781 group b dose expansion cohort patients with r/r fl (n = 90), mean)
 - molar mass: none found for 'mosunetuzumab' — its concentrations stay mass-only
-- gap-filled Q22 (CL) from Jamois_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -138,13 +135,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q19 | pass | [time] * [mass] / [length] ** 3 |  | ['Li_2025_table_2:row4:col5'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Jamois_2025:review'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Li_2025_table_2:row3:col5'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Li_2025_table_2:row2:col5'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Li_2025_table_2:row1:col5'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.725 | ['Jamois_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0302 L/h | ['Jamois_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -177,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmosunetuzumab%5D%20Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan&body=Drug%3A%20mosunetuzumab%0ARecord%3A%20Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan%0APaper%3A%20Li_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mosunetuzumab/Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmosunetuzumab%5D%20Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan&amp;body=Drug%3A%20mosunetuzumab%0ARecord%3A%20Mosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mosunetuzumab%2FMosunetuzumab_Li2025_global_study_go29781_group_b_dose_expan%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:11 UTC</sub>

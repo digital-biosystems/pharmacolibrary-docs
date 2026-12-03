@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J01C&quot;,&quot;href&quot;:&quot;atc/J01C.md&quot;},{&quot;label&quot;:&quot;ticarcillin&quot;,&quot;href&quot;:&quot;drugs/drug_ticarcillin/&quot;},{&quot;label&quot;:&quot;H\u00f6ffken_1985 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ticarcillin_Economou2019_reference&quot;,&quot;label&quot;:&quot;Economou_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ticarcillin/Ticarcillin_Economou2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,19 +22,18 @@ Höffken G, Tetzel H, Koeppe P, Lode H. Pharmacokinetics and serum bactericidal 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_ticarcillin cl_ticarcillin kabs_ticarcillin"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_ticarcillin cl_ticarcillin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | T 1/2 beta | t1/2β | 74.8 | min |
 | total clearance | CL | 158 | ml/min |
-| absorption rate constant (K a) | kabs | 0.781 | hour−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ticarcillin/Ticarcillin_Hffken1985_reference/Ticarcillin_Hffken1985_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +51,7 @@ Höffken G, Tetzel H, Koeppe P, Lode H. Pharmacokinetics and serum bactericidal 
 
 **Only clearance was extracted — no volume; the clearance plausibility check could not be computed.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — ticarcillin: t1/2β 74.8 min, CL 158 ml/min, kabs 0.781 hour−1.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — ticarcillin: t1/2β 74.8 min, CL 158 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading not captured → not captured (none); it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 |---|---|---|---|---|---|---|---|---|
 | T 1/2 beta | `Q60` · t1/2β | 74.8 | min | 4488 | s | min | llm_corrected (0.6) | Höffken_1985:abstract, Höffken_1985:abstract |
 | total clearance | `Q22` · CL | 158 | ml/min | 2.633e-06 | m3/s | ml/min | exact (1) | Höffken_1985:abstract, Höffken_1985:abstract |
-| absorption rate constant (K a) | `Q49` · kabs | 0.781 | hour−1 | 0.0002169 | 1/s | 1/h | review_gapfill (0.7) | Schouwenburg_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,7 +76,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Schouwenburg_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Höffken_1985_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
@@ -116,7 +112,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Höffken_1985:abstract', 'Höffken_1985:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Schouwenburg_2025:review'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Höffken_1985:abstract', 'Höffken_1985:abstract'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 158 | ['Höffken_1985:abstract', 'Höffken_1985:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -153,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bticarcillin%5D%20Ticarcillin_Hffken1985_reference&body=Drug%3A%20ticarcillin%0ARecord%3A%20Ticarcillin_Hffken1985_reference%0APaper%3A%20H%C3%B6ffken_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ticarcillin/Ticarcillin_Hffken1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticarcillin%5D%20Ticarcillin_Hffken1985_reference&amp;body=Drug%3A%20ticarcillin%0ARecord%3A%20Ticarcillin_Hffken1985_reference%0APaper%3A%20H%C3%B6ffken_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticarcillin%2FTicarcillin_Hffken1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:03 UTC</sub>

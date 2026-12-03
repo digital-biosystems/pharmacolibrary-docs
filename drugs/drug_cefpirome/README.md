@@ -22,19 +22,12 @@ Cefpirome is a fourth-generation cephalosporin antibiotic used to treat infectio
 |---|---|---|---|---|---|---|
 | cefpirome | parent | 514.577 | C22H22N6O5S2 | DrugBank | — | Malerczyk_1987, Rajput_2008 |
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Malerczyk_1987 · V ·/kg</text><circle cx="212.6" cy="30.0" r="4" fill="#ef6c00"><title>Malerczyk_1987 · V ·/kg: 11.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rajput_2008 · V ·/kg</text><circle cx="442.1" cy="46.0" r="4" fill="#ef6c00"><title>Rajput_2008 · V ·/kg: 52.5 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — clearance/elimination from this paper; review-gap-fill…</sub> | [Malerczyk_1987_reference](drugs/drug_cefpirome/Cefpirome_Malerczyk1987_reference.md) | — | 1-compartment (no model) | 2 | Malerczyk V et al., Single and multiple dose pharmacokineti…, Infection (1987) | [10.1007/BF01646053](https://doi.org/10.1007/BF01646053) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Malerczyk_1987_reference](drugs/drug_cefpirome/Cefpirome_Malerczyk1987_reference.md) | — | 1-compartment (no model) | 1 | Malerczyk V et al., Single and multiple dose pharmacokineti…, Infection (1987) | [10.1007/BF01646053](https://doi.org/10.1007/BF01646053) |
 | <span class="pk-rf" hidden data-species="cattle" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88, Q22 — no SI value to build from</sub> | [Rajput_2008_reference](drugs/drug_cefpirome/Cefpirome_Rajput2008_reference.md) | — | 1-compartment (no model) | 4 | Rajput N et al., Influence of experimentally induced fev…, Environmental toxicology an… (2008) | [10.1016/j.etap.2008.06.003](https://doi.org/10.1016/j.etap.2008.06.003) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Haseeb_2022_reference](drugs/drug_cefpirome/Cefpirome_Haseeb2022_reference.md) | — | 2-compartment (no model) | 3 | Haseeb A et al., Dose optimization of β-lactams antibiot…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.964005](https://doi.org/10.3389/fphar.2022.964005) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Nakayama_1992_reference](drugs/drug_cefpirome/Cefpirome_Nakayama1992_reference.md) | — | 1-compartment (no model) | 0 | Nakayama I et al., Single- and multiple-dose pharmacokinet…, Journal of clinical pharmac… (1992) | [10.1002/j.1552-4604.1992.tb03834.x](https://doi.org/10.1002/j.1552-4604.1992.tb03834.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ogata_1991_reference](drugs/drug_cefpirome/Cefpirome_Ogata1991_reference.md) | — | 1-compartment (no model) | 0 | Ogata Y et al., [Pharmacokinetics of cefpirome (CPR) in…, Kansenshogaku zasshi. The J… (1991) | [10.11150/kansenshogakuzasshi1970.65.1514](https://doi.org/10.11150/kansenshogakuzasshi1970.65.1514) |
 
@@ -50,13 +43,13 @@ Cefpirome is a fourth-generation cephalosporin antibiotic used to treat infectio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:10 | 6:22 | 2/3/0 | 0/0/0 | 0/0/0 | 207,422/11,835 | einfracz / qwen3.8-27b | 7 | 2/3 | 7/0 | 0 |
+| 2026-10-07 11:10 | 6:22 | 2/2/0 | 0/0/0 | 0/0/0 | 207,422/11,835 | einfracz / qwen3.8-27b | 7 | 2/3 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 54 matched, 46 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -104,5 +97,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefpirome%5D&body=Drug%3A%20cefpirome%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefpirome/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefpirome%5D&amp;body=Drug%3A%20cefpirome%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefpirome%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 11:07 UTC</sub>

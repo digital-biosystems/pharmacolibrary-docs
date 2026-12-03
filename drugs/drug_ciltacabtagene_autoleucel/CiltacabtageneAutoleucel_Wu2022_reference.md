@@ -113,6 +113,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - molar mass: no plausible PubChem entry for 'CAR transgene' ('chimeric antigen receptor transgene') — left in mass units
 - molar mass: none found for 'ciltacabtagene_autoleucel' — its concentrations stay mass-only
 - molar mass: none found for 'CAR transgene' — its concentrations stay mass-only
+- review gap-fill skipped: this record measures 'CAR transgene', not ciltacabtagene_autoleucel — the review values are the parent's
 
 **Extraction notes:**
 - table Wu_2022_table_3: competing_summary_estimates
@@ -191,5 +192,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bciltacabtagene_autoleucel%5D%20CiltacabtageneAutoleucel_Wu2022_reference&body=Drug%3A%20ciltacabtagene_autoleucel%0ARecord%3A%20CiltacabtageneAutoleucel_Wu2022_reference%0APaper%3A%20Wu_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ciltacabtagene_autoleucel/CiltacabtageneAutoleucel_Wu2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciltacabtagene_autoleucel%5D%20CiltacabtageneAutoleucel_Wu2022_reference&amp;body=Drug%3A%20ciltacabtagene_autoleucel%0ARecord%3A%20CiltacabtageneAutoleucel_Wu2022_reference%0APaper%3A%20Wu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciltacabtagene_autoleucel%2FCiltacabtageneAutoleucel_Wu2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 11:03 UTC</sub>

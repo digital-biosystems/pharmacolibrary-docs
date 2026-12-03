@@ -83,6 +83,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - dropped unlinked row (NIL): 'dCLdCrCL' — extend the ontology if this is a real PK parameter (source ['T6:row4:col1', 'T6:row4:col2', 'T6:row4:col3', 'T6:row4:col4', 'Chen_2025_table_5:row3:col1', 'Chen_2025_table_5:row3:col2', 'Chen_2025_table_5:row3:col3', 'Chen_2025_table_5:row3:col4'])
 - implicit units: 'dCLdCRRT' → L/h (from the paper text: "The caption for Table 3 states: 'CL, clearance (L/h)'. Since dCLdCRRT is a component of the total clearance (CL) for SMX")
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trimethoprim
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - companion parameter table 5 transcribed (28 record(s))
@@ -159,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrimethoprim%5D%20Trimethoprim_Chen2025_reference&body=Drug%3A%20trimethoprim%0ARecord%3A%20Trimethoprim_Chen2025_reference%0APaper%3A%20Chen_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trimethoprim/Trimethoprim_Chen2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrimethoprim%5D%20Trimethoprim_Chen2025_reference&amp;body=Drug%3A%20trimethoprim%0ARecord%3A%20Trimethoprim_Chen2025_reference%0APaper%3A%20Chen_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trimethoprim%2FTrimethoprim_Chen2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:15 UTC</sub>

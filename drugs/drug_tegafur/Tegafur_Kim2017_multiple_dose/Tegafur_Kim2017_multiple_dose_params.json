@@ -33,16 +33,16 @@
   "adminCount": 1.0,
   "adminDuration": 600.0,
   "adminMass": 0.00035,
-  "ka": 2.2222222222222223e-05,
+  "ka": 0.0001388888888888889,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 26689.6122584463
+  "central.C": 11004.63918149042
  },
  "reference_peaks": {
-  "central.C": 0.002064825459574233
+  "central.C": 0.005280902847872481
  },
- "stop_time": 259200.0,
+ "stop_time": 86400.0,
  "template": "PK_1C_enteral",
  "template_fmu": "PK_1C_enteral.fmu"
 }

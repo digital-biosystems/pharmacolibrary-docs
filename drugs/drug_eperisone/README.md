@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M03B&quot;,&quot;href&quot;:&quot;atc/M03B.md&quot;},{&quot;label&quot;:&quot;eperisone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Eperisone_Kang2021_reference&quot;,&quot;label&quot;:&quot;Kang_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_eperisone/Eperisone_Kang2021_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 # eperisone
 
@@ -23,15 +22,9 @@ Eperisone is a centrally acting muscle relaxant used to treat skeletal muscle sp
 |---|---|---|---|---|---|---|
 | eperisone | parent | 259.387 | C17H25NO | DrugBank | [3236](https://pubchem.ncbi.nlm.nih.gov/compound/3236) | Baek_2021 |
 
-## Start here
-
-> **Kang_2021_reference** — <span class="pk-badge pk-badge--blue">Simulated</span> review reference. [Run it in the simulator](drugs/drug_eperisone/Eperisone_Kang2021_reference.md?tab=Simulation) · [record](drugs/drug_eperisone/Eperisone_Kang2021_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kang_2021 · CL</text><circle cx="190.0" cy="30.0" r="4" fill="#78909c"><title>Kang_2021 · CL: 10 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Baek_2021 · CL/F</text><circle cx="397.8" cy="46.0" r="4" fill="#ef6c00"><title>Baek_2021 · CL/F: 39.24 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Kang_2021 · V</text><circle cx="434.6" cy="30.0" r="4" fill="#78909c"><title>Kang_2021 · V: 50 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Baek_2021 · V/F</text><circle cx="397.8" cy="46.0" r="4" fill="#ef6c00"><title>Baek_2021 · V/F: 39.24 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Baek_2021 · V1/F</text><circle cx="517.4" cy="62.0" r="4" fill="#ef6c00"><title>Baek_2021 · V1/F: 86.2 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Baek_2021 · V/F</text><circle cx="397.8" cy="30.0" r="4" fill="#ef6c00"><title>Baek_2021 · V/F: 39.24 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Baek_2021 · V1/F</text><circle cx="517.4" cy="46.0" r="4" fill="#ef6c00"><title>Baek_2021 · V1/F: 86.2 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,7 +32,6 @@ Eperisone is a centrally acting muscle relaxant used to treat skeletal muscle sp
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Kang_2021_reference](drugs/drug_eperisone/Eperisone_Kang2021_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Kang WH et al., Population Pharmacokinetic Method to Pr…, Pharmaceuticals (Basel, Swi… (2021) | [10.3390/ph14020114](https://doi.org/10.3390/ph14020114) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: the record is a 2C model but reports no peripheral parameter…</sub> | [Baek_2021_reference](drugs/drug_eperisone/Eperisone_Baek2021_reference.md) | held back | 1-compartment, oral | 5 | Baek IH et al., Pharmacokinetics of eperisone following…, Biopharmaceutics & drug dis… (2021) | [10.1002/bdd.2264](https://doi.org/10.1002/bdd.2264) |
 
 <details class="legend">
@@ -54,13 +46,13 @@ Eperisone is a centrally acting muscle relaxant used to treat skeletal muscle sp
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:49 | 0:33 | 2/0/0 | 0/0/0 | 0/0/0 | 69,482/5,449 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
+| 2026-10-07 02:49 | 0:33 | 1/0/0 | 0/0/0 | 0/0/0 | 69,482/5,449 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 8 matched, 8 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -83,5 +75,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Beperisone%5D&body=Drug%3A%20eperisone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_eperisone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beperisone%5D&amp;body=Drug%3A%20eperisone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eperisone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 02:49 UTC</sub>

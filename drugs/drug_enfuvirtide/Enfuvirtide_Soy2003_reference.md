@@ -1,15 +1,13 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;enfuvirtide&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/&quot;},{&quot;label&quot;:&quot;Soy_2003 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Enfuvirtide_Soy2003_reference&quot;,&quot;label&quot;:&quot;Soy_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Enfuvirtide_Wang2019_reference&quot;,&quot;label&quot;:&quot;Wang_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Wang2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Enfuvirtide_Soy2003_reference&quot;,&quot;label&quot;:&quot;Soy_2003_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:true}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # enfuvirtide — `Enfuvirtide_Soy2003_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations.
-
-<div class="pk-model-meta" hidden drug="enfuvirtide" model-id="Enfuvirtide_Soy2003_reference" status="needs_review" stale="false" population="pediatric patients with human immunodeficiency virus" measured-compound="enfuvirtide" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="enfuvirtide" model-id="Enfuvirtide_Soy2003_reference" status="simulated" stale="false" population="pediatric patients with human immunodeficiency virus" measured-compound="enfuvirtide" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Soy D, Aweeka FT, Church JA, Cunningham CK, Palumbo P, Kosel BW et al. Population pharmacokinetics of enfuvirtide in pediatric patients with human immunodeficiency virus: searching for exposure-response relationships. Clinical pharmacology and therapeutics 74(6):569–580 (2003).
@@ -21,29 +19,26 @@ Soy D, Aweeka FT, Church JA, Cunningham CK, Palumbo P, Kosel BW et al. Populatio
 
 ## Model
 
-**Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference.svg" alt="Enfuvirtide_Soy2003_reference diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
-
-<div class="pk-prov-rows" hidden data-keys="cl_enfuvirtide v_enfuvirtide kabs_enfuvirtide"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_enfuvirtide v_enfuvirtide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL | CL | 1.42 | L/h |
 | V | V | 5.67 | L |
-| KA | kabs | 0.455 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,13 +48,13 @@ Soy D, Aweeka FT, Church JA, Cunningham CK, Palumbo P, Kosel BW et al. Populatio
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations.**
+**Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
 
-These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — enfuvirtide: CL 1.42 L/h, V 5.67 L, kabs 0.455 h−1.
+Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 0.455, the second reading none. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -67,7 +62,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | CL | `Q22` · CL | 1.42 | L/h | 3.944e-07 | m3/s | l/h | exact (1) | Soy_2003:abstract |
 | V | `Q61` · V | 5.67 | L | 0.00567 | m3 | l | exact (1) | Soy_2003:abstract |
-| KA | `Q49` · kabs | 0.455 | h−1 | 0.0001264 | 1/s | 1/h | review_gapfill (0.7) | Brochot_2015:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -76,16 +70,12 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Departures & gaps
 
-**Deviations:**
-- `defaulted_parameters`: ['F', 'Tlag']
-
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'mean body weight' — extend the ontology if this is a real PK parameter (source ['Soy_2003:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=enfuvirtide
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Brochot_2015's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Soy_2003_metadata.yaml (3 record(s)); values are summary statistics, not a fitted model
@@ -121,7 +111,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Soy_2003:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Brochot_2015:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Soy_2003:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.42 | ['Soy_2003:abstract'] |
 | C8_topology | pass |  |  |  |
@@ -135,9 +124,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable | pass | C_central (measured=enfuvirtide) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
 | X1_cross_check | pass |  | verdict partial; agreement 0.857 (6 of 7 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.857 | a second reader did not contradict the extraction |
 
 <details class="legend">
@@ -154,15 +143,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_modelica.zip" download>Enfuvirtide_Soy2003_reference_modelica.zip</a> <span class="pk-size">(4.4 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_fmi.zip" download>Enfuvirtide_Soy2003_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span><br><a href="models/fmu/PK_1C_enteral.fmu" download>PK_1C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_matlab.zip" download>Enfuvirtide_Soy2003_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_matlab_simbio.zip" download>Enfuvirtide_Soy2003_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_sbml.zip" download>Enfuvirtide_Soy2003_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_cellml.zip" download>Enfuvirtide_Soy2003_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_modelica.zip" download>Enfuvirtide_Soy2003_reference_modelica.zip</a> <span class="pk-size">(3.9 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_fmi.zip" download>Enfuvirtide_Soy2003_reference_fmi.zip</a> <span class="pk-size">(4.1 kB)</span><br><a href="models/fmu/PK_1C.fmu" download>PK_1C.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_matlab.zip" download>Enfuvirtide_Soy2003_reference_matlab.zip</a> <span class="pk-size">(4.0 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_matlab_simbio.zip" download>Enfuvirtide_Soy2003_reference_matlab_simbio.zip</a> <span class="pk-size">(3.0 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_sbml.zip" download>Enfuvirtide_Soy2003_reference_sbml.zip</a> <span class="pk-size">(2.6 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_cellml.zip" download>Enfuvirtide_Soy2003_reference_cellml.zip</a> <span class="pk-size">(3.3 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
 </tbody></table>
 <p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_1C.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 <p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
 </div></div>
 
@@ -173,20 +162,18 @@ The parameters this record sets on the template, in the template's SI units, and
 | direction | role | name | value | unit (SI) |
 |---|---|---|---|---|
 | input | compound | `MM` | 4.492 | kg/mol |
-| input | dosing | `F` | 0.9 | 1 |
-| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `F` | 1 | 1 |
 | input | dosing | `adminCount` | 1 | 1 |
 | input | dosing | `adminDuration` | 600 | s |
-| input | dosing | `adminMass` | 0.0001 | kg |
+| input | dosing | `adminMass` | 0.00018 | kg |
 | input | model | `Cl` | 3.944e-07 | m3/s |
 | input | model | `VdPerKg` | 8.1e-05 | m3/kg |
-| input | model | `ka` | 0.0001264 | 1/s |
 | input | subject | `weight` | 70 | kg |
 | output | concentration | `central.C` |  | kg/m3 |
 
 ## Tested with
 
-- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_1C`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
 - Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
 - No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
 
@@ -209,14 +196,14 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 100 mg, single dose, first-order absorption (ka 0.455 /h, F 0.9). _The paper's dose was not captured; the simulator's default is used._
+**Administration: intravenous** — 180 mg infusion over 10 min, single dose. _The paper's dose was not captured; the default is the WHO ATC DDD 180 mg parenteral (J05AX07) (defined daily dose)._
 
-<dbs-fmusim paramsurl="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_sim_controls.json"></dbs-fmusim>
+<dbs-fmusim paramsurl="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_params.json" metaurl="assets/fmu/PK_1C.vr.json" wasmurl="assets/fmu/PK_1C.js" controlsurl="drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference/Enfuvirtide_Soy2003_reference_sim_controls.json"></dbs-fmusim>
 
-<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C_enteral` · parameters `Enfuvirtide_Soy2003_reference_params.json` · controls `Enfuvirtide_Soy2003_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_1C` · parameters `Enfuvirtide_Soy2003_reference_params.json` · controls `Enfuvirtide_Soy2003_reference_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Benfuvirtide%5D%20Enfuvirtide_Soy2003_reference&body=Drug%3A%20enfuvirtide%0ARecord%3A%20Enfuvirtide_Soy2003_reference%0APaper%3A%20Soy_2003%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_enfuvirtide/Enfuvirtide_Soy2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benfuvirtide%5D%20Enfuvirtide_Soy2003_reference&amp;body=Drug%3A%20enfuvirtide%0ARecord%3A%20Enfuvirtide_Soy2003_reference%0APaper%3A%20Soy_2003%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enfuvirtide%2FEnfuvirtide_Soy2003_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 13:32 UTC</sub>

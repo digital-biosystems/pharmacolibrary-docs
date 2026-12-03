@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C02C&quot;,&quot;href&quot;:&quot;atc/C02C.md&quot;},{&quot;label&quot;:&quot;doxazosin&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/&quot;},{&quot;label&quot;:&quot;Donnelly_1989_2 \u00b7 6_weeks_keq&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxazosin_Kaye1986_man&quot;,&quot;label&quot;:&quot;Kaye_1986_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_man.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Kaye1986_rat&quot;,&quot;label&quot;:&quot;Kaye_1986_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_rat.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Young1988_reference&quot;,&quot;label&quot;:&quot;Young_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Young1988_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_unknown2023_reference&quot;,&quot;label&quot;:&quot;unknown_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_unknown2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vincent_1983_SBP&quot;,&quot;label&quot;:&quot;Vincent_1983 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Vincent_1983_SBP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Meredith_1988_SBP&quot;,&quot;label&quot;:&quot;Meredith_1988 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Meredith_1988_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Reid_1990_SBP&quot;,&quot;label&quot;:&quot;Reid_1990 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Reid_1990_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Doxazosin_Kaye1986_man&quot;,&quot;label&quot;:&quot;Kaye_1986_man&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_man.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Kaye1986_rat&quot;,&quot;label&quot;:&quot;Kaye_1986_rat&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Kaye1986_rat.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Doxazosin_Young1988_reference&quot;,&quot;label&quot;:&quot;Young_1988_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/Doxazosin_Young1988_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Vincent_1983_SBP&quot;,&quot;label&quot;:&quot;Vincent_1983 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Vincent_1983_SBP.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Meredith_1988_SBP&quot;,&quot;label&quot;:&quot;Meredith_1988 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Meredith_1988_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Reid_1990_SBP&quot;,&quot;label&quot;:&quot;Reid_1990 \u00b7 SBP&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_doxazosin/pd_Reid_1990_SBP.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 
 **Structure:** retention function; no model was built for this record.  
 **Parameterization:** CLnorm/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="1_doxazosin clnorm_f_doxazosin a1_doxazosin equation_variable_doxazosin v_f_doxazosin kabs_doxazosin"></div>
+<div class="pk-prov-rows" hidden data-keys="1_doxazosin clnorm_f_doxazosin a1_doxazosin equation_variable_doxazosin v_f_doxazosin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 | 7 | A1 | 0.5 | h⁻¹ |
 | 9 | equation variable | 1.0 | h⁻¹ |
 | apparent volume of distribution | V/F | 25.0 | L/kg |
-| ka | kabs | 0.077 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_doxazosin/Doxazosin_Donnelly1989v2_6_weeks_keq/Doxazosin_Donnelly1989v2_6_weeks_keq_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Donnelly R, Elliott HL, Meredith PA, Reid JL. Concentration-effect relationships
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q355 unit h⁻¹ (1 / [time]) vs [length] ** 3 / [time].**
 
-A reported unit could not be converted (CLnorm/F, A1 and equation variable), so that value has no SI equivalent. Extracted — doxazosin: λ1 2.3 h⁻¹, CLnorm/F 6 h⁻¹, A1 0.5 h⁻¹, V/F 25 L/kg, kabs 0.077 h-1.
+A reported unit could not be converted (CLnorm/F, A1 and equation variable), so that value has no SI equivalent. Extracted — doxazosin: λ1 2.3 h⁻¹, CLnorm/F 6 h⁻¹, A1 0.5 h⁻¹, V/F 25 L/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -73,7 +72,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 | 7 | `Q415` · A1 | 0.5 | h⁻¹ |  |  | 1/h | llm (0.6) | Donnelly_1989_2_table_4:row7:col6, Donnelly_1989_2_table_4:row19:col6 |
 | 9 | `Q900` · equation variable | 1.0 | h⁻¹ |  |  | 1/h | llm (0.6) | Donnelly_1989_2_table_4:row9:col6, Donnelly_1989_2_table_4:row21:col6 |
 | apparent volume of distribution | `Q76` · V/F | 25.0 | L/kg | 1.75 | m3 | L | review_gapfill (0.7) | Chrisp_1990:review |
-| ka | `Q49` · kabs | 0.077 | h-1 | 2.139e-05 | 1/s | 1/h | review_gapfill (0.7) | unknown_2023:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,7 +98,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 - gap-filled Q76 (V/F) from Chrisp_1990's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is RETENTION (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is RETENTION (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from unknown_2023's review values (primary lacked it)
 
 **Extraction notes:**
 - companion parameter table 3 transcribed (12 record(s))
@@ -142,7 +139,6 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q355 | fail | [length] ** 3 / [time] | h⁻¹ (1 / [time]) | ['Donnelly_1989_2_table_4:row5:col6', 'Donnelly_1989_2_table_4:row17:col6'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['unknown_2023:review'] |
 | C5_dimension_Q67 | pass | 1 / [time] |  | ['Donnelly_1989_2_table_4:row4:col6', 'Donnelly_1989_2_table_4:row16:col6'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Chrisp_1990:review'] |
 | C7_apparent_coherence | pass |  |  |  |
@@ -170,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdoxazosin%5D%20Doxazosin_Donnelly1989v2_6_weeks_keq&body=Drug%3A%20doxazosin%0ARecord%3A%20Doxazosin_Donnelly1989v2_6_weeks_keq%0APaper%3A%20Donnelly_1989_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_doxazosin/Doxazosin_Donnelly1989v2_6_weeks_keq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxazosin%5D%20Doxazosin_Donnelly1989v2_6_weeks_keq&amp;body=Drug%3A%20doxazosin%0ARecord%3A%20Doxazosin_Donnelly1989v2_6_weeks_keq%0APaper%3A%20Donnelly_1989_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxazosin%2FDoxazosin_Donnelly1989v2_6_weeks_keq%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 10:28 UTC</sub>

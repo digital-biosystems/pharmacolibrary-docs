@@ -44,7 +44,7 @@ Märtson AG, Edwina AE, Kim HY, Knoester M, Touw DJ, Sturkenboom MGG et al. Ther
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.417). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Märtson AG, Edwina AE, Kim HY, Knoester M, Touw DJ, Sturkenboom MGG et al. Ther
 
 Extracted — valganciclovir: CL/F 14.9 L/h, V1 25 L, V2 49 L, tlag 0.883 h, kabs 0.128 h−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q22: this record has 0.6, the second reading 12; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q22: this record has 0.6, the second reading 12; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -86,18 +86,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.417 (5/12 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
 | `gpt-oss-120b` | `values[Q22]` | 0.6 | 12 | mismatch |
+| `gpt-oss-120b` | `values[Q26]` |  | 65.8 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q27]` | 14.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q40]` | 60 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q44]` | 90 |  | only_one_extracted |
@@ -151,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvalganciclovir%5D%20Valganciclovir_Mrtson2022_reference&body=Drug%3A%20valganciclovir%0ARecord%3A%20Valganciclovir_Mrtson2022_reference%0APaper%3A%20M%C3%A4rtson_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_valganciclovir/Valganciclovir_Mrtson2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvalganciclovir%5D%20Valganciclovir_Mrtson2022_reference&amp;body=Drug%3A%20valganciclovir%0ARecord%3A%20Valganciclovir_Mrtson2022_reference%0APaper%3A%20M%C3%A4rtson_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_valganciclovir%2FValganciclovir_Mrtson2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 16:25 UTC</sub>

@@ -178,7 +178,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['tab_2:row7:col1'] |
 | C5_dimension_Q306 | fail | 1 / [time] | L ([length] ** 3) | ['tab_2:row10:col1'] |
 | C5_dimension_Q76 | fail | [length] ** 3 | L/h ([length] ** 3 / [time]) | ['tab_2:row8:col1', 'tab_2:row14:col1'] |
-| C5_unit_missing_Q3 | fail | [length] ** 3 / [time] / [mass] |  | ['tab_2:row5:col1'] |
+| C5_unit_missing_Q3 | fail | [length] ** 3 / [mass] / [time] |  | ['tab_2:row5:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q27 | pass | clearance within physiological range | 1.15 L/h | ['tab_2:row7:col1'] |
@@ -205,5 +205,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbrexpiprazole%5D%20Brexpiprazole_Higashi2025_reference&body=Drug%3A%20brexpiprazole%0ARecord%3A%20Brexpiprazole_Higashi2025_reference%0APaper%3A%20Higashi_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_brexpiprazole/Brexpiprazole_Higashi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrexpiprazole%5D%20Brexpiprazole_Higashi2025_reference&amp;body=Drug%3A%20brexpiprazole%0ARecord%3A%20Brexpiprazole_Higashi2025_reference%0APaper%3A%20Higashi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brexpiprazole%2FBrexpiprazole_Higashi2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 11:17 UTC</sub>

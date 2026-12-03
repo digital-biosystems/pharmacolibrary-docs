@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;saquinavir&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Saquinavir_Dickinson2009_reference&quot;,&quot;label&quot;:&quot;Dickinson_2009_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_saquinavir/Saquinavir_Dickinson2009_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Saquinavir_Ren2022_reference&quot;,&quot;label&quot;:&quot;Ren_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_saquinavir/Saquinavir_Ren2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Gieschke_1999_HIV_RNA&quot;,&quot;label&quot;:&quot;Gieschke_1999 \u00b7 HIV RNA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # saquinavir
 
@@ -35,17 +34,15 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Dickinson_2008_reference](drugs/drug_saquinavir/Saquinavir_Dickinson2008_reference.md) | — | 1-compartment (no model) | 1 | Dickinson L et al., Population pharmacokinetics of ritonavi…, The Journal of antimicrobia… (2008) | [10.1093/jac/dkn399](https://doi.org/10.1093/jac/dkn399) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lavielle_2007_reference](drugs/drug_saquinavir/Saquinavir_Lavielle2007_reference.md) | — | 1-compartment (no model) | 1 | Lavielle M et al., Estimation of population pharmacokineti…, Journal of pharmacokinetics… (2007) | [10.1007/s10928-006-9043-z](https://doi.org/10.1007/s10928-006-9043-z) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Dickinson_2009_reference](drugs/drug_saquinavir/Saquinavir_Dickinson2009_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Dickinson L et al., Population pharmacokinetics of ritonavi…, The Journal of antimicrobia… (2009) | [10.1093/jac/dkp102](https://doi.org/10.1093/jac/dkp102) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hsu_1998_reference](drugs/drug_saquinavir/Saquinavir_Hsu1998_reference.md) | — | 1-compartment (no model) | 0 | Hsu A et al., Pharmacokinetic interactions between tw…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90041-8](https://doi.org/10.1016/S0009-9236(98)90041-8) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Ren_2022_reference](drugs/drug_saquinavir/Saquinavir_Ren2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Ren T et al., Pharmacodynamic model of slow reversibl…, Journal of pharmacokinetics… (2022) | [10.1007/s10928-022-09822-y](https://doi.org/10.1007/s10928-022-09822-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Trout_2004_reference](drugs/drug_saquinavir/Saquinavir_Trout2004_reference.md) | — | 1-compartment (no model) | 0 | Trout H et al., Enhanced saquinavir exposure in human i…, Antimicrobial agents and ch… (2004) | [10.1128/AAC.48.2.538-545.2004](https://doi.org/10.1128/AAC.48.2.538-545.2004) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | — | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 0.90).">in vitro</span> | [Sato_2017_OATP4C1_mediated_triiodothyronine_transport](drugs/drug_saquinavir/pd_Sato_2017_OATP4C1_mediated_triiodothyronine_transport.md) | OATP4C1-mediated triiodothyronine transport ← saquinavir · inhibition effect | — | Sato T et al., Potential Drug Interactions Mediated by…, The Journal of pharmacology… (2017) | [10.1124/jpet.117.241703](https://doi.org/10.1124/jpet.117.241703) |
-| <span class="pk-badge pk-badge--orange">Needs review</span> | [Gieschke_1999_HIV_RNA](drugs/drug_saquinavir/pd_Gieschke_1999_HIV_RNA.md) | plasma HIV RNA ← saquinavir Cmin · direct Emax (saturable) effect | ▶ model + simulator | Gieschke R et al., Relationships between exposure to saqui…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937010-00005](https://doi.org/10.2165/00003088-199937010-00005) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,13 +56,13 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:42 | 0:06 | 2/4/0 | 2/0/0 | 0/0/0 | 3,222/156 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-11-24 04:42 | 0:06 | 2/2/0 | 2/0/0 | 0/0/0 | 3,222/156 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 477 matched, 174 returned
 - **screened:** 7  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -328,5 +325,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsaquinavir%5D&body=Drug%3A%20saquinavir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_saquinavir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaquinavir%5D&amp;body=Drug%3A%20saquinavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_saquinavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 04:40 UTC</sub>

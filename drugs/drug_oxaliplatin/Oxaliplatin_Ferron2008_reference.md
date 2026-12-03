@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01X&quot;,&quot;href&quot;:&quot;atc/L01X.md&quot;},{&quot;label&quot;:&quot;oxaliplatin&quot;,&quot;href&quot;:&quot;drugs/drug_oxaliplatin/&quot;},{&quot;label&quot;:&quot;Ferron_2008 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxaliplatin_Deyme2019_reference&quot;,&quot;label&quot;:&quot;Deyme_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxaliplatin/Oxaliplatin_Deyme2019_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Oxaliplatin_Yang2025_reference&quot;,&quot;label&quot;:&quot;Yang_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxaliplatin/Oxaliplatin_Yang2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhu_2023_PDTO&quot;,&quot;label&quot;:&quot;Zhu_2023 \u00b7 PDTO&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_oxaliplatin/pd_Zhu_2023_PDTO.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Zhu_2023_PDTO&quot;,&quot;label&quot;:&quot;Zhu_2023 \u00b7 PDTO&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_oxaliplatin/pd_Zhu_2023_PDTO.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -35,7 +35,7 @@ Ferron G, Dattez S, Gladieff L, Delord JP, Pierre S, Lafont T et al. Pharmacokin
 |---|---|---|---|
 | mean peritoneal clearance | CL_PD | 5.47 | L/h |
 | mean plasma clearance | CL | 3.71 | L/h |
-| V | V | 18.4 | L |
+| V | V | 357.8 | mL·kg−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxaliplatin/Oxaliplatin_Ferron2008_reference/Oxaliplatin_Ferron2008_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +53,7 @@ Ferron G, Dattez S, Gladieff L, Delord JP, Pierre S, Lafont T et al. Pharmacokin
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Deyme_2019) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — oxaliplatin: CL_PD 5.47 L/h, CL 3.71 L/h, V 18.4 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Kobuchi_2020) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — oxaliplatin: CL_PD 5.47 L/h, CL 3.71 L/h, V 358 mL·kg−1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of peritoneal half-life: this record has none, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -65,7 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | mean peritoneal clearance | `Q358` · CL_PD | 5.47 | L/h | 1.519e-06 | m3/s | l/h | llm_confirmed (0.6) | Ferron_2008:abstract |
 | mean plasma clearance | `Q22` · CL | 3.71 | L/h | 1.031e-06 | m3/s | l/h | llm_confirmed (0.6) | Ferron_2008:abstract |
-| V | `Q61` · V | 18.4 | L | 0.0184 | m3 | L | review_gapfill (0.7) | Deyme_2019:review |
+| V | `Q61` · V | 357.8 | mL·kg−1 | 0.02505 | m3 | L | review_gapfill (0.7) | Kobuchi_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -78,7 +78,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - dropped value-less row: 'peritoneal half-life'
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=oxaliplatin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Deyme_2019's review values (primary lacked it)
+- gap-filled Q61 (V) from Kobuchi_2020's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -118,11 +118,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Ferron_2008:abstract'] |
 | C5_dimension_Q358 | pass | [length] ** 3 / [time] |  | ['Ferron_2008:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Deyme_2019:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Kobuchi_2020:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 3.71 | ['Ferron_2008:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 3.71 L/h | ['Ferron_2008:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 18.4 L | ['Deyme_2019:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 25 L | ['Kobuchi_2020:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxaliplatin%5D%20Oxaliplatin_Ferron2008_reference&body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Ferron2008_reference%0APaper%3A%20Ferron_2008%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxaliplatin/Oxaliplatin_Ferron2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxaliplatin%5D%20Oxaliplatin_Ferron2008_reference&amp;body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Ferron2008_reference%0APaper%3A%20Ferron_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxaliplatin%2FOxaliplatin_Ferron2008_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 22:32 UTC</sub>

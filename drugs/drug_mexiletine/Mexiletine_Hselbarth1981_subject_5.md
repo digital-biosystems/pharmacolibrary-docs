@@ -24,13 +24,13 @@ Häselbarth V, Doevendans JE, Wolf M. Kinetics and bioavailability of mexiletine
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_mexiletine tlag_mexiletine tmax_mexiletine cmax_mexiletine auc_mexiletine auc_mexiletine_2 v_mexiletine"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_mexiletine tlag_mexiletine tmax_mexiletine cmax_mexiletine auc_mexiletine auc_mexiletine_2"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -40,7 +40,6 @@ Häselbarth V, Doevendans JE, Wolf M. Kinetics and bioavailability of mexiletine
 | cmax (µg/ml) | Cmax | 0.68 | µg/ml |
 | AUC₀^∞ (µg/ml/hr) | AUC∞ | 6.629 | µg/ml/hr |
 | AUC₀ᶜ (µg/ml/hr) | AUC | 5.819 | µg/ml/hr |
-| volume of distribution | V | 74.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mexiletine/Mexiletine_Hselbarth1981_subject_5/Mexiletine_Hselbarth1981_subject_5_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +57,7 @@ Häselbarth V, Doevendans JE, Wolf M. Kinetics and bioavailability of mexiletine
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q17 unit µg/ml/hr ([mass] / [length] ** 3 / [time]) vs [mass] * [time] / [length] ** 3; Q88 unit µg/ml/hr ([mass] / [length] ** 3 / [time]) vs [mass] * [time] / [length] ** 3.**
 
-A reported unit could not be converted (Cmax, AUC∞ and AUC), so that value has no SI equivalent. Extracted — mexiletine: kel 2 1/h, tlag 0.583 hr, tmax 1.65 hr, Cmax 0.68 µg/ml, AUC∞ 6.63 µg/ml/hr, AUC 5.82 µg/ml/hr, V 74 L.
+A reported unit could not be converted (Cmax, AUC∞ and AUC), so that value has no SI equivalent. Extracted — mexiletine: kel 2 1/h, tlag 0.583 hr, tmax 1.65 hr, Cmax 0.68 µg/ml, AUC∞ 6.63 µg/ml/hr, AUC 5.82 µg/ml/hr.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0^inf: this record has 6.629, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
@@ -74,7 +73,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | cmax (µg/ml) | `Q32` · Cmax | 0.68 | µg/ml |  |  | µg/ml | exact (1) | Häselbarth_1981_table_3:row6:col5 |
 | AUC₀^∞ (µg/ml/hr) | `Q17` · AUC∞ | 6.629 | µg/ml/hr |  |  | µg/(h·ml) | llm (0.6) | Häselbarth_1981_table_3:row7:col5 |
 | AUC₀ᶜ (µg/ml/hr) | `Q88` · AUC | 5.819 | µg/ml/hr |  |  | µg/(h·ml) | llm (0.6) | Häselbarth_1981_table_4:row7:col5 |
-| volume of distribution | `Q61` · V | 74.0 | L | 0.074 | m3 | L | review_gapfill (0.7) | Sauer_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - status held at "Needs review" — not promoted
 - population split: 'subject 5' subgroup of Häselbarth_1981 (paper reports 6 populations: subject 1, subject 2, subject 3, subject 4, subject 5, subject 6)
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q61 (V) from Sauer_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
 
@@ -148,11 +145,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Häselbarth_1981_table_3:row6:col5'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  | ['Häselbarth_1981_table_3:row2:col5'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Häselbarth_1981_table_3:row5:col5'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Sauer_2025:review'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Häselbarth_1981_table_3:row3:col5', 'Häselbarth_1981_table_4:row3:col5'] |
 | C5_dimension_Q88 | fail | [mass] * [time] / [length] ** 3 | µg/ml/hr ([mass] / [length] ** 3 / [time]) | ['Häselbarth_1981_table_4:row7:col5'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 74 L | ['Sauer_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -175,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmexiletine%5D%20Mexiletine_Hselbarth1981_subject_5&body=Drug%3A%20mexiletine%0ARecord%3A%20Mexiletine_Hselbarth1981_subject_5%0APaper%3A%20H%C3%A4selbarth_1981%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_mexiletine/Mexiletine_Hselbarth1981_subject_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmexiletine%5D%20Mexiletine_Hselbarth1981_subject_5&amp;body=Drug%3A%20mexiletine%0ARecord%3A%20Mexiletine_Hselbarth1981_subject_5%0APaper%3A%20H%C3%A4selbarth_1981%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mexiletine%2FMexiletine_Hselbarth1981_subject_5%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-08 19:53 UTC</sub>

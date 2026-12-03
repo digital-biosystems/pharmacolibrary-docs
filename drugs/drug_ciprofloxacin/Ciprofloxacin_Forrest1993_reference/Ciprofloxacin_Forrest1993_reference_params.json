@@ -26,16 +26,16 @@
   "adminMass": 0.0002,
   "k12": 1.8261111111111116e-05,
   "k21": 1.8261111111111116e-05,
-  "ka": 0.0002777777777777778,
+  "ka": 0.000625,
   "weight": 70.0
  },
  "reference_peak_times": {
-  "central.C": 6057.674975175534
+  "central.C": 3879.60341141097
  },
  "reference_peaks": {
-  "central.C": 0.001220790026487952
+  "central.C": 0.001657369792792427
  },
- "stop_time": 129600.0,
+ "stop_time": 122400.0,
  "template": "PK_2C_enteral",
  "template_fmu": "PK_2C_enteral.fmu"
 }

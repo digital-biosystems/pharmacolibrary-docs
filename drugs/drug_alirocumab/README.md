@@ -47,6 +47,7 @@ It is administered via subcutaneous injection. The drug is authorised for use in
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nicolas_2019_LDL_C](drugs/drug_alirocumab/pd_Nicolas_2019_LDL_C.md) | low-density lipoprotein cholesterol ← alrocumab · indirect response — drug stimulates the loss of low-density lipoprotein cholesterol | — | Nicolas X et al., Population Pharmacokinetic/Pharmacodyna…, Clinical pharmacokinetics (2019) | [10.1007/s40262-018-0670-5](https://doi.org/10.1007/s40262-018-0670-5) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Scherer_2017_LDLc](drugs/drug_alirocumab/pd_Scherer_2017_LDLc.md) | low-density lipoprotein cholesterol ← alirocumab · indirect response — drug inhibits the production of low-density lipoprotein cholesterol | — | Scherer N et al., Alternative Treatment Regimens With the…, Journal of clinical pharmac… (2017) | [10.1002/jcph.866](https://doi.org/10.1002/jcph.866) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Nolain_2022_LDL_C](drugs/drug_alirocumab/pd_Nolain_2022_LDL_C.md) | low-density lipoprotein cholesterol ← PCSK9 · indirect response — drug inhibits the loss of low-density lipoprotein cholesterol | ▶ model + simulator | Nolain P et al., Combined Semi-mechanistic Target-Mediat…, European journal of drug me… (2022) | [10.1007/s13318-022-00787-4](https://doi.org/10.1007/s13318-022-00787-4) |
 
@@ -62,7 +63,7 @@ It is administered via subcutaneous injection. The drug is authorised for use in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:04 | 18:02 | 3/1/0 | 1/1/0 | 0/0/0 | 290,340/55,312 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 0/6 | 6/0 | 0 |
+| 2026-10-07 10:04 | 18:02 | 3/1/0 | 2/1/0 | 0/0/0 | 290,340/55,312 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -96,5 +97,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Balirocumab%5D&body=Drug%3A%20alirocumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_alirocumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balirocumab%5D&amp;body=Drug%3A%20alirocumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alirocumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 09:48 UTC</sub>

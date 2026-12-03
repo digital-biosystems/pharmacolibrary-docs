@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;S01L&quot;,&quot;href&quot;:&quot;atc/S01L.md&quot;},{&quot;label&quot;:&quot;ranibizumab&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/&quot;},{&quot;label&quot;:&quot;Crawshaw_2025 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Crass2025_reference&quot;,&quot;label&quot;:&quot;Crass_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Crass2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Diack2024v2_reference&quot;,&quot;label&quot;:&quot;Diack_2024_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Diack2024v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Crawshaw JR, Gaffney EA, Gertz M, Maini PK, Caruso A. Modeling the Ocular Pharma
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kel_ranibizumab koff_ranibizumab kd_ranibizumab cl_ranibizumab v_ranibizumab kabs_ranibizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="kel_ranibizumab koff_ranibizumab kd_ranibizumab cl_ranibizumab v_ranibizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -42,7 +42,6 @@ Crawshaw JR, Gaffney EA, Gertz M, Maini PK, Caruso A. Modeling the Ocular Pharma
 | K D | KD | 0.008 |  |
 | CL | CL | 0.450 | mL/day |
 | V in | V | 0.502 | mL |
-| KA | kabs | 0.0528 | days−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Crawshaw2025_reference/Ranibizumab_Crawshaw2025_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +59,7 @@ Crawshaw JR, Gaffney EA, Gertz M, Maini PK, Caruso A. Modeling the Ocular Pharma
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-Extracted — ranibizumab: kel 0.102 1/day, koff 1.07, KD 0.008, CL 0.45 mL/day, V 0.502 mL, kabs 0.0528 days−1.
+Extracted — ranibizumab: kel 0.102 1/day, koff 1.07, KD 0.008, CL 0.45 mL/day, V 0.502 mL.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading ranibizumab → vr (interconversion); vr → rvr (interconversion); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,7 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | K D | `Q331` · KD | 0.008 |  |  |  |  | space_fold (0.95) | tbl2:row6:col1, tbl2:row6:col2, tbl2:row6:col4 |
 | CL | `Q22` · CL | 0.450 | mL/day | 5.208e-12 | m3/s | L/h | exact (1) | tbl2:row7:col1, tbl2:row7:col2, tbl2:row7:col4 |
 | V in | `Q61` · V | 0.502 | mL | 5.02e-07 | m3 | L | llm (0.6) | tbl2:row8:col1, tbl2:row8:col2, tbl2:row8:col4 |
-| KA | `Q49` · kabs | 0.0528 | days−1 | 6.111e-07 | 1/s | 1/h | review_gapfill (0.7) | Crass_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +97,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - molar mass: none found for 'ranibizumab' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Crass_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell tbl2:row1:col3 = '[0.288, 0.293, 0.297]'
@@ -161,7 +158,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C1_half_life_beta | pass | 1 | 0.773 | 0.773 | 0.25 | reported t½β |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['tbl2:row7:col1', 'tbl2:row7:col2', 'tbl2:row7:col4'] |
 | C5_dimension_Q47 | pass | 1 / [time] |  |  |  | ['tbl2:row1:col1', 'tbl2:row1:col2', 'tbl2:row1:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Crass_2025:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['tbl2:row8:col1', 'tbl2:row8:col2', 'tbl2:row8:col4'] |
 | C5_unit_missing_Q330 | fail | 1 / [time] |  |  |  | ['tbl2:row5:col1', 'tbl2:row5:col2', 'tbl2:row5:col4'] |
 | C5_unit_missing_Q331 | fail | [mass] / [length] ** 3 |  |  |  | ['tbl2:row6:col1', 'tbl2:row6:col2', 'tbl2:row6:col4'] |
@@ -191,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Branibizumab%5D%20Ranibizumab_Crawshaw2025_reference&body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Crawshaw2025_reference%0APaper%3A%20Crawshaw_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ranibizumab/Ranibizumab_Crawshaw2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Branibizumab%5D%20Ranibizumab_Crawshaw2025_reference&amp;body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Crawshaw2025_reference%0APaper%3A%20Crawshaw_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ranibizumab%2FRanibizumab_Crawshaw2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:21 UTC</sub>

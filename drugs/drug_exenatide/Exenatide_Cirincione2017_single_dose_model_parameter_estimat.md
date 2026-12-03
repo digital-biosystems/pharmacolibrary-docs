@@ -45,7 +45,7 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 | CLd (L/day) | Q | 89.3 | L/day |
 | VP (L) | V2 | 7.04 | L |
 | theta_q319_egfr_power | theta_q319_egfr_power | 0.838 |  |
-| CL | CL | 0.059 | L/h |
+| linear clearance | CL | 5.06 | l h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Cirincione2017_single_dose_model_parameter_estimat/Exenatide_Cirincione2017_single_dose_model_parameter_estimat_provenance.json" list="off"></dbs-provenance></details>
 
@@ -84,7 +84,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | CLd (L/day) | `Q30` · Q | 89.3 | L/day | 1.034e-06 | m3/s | l/d | exact (1) | Cirincione_2017_table_p6_1:row16:col1 |
 | VP (L) | `Q64` · V2 | 7.04 | L | 0.00704 | m3 | l | exact (1) | Cirincione_2017_table_p6_1:row17:col1 |
 | theta_q319_egfr_power | `Q900` · theta_q319_egfr_power | 0.838 |  |  |  |  |  | Cirincione_2017_table_p6_1:row13:col1 |
-| CL | `Q22` · CL | 0.059 | L/h | 1.639e-08 | m3/s | L/h | review_gapfill (0.7) | Choi_2025:review |
+| linear clearance | `Q22` · CL | 5.06 | l h−1 | 1.406e-06 | m3/s | L/h | review_gapfill (0.7) | Cirincione_2017_2:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -108,7 +108,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - population split: 'single-dose model parameter estimate' subgroup of Cirincione_2017 (paper reports 4 populations: combined single- and multiple-dose models iv (%), combined single- and multiple-dose models parameter estimate, single-dose model iv (%), single-dose model parameter estimate)
-- gap-filled Q22 (CL) from Choi_2025's review values (primary lacked it)
+- gap-filled Q22 (CL) from Cirincione_2017_2's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -153,7 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['Cirincione_2017_table_p6_1:row14:col1'] |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Choi_2025:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Cirincione_2017_2:review'] |
 | C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | L/day ([length] ** 3 / [time]) | ['Cirincione_2017_table_p6_1:row1:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Cirincione_2017_table_p6_1:row16:col1'] |
 | C5_dimension_Q306 | pass | 1 / [time] |  | ['Cirincione_2017_table_p6_1:row8:col1'] |
@@ -161,9 +161,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['Cirincione_2017_table_p6_1:row2:col1'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Cirincione_2017_table_p6_1:row17:col1'] |
 | C5_dimension_Q66 | fail | [mass] / [time] | mg/day ([mass] / [time]) | ['Cirincione_2017_table_p6_1:row15:col1'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.059 | ['Choi_2025:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 5.06 | ['Cirincione_2017_2:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.059 L/h | ['Choi_2025:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 5.06 L/h | ['Cirincione_2017_2:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 7.03 L | ['Cirincione_2017_table_p6_1:row2:col1'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 7.04 L | ['Cirincione_2017_table_p6_1:row17:col1'] |
 
@@ -188,5 +188,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bexenatide%5D%20Exenatide_Cirincione2017_single_dose_model_parameter_estimat&body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Cirincione2017_single_dose_model_parameter_estimat%0APaper%3A%20Cirincione_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_exenatide/Exenatide_Cirincione2017_single_dose_model_parameter_estimat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bexenatide%5D%20Exenatide_Cirincione2017_single_dose_model_parameter_estimat&amp;body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Cirincione2017_single_dose_model_parameter_estimat%0APaper%3A%20Cirincione_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_exenatide%2FExenatide_Cirincione2017_single_dose_model_parameter_estimat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 09:38 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;quetiapine&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/&quot;},{&quot;label&quot;:&quot;Li_2024 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quetiapine_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quetiapine_Fukushi2020_reference&quot;,&quot;label&quot;:&quot;Fukushi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Fukushi2020_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quetiapine_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Quetiapine_Fukushi2020_reference&quot;,&quot;label&quot;:&quot;Fukushi_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Fukushi2020_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quetiapine_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Quetiapine_Li2026_reference&quot;,&quot;label&quot;:&quot;Li_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_quetiapine/Quetiapine_Li2026_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Li X, Sale M, Nieforth K, Bigos KL, Craig J, Wang F et al. pyDarwin: A Machine L
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted, plus 3 covariate effects.  
+**Parameters:** 5 extracted, plus 3 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v2_quetiapine cl_quetiapine kabs_quetiapine q_quetiapine equation_variable_quetiapine theta_q61_wt_power_quetiapine theta_cl_sex_power_quetiapine theta_kabs_sex_power_quetiapine"></div>
+<div class="pk-prov-rows" hidden data-keys="v2_quetiapine cl_quetiapine kabs_quetiapine q_quetiapine equation_variable_quetiapine theta_q61_wt_power_quetiapine theta_cl_sex_power_quetiapine theta_kabs_sex_power_quetiapine v_quetiapine"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ Li X, Sale M, Nieforth K, Bigos KL, Craig J, Wang F et al. pyDarwin: A Machine L
 | theta_q61_wt_power | theta_q61_wt_power | 2.4 |  | 0.175 |  |
 | theta_cl_sex_power | theta_cl_sex_power | -0.0803 |  | 0.252 |  |
 | theta_kabs_sex_power | theta_kabs_sex_power | 0.0686 |  | 0.303 |  |
+| volume of distribution (fixed, clozapine published model) | V | 950.0 | L |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_quetiapine/Quetiapine_Li2024_reference/Quetiapine_Li2024_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +61,7 @@ Li X, Sale M, Nieforth K, Bigos KL, Craig J, Wang F et al. pyDarwin: A Machine L
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q22 unit 1/HR (1 / [time]) vs [length] ** 3 / [time]; Q49 unit L/HR ([length] ** 3 / [time]) vs 1 / [time].**
 
-A reported unit could not be converted (CL and kabs), so that value has no SI equivalent. Extracted — quetiapine: V2 386 L, CL 113 1/HR, kabs 0.915 L/HR, Q 85.6 L/HR.
+A reported unit could not be converted (CL and kabs), so that value has no SI equivalent. Extracted — quetiapine: V2 386 L, CL 113 1/HR, kabs 0.915 L/HR, Q 85.6 L/HR, V 950 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of theta(7) linear: this record has 0.0561, the second reading none. That field does not shape the model.
 
@@ -78,6 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | theta_q61_wt_power | `Q900` · theta_q61_wt_power | 2.4 |  |  |  |  | 0.175 |  | tab_1:row7:col1 |  |
 | theta_cl_sex_power | `Q900` · theta_cl_sex_power | -0.0803 |  |  |  |  | 0.252 |  | tab_1:row10:col1 |  |
 | theta_kabs_sex_power | `Q900` · theta_kabs_sex_power | 0.0686 |  |  |  |  | 0.303 |  | tab_1:row11:col1 |  |
+| volume of distribution (fixed, clozapine published model) | `Q61` · V | 950.0 | L | 0.95 | m3 | L |  | review_gapfill (0.7) | Li_2026:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -100,6 +102,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
+- gap-filled Q61 (V) from Li_2026's review values (primary lacked it)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table tab_1: ambiguous_numeric_format
@@ -140,9 +144,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | fail | [length] ** 3 / [time] | 1/HR (1 / [time]) | ['tab_1:row3:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['tab_1:row5:col1'] |
 | C5_dimension_Q49 | fail | 1 / [time] | L/HR ([length] ** 3 / [time]) | ['tab_1:row4:col1'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Li_2026:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['tab_1:row2:col1'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 113 | ['tab_1:row3:col1'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q61 | pass | volume within physiological range | 950 L | ['Li_2026:review'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 386 L | ['tab_1:row2:col1'] |
 
 <details class="legend">
@@ -166,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bquetiapine%5D%20Quetiapine_Li2024_reference&body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Li2024_reference%0APaper%3A%20Li_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_quetiapine/Quetiapine_Li2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquetiapine%5D%20Quetiapine_Li2024_reference&amp;body=Drug%3A%20quetiapine%0ARecord%3A%20Quetiapine_Li2024_reference%0APaper%3A%20Li_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quetiapine%2FQuetiapine_Li2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 15:40 UTC</sub>

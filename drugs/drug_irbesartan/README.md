@@ -40,7 +40,7 @@ This angiotensin II receptor blocker treats high blood pressure, heart failure, 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Karatza_2020_reference](drugs/drug_irbesartan/Irbesartan_Karatza2020_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Karatza E et al., Delay differential equations for the de…, European journal of pharmac… (2020) | [10.1016/j.ejps.2020.105498](https://doi.org/10.1016/j.ejps.2020.105498) |
-| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: cross_check_disputed</sub> | [Carlucci_2013_reference](drugs/drug_irbesartan/Irbesartan_Carlucci2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Carlucci L et al., Pharmacokinetics and pharmacodynamics (…, Polish journal of veterinar… (2013) | [10.2478/pjvs-2013-0088](https://doi.org/10.2478/pjvs-2013-0088) |
+| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Carlucci_2013_reference](drugs/drug_irbesartan/Irbesartan_Carlucci2013_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Carlucci L et al., Pharmacokinetics and pharmacodynamics (…, Polish journal of veterinar… (2013) | [10.2478/pjvs-2013-0088](https://doi.org/10.2478/pjvs-2013-0088) |
 
 ## Pharmacodynamics (PD)
 
@@ -154,5 +154,5 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Birbesartan%5D&body=Drug%3A%20irbesartan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_irbesartan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Birbesartan%5D&amp;body=Drug%3A%20irbesartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_irbesartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 07:47 UTC</sub>

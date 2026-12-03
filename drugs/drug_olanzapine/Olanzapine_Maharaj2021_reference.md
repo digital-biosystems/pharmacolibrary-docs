@@ -89,6 +89,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'CL/F [L/h, 70kg]' → L/h (from the paper text: "The text explicitly states: 'The estimated typical CL/F... was 21.6 vs. 16.8 L/h for the full and alternative models, re")
 - implicit units: 'V/F [L, 70kg]' → L (from the paper text: "The text states: 'Typical CL/F and apparent volume of distribution (scaled to 70 kg) were...' and later discusses volume")
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=olanzapine
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - companion parameter table 4 transcribed (20 record(s), model stage 'final')
@@ -164,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolanzapine%5D%20Olanzapine_Maharaj2021_reference&body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Maharaj2021_reference%0APaper%3A%20Maharaj_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_olanzapine/Olanzapine_Maharaj2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Maharaj2021_reference&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Maharaj2021_reference%0APaper%3A%20Maharaj_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olanzapine%2FOlanzapine_Maharaj2021_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 14:17 UTC</sub>

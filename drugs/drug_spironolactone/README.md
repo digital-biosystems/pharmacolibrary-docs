@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;C03D&quot;,&quot;href&quot;:&quot;atc/C03D.md&quot;},{&quot;label&quot;:&quot;spironolactone&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Spironolactone_Zhou2010_reference&quot;,&quot;label&quot;:&quot;Zhou_2010_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_spironolactone/Spironolactone_Zhou2010_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # spironolactone
 
@@ -36,8 +35,8 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Chaiben_2026_reference](drugs/drug_spironolactone/Spironolactone_Chaiben2026_reference.md) | — | 2-compartment (no model) | 4 | Chaiben S et al., Blood Never Lies: The PopPK-Based Lie D…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01652-2](https://doi.org/10.1007/s40262-026-01652-2) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Lass_2024_model_1](drugs/drug_spironolactone/Spironolactone_Lass2024_model_1.md) | — | general linear (no model) | 3 | Lass J et al., Pharmacokinetics of oral spironolactone…, European journal of clinica… (2024) | [10.1007/s00228-023-03599-w](https://doi.org/10.1007/s00228-023-03599-w) |
-| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: CLelim[central] left at base-class defaults</sub> | [↳ model_2](drugs/drug_spironolactone/Spironolactone_Lass2024_model_2.md) | held back | 1-compartment general linear | 3 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Lass_2024_model_1](drugs/drug_spironolactone/Spironolactone_Lass2024_model_1.md) | — | general linear (no model) | 2 | Lass J et al., Pharmacokinetics of oral spironolactone…, European journal of clinica… (2024) | [10.1007/s00228-023-03599-w](https://doi.org/10.1007/s00228-023-03599-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: core parameter(s) left to base-class default: CLelim[central]</sub> | [↳ model_2](drugs/drug_spironolactone/Spironolactone_Lass2024_model_2.md) | held back | 1-compartment general linear | 2 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Tatipalli_2021_12_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_12_years_female.md) | — | parent + metabolite (no model) | 12 | Tatipalli M et al., Model-Informed Optimization of a Pediat…, Pharmaceutics (2021) | [10.3390/pharmaceutics13060849](https://doi.org/10.3390/pharmaceutics13060849) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 12_years_male](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_12_years_male.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 17_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_17_years_female.md) | — | parent + metabolite (no model) | 12 |  |  |
@@ -47,7 +46,6 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 6_years_female](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_6_years_female.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ 6_years_male](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_6_years_male.md) | — | parent + metabolite (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ adults](drugs/drug_spironolactone/Spironolactone_Tatipalli2021_adults.md) | — | parent + metabolite (no model) | 12 |  |  |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Zhou_2010_reference](drugs/drug_spironolactone/Spironolactone_Zhou2010_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhou XD et al., Population pharmacokinetic model of dig…, Acta pharmacologica Sinica (2010) | [10.1038/aps.2010.51](https://doi.org/10.1038/aps.2010.51) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,13 +59,13 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 19:12 | 28:15 | 12/1/0 | 0/0/0 | 0/0/0 | 393,729/89,128 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 3/5 | 8/0 | 0 |
+| 2026-10-06 19:12 | 28:15 | 12/0/0 | 0/0/0 | 0/0/0 | 393,729/89,128 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 3/5 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 46 matched, 20 returned
 - **screened:** 3  ·  **relevant:** 3
-- **records:** 13  ·  extracted 0  ·  needs review 12  ·  rejected 1  ·  stale 0
+- **records:** 12  ·  extracted 0  ·  needs review 12  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -96,5 +94,5 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bspironolactone%5D&body=Drug%3A%20spironolactone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_spironolactone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bspironolactone%5D&amp;body=Drug%3A%20spironolactone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_spironolactone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 18:46 UTC</sub>

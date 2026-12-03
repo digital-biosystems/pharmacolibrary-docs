@@ -1,14 +1,15 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01F&quot;,&quot;href&quot;:&quot;atc/L01F.md&quot;},{&quot;label&quot;:&quot;isatuximab&quot;,&quot;href&quot;:&quot;drugs/drug_isatuximab/&quot;},{&quot;label&quot;:&quot;Fau_2020 \u00b7 reference&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isatuximab_Koiwai2021_reference&quot;,&quot;label&quot;:&quot;Koiwai_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isatuximab/Isatuximab_Koiwai2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Koiwai_2021_M_protein&quot;,&quot;label&quot;:&quot;Koiwai_2021 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_isatuximab/pd_Koiwai_2021_M_protein.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Koiwai_2021_M_protein_2&quot;,&quot;label&quot;:&quot;Koiwai_2021 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_isatuximab/pd_Koiwai_2021_M_protein_2.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Koiwai_2021_M_protein_3&quot;,&quot;label&quot;:&quot;Koiwai_2021 \u00b7 M-protein&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_isatuximab/pd_Koiwai_2021_M_protein_3.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # isatuximab — `Isatuximab_Fau2020_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> C8 unreachable/orphan compartment or unlinked metabolite.
+> This paper's disposition core is incomplete.
 
-<div class="pk-model-meta" hidden drug="isatuximab" model-id="Isatuximab_Fau2020_reference" status="rejected" stale="false" population="relapsed/refractory multiple myeloma patients" measured-compound="isatuximab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="isatuximab" model-id="Isatuximab_Fau2020_reference" status="needs_review" stale="false" population="relapsed/refractory multiple myeloma patients" measured-compound="isatuximab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Fau JB, El-Cheikh R, Brillac C, Koiwai K, Mace N, Campana F et al. Drug-Disease Interaction and Time-Dependent Population Pharmacokinetics of Isatuximab in Relapsed/Refractory Multiple Myeloma Patients. CPT: pharmacometrics & systems pharmacology 9(11):649–658 (2020).
@@ -24,24 +25,26 @@ Fau JB, El-Cheikh R, Brillac C, Koiwai K, Mace N, Campana F et al. Drug-Disease 
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 4 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_isatuximab v2_isatuximab"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_isatuximab v2_isatuximab cl_isatuximab q_isatuximab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | volume of distribution of the central compartment | V1 | 5.13 | L |
 | volume of distribution of the central compartment and peripheral | V2 | 3.62 | L |
+| CL | CL | 0.00753 | (L·h‐1) |
+| Q | Q | 0.0418 | (L·h‐1) |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isatuximab/Isatuximab_Fau2020_reference/Isatuximab_Fau2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,13 +54,13 @@ Fau JB, El-Cheikh R, Brillac C, Koiwai K, Mace N, Campana F et al. Drug-Disease 
 
 ### Reviewer guidance
 
-**C8 unreachable/orphan compartment or unlinked metabolite.**
+**This paper's disposition core is incomplete.**
 
-Extracted — isatuximab: V1 5.13 L, V2 3.62 L.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Koiwai_2021) cannot stand in for this paper's evidence. Extracted — isatuximab: V1 5.13 L, V2 3.62 L, CL 0.00753 (L·h‐1), Q 0.0418 (L·h‐1).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of typical linear cl at steady‐state: this record has none, the second reading 0.00955; it also differs on 4 more fields. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -65,6 +68,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | volume of distribution of the central compartment | `Q63` · V1 | 5.13 | L | 0.00513 | m3 | L | boundary_compartment (0.9) | Fau_2020:other_prose |
 | volume of distribution of the central compartment and peripheral | `Q64` · V2 | 3.62 | L | 0.00362 | m3 | L | boundary_compartment (0.9) | Fau_2020:other_prose |
+| CL | `Q22` · CL | 0.00753 | (L·h‐1) | 2.092e-09 | m3/s | L/h | review_gapfill (0.7) | Koiwai_2021:review |
+| Q | `Q30` · Q | 0.0418 | (L·h‐1) | 1.161e-08 | m3/s | L/h | review_gapfill (0.7) | Koiwai_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -89,6 +94,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - molar mass: none found for 'isatuximab' — its concentrations stay mass-only
+- gap-filled Q22 (CL) from Koiwai_2021's review values (primary lacked it)
+- gap-filled Q30 (Q) from Koiwai_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - no TEI final-model table id; trying text-pointer table recovery
@@ -128,7 +135,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C8_topology | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Koiwai_2021:review'] |
+| C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['Koiwai_2021:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.00753 | ['Koiwai_2021:review'] |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.00753 L/h | ['Koiwai_2021:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 5.13 L | ['Fau_2020:other_prose'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 3.62 L | ['Fau_2020:other_prose'] |
 
@@ -142,9 +153,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -153,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bisatuximab%5D%20Isatuximab_Fau2020_reference&body=Drug%3A%20isatuximab%0ARecord%3A%20Isatuximab_Fau2020_reference%0APaper%3A%20Fau_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_isatuximab/Isatuximab_Fau2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisatuximab%5D%20Isatuximab_Fau2020_reference&amp;body=Drug%3A%20isatuximab%0ARecord%3A%20Isatuximab_Fau2020_reference%0APaper%3A%20Fau_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isatuximab%2FIsatuximab_Fau2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 14:24 UTC</sub>

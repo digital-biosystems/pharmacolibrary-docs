@@ -4,11 +4,11 @@
 
 # chlorhexidine — `Chlorhexidine_Xue2009_reference`
 
-> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
+> Only clearance was extracted — no volume.
 
-<div class="pk-model-meta" hidden drug="chlorhexidine" model-id="Chlorhexidine_Xue2009_reference" status="rejected" stale="false" population="rats" measured-compound="chlorhexidine" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="chlorhexidine" model-id="Chlorhexidine_Xue2009_reference" status="needs_review" stale="false" population="rats" measured-compound="chlorhexidine" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Xue Y, Tang M, Hieda Y, Fujihara J, Takayama K, Takatsuka H et al. High-performance liquid chromatographic determination of chlorhexidine in whole blood by solid-phase extraction and kinetics following an intravenous infusion in rats. Journal of analytical toxicology 33(2):85–91 (2009).
@@ -24,25 +24,24 @@ Xue Y, Tang M, Hieda Y, Fujihara J, Takayama K, Takatsuka H et al. High-performa
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 2 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_chlorhexidine t1_2_chlorhexidine_2 v_chlorhexidine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_chlorhexidine t1_2_chlorhexidine_2"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | alpha half-life (of distribution) | t1/2α | 0.05 | h |
 | beta half-life (of elimination) | t1/2β | 0.55 | h |
-| Vo | V | 5.0 | mL |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_chlorhexidine/Chlorhexidine_Xue2009_reference/Chlorhexidine_Xue2009_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,13 +51,13 @@ Xue Y, Tang M, Hieda Y, Fujihara J, Takayama K, Takatsuka H et al. High-performa
 
 ### Reviewer guidance
 
-**C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
+**Only clearance was extracted — no volume.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — chlorhexidine: t1/2α 0.05 h, t1/2β 0.55 h, V 5 mL.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — chlorhexidine: t1/2α 0.05 h, t1/2β 0.55 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of vo: this record has 5.0, the second reading none. That field does not shape the model.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ### All parameter columns
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | alpha half-life (of distribution) | `Q59` · t1/2α | 0.05 | h | 180 | s | h | llm_corrected (0.6) | Xue_2009:abstract |
 | beta half-life (of elimination) | `Q60` · t1/2β | 0.55 | h | 1980 | s | h | llm_corrected (0.6) | Xue_2009:abstract |
-| Vo | `Q61` · V | 5.0 | mL | 5e-06 | m3 | L | review_gapfill (0.7) | Cintra_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,7 +77,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=chlorhexidine
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Cintra_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -118,9 +115,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q59 | pass | [time] |  | ['Xue_2009:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Xue_2009:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Cintra_2025:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | fail | volume within physiological range | 0.005 L | ['Cintra_2025:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -132,9 +127,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Models
+## Model downloads
 
-<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -143,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bchlorhexidine%5D%20Chlorhexidine_Xue2009_reference&body=Drug%3A%20chlorhexidine%0ARecord%3A%20Chlorhexidine_Xue2009_reference%0APaper%3A%20Xue_2009%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_chlorhexidine/Chlorhexidine_Xue2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchlorhexidine%5D%20Chlorhexidine_Xue2009_reference&amp;body=Drug%3A%20chlorhexidine%0ARecord%3A%20Chlorhexidine_Xue2009_reference%0APaper%3A%20Xue_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chlorhexidine%2FChlorhexidine_Xue2009_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-03 23:54 UTC</sub>

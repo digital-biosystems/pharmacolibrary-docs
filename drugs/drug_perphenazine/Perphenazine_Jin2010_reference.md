@@ -76,6 +76,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - covariate smoking for CL from footnote/prose kept as documentation only (['Jin_2010:abstract'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=perphenazine
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Jin_2010_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -149,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bperphenazine%5D%20Perphenazine_Jin2010_reference&body=Drug%3A%20perphenazine%0ARecord%3A%20Perphenazine_Jin2010_reference%0APaper%3A%20Jin_2010%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_perphenazine/Perphenazine_Jin2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bperphenazine%5D%20Perphenazine_Jin2010_reference&amp;body=Drug%3A%20perphenazine%0ARecord%3A%20Perphenazine_Jin2010_reference%0APaper%3A%20Jin_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_perphenazine%2FPerphenazine_Jin2010_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 02:47 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;oxymorphone&quot;,&quot;href&quot;:&quot;drugs/drug_oxymorphone/&quot;},{&quot;label&quot;:&quot;Sadiq_2013 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Oxymorphone_Svensson2017_reference&quot;,&quot;label&quot;:&quot;Svensson_2017_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_oxymorphone/Oxymorphone_Svensson2017_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Sadiq_2013_TFL&quot;,&quot;label&quot;:&quot;Sadiq_2013 \u00b7 TFL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_oxymorphone/pd_Sadiq_2013_TFL.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;pd_Sadiq_2013_TFL&quot;,&quot;label&quot;:&quot;Sadiq_2013 \u00b7 TFL&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_oxymorphone/pd_Sadiq_2013_TFL.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,15 +25,15 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 
 ## Model
 
-**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_oxymorphone v_oxymorphone q_oxymorphone fu_oxymorphone kp_oxymorphone kabs_oxymorphone"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_oxymorphone v_oxymorphone q_oxymorphone fu_oxymorphone kp_oxymorphone"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 | Q (mL/min) | Q | 5.74 | mL/min |  |
 | Fu (%) | fu | 0.49 |  | 0.37 (None% RSE) |
 | K p,uu | Kp | 1.87 |  |  |
-| The estimated ka | kabs | 15.3 | h−1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,7 +59,7 @@ Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone a
 
 **The model does not reproduce the paper's terminal half-life (paper 0.233, model 1.04); model_quarantined: peripheral parameter(s) of a multi-compartment model left to base-class default: Vdp (+3 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — oxymorphone: CL 54.5 mL/min, V 1.19e+03 mL, Q 5.74 mL/min, fu 0.49, Kp 1.87, kabs 15.3 h−1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — oxymorphone: CL 54.5 mL/min, V 1.19e+03 mL, Q 5.74 mL/min, fu 0.49, Kp 1.87.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of rec brain: this record has none, the second reading 11; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,7 +74,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Q (mL/min) | `Q30` · Q | 5.74 | mL/min | 9.567e-08 | m3/s | ml/min | exact (1) | tab_1:row4:col1, tab_1:row4:col2, tab_1:row4:col4 |  |
 | Fu (%) | `Q46` · fu | 0.49 |  |  |  |  | exact (1) | tab_1:row6:col1, tab_1:row6:col2, tab_1:row6:col4 | 0.37 (None% RSE) |
 | K p,uu | `Q410` · Kp | 1.87 |  |  |  |  | llm (0.6) | tab_1:row10:col1, tab_1:row10:col2, tab_1:row10:col4 |  |
-| The estimated ka | `Q49` · kabs | 15.3 | h−1 | 0.00425 | 1/s | 1/h | review_gapfill (0.7) | Noh_2017:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -96,7 +94,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - 1C volume normalization: Q63→Q61 (single-compartment model has no central/peripheral split; 'V c (mL)' is the general volume)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Noh_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell tab_1:row2:col2 = '8 .3'
@@ -152,7 +149,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C1_half_life_beta | pass | 14 | 15.12 | 1.08 | 0.25 | reported t½β |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  |  |  | ['tab_1:row2:col1', 'tab_1:row2:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  |  |  | ['tab_1:row4:col1', 'tab_1:row4:col2', 'tab_1:row4:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Noh_2017:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  |  |  | ['tab_1:row3:col1', 'tab_1:row3:col2', 'tab_1:row3:col3', 'tab_1:row3:col4'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 54.5 |  |  | ['tab_1:row2:col1', 'tab_1:row2:col4'] |
 | C8_topology | pass |  |  |  |  |  |
@@ -166,8 +162,8 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_output_variable |  | pass | C_central (measured=oxymorphone) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 1C → PK_1C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.727 (8 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.727 | cross-check contradicted by a second reader: verdict disputed; agreement 0.727 (8 of 11 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_alpha | reference | skipped | 14.2 |  |  | no simulated metric for this quantity (single reference sim) |
@@ -187,33 +183,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th><th>consistency</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_modelica.zip" download>Oxymorphone_Sadiq2013_reference_modelica.zip</a> <span class="pk-size">(5.0 kB)</span></td><td><span class="pk-check" title="the canonical run every other format is compared with">reference</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_fmi.zip" download>Oxymorphone_Sadiq2013_reference_fmi.zip</a> <span class="pk-size">(4.2 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_matlab.zip" download>Oxymorphone_Sadiq2013_reference_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_matlab_simbio.zip" download>Oxymorphone_Sadiq2013_reference_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td><td><span class="pk-missing">not checked</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_sbml.zip" download>Oxymorphone_Sadiq2013_reference_sbml.zip</a> <span class="pk-size">(2.5 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference/Oxymorphone_Sadiq2013_reference_cellml.zip" download>Oxymorphone_Sadiq2013_reference_cellml.zip</a> <span class="pk-size">(3.4 kB)</span></td><td><span class="pk-check pk-check-pass" title="Cmax and AUC within 2 % of the .mo run">PASS</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td><td></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
-<p><b>Consistency:</b> each format's script run against the <code>.mo</code> in OpenModelica; PASS when Cmax and AUC agree within 2 % (checked 2026-11-29).</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Sadiq MW, Boström E, Keizer R, Björkman S, Hammarlund-Udenaes M. Oxymorphone active uptake at the blood-brain barrier and population modeling of its pharmacokinetic-pharmacodynamic relationship. Journal of pharmaceutical sciences 102(9):3320–3331 (2013). [doi:10.1002/jps.23492](https://doi.org/10.1002/jps.23492)
-
-**This record:** Pharmacolibrary, model `Oxymorphone_Sadiq2013_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference>
-
-```bibtex
-@misc{pharmacolibrary_OxymorphoneSadiq2013reference,
-  title  = {{Pharmacolibrary model Oxymorphone_Sadiq2013_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference},
-  note   = {Parameters from doi:10.1002/jps.23492},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -222,5 +200,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Boxymorphone%5D%20Oxymorphone_Sadiq2013_reference&body=Drug%3A%20oxymorphone%0ARecord%3A%20Oxymorphone_Sadiq2013_reference%0APaper%3A%20Sadiq_2013%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_oxymorphone/Oxymorphone_Sadiq2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxymorphone%5D%20Oxymorphone_Sadiq2013_reference&amp;body=Drug%3A%20oxymorphone%0ARecord%3A%20Oxymorphone_Sadiq2013_reference%0APaper%3A%20Sadiq_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxymorphone%2FOxymorphone_Sadiq2013_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 15:00 UTC</sub>

@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;sodium nitrite&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SodiumNitrite_Grimm2023_reference&quot;,&quot;label&quot;:&quot;Grimm_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_sodium_nitrite/SodiumNitrite_Grimm2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # sodium nitrite
 
@@ -28,7 +27,6 @@ Sodium nitrite is an inorganic compound and nitrite salt used primarily as an an
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="monkey" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (monkey), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">monkey</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Grimm_2023_reference](drugs/drug_sodium_nitrite/SodiumNitrite_Grimm2023_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 | Grimm HP et al., Delivery of the Brainshuttle™ amyloid-b…, mAbs (2023) | [10.1080/19420862.2023.2261509](https://doi.org/10.1080/19420862.2023.2261509) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Vega-Villa_2013_reference](drugs/drug_sodium_nitrite/SodiumNitrite_VegaVilla2013_reference.md) | — | parent + metabolite (no model) | 10 | Vega-Villa K et al., Quantitative Systems Pharmacology Model…, CPT: pharmacometrics & syst… (2013) | [10.1038/psp.2013.35](https://doi.org/10.1038/psp.2013.35) |
 
 ## Pharmacodynamics (PD)
@@ -51,13 +49,13 @@ Sodium nitrite is an inorganic compound and nitrite salt used primarily as an an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:17 | 0:05 | 0/2/0 | 2/1/0 | 0/0/0 | 3,736/167 | einfracz / qwen3.8-27b | 29 | 3/25 | 28/1 | 0 |
+| 2026-11-24 06:17 | 0:05 | 0/1/0 | 2/1/0 | 0/0/0 | 3,736/167 | einfracz / qwen3.8-27b | 29 | 3/25 | 28/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 141 matched, 81 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -215,5 +213,5 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsodium_nitrite%5D&body=Drug%3A%20sodium_nitrite%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sodium_nitrite/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_nitrite%5D&amp;body=Drug%3A%20sodium_nitrite%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_nitrite%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 16:08 UTC</sub>

@@ -100,6 +100,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - covariate effect for Q1 has no base parameter row (kept as unattached equation-variable)
 - apparent-ness (ontology-grounded): parameterization=apparent, measured_compound=pemigatinib
 - model-stage split: 'final parameter estimate / population mean' is the final model of Gong_2023 (paper reports 2 stages: final parameter estimate / population mean, magnitude of interindividual variability (%cv) / final estimate); same population, different model-building step
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - table psp413064-tbl-0002: unparsed_numeric_cell
@@ -190,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpemigatinib%5D%20Pemigatinib_Gong2023_final&body=Drug%3A%20pemigatinib%0ARecord%3A%20Pemigatinib_Gong2023_final%0APaper%3A%20Gong_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pemigatinib/Pemigatinib_Gong2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpemigatinib%5D%20Pemigatinib_Gong2023_final&amp;body=Drug%3A%20pemigatinib%0ARecord%3A%20Pemigatinib_Gong2023_final%0APaper%3A%20Gong_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pemigatinib%2FPemigatinib_Gong2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 14:35 UTC</sub>

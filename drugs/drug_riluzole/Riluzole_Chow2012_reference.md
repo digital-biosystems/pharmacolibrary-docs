@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N07X&quot;,&quot;href&quot;:&quot;atc/N07X.md&quot;},{&quot;label&quot;:&quot;riluzole&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/&quot;},{&quot;label&quot;:&quot;Chow_2012 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riluzole_Nguyen2021_reference&quot;,&quot;label&quot;:&quot;Nguyen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Riluzole_Berges2015_reference&quot;,&quot;label&quot;:&quot;Berges_2015_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Berges2015_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhao_2016_FMP_blue_fluorescence&quot;,&quot;label&quot;:&quot;Zhao_2016 \u00b7 FMP blue fluorescence&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/pd_Zhao_2016_FMP_blue_fluorescence.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Riluzole_Nguyen2021_reference&quot;,&quot;label&quot;:&quot;Nguyen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/Riluzole_Nguyen2021_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zhao_2016_FMP_blue_fluorescence&quot;,&quot;label&quot;:&quot;Zhao_2016 \u00b7 FMP blue fluorescence&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_riluzole/pd_Zhao_2016_FMP_blue_fluorescence.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +23,13 @@ Chow DS, Teng Y, Toups EG, Aarabi B, Harrop JS, Shaffrey CI et al. Pharmacology 
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cmax_riluzole cmin_riluzole auc_riluzole cl_riluzole v_riluzole"></div>
+<div class="pk-prov-rows" hidden data-keys="cmax_riluzole cmin_riluzole auc_riluzole cl_riluzole v_riluzole kabs_riluzole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -38,6 +38,7 @@ Chow DS, Teng Y, Toups EG, Aarabi B, Harrop JS, Shaffrey CI et al. Pharmacology 
 | AUC(0-12) | AUC | 982.0 | ng × hr/ml |
 | CL | CL | 49.5 | L/hour |
 | V | V | 557.1 | /L |
+| ka (fixed) | kabs | 5.0 | /h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_riluzole/Riluzole_Chow2012_reference/Riluzole_Chow2012_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -55,7 +56,7 @@ Chow DS, Teng Y, Toups EG, Aarabi B, Harrop JS, Shaffrey CI et al. Pharmacology 
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q61 unit /L (1 / [length] ** 3) vs [length] ** 3.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — riluzole: Cmax 129 ng/ml, Cmin 45.6 ng/ml, AUC 982 ng × hr/ml, CL 49.5 L/hour, V 557 /L.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — riluzole: Cmax 129 ng/ml, Cmin 45.6 ng/ml, AUC 982 ng × hr/ml, CL 49.5 L/hour, V 557 /L, kabs 5 /h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc: this record has 982.0, the second reading none; it also differs on 8 more fields. That field does not shape the model.
 
@@ -70,6 +71,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | AUC(0-12) | `Q88` · AUC | 982.0 | ng × hr/ml | 3.535 | kg*s/m3 | (h·ng)/ml | exact (1) | Chow_2012:abstract, Chow_2012:abstract |
 | CL | `Q22` · CL | 49.5 | L/hour | 1.375e-05 | m3/s | l/h | exact (1) | Chow_2012:abstract, Chow_2012:abstract |
 | V | `Q61` · V | 557.1 | /L |  |  | 1/l | exact (1) | Chow_2012:abstract, Chow_2012:abstract |
+| ka (fixed) | `Q49` · kabs | 5.0 | /h | 0.001389 | 1/s | 1/h | review_gapfill (0.7) | Nguyen_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,6 +86,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- gap-filled Q49 (kabs) from Nguyen_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Chow_2012_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -129,6 +134,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
 | C5_dimension_Q36 | pass | [mass] / [length] ** 3 |  | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Nguyen_2021:review'] |
 | C5_dimension_Q61 | fail | [length] ** 3 | /L (1 / [length] ** 3) | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
 | C5_dimension_Q88 | pass | [mass] * [time] / [length] ** 3 |  | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 49.5 | ['Chow_2012:abstract', 'Chow_2012:abstract'] |
@@ -156,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Briluzole%5D%20Riluzole_Chow2012_reference&body=Drug%3A%20riluzole%0ARecord%3A%20Riluzole_Chow2012_reference%0APaper%3A%20Chow_2012%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_riluzole/Riluzole_Chow2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Briluzole%5D%20Riluzole_Chow2012_reference&amp;body=Drug%3A%20riluzole%0ARecord%3A%20Riluzole_Chow2012_reference%0APaper%3A%20Chow_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_riluzole%2FRiluzole_Chow2012_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 04:04 UTC</sub>

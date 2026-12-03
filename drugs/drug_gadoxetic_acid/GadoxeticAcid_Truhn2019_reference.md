@@ -54,6 +54,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=gadoxetic acid
+- review gap-fill skipped: this record carries no value of its own, and a model assembled entirely from other papers is not this paper's model
 
 **Extraction notes:**
 - no GROBID TEI available; abstract in Truhn_2019_metadata.yaml carries no parameter-bearing sentence
@@ -114,5 +115,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgadoxetic_acid%5D%20GadoxeticAcid_Truhn2019_reference&body=Drug%3A%20gadoxetic_acid%0ARecord%3A%20GadoxeticAcid_Truhn2019_reference%0APaper%3A%20Truhn_2019%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gadoxetic_acid/GadoxeticAcid_Truhn2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgadoxetic_acid%5D%20GadoxeticAcid_Truhn2019_reference&amp;body=Drug%3A%20gadoxetic_acid%0ARecord%3A%20GadoxeticAcid_Truhn2019_reference%0APaper%3A%20Truhn_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gadoxetic_acid%2FGadoxeticAcid_Truhn2019_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 22:01 UTC</sub>

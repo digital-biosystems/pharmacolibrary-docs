@@ -5,11 +5,11 @@
 
 # trospium — `Trospium_Abebe2020_reference`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> This paper's disposition core is incomplete.
+> No volume or clearance — not a compartmental population PK model.
 
-<div class="pk-model-meta" hidden drug="trospium" model-id="Trospium_Abebe2020_reference" status="needs_review" stale="false" population="healthy adults" measured-compound="trospium" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="trospium" model-id="Trospium_Abebe2020_reference" status="rejected" stale="false" population="healthy adults" measured-compound="trospium" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Abebe BT, Weiss M, Modess C, Tadken T, Wegner D, Meyer MJ et al. Pharmacokinetic Drug-Drug Interactions Between Trospium Chloride and Ranitidine Substrates of Organic Cation Transporters in Healthy Human Subjects. Journal of clinical pharmacology 60(3):312–323 (2020).
@@ -25,24 +25,23 @@ Abebe BT, Weiss M, Modess C, Tadken T, Wegner D, Meyer MJ et al. Pharmacokinetic
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="clr_trospium v_trospium"></div>
+<div class="pk-prov-rows" hidden data-keys="clr_trospium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | renal clearance | CLR | 530 | mL/min |
-| V (L/kg) | V | 18.944 | L/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trospium/Trospium_Abebe2020_reference/Trospium_Abebe2020_reference_provenance.json" list="off"></dbs-provenance></details>
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,9 +51,9 @@ Abebe BT, Weiss M, Modess C, Tadken T, Wegner D, Meyer MJ et al. Pharmacokinetic
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete.**
+**No volume or clearance — not a compartmental population PK model.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Song_2017) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — trospium: CLR 530 mL/min, V 18.9 L/kg.
+The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
 A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has trospium chloride, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,7 +64,6 @@ A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | renal clearance | `Q26` · CLR | 530 | mL/min | 8.833e-06 | m3/s | ml/min | exact (1) | Abebe_2020:abstract, Abebe_2020:abstract |
-| V (L/kg) | `Q61` · V | 18.944 | L/kg | 1.326 | m3 | L | review_gapfill (0.7) | Song_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -77,7 +75,6 @@ A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which c
 **Interpretation flags:**
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=trospium
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Song_2017's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -115,11 +112,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 1 |  |
-| C0c_disposition_complete | fail |  |  |  |
+| C0b_disposition_core | fail |  |  |  |
 | C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['Abebe_2020:abstract', 'Abebe_2020:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Song_2017:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q61 | pass | volume within physiological range | 1.33e+03 L | ['Song_2017:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -131,19 +126,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-tab-mark" data-tab="Models"></div>
 
-## Model downloads
+## Models
 
-<div class="pk-models-grid"><div class="pk-models-table">
-<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-</tbody></table>
-<p>No model archives available.</p>
-</div></div>
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -152,5 +137,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrospium%5D%20Trospium_Abebe2020_reference&body=Drug%3A%20trospium%0ARecord%3A%20Trospium_Abebe2020_reference%0APaper%3A%20Abebe_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trospium/Trospium_Abebe2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrospium%5D%20Trospium_Abebe2020_reference&amp;body=Drug%3A%20trospium%0ARecord%3A%20Trospium_Abebe2020_reference%0APaper%3A%20Abebe_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trospium%2FTrospium_Abebe2020_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 13:33 UTC</sub>

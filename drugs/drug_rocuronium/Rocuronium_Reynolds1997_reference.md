@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;M03A&quot;,&quot;href&quot;:&quot;atc/M03A.md&quot;},{&quot;label&quot;:&quot;Rocuronium&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/&quot;},{&quot;label&quot;:&quot;Reynolds_1997 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rocuronium_Szenohradszky1992_reference&quot;,&quot;label&quot;:&quot;Szenohradszky_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/Rocuronium_Szenohradszky1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rocuronium_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/Rocuronium_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rocuronium_Xia2026_reference&quot;,&quot;label&quot;:&quot;Xia_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/Rocuronium_Xia2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Rocuronium_Szenohradszky1992_reference&quot;,&quot;label&quot;:&quot;Szenohradszky_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/Rocuronium_Szenohradszky1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Rocuronium_Dragne2002_reference&quot;,&quot;label&quot;:&quot;Dragne_2002_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_rocuronium/Rocuronium_Dragne2002_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,20 +23,19 @@ Reynolds LM, Lau M, Brown R, Luks A, Sharma M, Fisher DM. Bioavailability of int
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_rocuronium kabs_rocuronium cl_rocuronium v_rocuronium"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_rocuronium kabs_rocuronium cl_rocuronium"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability | Fab | 82.6 | % |
 | absorption rate constant | kabs | 0.105 | min(-1) |
-| CL | CL | 1.24 | L/min/70 kg |
-| Vd threshold | V | 5.0 | L/kg |
+| Cl | CL | 4.37 | mL•kg -1 •min -1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rocuronium/Rocuronium_Reynolds1997_reference/Rocuronium_Reynolds1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +53,7 @@ Reynolds LM, Lau M, Brown R, Luks A, Sharma M, Fisher DM. Bioavailability of int
 
 **This paper's disposition core is incomplete.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Chen_2025, Hernández-Gago_2026) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rocuronium: Fab 82.6 %, kabs 0.105 min(-1), CL 1.24 L/min/70 kg, V 5 L/kg.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Dragne_2002) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — rocuronium: Fab 82.6 %, kabs 0.105 min(-1), CL 4.37 mL•kg -1 •min -1.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has rocuronium, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +65,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 |---|---|---|---|---|---|---|---|---|
 | bioavailability | `Q40` · Fab | 82.6 | % |  |  |  | exact (1) | Reynolds_1997:abstract |
 | absorption rate constant | `Q49` · kabs | 0.105 | min(-1) | 0.00175 | 1/s | 1/min | exact (1) | Reynolds_1997:abstract |
-| CL | `Q22` · CL | 1.24 | L/min/70 kg | 2.067e-05 | m3/s | L/h | review_gapfill (0.7) | Chen_2025:review |
-| Vd threshold | `Q61` · V | 5.0 | L/kg | 0.35 | m3 | L | review_gapfill (0.7) | Hernández-Gago_2026:review |
+| Cl | `Q22` · CL | 4.37 | mL•kg -1 •min -1 | 5.098e-06 | m3/s | L/h | review_gapfill (0.7) | Dragne_2002:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,8 +81,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Chen_2025's review values (primary lacked it)
-- gap-filled Q61 (V) from Hernández-Gago_2026's review values (primary lacked it)
+- gap-filled Q22 (CL) from Dragne_2002's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
@@ -128,13 +125,11 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 |---|---|---|---|---|
 | C0_has_structural_params | pass |  | 2 |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Chen_2025:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Dragne_2002:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Reynolds_1997:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Hernández-Gago_2026:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.24 | ['Chen_2025:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 4.37 | ['Dragne_2002:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 74.4 L/h | ['Chen_2025:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 350 L | ['Hernández-Gago_2026:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 18.4 L/h | ['Dragne_2002:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -167,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Brocuronium%5D%20Rocuronium_Reynolds1997_reference&body=Drug%3A%20rocuronium%0ARecord%3A%20Rocuronium_Reynolds1997_reference%0APaper%3A%20Reynolds_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_rocuronium/Rocuronium_Reynolds1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brocuronium%5D%20Rocuronium_Reynolds1997_reference&amp;body=Drug%3A%20rocuronium%0ARecord%3A%20Rocuronium_Reynolds1997_reference%0APaper%3A%20Reynolds_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rocuronium%2FRocuronium_Reynolds1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 02:47 UTC</sub>

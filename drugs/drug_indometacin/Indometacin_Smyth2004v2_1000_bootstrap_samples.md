@@ -169,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bindometacin%5D%20Indometacin_Smyth2004v2_1000_bootstrap_samples&body=Drug%3A%20indometacin%0ARecord%3A%20Indometacin_Smyth2004v2_1000_bootstrap_samples%0APaper%3A%20Smyth_2004_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_indometacin/Indometacin_Smyth2004v2_1000_bootstrap_samples%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bindometacin%5D%20Indometacin_Smyth2004v2_1000_bootstrap_samples&amp;body=Drug%3A%20indometacin%0ARecord%3A%20Indometacin_Smyth2004v2_1000_bootstrap_samples%0APaper%3A%20Smyth_2004_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_indometacin%2FIndometacin_Smyth2004v2_1000_bootstrap_samples%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 11:15 UTC</sub>

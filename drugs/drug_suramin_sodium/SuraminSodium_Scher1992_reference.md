@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01C&quot;,&quot;href&quot;:&quot;atc/P01C.md&quot;},{&quot;label&quot;:&quot;suramin sodium&quot;,&quot;href&quot;:&quot;drugs/drug_suramin_sodium/&quot;},{&quot;label&quot;:&quot;Scher_1992 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SuraminSodium_Kosarek2006_reference&quot;,&quot;label&quot;:&quot;Kosarek_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_suramin_sodium/SuraminSodium_Kosarek2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;SuraminSodium_Kosarek2006_reference&quot;,&quot;label&quot;:&quot;Kosarek_2006_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_suramin_sodium/SuraminSodium_Kosarek2006_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;SuraminSodium_Motzer1992_reference&quot;,&quot;label&quot;:&quot;Motzer_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_suramin_sodium/SuraminSodium_Motzer1992_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -22,13 +22,13 @@ Scher HI, Jodrell DI, Iversen JM, Curley T, Tong W, Egorin MJ et al. Use of adap
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="v1_suramin v2_suramin t1_2_suramin t1_2z_suramin"></div>
+<div class="pk-prov-rows" hidden data-keys="v1_suramin v2_suramin t1_2_suramin t1_2z_suramin cl_suramin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -36,6 +36,7 @@ Scher HI, Jodrell DI, Iversen JM, Curley T, Tong W, Egorin MJ et al. Use of adap
 | volume of the peripheral compartment | V2 | 10.6 | liters/m2 |
 | distributional half-life | t1/2α | 25 | h |
 | elimination half-life | t1/2z | 29.7 | h |
+| clearance | CL | 1.95 | mL/h/kg |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_suramin_sodium/SuraminSodium_Scher1992_reference/SuraminSodium_Scher1992_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +54,7 @@ Scher HI, Jodrell DI, Iversen JM, Curley T, Tong W, Egorin MJ et al. Use of adap
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — suramin sodium: V1 4.5 liters/m2, V2 10.6 liters/m2, t1/2α 25 h, t1/2z 29.7 h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — suramin sodium: V1 4.5 liters/m2, V2 10.6 liters/m2, t1/2α 25 h, t1/2z 29.7 h, CL 1.95 mL/h/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has suramin, the second reading suramin_sodium; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -67,6 +68,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | volume of the peripheral compartment | `Q64` · V2 | 10.6 | liters/m2 | 0.01834 | m3 | l/m2 | exact (1) | Scher_1992:abstract |
 | distributional half-life | `Q59` · t1/2α | 25 | h | 9e+04 | s | h | half_life_rule (0.95) | Scher_1992:abstract |
 | elimination half-life | `Q57` · t1/2z | 29.7 | h | 1.069e+05 | s | h | half_life_rule (0.95) | Scher_1992:abstract, Scher_1992:abstract |
+| clearance | `Q22` · CL | 1.95 | mL/h/kg | 3.792e-08 | m3/s | L/h | review_gapfill (0.7) | Naviaux_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,6 +81,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - dropped duplicate Q59 ('resulting distributional half-life', value 22.3) — already have one for this compound
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=suramin
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q22 (CL) from Naviaux_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Scher_1992_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -122,11 +125,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Naviaux_2017:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Scher_1992:abstract', 'Scher_1992:abstract'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Scher_1992:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Scher_1992:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Scher_1992:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.95 | ['Naviaux_2017:review'] |
 | C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 0.136 L/h | ['Naviaux_2017:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 7.79 L | ['Scher_1992:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 18.3 L | ['Scher_1992:abstract'] |
 
@@ -151,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsuramin_sodium%5D%20SuraminSodium_Scher1992_reference&body=Drug%3A%20suramin_sodium%0ARecord%3A%20SuraminSodium_Scher1992_reference%0APaper%3A%20Scher_1992%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_suramin_sodium/SuraminSodium_Scher1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsuramin_sodium%5D%20SuraminSodium_Scher1992_reference&amp;body=Drug%3A%20suramin_sodium%0ARecord%3A%20SuraminSodium_Scher1992_reference%0APaper%3A%20Scher_1992%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_suramin_sodium%2FSuraminSodium_Scher1992_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 07:17 UTC</sub>

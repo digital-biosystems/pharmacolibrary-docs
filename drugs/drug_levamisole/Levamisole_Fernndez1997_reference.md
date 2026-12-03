@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
-> This paper's disposition core is incomplete; the clearance plausibility check could not be computed.
+> Only volume was extracted — no clearance.
 
 <div class="pk-model-meta" hidden drug="levamisole" model-id="Levamisole_Fernndez1997_reference" status="needs_review" stale="false" population="healthy Merino sheep" measured-compound="levamisole" parameterization="mechanistic" topology="1C"></div>
 
@@ -25,19 +25,17 @@ Fernández M, García JJ, Sierra M, Diez MJ, Terán MT. Pharmacokinetics of leva
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="vss_levamisole cl_levamisole kabs_levamisole"></div>
+<div class="pk-prov-rows" hidden data-keys="vss_levamisole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Vss | Vss | 2.034 | L |
-| CL | CL | 93.0 | L h À1 |
-| K a | kabs | 0.8 | h À1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Fernndez1997_reference/Levamisole_Fernndez1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,9 +51,9 @@ Fernández M, García JJ, Sierra M, Diez MJ, Terán MT. Pharmacokinetics of leva
 
 ### Reviewer guidance
 
-**This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
+**Only volume was extracted — no clearance.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Veltkamp_2024) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — levamisole: Vss 2.03 L, CL 93 L h À1, kabs 0.8 h À1.
+A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — levamisole: Vss 2.03 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has levamisole, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,8 +64,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Vss | `Q65` · Vss | 2.034 | L | 0.002034 | m3 | L | exact (1) | Fernández_1997:abstract, Fernández_1997:abstract, Fernández_1997:abstract |
-| CL | `Q22` · CL | 93.0 | L h À1 | 2.583e-05 | m3/s | L/h | review_gapfill (0.7) | Veltkamp_2024:review |
-| K a | `Q49` · kabs | 0.8 | h À1 | 0.0002222 | 1/s | 1/h | review_gapfill (0.7) | Veltkamp_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,10 +78,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - implicit units: 'Vss' → L (from the popPK convention: 'No unit stated in text or table caption/footnotes. Vss (volume of distribution at steady state) is conventionally report')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=levamisole
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q22 (CL) from Veltkamp_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Veltkamp_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Fernández_1997_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -125,12 +119,8 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 1 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Veltkamp_2024:review'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Veltkamp_2024:review'] |
 | C5_dimension_Q65 | pass | [length] ** 3 |  | ['Fernández_1997:abstract', 'Fernández_1997:abstract', 'Fernández_1997:abstract'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 93 | ['Veltkamp_2024:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 93 L/h | ['Veltkamp_2024:review'] |
 | C9_phys_window_Q65 | pass | volume within physiological range | 2.03 L | ['Fernández_1997:abstract', 'Fernández_1997:abstract', 'Fernández_1997:abstract'] |
 
 <details class="legend">
@@ -164,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevamisole%5D%20Levamisole_Fernndez1997_reference&body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Fernndez1997_reference%0APaper%3A%20Fern%C3%A1ndez_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levamisole/Levamisole_Fernndez1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamisole%5D%20Levamisole_Fernndez1997_reference&amp;body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Fernndez1997_reference%0APaper%3A%20Fern%C3%A1ndez_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamisole%2FLevamisole_Fernndez1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-23 23:24 UTC</sub>

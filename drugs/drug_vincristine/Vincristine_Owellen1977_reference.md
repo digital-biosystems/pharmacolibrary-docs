@@ -22,13 +22,13 @@ Owellen RJ, Root MA, Hains FO. Pharmacokinetics of vindesine and vincristine in 
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 6 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_vindesine_and_vincristine t1_2_vindesine_and_vincristine_2 t1_2_vindesine_and_vincristine_3 v1_vindesine_and_vincristine v2_vindesine_and_vincristine"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_vindesine_and_vincristine t1_2_vindesine_and_vincristine_2 t1_2_vindesine_and_vincristine_3 v1_vindesine_and_vincristine v2_vindesine_and_vincristine cl_vindesine_and_vincristine"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Owellen RJ, Root MA, Hains FO. Pharmacokinetics of vindesine and vincristine in 
 | t1/2gamma | t1/2γ | 1213 | min |
 | Vc (Valpha) | V1 | 4.81 | liters |
 | Vbeta | V2 | 58.2 | liters |
+| difference in CL | CL | 1.87 | L/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vincristine/Vincristine_Owellen1977_reference/Vincristine_Owellen1977_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +55,7 @@ Owellen RJ, Root MA, Hains FO. Pharmacokinetics of vindesine and vincristine in 
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is vincristine's own; they describe vindesine and vincristine. Extracted — vindesine and vincristine: t1/2α 3.24 min, t1/2β 99 min, t1/2γ 1.21e+03 min, V1 4.81 liters, V2 58.2 liters.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is vincristine's own; they describe vindesine and vincristine. Extracted — vindesine and vincristine: t1/2α 3.24 min, t1/2β 99 min, t1/2γ 1.21e+03 min, V1 4.81 liters, V2 58.2 liters, CL 1.87 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vindesine and vincristine, the second reading unknown; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -69,6 +70,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | t1/2gamma | `Q89` · t1/2γ | 1213 | min | 7.278e+04 | s | min | half_life_rule (0.95) | Owellen_1977:abstract |
 | Vc (Valpha) | `Q63` · V1 | 4.81 | liters | 0.00481 | m3 | l | exact (1) | Owellen_1977:abstract |
 | Vbeta | `Q64` · V2 | 58.2 | liters | 0.0582 | m3 | l | llm_corrected (0.6) | Owellen_1977:abstract, Owellen_1977:abstract |
+| difference in CL | `Q22` · CL | 1.87 | L/h | 5.194e-07 | m3/s | L/h | review_gapfill (0.7) | Centanni_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -84,6 +86,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - structure disagreement: deterministic 2C vs LLM 3C — review compartment count
 - molar mass: none of 2 PubChem candidate(s) is 'vindesine and vincristine' (LLM) — left in mass units
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q22 (CL) from Centanni_2024's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Owellen_1977_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
@@ -144,12 +147,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 5 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Centanni_2024:review'] |
 | C5_dimension_Q59 | pass | [time] |  | ['Owellen_1977:abstract', 'Owellen_1977:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Owellen_1977:abstract', 'Owellen_1977:abstract'] |
 | C5_dimension_Q63 | pass | [length] ** 3 |  | ['Owellen_1977:abstract'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['Owellen_1977:abstract', 'Owellen_1977:abstract'] |
 | C5_dimension_Q89 | pass | [time] |  | ['Owellen_1977:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.87 | ['Centanni_2024:review'] |
 | C8_topology | fail |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 1.87 L/h | ['Centanni_2024:review'] |
 | C9_phys_window_Q63 | pass | volume within physiological range | 4.81 L | ['Owellen_1977:abstract'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 58.2 L | ['Owellen_1977:abstract', 'Owellen_1977:abstract'] |
 
@@ -174,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvincristine%5D%20Vincristine_Owellen1977_reference&body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Owellen1977_reference%0APaper%3A%20Owellen_1977%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vincristine/Vincristine_Owellen1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvincristine%5D%20Vincristine_Owellen1977_reference&amp;body=Drug%3A%20vincristine%0ARecord%3A%20Vincristine_Owellen1977_reference%0APaper%3A%20Owellen_1977%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vincristine%2FVincristine_Owellen1977_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 06:07 UTC</sub>

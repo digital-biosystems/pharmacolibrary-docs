@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N01A&quot;,&quot;href&quot;:&quot;atc/N01A.md&quot;},{&quot;label&quot;:&quot;nitrous oxide&quot;,&quot;href&quot;:&quot;drugs/drug_nitrous_oxide/&quot;},{&quot;label&quot;:&quot;Lindholm_2026 \u00b7 reference&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;NitrousOxide_Hampsey2026_reference&quot;,&quot;label&quot;:&quot;Hampsey_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_nitrous_oxide/NitrousOxide_Hampsey2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -23,13 +22,13 @@ Lindholm AØ, Nielsen MKK, Kristensen M, Larsen MH, Heiberg J, Rasmussen BS. Con
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="equation_variable_nitrous_oxide d1_nitrous_oxide e_nitrous_oxide fab_nitrous_oxide cmax_nitrous_oxide kel_nitrous_oxide kabs_nitrous_oxide"></div>
+<div class="pk-prov-rows" hidden data-keys="equation_variable_nitrous_oxide d1_nitrous_oxide e_nitrous_oxide fab_nitrous_oxide cmax_nitrous_oxide kel_nitrous_oxide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -39,7 +38,6 @@ Lindholm AØ, Nielsen MKK, Kristensen M, Larsen MH, Heiberg J, Rasmussen BS. Con
 | F | Fab | 20.6 | mL/L |
 | G | Cmax | 49.7 | mL/L |
 | K | kel | 8.2 | mL/L |
-| first-order absorption constant rate (Ka, 0.156 1/day, 12.3% relative standard error (RSE)) | kabs | 0.156 | 1/day |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nitrous_oxide/NitrousOxide_Lindholm2026_reference/NitrousOxide_Lindholm2026_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -57,7 +55,7 @@ Lindholm AØ, Nielsen MKK, Kristensen M, Larsen MH, Heiberg J, Rasmussen BS. Con
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q310 unit mL/L (dimensionless) vs [time]; Q32 unit mL/L (dimensionless) vs [mass] / [length] ** 3; Q47 unit mL/L (dimensionless) vs 1 / [time].**
 
-A reported unit could not be converted (equation variable, D1, E and Fab), so that value has no SI equivalent. Extracted — nitrous oxide: D1 8.5 mL/L, E 20.2 mL/L, Fab 20.6 mL/L, Cmax 49.7 mL/L, kel 8.2 mL/L, kabs 0.156 1/day.
+A reported unit could not be converted (equation variable, D1, E and Fab), so that value has no SI equivalent. Extracted — nitrous oxide: D1 8.5 mL/L, E 20.2 mL/L, Fab 20.6 mL/L, Cmax 49.7 mL/L, kel 8.2 mL/L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has nitrous_oxide, the second reading unknown; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,19 +63,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ### All parameter columns
 
-| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
-|---|---|---|---|---|---|---|---|---|
-| A | `Q900` · equation variable | 15.1 | mL/L |  |  | ml/l | llm (0.6) | Lindholm_2026_table_1:row1:col1, Lindholm_2026_table_1:row1:col2, Lindholm_2026_table_1:row1:col3, Lindholm_2026_table_1:row1:col5, Lindholm_2026_table_1:row1:col6, Lindholm_2026_table_1:row1:col7, Lindholm_2026_table_1:row1:col8, Lindholm_2026_table_1:row1:col9 |
-| D | `Q310` · D1 | 8.5 | mL/L |  |  | ml/l | exact (1) | Lindholm_2026_table_1:row4:col1, Lindholm_2026_table_1:row4:col2, Lindholm_2026_table_1:row4:col3, Lindholm_2026_table_1:row4:col5, Lindholm_2026_table_1:row4:col6, Lindholm_2026_table_1:row4:col7, Lindholm_2026_table_1:row4:col8, Lindholm_2026_table_1:row4:col9 |
-| E | `Q38` · E | 20.2 | mL/L |  |  | ml/l | exact (1) | Lindholm_2026_table_1:row5:col1, Lindholm_2026_table_1:row5:col2, Lindholm_2026_table_1:row5:col3, Lindholm_2026_table_1:row5:col5, Lindholm_2026_table_1:row5:col6, Lindholm_2026_table_1:row5:col7, Lindholm_2026_table_1:row5:col8, Lindholm_2026_table_1:row5:col9 |
-| F | `Q40` · Fab | 20.6 | mL/L |  |  |  | exact (1) | Lindholm_2026_table_1:row6:col1, Lindholm_2026_table_1:row6:col2, Lindholm_2026_table_1:row6:col3, Lindholm_2026_table_1:row6:col5, Lindholm_2026_table_1:row6:col6, Lindholm_2026_table_1:row6:col7, Lindholm_2026_table_1:row6:col8, Lindholm_2026_table_1:row6:col9 |
-| G | `Q32` · Cmax | 49.7 | mL/L |  |  | ml/l | llm (0.6) | Lindholm_2026_table_1:row7:col1, Lindholm_2026_table_1:row7:col2, Lindholm_2026_table_1:row7:col3, Lindholm_2026_table_1:row7:col5, Lindholm_2026_table_1:row7:col6, Lindholm_2026_table_1:row7:col8, Lindholm_2026_table_1:row7:col9 |
-| K | `Q47` · kel | 8.2 | mL/L |  |  | ml/l | exact (1) | Lindholm_2026_table_1:row11:col1, Lindholm_2026_table_1:row11:col2, Lindholm_2026_table_1:row11:col3, Lindholm_2026_table_1:row11:col5, Lindholm_2026_table_1:row11:col6, Lindholm_2026_table_1:row11:col8, Lindholm_2026_table_1:row11:col9 |
-| first-order absorption constant rate (Ka, 0.156 1/day, 12.3% relative standard error (RSE)) | `Q49` · kabs | 0.156 | 1/day | 1.806e-06 | 1/s | 1/h | review_gapfill (0.7) | Hood_2021:review |
+| label (paper) | Q-code · name | value | unit | unit_canonical | link | source |
+|---|---|---|---|---|---|---|
+| A | `Q900` · equation variable | 15.1 | mL/L | ml/l | llm (0.6) | Lindholm_2026_table_1:row1:col1, Lindholm_2026_table_1:row1:col2, Lindholm_2026_table_1:row1:col3, Lindholm_2026_table_1:row1:col5, Lindholm_2026_table_1:row1:col6, Lindholm_2026_table_1:row1:col7, Lindholm_2026_table_1:row1:col8, Lindholm_2026_table_1:row1:col9 |
+| D | `Q310` · D1 | 8.5 | mL/L | ml/l | exact (1) | Lindholm_2026_table_1:row4:col1, Lindholm_2026_table_1:row4:col2, Lindholm_2026_table_1:row4:col3, Lindholm_2026_table_1:row4:col5, Lindholm_2026_table_1:row4:col6, Lindholm_2026_table_1:row4:col7, Lindholm_2026_table_1:row4:col8, Lindholm_2026_table_1:row4:col9 |
+| E | `Q38` · E | 20.2 | mL/L | ml/l | exact (1) | Lindholm_2026_table_1:row5:col1, Lindholm_2026_table_1:row5:col2, Lindholm_2026_table_1:row5:col3, Lindholm_2026_table_1:row5:col5, Lindholm_2026_table_1:row5:col6, Lindholm_2026_table_1:row5:col7, Lindholm_2026_table_1:row5:col8, Lindholm_2026_table_1:row5:col9 |
+| F | `Q40` · Fab | 20.6 | mL/L |  | exact (1) | Lindholm_2026_table_1:row6:col1, Lindholm_2026_table_1:row6:col2, Lindholm_2026_table_1:row6:col3, Lindholm_2026_table_1:row6:col5, Lindholm_2026_table_1:row6:col6, Lindholm_2026_table_1:row6:col7, Lindholm_2026_table_1:row6:col8, Lindholm_2026_table_1:row6:col9 |
+| G | `Q32` · Cmax | 49.7 | mL/L | ml/l | llm (0.6) | Lindholm_2026_table_1:row7:col1, Lindholm_2026_table_1:row7:col2, Lindholm_2026_table_1:row7:col3, Lindholm_2026_table_1:row7:col5, Lindholm_2026_table_1:row7:col6, Lindholm_2026_table_1:row7:col8, Lindholm_2026_table_1:row7:col9 |
+| K | `Q47` · kel | 8.2 | mL/L | ml/l | exact (1) | Lindholm_2026_table_1:row11:col1, Lindholm_2026_table_1:row11:col2, Lindholm_2026_table_1:row11:col3, Lindholm_2026_table_1:row11:col5, Lindholm_2026_table_1:row11:col6, Lindholm_2026_table_1:row11:col8, Lindholm_2026_table_1:row11:col9 |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
 </details>
 
 ## Departures & gaps
@@ -99,7 +96,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - skipped review gap-fill of CL: primary's parameterization (rate-constant / ka-only) does not use it
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary's parameterization (rate-constant / ka-only) does not use it
-- gap-filled Q49 (kabs) from Hood_2021's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 1
@@ -152,7 +148,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q310 | fail | [time] | mL/L (dimensionless) | ['Lindholm_2026_table_1:row4:col1', 'Lindholm_2026_table_1:row4:col2', 'Lindholm_2026_table_1:row4:col3', 'Lindholm_2026_table_1:row4:col5', 'Lindholm_2026_table_1:row4:col6', 'Lindholm_2026_table_1:row4:col7', 'Lindholm_2026_table_1:row4:col8', 'Lindholm_2026_table_1:row4:col9'] |
 | C5_dimension_Q32 | fail | [mass] / [length] ** 3 | mL/L (dimensionless) | ['Lindholm_2026_table_1:row7:col1', 'Lindholm_2026_table_1:row7:col2', 'Lindholm_2026_table_1:row7:col3', 'Lindholm_2026_table_1:row7:col5', 'Lindholm_2026_table_1:row7:col6', 'Lindholm_2026_table_1:row7:col8', 'Lindholm_2026_table_1:row7:col9'] |
 | C5_dimension_Q47 | fail | 1 / [time] | mL/L (dimensionless) | ['Lindholm_2026_table_1:row11:col1', 'Lindholm_2026_table_1:row11:col2', 'Lindholm_2026_table_1:row11:col3', 'Lindholm_2026_table_1:row11:col5', 'Lindholm_2026_table_1:row11:col6', 'Lindholm_2026_table_1:row11:col8', 'Lindholm_2026_table_1:row11:col9'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Hood_2021:review'] |
 | C8_topology | pass |  |  |  |
 
 <details class="legend">
@@ -176,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnitrous_oxide%5D%20NitrousOxide_Lindholm2026_reference&body=Drug%3A%20nitrous_oxide%0ARecord%3A%20NitrousOxide_Lindholm2026_reference%0APaper%3A%20Lindholm_2026%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nitrous_oxide/NitrousOxide_Lindholm2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnitrous_oxide%5D%20NitrousOxide_Lindholm2026_reference&amp;body=Drug%3A%20nitrous_oxide%0ARecord%3A%20NitrousOxide_Lindholm2026_reference%0APaper%3A%20Lindholm_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nitrous_oxide%2FNitrousOxide_Lindholm2026_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:16 UTC</sub>

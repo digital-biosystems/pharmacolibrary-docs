@@ -24,19 +24,17 @@ Abbas R, Hayton WL. A physiologically based pharmacokinetic and pharmacodynamic 
 
 **Structure:** general linear; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_paraoxon v_paraoxon kabs_paraoxon"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_paraoxon"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | Cl(u) | CL | 0.651 | L/h |
-| V (L) | V | 11.7 | L |
-| ka_glu day 2 (1/h) | kabs | 0.162 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_paraoxon/Paraoxon_Abbas1997_reference/Paraoxon_Abbas1997_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -54,7 +52,7 @@ Abbas R, Hayton WL. A physiologically based pharmacokinetic and pharmacodynamic 
 
 **C8 unreachable/orphan compartment or unlinked metabolite.**
 
-Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paraoxon: CL 0.651 L/h, V 11.7 L, kabs 0.162 1/h.
+Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — paraoxon: CL 0.651 L/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has paraoxon → ache (inhibition); paraoxon → paraoxon_metabolite (hydrolysis), the second reading paraoxon → carboxylesterase (hydrolysis); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -65,8 +63,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | Cl(u) | `Q22` · CL | 0.651 | L/h | 1.808e-07 | m3/s | L/h | exact (1) | Abbas_1997:abstract |
-| V (L) | `Q61` · V | 11.7 | L | 0.0117 | m3 | L | review_gapfill (0.7) | Cirincione_2017:review |
-| ka_glu day 2 (1/h) | `Q49` · kabs | 0.162 | 1/h | 4.5e-05 | 1/s | 1/h | review_gapfill (0.7) | Cirincione_2017:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -83,10 +79,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 - topology: transfer parameter unlinked (Q100) — add Kfm/formation-rate/rate-constant to the ontology; routing to review
 - status held at "Needs review" — not promoted
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
-- gap-filled Q61 (V) from Cirincione_2017's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is GENERAL_LINEAR (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Cirincione_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Abbas_1997_metadata.yaml (2 record(s)); values are summary statistics, not a fitted model
@@ -124,12 +118,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Abbas_1997:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Cirincione_2017:review'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Cirincione_2017:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 0.651 | ['Abbas_1997:abstract'] |
 | C8_topology | fail | ontology-linked transfer parameter on every edge | ['none', 'none'] |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 0.651 L/h | ['Abbas_1997:abstract'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 11.7 L | ['Cirincione_2017:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -152,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparaoxon%5D%20Paraoxon_Abbas1997_reference&body=Drug%3A%20paraoxon%0ARecord%3A%20Paraoxon_Abbas1997_reference%0APaper%3A%20Abbas_1997%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paraoxon/Paraoxon_Abbas1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparaoxon%5D%20Paraoxon_Abbas1997_reference&amp;body=Drug%3A%20paraoxon%0ARecord%3A%20Paraoxon_Abbas1997_reference%0APaper%3A%20Abbas_1997%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paraoxon%2FParaoxon_Abbas1997_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 19:17 UTC</sub>

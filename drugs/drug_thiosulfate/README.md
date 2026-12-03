@@ -1,5 +1,4 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;V03A&quot;,&quot;href&quot;:&quot;atc/V03A.md&quot;},{&quot;label&quot;:&quot;thiosulfate&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Thiosulfate_Petric2023_reference&quot;,&quot;label&quot;:&quot;Petric_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_thiosulfate/Thiosulfate_Petric2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # thiosulfate
 
@@ -19,7 +18,6 @@ Thiosulfate is an antidote primarily used to treat cyanide poisoning. It is used
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Shea_1984_reference](drugs/drug_thiosulfate/Thiosulfate_Shea1984_reference.md) | — | 1-compartment (no model) | 2 | Shea M et al., Kinetics of sodium thiosulfate, a cispl…, Clinical pharmacology and t… (1984) | [10.1038/clpt.1984.53](https://doi.org/10.1038/clpt.1984.53) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Petric_2023_reference](drugs/drug_thiosulfate/Thiosulfate_Petric2023_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Petric Z et al., Clinical Pharmacology of Vinpocetine: P…, Pharmaceutics (2023) | [10.3390/pharmaceutics15102502](https://doi.org/10.3390/pharmaceutics15102502) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -33,13 +31,13 @@ Thiosulfate is an antidote primarily used to treat cyanide poisoning. It is used
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 07:51 | 0:04 | 1/1/0 | 0/0/0 | 0/0/0 | 4,227/181 | einfracz / qwen3.8-27b | 29 | 5/24 | 28/1 | 0 |
+| 2026-11-24 07:51 | 0:04 | 1/0/0 | 0/0/0 | 0/0/0 | 4,227/181 | einfracz / qwen3.8-27b | 29 | 5/24 | 28/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 112 matched, 92 returned
 - **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -192,5 +190,5 @@ Thiosulfate is an antidote primarily used to treat cyanide poisoning. It is used
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bthiosulfate%5D&body=Drug%3A%20thiosulfate%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_thiosulfate/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bthiosulfate%5D&amp;body=Drug%3A%20thiosulfate%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_thiosulfate%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 07:50 UTC</sub>

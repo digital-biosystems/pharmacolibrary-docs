@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N03A&quot;,&quot;href&quot;:&quot;atc/N03A.md&quot;},{&quot;label&quot;:&quot;zonisamide&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zonisamide_Muana2018_reference&quot;,&quot;label&quot;:&quot;Mu\u00f1ana_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zonisamide/Zonisamide_Muana2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Zonisamide_Qiu2016_reference&quot;,&quot;label&quot;:&quot;Qiu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zonisamide/Zonisamide_Qiu2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Zonisamide_Qiu2016_reference&quot;,&quot;label&quot;:&quot;Qiu_2016_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_zonisamide/Zonisamide_Qiu2016_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # zonisamide
 
@@ -31,15 +31,14 @@ Zonisamide is a sulfonamide antiepileptic used to treat epilepsy and Parkinson's
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Okada_2008 · CL</text><circle cx="205.1" cy="30.0" r="4" fill="#ef6c00"><title>Okada_2008 · CL: 1.22 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Qiu_2016 · CL</text><circle cx="429.1" cy="46.0" r="4" fill="#ef6c00"><title>Qiu_2016 · CL: 23.25 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Muñana_2018 · CL/F ·/kg</text><circle cx="378.2" cy="62.0" r="4" fill="#ef6c00"><title>Muñana_2018 · CL/F ·/kg: 11.9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Muñana_2018 · V/F</text><circle cx="439.1" cy="30.0" r="4" fill="#ef6c00"><title>Muñana_2018 · V/F: 51.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Qiu_2016 · V1</text><circle cx="378.2" cy="46.0" r="4" fill="#ef6c00"><title>Qiu_2016 · V1: 34.5 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Okada_2008 · CL</text><circle cx="205.1" cy="30.0" r="4" fill="#ef6c00"><title>Okada_2008 · CL: 1.22 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Qiu_2016 · CL</text><circle cx="429.1" cy="46.0" r="4" fill="#ef6c00"><title>Qiu_2016 · CL: 23.25 L/h</title></circle></svg></div>
 
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="dog" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Muñana_2018_reference](drugs/drug_zonisamide/Zonisamide_Muana2018_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Muñana KR et al., Population pharmacokinetics of extended…, Journal of veterinary inter… (2018) | [10.1111/jvim.15298](https://doi.org/10.1111/jvim.15298) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Okada_2008_reference](drugs/drug_zonisamide/Zonisamide_Okada2008_reference.md) | — | 1-compartment (no model) | 1 | Okada Y et al., Population estimation regarding the eff…, Therapeutic drug monitoring (2008) | [10.1097/FTD.0b013e31817d842a](https://doi.org/10.1097/FTD.0b013e31817d842a) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Qiu_2016_reference](drugs/drug_zonisamide/Zonisamide_Qiu2016_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Qiu X et al., Population pharmacokinetics of zonisami…, International journal of cl… (2016) | [10.5414/CP202104](https://doi.org/10.5414/CP202104) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Silva_2025_reference](drugs/drug_zonisamide/Zonisamide_Silva2025_reference.md) | — | 1-compartment (no model) | 4 | Silva R et al., A new population pharmacokinetic model…, European journal of pharmac… (2025) | [10.1016/j.ejps.2025.107023](https://doi.org/10.1016/j.ejps.2025.107023) |
@@ -57,13 +56,13 @@ Zonisamide is a sulfonamide antiepileptic used to treat epilepsy and Parkinson's
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:04 | 2:45 | 3/2/0 | 0/0/0 | 0/0/0 | 116,384/8,246 | einfracz / qwen3.8-27b | 7 | 3/4 | 7/0 | 0 |
+| 2026-10-07 08:04 | 2:45 | 2/2/0 | 0/0/0 | 0/0/0 | 116,384/8,246 | einfracz / qwen3.8-27b | 7 | 3/4 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 15 returned
 - **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -98,5 +97,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzonisamide%5D&body=Drug%3A%20zonisamide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zonisamide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzonisamide%5D&amp;body=Drug%3A%20zonisamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zonisamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 08:02 UTC</sub>

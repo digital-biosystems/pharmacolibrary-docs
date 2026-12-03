@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J05A&quot;,&quot;href&quot;:&quot;atc/J05A.md&quot;},{&quot;label&quot;:&quot;didanosine&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/&quot;},{&quot;label&quot;:&quot;Velasque_2007 \u00b7 final&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Didanosine_Drusano1992_reference&quot;,&quot;label&quot;:&quot;Drusano_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Drusano1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Pai1992_reference&quot;,&quot;label&quot;:&quot;Pai_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Pai1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Zhou1999_reference&quot;,&quot;label&quot;:&quot;Zhou_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Zhou1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Greenberg2022_reference&quot;,&quot;label&quot;:&quot;Greenberg_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Greenberg2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Ngara2020_reference&quot;,&quot;label&quot;:&quot;Ngara_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Ngara2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Didanosine_Drusano1992_reference&quot;,&quot;label&quot;:&quot;Drusano_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Drusano1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Pai1992_reference&quot;,&quot;label&quot;:&quot;Pai_1992_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Pai1992_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Didanosine_Zhou1999_reference&quot;,&quot;label&quot;:&quot;Zhou_1999_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_didanosine/Didanosine_Zhou1999_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -25,13 +25,13 @@ Velasque LS, Estrela RC, Suarez-Kurtz G, Struchiner CJ. A new model for the popu
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 8 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_didanosine v2_didanosine q_didanosine q3_didanosine kabs_didanosine t1_2_didanosine v3_didanosine auc_didanosine v_didanosine"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_didanosine v2_didanosine q_didanosine q3_didanosine kabs_didanosine t1_2_didanosine v3_didanosine auc_didanosine"></div>
 
 | label | parameter | value | unit | IIV |
 |---|---|---|---|---|
@@ -43,7 +43,6 @@ Velasque LS, Estrela RC, Suarez-Kurtz G, Struchiner CJ. A new model for the popu
 | θ D (h) | t1/2α | 0.41 | h |  |
 | θ Sex-V 3 (L) | V3 | 22.90 | L |  |
 | AIC | AUC | 5109.87 |  |  |
-| volume of distribution | V | 1.7 | L/kg |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_didanosine/Didanosine_Velasque2007_final/Didanosine_Velasque2007_final_provenance.json" list="off"></dbs-provenance></details>
 
@@ -61,7 +60,7 @@ Velasque LS, Estrela RC, Suarez-Kurtz G, Struchiner CJ. A new model for the popu
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q64 unit L/h ([length] ** 3 / [time]) vs [length] ** 3; Q49 unit L/h ([length] ** 3 / [time]) vs 1 / [time]; c9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — didanosine: CL 91.1 L/h, V2 5.58 L/h, Q 22.6 L/h, Q3 58.3 L/h, kabs 1.24 L/h, t1/2α 0.41 h, V3 22.9 L, AUC 5.11e+03, … (+1).
+A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — didanosine: CL 91.1 L/h, V2 5.58 L/h, Q 22.6 L/h, Q3 58.3 L/h, kabs 1.24 L/h, t1/2α 0.41 h, V3 22.9 L, AUC 5.11e+03.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aic: this record has 5109.87, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -79,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | θ D (h) | `Q59` · t1/2α | 0.41 | h | 1476 | s | h | llm (0.6) | tab_2:row7:col2, tab_2:row7:col3, tab_2:row7:col4 |  |
 | θ Sex-V 3 (L) | `Q77` · V3 | 22.90 | L | 0.0229 | m3 | l | llm (0.6) | tab_2:row9:col3, tab_2:row9:col4 |  |
 | AIC | `Q88` · AUC | 5109.87 |  |  |  |  | llm (0.6) | tab_2:row16:col3 |  |
-| volume of distribution | `Q61` · V | 1.7 | L/kg | 0.119 | m3 | L | review_gapfill (0.7) | Greenberg_2022:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -109,7 +107,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 - model-stage split: 'final model' is the final model of Velasque_2007 (paper reports 2 stages: final model, initial model); same population, different model-building step
-- gap-filled Q61 (V) from Greenberg_2022's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -154,14 +151,12 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q308 | pass | [length] ** 3 / [time] |  | ['tab_2:row5:col2', 'tab_2:row5:col3', 'tab_2:row5:col4'] |
 | C5_dimension_Q49 | fail | 1 / [time] | L/h ([length] ** 3 / [time]) | ['tab_2:row6:col2', 'tab_2:row6:col3', 'tab_2:row6:col4'] |
 | C5_dimension_Q59 | pass | [time] |  | ['tab_2:row7:col2', 'tab_2:row7:col3', 'tab_2:row7:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Greenberg_2022:review'] |
 | C5_dimension_Q64 | fail | [length] ** 3 | L/h ([length] ** 3 / [time]) | ['tab_2:row3:col2', 'tab_2:row3:col3', 'tab_2:row3:col4'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['tab_2:row9:col3', 'tab_2:row9:col4'] |
 | C5_unit_missing_Q88 | fail | [mass] * [time] / [length] ** 3 |  | ['tab_2:row16:col3'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 91.12 | ['tab_2:row2:col2', 'tab_2:row2:col3', 'tab_2:row2:col4'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 91.1 L/h | ['tab_2:row2:col2', 'tab_2:row2:col3', 'tab_2:row2:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 119 L | ['Greenberg_2022:review'] |
 | C9_phys_window_Q64 | fail | volume within physiological range | 0.00155 L | ['tab_2:row3:col2', 'tab_2:row3:col3', 'tab_2:row3:col4'] |
 
 <details class="legend">
@@ -185,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdidanosine%5D%20Didanosine_Velasque2007_final&body=Drug%3A%20didanosine%0ARecord%3A%20Didanosine_Velasque2007_final%0APaper%3A%20Velasque_2007%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_didanosine/Didanosine_Velasque2007_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdidanosine%5D%20Didanosine_Velasque2007_final&amp;body=Drug%3A%20didanosine%0ARecord%3A%20Didanosine_Velasque2007_final%0APaper%3A%20Velasque_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_didanosine%2FDidanosine_Velasque2007_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 16:10 UTC</sub>

@@ -42,7 +42,7 @@ Cirincione B, Mager DE. Population pharmacokinetics of exenatide. British journa
 | Vc_wtkg | Vnorm | 2.67 | L/kg | 13.3 |  |
 | F | Fab | 1 |  |  |  |
 | fr | FR | 0.628 |  | 3.5 |  |
-| ka | kabs | 0.006 | h-1 |  |  |
+| absorption rate constant for the initial release (k a ) | kabs | 2.98 | days -1 |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_exenatide/Exenatide_Cirincione2017v2_reference/Exenatide_Cirincione2017v2_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -78,7 +78,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | Vc_wtkg | `Q352` · Vnorm | 2.67 | L/kg | 0.1869 | m3 | L | 13.3 | llm (0.6) | bcp13135-tbl-0002:row9:col1 |  |
 | F | `Q40` · Fab | 1 |  |  |  |  |  | exact (1) | bcp13135-tbl-0002:row15:col1 |  |
 | fr | `Q43` · FR | 0.628 |  |  |  |  | 3.5 | exact (1) | bcp13135-tbl-0002:row16:col1 |  |
-| ka | `Q49` · kabs | 0.006 | h-1 | 1.667e-06 | 1/s | 1/h |  | review_gapfill (0.7) | Choi_2025:review |  |
+| absorption rate constant for the initial release (k a ) | `Q49` · kabs | 2.98 | days -1 | 3.449e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Cirincione_2017:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -119,7 +119,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
-- gap-filled Q49 (kabs) from Choi_2025's review values (primary lacked it)
+- gap-filled Q49 (kabs) from Cirincione_2017's review values (primary lacked it)
 
 **Extraction notes:**
 - table bcp13135-tbl-0002: unbound_uncertainty
@@ -160,7 +160,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q3 | fail | [length] ** 3 / [mass] / [time] | l h −1  ([length] ** 3 / [time]) | ['bcp13135-tbl-0002:row1:col1'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['bcp13135-tbl-0002:row4:col1'] |
 | C5_dimension_Q352 | pass | [length] ** 3 |  | ['bcp13135-tbl-0002:row9:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Choi_2025:review'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  | ['Cirincione_2017:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['bcp13135-tbl-0002:row7:col1', 'bcp13135-tbl-0002:row11:col1'] |
 | C5_dimension_Q66 | fail | [mass] / [time] | μg h −1  ([mass] / [time]) | ['bcp13135-tbl-0002:row6:col1'] |
 | C5_unit_missing_Q1 | fail | [mass] / [length] ** 3 |  | ['bcp13135-tbl-0002:row2:col1'] |
@@ -188,5 +188,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bexenatide%5D%20Exenatide_Cirincione2017v2_reference&body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Cirincione2017v2_reference%0APaper%3A%20Cirincione_2017_2%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_exenatide/Exenatide_Cirincione2017v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bexenatide%5D%20Exenatide_Cirincione2017v2_reference&amp;body=Drug%3A%20exenatide%0ARecord%3A%20Exenatide_Cirincione2017v2_reference%0APaper%3A%20Cirincione_2017_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_exenatide%2FExenatide_Cirincione2017v2_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-22 09:39 UTC</sub>

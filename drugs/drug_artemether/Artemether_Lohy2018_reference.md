@@ -27,13 +27,13 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 
 **Structure:** parent + metabolite; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 12 extracted.  
+**Parameters:** 10 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_lumefantrine mtt_lumefantrine cl_f_lumefantrine v1_f_lumefantrine q_f_lumefantrine v2_f_lumefantrine cl_f_artemether v_f_artemether cl_f_dihydroartemisinin v1_f_dihydroartemisinin kabs_artemether tlag_artemether"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_lumefantrine mtt_lumefantrine cl_f_lumefantrine v1_f_lumefantrine q_f_lumefantrine v2_f_lumefantrine cl_f_artemether v_f_artemether cl_f_dihydroartemisinin v1_f_dihydroartemisinin"></div>
 
 | label | parameter | value | unit | RSE% | IIV |
 |---|---|---|---|---|---|
@@ -47,8 +47,6 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 | VARM/F (liters) | V/F | 3000 | liters | 14.1 |  |
 | CLDHA/F (liters/h) | CL/F | 611 | liters/h | 15.4 |  |
 | VDHA/F (liters) | V1/F | 137 | liters | 38.9 |  |
-| ka (h−1) | kabs | 0.0577 | h−1 |  |  |
-| Lag time (h) | tlag | 1.31 | h |  |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_artemether/Artemether_Lohy2018_reference/Artemether_Lohy2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,7 +56,7 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -66,7 +64,7 @@ Lohy Das J, Rulisa S, de Vries PJ, Mens PF, Kaligirwa N, Agaba S et al. Populati
 
 **MTT has no unit.**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT), so that value has no SI equivalent. Extracted — lumefantrine: Fab 1, MTT 0.738 h, CL/F 4.49 liters/h, V1/F 139 liters, Q/F 0.924 liters/h, V2/F 111 liters; artemether: CL/F 467 liters/h, V/F 3e+03 liters, kabs 0.0577 h−1, tlag 1.31 h; dihydroartemisinin: CL/F 611 liters/h, V1/F 137 liters.
+Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT), so that value has no SI equivalent. Extracted — lumefantrine: Fab 1, MTT 0.738 h, CL/F 4.49 liters/h, V1/F 139 liters, Q/F 0.924 liters/h, V2/F 111 liters; artemether: CL/F 467 liters/h, V/F 3e+03 liters; dihydroartemisinin: CL/F 611 liters/h, V1/F 137 liters.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has artemether-lumefantrine, the second reading artemether/lumefantrine; it also differs on 21 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -86,8 +84,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | VARM/F (liters) | `Q76` · V/F | 3000 | liters | 3 | m3 | l | 14.1 | llm (0.6) | T2:row17:col1 |  |
 | CLDHA/F (liters/h) | `Q27` · CL/F | 611 | liters/h | 0.0001697 | m3/s | l/h | 15.4 | exact (1) | T2:row23:col1 |  |
 | VDHA/F (liters) | `Q290` · V1/F | 137 | liters | 0.137 | m3 | l | 38.9 | exact (1) | T2:row24:col1 |  |
-| ka (h−1) | `Q49` · kabs | 0.0577 | h−1 | 1.603e-05 | 1/s | 1/h |  | review_gapfill (0.7) | Kloprogge_2015:review |  |
-| Lag time (h) | `Q83` · tlag | 1.31 | h | 4716 | s | h |  | review_gapfill (0.7) | Kloprogge_2015:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -115,8 +111,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - template fit: PK_3M_9C — formed from central; parent 2, metabolites [1]
 - status held at "Needs review" — not promoted
 - row roles (LLM): model_class=compartmental; 18/18 row label(s) assigned, 17 linked by role; re-tagged parent→lumefantrine ×16, parent→artemether ×7, parent→dihydroartemisinin ×4
-- gap-filled Q49 (kabs) from Kloprogge_2015's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Kloprogge_2015's review values (primary lacked it)
 
 **Extraction notes:**
 - unparsed cell T2:row2:col3 = '144 (19.7)b'
@@ -204,11 +198,9 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['T2:row23:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['T2:row7:col1'] |
 | C5_dimension_Q290 | pass | [length] ** 3 |  | ['T2:row24:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Kloprogge_2015:review'] |
 | C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['T2:row8:col1'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['T2:row17:col1'] |
 | C5_dimension_Q82 | pass | [length] ** 3 |  | ['T2:row9:col1'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Kloprogge_2015:review'] |
 | C5_unit_missing_Q81 | fail | [time] | h | ['T2:row4:col1', 'T2:row14:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
@@ -251,5 +243,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bartemether%5D%20Artemether_Lohy2018_reference&body=Drug%3A%20artemether%0ARecord%3A%20Artemether_Lohy2018_reference%0APaper%3A%20Lohy_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_artemether/Artemether_Lohy2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bartemether%5D%20Artemether_Lohy2018_reference&amp;body=Drug%3A%20artemether%0ARecord%3A%20Artemether_Lohy2018_reference%0APaper%3A%20Lohy_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_artemether%2FArtemether_Lohy2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 05:52 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;D01A&quot;,&quot;href&quot;:&quot;atc/D01A.md&quot;},{&quot;label&quot;:&quot;fluconazole&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/&quot;},{&quot;label&quot;:&quot;Tanzawa_2022 \u00b7 base&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluconazole_Matsuno2024_reference&quot;,&quot;label&quot;:&quot;Matsuno_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Fluconazole_Comisar2025_reference&quot;,&quot;label&quot;:&quot;Comisar_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Comisar2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Fluconazole_Matsuno2024_reference&quot;,&quot;label&quot;:&quot;Matsuno_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -26,22 +26,20 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
-**Parameterization:** CL/F, CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameterization:** CLm/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 1 extracted.  
 **Availability:** Model withheld: a core parameter is unspecified.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kfm_fluconazole cl_fluconazole v_fluconazole cl_f_fluconazole kabs_fluconazole"></div>
+<div class="pk-prov-rows" hidden data-keys="kfm_fluconazole cl_fluconazole v_fluconazole"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | θkc | kfm | 0.43 | 1/h |
 | θCL | θCL | 0.011 |  |
 | θV | θV | 0.93 | L/kg |
-| CL/F | CL/F | 24.1 | L/h |
-| ka | kabs | 3.86 | h−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Tanzawa2022_base/Fluconazole_Tanzawa2022_base_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +57,7 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 
 **No value for fluconazole's clearance, volume of distribution and absorption lag time; t6_deviations.**
 
-The model was built, but fluconazole's clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — fluconazole: kfm 0.43 1/h, CL/F 24.1 L/h, kabs 3.86 h−1.
+The model was built, but fluconazole's clearance, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. Extracted — fluconazole: kfm 0.43 1/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl/f: this record has 24.1, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
@@ -72,8 +70,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | θkc | `Q305` · kfm | 0.43 | 1/h | 0.0001194 | 1/s | 1/h | exact (1) | tab3:row10:col1 |
 | θCL | `Q900` · θCL | 0.011 |  |  |  |  |  | tab3:row3:col1 |
 | θV | `Q900` · θV | 0.93 | L/kg | 0.0651 | m3 |  |  | tab3:row8:col1 |
-| CL/F | `Q27` · CL/F | 24.1 | L/h | 6.694e-06 | m3/s | L/h | review_gapfill (0.7) | Comisar_2025:review |
-| ka | `Q49` · kabs | 3.86 | h−1 | 0.001072 | 1/s | 1/h | review_gapfill (0.7) | Comisar_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -108,10 +104,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - Q61 (V) is equation-defined: value moved to equation-variable 'θV'; equation kept verbatim
 - model-stage split: 'base model' is the base model of Tanzawa_2022 (paper reports 2 stages: base model, final model); same population, different model-building step
 - row roles (LLM): model_class=compartmental; 10/10 row label(s) assigned, 15 linked by role
-- gap-filled Q27 (CL/F) from Comisar_2025's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Comisar_2025's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -174,13 +168,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 3 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | pass |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Comisar_2025:review'] |
 | C5_dimension_Q305 | pass | 1 / [time] |  | ['tab3:row10:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Comisar_2025:review'] |
 | C5_dimension_Q61 | pass | [length] ** 3 |  | ['tab3:row8:col1'] |
 | C7_apparent_coherence | pass |  |  |  |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 24.1 L/h | ['Comisar_2025:review'] |
 
 **Reviewer per-scenario checks:**
 
@@ -189,7 +180,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
 | T2_covariates | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_param_coverage | skipped |  |  |  | no structural disposition parameters in record |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check | pass |  | verdict partial; agreement 0.778 (7 of 9 compared fields agree, 2 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.778 | a second reader did not contradict the extraction |
@@ -225,5 +216,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfluconazole%5D%20Fluconazole_Tanzawa2022_base&body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Tanzawa2022_base%0APaper%3A%20Tanzawa_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fluconazole/Fluconazole_Tanzawa2022_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Tanzawa2022_base&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Tanzawa2022_base%0APaper%3A%20Tanzawa_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluconazole%2FFluconazole_Tanzawa2022_base%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:53 UTC</sub>

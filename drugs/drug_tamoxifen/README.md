@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L02B&quot;,&quot;href&quot;:&quot;atc/L02B.md&quot;},{&quot;label&quot;:&quot;tamoxifen&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_Bosch2023_reference&quot;,&quot;label&quot;:&quot;Bosch_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tamoxifen_MuellerSchoell2020_reference&quot;,&quot;label&quot;:&quot;Mueller-Schoell_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # tamoxifen
 
@@ -33,26 +33,13 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 | Z'-endoxytamoxifen | metabolite | — (mass units only) | — | — | — | — |
 | Z-endoxifen | metabolite | — (mass units only) | — | — | — | — |
 
-## Start here
-
-> **Bosch_2023_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> review reference. [Run it in the simulator](drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md?tab=Simulation) · [record](drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md)
-
-<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
-
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bosch_2023 · CL</text><circle cx="366.8" cy="30.0" r="4" fill="#ef6c00"><title>Bosch_2023 · CL: 32 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dilli_2022 · CL</text><circle cx="366.8" cy="46.0" r="4" fill="#ef6c00"><title>Dilli_2022 · CL: 32 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Bosch_2023 · V</text><circle cx="450.2" cy="30.0" r="4" fill="#ef6c00"><title>Bosch_2023 · V: 554 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Dilli_2022 · V1</text><circle cx="496.9" cy="46.0" r="4" fill="#ef6c00"><title>Dilli_2022 · V1: 753 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Bosch_2023_reference](drugs/drug_tamoxifen/Tamoxifen_Bosch2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Bosch F et al., Effect of the P-glycoprotein inhibitor…, Thrombosis research (2023) | [10.1016/j.thromres.2023.05.021](https://doi.org/10.1016/j.thromres.2023.05.021) |
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — volume from this paper; review-gap-filled from other p…</sub> | [Dilli_2022_reference](drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference.md) | — | general linear (no model) | 3 (+1 cov.) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Dilli_2022_reference](drugs/drug_tamoxifen/Tamoxifen_Dilli2022_reference.md) | — | general linear (no model) | 1 (+1 cov.) | Dilli Batcha JS et al., Factors Influencing Pharmacokinetics of…, Biology (2022) | [10.3390/biology12010051](https://doi.org/10.3390/biology12010051) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Centanni_2024_reference](drugs/drug_tamoxifen/Tamoxifen_Centanni2024_reference.md) | — | 1-compartment (no model) | 0 | Centanni M et al., Pharmacogenetic Testing or Therapeutic…, Clinical pharmacokinetics (2024) | [10.1007/s40262-024-01382-3](https://doi.org/10.1007/s40262-024-01382-3) |
-| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Li_2014_reference](drugs/drug_tamoxifen/Tamoxifen_Li2014_reference.md) | — | 1-compartment (no model) | 3 | Li MH et al., Tamoxifen embedded in lipid bilayer imp…, Journal of materials chemis… (2014) | [10.1039/c3tb21423k](https://doi.org/10.1039/c3tb21423k) |
+| <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Li_2014_reference](drugs/drug_tamoxifen/Tamoxifen_Li2014_reference.md) | — | 1-compartment (no model) | 2 | Li MH et al., Tamoxifen embedded in lipid bilayer imp…, Journal of materials chemis… (2014) | [10.1039/c3tb21423k](https://doi.org/10.1039/c3tb21423k) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mc_2024_reference](drugs/drug_tamoxifen/Tamoxifen_Mc2024_reference.md) | — | parent + metabolite (no model) | 0 | Mc Laughlin AM et al., Nonlinear Mixed-Effects Model of Z-Endo…, Clinical pharmacology and t… (2024) | [10.1002/cpt.3238](https://doi.org/10.1002/cpt.3238) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Mueller-Schoell_2020_reference](drugs/drug_tamoxifen/Tamoxifen_MuellerSchoell2020_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 (+1 cov.) | Mueller-Schoell A et al., Obesity Alters Endoxifen Plasma Levels…, Clinical pharmacology and t… (2020) | [10.1002/cpt.1960](https://doi.org/10.1002/cpt.1960) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Puszkiel_2021_estimate_1](drugs/drug_tamoxifen/Tamoxifen_Puszkiel2021_estimate_1.md) | — | general linear (no model) | 0 (+1 cov.) | Puszkiel A et al., Model-Based Quantification of Impact of…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2077](https://doi.org/10.1002/cpt.2077) |
@@ -655,13 +642,13 @@ Tamoxifen is a selective estrogen-receptor modulator used primarily for breast c
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 23:14 | 1:34:26 | 2/10/0 | 12/0/0 | 4/0/64 | 2,062,512/238,070 | einfracz / qwen3.8-27b | 114 | 69/39 | 47/67 | 0 |
+| 2026-11-19 23:14 | 1:34:26 | 1/10/0 | 12/0/0 | 4/0/64 | 2,062,512/238,070 | einfracz / qwen3.8-27b | 114 | 69/39 | 47/67 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 2357 matched, 301 returned
 - **screened:** 36  ·  **relevant:** 5
-- **records:** 12  ·  extracted 0  ·  needs review 2  ·  rejected 10  ·  stale 0
+- **records:** 11  ·  extracted 0  ·  needs review 1  ·  rejected 10  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -918,5 +905,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btamoxifen%5D&body=Drug%3A%20tamoxifen%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tamoxifen/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btamoxifen%5D&amp;body=Drug%3A%20tamoxifen%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tamoxifen%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-19 21:48 UTC</sub>

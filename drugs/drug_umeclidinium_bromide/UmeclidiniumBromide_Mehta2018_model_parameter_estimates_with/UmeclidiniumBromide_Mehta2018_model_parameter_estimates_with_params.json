@@ -1,0 +1,41 @@
+{
+ "dose_source": "paper",
+ "model_id": "UmeclidiniumBromide_Mehta2018_model_parameter_estimates_with",
+ "molar_masses": {
+  "central.C": 0.428595
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  0.025,
+  0.0625,
+  0.1
+ ],
+ "parameters": {
+  "Cl": 1.1555555555555558e-05,
+  "F": 1.0,
+  "MM": 0.428595,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0038714285714285717,
+  "VdpPerKg": 0.018285714285714287,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 2.5000000000000002e-08,
+  "k12": 3.222222222222222e-05,
+  "k21": 3.222222222222222e-05,
+  "ka": 0.0054444444444444445,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 1212.024048096192
+ },
+ "reference_peaks": {
+  "central.C": 8.316105018909104e-08
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

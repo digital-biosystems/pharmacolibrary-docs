@@ -32,17 +32,17 @@ Trospium is a synthetic anticholinergic agent used to treat urinary frequency an
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Doroshyenko_2005 · CL</text><circle cx="219.8" cy="30.0" r="4" fill="#ef6c00"><title>Doroshyenko_2005 · CL: 1.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Oefelein_2013 · CL/F</text><circle cx="435.4" cy="46.0" r="4" fill="#ef6c00"><title>Oefelein_2013 · CL/F: 127 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Abebe_2020 · V ·/kg</text><circle cx="232.9" cy="30.0" r="4" fill="#ef6c00"><title>Abebe_2020 · V ·/kg: 1326 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Oefelein_2013 · V/F</text><circle cx="230.8" cy="46.0" r="4" fill="#ef6c00"><title>Oefelein_2013 · V/F: 1308 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Doroshyenko_2005 · CL</text><circle cx="219.8" cy="30.0" r="4" fill="#ef6c00"><title>Doroshyenko_2005 · CL: 1.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Oefelein_2013 · CL/F</text><circle cx="435.4" cy="46.0" r="4" fill="#ef6c00"><title>Oefelein_2013 · CL/F: 127 L/h</title></circle></svg></div>
 
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — no disposition parameter from this paper; review-gap-f…</sub> | [Abebe_2020_reference](drugs/drug_trospium/Trospium_Abebe2020_reference.md) | — | 1-compartment (no model) | 2 | Abebe BT et al., Pharmacokinetic Drug-Drug Interactions…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1523](https://doi.org/10.1002/jcph.1523) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Doroshyenko_2005_reference](drugs/drug_trospium/Trospium_Doroshyenko2005_reference.md) | — | 1-compartment (no model) | 5 | Doroshyenko O et al., Clinical pharmacokinetics of trospium c…, Clinical pharmacokinetics (2005) | [10.2165/00003088-200544070-00003](https://doi.org/10.2165/00003088-200544070-00003) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Oefelein_2013_reference](drugs/drug_trospium/Trospium_Oefelein2013_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Oefelein MG et al., Effect of concomitant administration of…, Clinical drug investigation (2013) | [10.1007/s40261-012-0049-6](https://doi.org/10.1007/s40261-012-0049-6) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Abebe_2020_reference](drugs/drug_trospium/Trospium_Abebe2020_reference.md) | — | 1-compartment (no model) | 1 | Abebe BT et al., Pharmacokinetic Drug-Drug Interactions…, Journal of clinical pharmac… (2020) | [10.1002/jcph.1523](https://doi.org/10.1002/jcph.1523) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,13 +56,13 @@ Trospium is a synthetic anticholinergic agent used to treat urinary frequency an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:41 | 9:55 | 3/0/0 | 0/0/0 | 0/0/0 | 200,127/25,539 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 2/11 | 14/0 | 0 |
+| 2026-10-04 13:41 | 9:55 | 2/1/0 | 0/0/0 | 0/0/0 | 200,127/25,539 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 2/11 | 14/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 127 matched, 84 returned
 - **screened:** 6  ·  **relevant:** 5
-- **records:** 3  ·  extracted 0  ·  needs review 3  ·  rejected 0  ·  stale 0
+- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -144,5 +144,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrospium%5D&body=Drug%3A%20trospium%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trospium/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrospium%5D&amp;body=Drug%3A%20trospium%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trospium%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 13:33 UTC</sub>

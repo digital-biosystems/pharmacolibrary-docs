@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> MTT has no unit.
+> MTT has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.423).
 
 <div class="pk-model-meta" hidden drug="lasmiditan" model-id="Lasmiditan_Tsai2021_population_mean_see" status="needs_review" stale="false" population="pediatric patients with migraine" measured-compound="lasmiditan" parameterization="apparent" topology="1C"></div>
 
@@ -24,14 +24,14 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 ## Model
 
 **Structure:** 1-compartment; no model was built for this record.  
-**Parameterization:** CL/F, Q/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted, plus 2 covariate effects.  
+**Parameterization:** CL/F, Q/F, V/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 7 extracted, plus 2 covariate effects.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="kabs_lasmiditan cl_f_lasmiditan v2_f_lasmiditan q_f_lasmiditan v3_f_lasmiditan mtt_lasmiditan theta_q319_body_weight_lasmiditan theta_v2_f_body_weight_lasmiditan"></div>
+<div class="pk-prov-rows" hidden data-keys="kabs_lasmiditan cl_f_lasmiditan v2_f_lasmiditan q_f_lasmiditan v3_f_lasmiditan mtt_lasmiditan theta_q319_body_weight_lasmiditan theta_v2_f_body_weight_lasmiditan v_f_lasmiditan"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 | MTT, h | MTT | 0.436 | h |
 | theta_q319_body_weight | theta_q319_body_weight | 0.877 |  |
 | theta_v2_f_body_weight | theta_v2_f_body_weight | 1.15 | L |
+| Vz/F, L | V/F | 261.0 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see/Lasmiditan_Tsai2021_population_mean_see_provenance.json" list="off"></dbs-provenance></details>
 
@@ -58,9 +59,9 @@ Tsai M, Nery ESM, Kerr L, Khanna R, Komori M, Dennehy EB et al. Pharmacokinetics
 
 ### Reviewer guidance
 
-**MTT has no unit.**
+**MTT has no unit; the model does not reproduce the paper's terminal half-life (model/paper ratio 0.423).**
 
-Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (MTT and theta_v2_f_body_weight), so that value has no SI equivalent. Extracted — lasmiditan: kabs 0.295 1/h, CL/F 107 L/h, V2/F 127 L, Q/F 21.2 L/h, V3/F 172 L, MTT 0.436 h.
+Without a unit the value cannot be converted, so the model cannot use it. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (MTT and theta_v2_f_body_weight), so that value has no SI equivalent. Extracted — lasmiditan: kabs 0.295 1/h, CL/F 107 L/h, V2/F 127 L, Q/F 21.2 L/h, V3/F 172 L, MTT 0.436 h, V/F 261 L.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].rse_percent`: this record has none, the second reading 22.7; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -78,6 +79,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 | MTT, h | `Q81` · MTT | 0.436 | h |  |  | h | exact (1) | Tab3:row7:col1 |
 | theta_q319_body_weight | `Q900` · theta_q319_body_weight | 0.877 |  |  |  |  |  | Tab3:row8:col1 |
 | theta_v2_f_body_weight | `Q900` · theta_v2_f_body_weight | 1.15 | L |  |  |  |  | Tab3:row9:col1 |
+| Vz/F, L | `Q76` · V/F | 261.0 | L | 0.261 | m3 | L | review_gapfill (0.7) | Tsai_2021:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -94,6 +96,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 - structure disagreement: deterministic 1C vs LLM 2C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: 'population mean (%see)' subgroup of Tsai_2021 (paper reports 2 populations: lasmiditan geometric mean (cv%), population mean (%see))
+- gap-filled Q76 (V/F) from Tsai_2021's review values (primary lacked it)
 - skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
@@ -137,22 +140,25 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Scholar closed-form checks:**
 
-| check | status | expected | obtained | source |
-|---|---|---|---|---|
-| C0_has_structural_params | pass |  | 6 |  |
-| C0b_disposition_core | pass |  |  |  |
-| C0c_disposition_complete | pass |  |  |  |
-| C2_reference | pass |  |  |  |
-| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Tab3:row2:col1'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Tab3:row1:col1'] |
-| C5_dimension_Q69 | pass | [length] ** 3 / [time] |  | ['Tab3:row4:col1'] |
-| C5_dimension_Q78 | pass | [length] ** 3 |  | ['Tab3:row5:col1'] |
-| C5_dimension_Q82 | pass | [length] ** 3 |  | ['Tab3:row3:col1'] |
-| C5_unit_missing_Q81 | fail | [time] | h | ['Tab3:row7:col1'] |
-| C7_apparent_coherence | pass |  |  |  |
-| C8_topology | pass |  |  |  |
-| C9_phys_window_Q27 | pass | clearance within physiological range | 107 L/h | ['Tab3:row2:col1'] |
-| C9_phys_window_Q82 | pass | volume within physiological range | 127 L | ['Tab3:row3:col1'] |
+| check | status | expected | obtained | ratio | tol | source |
+|---|---|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 7 |  |  |  |
+| C0b_disposition_core | pass |  |  |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |  |  |
+| C1_half_life_beta | fail | 4 | 1.691 | 0.4228 | 0.25 | reported t½β |
+| C2_reference | pass |  |  |  |  |  |
+| C5_dimension_Q27 | pass | [length] ** 3 / [time] |  |  |  | ['Tab3:row2:col1'] |
+| C5_dimension_Q49 | pass | 1 / [time] |  |  |  | ['Tab3:row1:col1'] |
+| C5_dimension_Q69 | pass | [length] ** 3 / [time] |  |  |  | ['Tab3:row4:col1'] |
+| C5_dimension_Q76 | pass | [length] ** 3 |  |  |  | ['Tsai_2021:review'] |
+| C5_dimension_Q78 | pass | [length] ** 3 |  |  |  | ['Tab3:row5:col1'] |
+| C5_dimension_Q82 | pass | [length] ** 3 |  |  |  | ['Tab3:row3:col1'] |
+| C5_unit_missing_Q81 | fail | [time] | h |  |  | ['Tab3:row7:col1'] |
+| C7_apparent_coherence | pass |  |  |  |  |  |
+| C8_topology | pass |  |  |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 107 L/h |  |  | ['Tab3:row2:col1'] |
+| C9_phys_window_Q76 | pass | volume within physiological range | 261 L |  |  | ['Tsai_2021:review'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 127 L |  |  | ['Tab3:row3:col1'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -185,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blasmiditan%5D%20Lasmiditan_Tsai2021_population_mean_see&body=Drug%3A%20lasmiditan%0ARecord%3A%20Lasmiditan_Tsai2021_population_mean_see%0APaper%3A%20Tsai_2021%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lasmiditan/Lasmiditan_Tsai2021_population_mean_see%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blasmiditan%5D%20Lasmiditan_Tsai2021_population_mean_see&amp;body=Drug%3A%20lasmiditan%0ARecord%3A%20Lasmiditan_Tsai2021_population_mean_see%0APaper%3A%20Tsai_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lasmiditan%2FLasmiditan_Tsai2021_population_mean_see%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:26 UTC</sub>

@@ -6,9 +6,9 @@ PopPK records that need a person: the engineer refused the model, a second reade
 
 | reason | records | page(s) |
 |---|---|---|
-| Refused by engineer | 366 | [refused](/review/refused) |
-| Disputed by a second reader | 5,140 | [1](/review/disputed-1), [2](/review/disputed-2), [3](/review/disputed-3), [4](/review/disputed-4), [5](/review/disputed-5) |
-| Stale verdict | 8 | [stale](/review/stale) |
+| Refused by engineer | 351 | [refused](/review/refused) |
+| Disputed by a second reader | 4,855 | [1](/review/disputed-1), [2](/review/disputed-2), [3](/review/disputed-3), [4](/review/disputed-4), [5](/review/disputed-5) |
+| Stale verdict | 17 | [stale](/review/stale) |
 | Quarantined models | 114 | [quarantined](/review/quarantined) |
-| Needs review | 3,120 | [1](/review/needs_review-1), [2](/review/needs_review-2), [3](/review/needs_review-3) |
+| Needs review | 3,150 | [1](/review/needs_review-1), [2](/review/needs_review-2), [3](/review/needs_review-3) |
 

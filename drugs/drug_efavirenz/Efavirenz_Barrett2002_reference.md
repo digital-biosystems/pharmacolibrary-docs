@@ -22,19 +22,17 @@ Barrett JS, Joshi AS, Chai M, Ludden TM, Fiske WD, Pieniaszek HJ. Population pha
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 1 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_efavirenz kabs_efavirenz tlag_efavirenz"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_efavirenz"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | clearance | CL | 2.65 | l/h |
-| absorption rate constant | kabs | 0.397 | h−1 |
-| absorption lag time | tlag | 0.825 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_efavirenz/Efavirenz_Barrett2002_reference/Efavirenz_Barrett2002_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -52,7 +50,7 @@ Barrett JS, Joshi AS, Chai M, Ludden TM, Fiske WD, Pieniaszek HJ. Population pha
 
 **Only clearance was extracted — no volume.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — efavirenz: CL 2.65 l/h, kabs 0.397 h−1, tlag 0.825 h.
+A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — efavirenz: CL 2.65 l/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has efavirenz, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -63,8 +61,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
 |---|---|---|---|---|---|---|---|---|
 | clearance | `Q22` · CL | 2.65 | l/h | 7.361e-07 | m3/s | l/h | exact (1) | Barrett_2002:abstract, Barrett_2002:abstract, Barrett_2002:abstract, Barrett_2002:abstract |
-| absorption rate constant | `Q49` · kabs | 0.397 | h−1 | 0.0001103 | 1/s | 1/h | review_gapfill (0.7) | Wang_2020:review |
-| absorption lag time | `Q83` · tlag | 0.825 | h | 2970 | s | h | review_gapfill (0.7) | Wang_2020:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -79,8 +75,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Wang_2020's review values (primary lacked it)
-- gap-filled Q83 (tlag) from Wang_2020's review values (primary lacked it)
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Barrett_2002_metadata.yaml (7 record(s)); values are summary statistics, not a fitted model
@@ -121,8 +115,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Wang_2020:review'] |
-| C5_dimension_Q83 | pass | [time] |  | ['Wang_2020:review'] |
 | C6_cl_magnitude | pass | &lt;= 90.0 L/h | 2.65 | ['Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 2.65 L/h | ['Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract', 'Barrett_2002:abstract'] |
@@ -158,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Befavirenz%5D%20Efavirenz_Barrett2002_reference&body=Drug%3A%20efavirenz%0ARecord%3A%20Efavirenz_Barrett2002_reference%0APaper%3A%20Barrett_2002%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_efavirenz/Efavirenz_Barrett2002_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Befavirenz%5D%20Efavirenz_Barrett2002_reference&amp;body=Drug%3A%20efavirenz%0ARecord%3A%20Efavirenz_Barrett2002_reference%0APaper%3A%20Barrett_2002%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_efavirenz%2FEfavirenz_Barrett2002_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 12:37 UTC</sub>

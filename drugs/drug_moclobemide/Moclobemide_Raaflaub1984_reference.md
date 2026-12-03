@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Only clearance was extracted — no volume.
+> This paper's disposition core is incomplete.
 
 <div class="pk-model-meta" hidden drug="moclobemide" model-id="Moclobemide_Raaflaub1984_reference" status="needs_review" stale="false" population="healthy subjects" measured-compound="moclobemide" parameterization="mechanistic" topology="1C"></div>
 
@@ -21,13 +21,13 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2_moclobemide fab_moclobemide kabs_moclobemide tmax_moclobemide"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2_moclobemide fab_moclobemide kabs_moclobemide tmax_moclobemide cl_moclobemide"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -35,6 +35,7 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 | oral bioavailability | Fab | 44 |  |
 | absorbed | kabs | 95 | 1/wk |
 | tmax | tmax | 1 | h |
+| relatively high systemic clearance | CL | 63.5 | l/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moclobemide/Moclobemide_Raaflaub1984_reference/Moclobemide_Raaflaub1984_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -50,9 +51,9 @@ Raaflaub J, Haefelfinger P, Trautmann KH. Single-dose pharmacokinetics of the MA
 
 ### Reviewer guidance
 
-**Only clearance was extracted — no volume.**
+**This paper's disposition core is incomplete.**
 
-A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — moclobemide: t1/2β 1 h, Fab 44, kabs 95 1/wk, tmax 1 h.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Główka_2019) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — moclobemide: t1/2β 1 h, Fab 44, kabs 95 1/wk, tmax 1 h, CL 63.5 l/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorbed: this record has 95, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
@@ -66,6 +67,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | oral bioavailability | `Q40` · Fab | 44 |  |  |  |  | exact (1) | Raaflaub_1984:abstract |
 | absorbed | `Q49` · kabs | 95 | 1/wk | 0.0001571 | 1/s | 1/h | llm (0.6) | Raaflaub_1984:abstract |
 | tmax | `Q56` · tmax | 1 | h | 3600 | s | h | exact (1) | Raaflaub_1984:abstract |
+| relatively high systemic clearance | `Q22` · CL | 63.5 | l/h | 1.764e-05 | m3/s | L/h | review_gapfill (0.7) | Główka_2019:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -80,6 +82,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - implicit units: 'absorbed' → 1/wk (from the printed half-life: 'absorbed = 95 and t 1/2 beta = 1 h: λ·t½ = ln2 only in 1/wk')
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=moclobemide
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
+- gap-filled Q22 (CL) from Główka_2019's review values (primary lacked it)
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of TLAG: primary's parameterization (rate-constant / ka-only) does not use it
 
 **Extraction notes:**
 - no GROBID TEI available — transcribed from abstract in Raaflaub_1984_metadata.yaml (6 record(s)); values are summary statistics, not a fitted model
@@ -119,10 +125,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C0_has_structural_params | pass |  | 4 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Główka_2019:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Raaflaub_1984:abstract'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Raaflaub_1984:abstract'] |
 | C5_dimension_Q60 | pass | [time] |  | ['Raaflaub_1984:abstract'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 63.5 | ['Główka_2019:review'] |
 | C8_topology | pass |  |  |  |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 63.5 L/h | ['Główka_2019:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -155,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmoclobemide%5D%20Moclobemide_Raaflaub1984_reference&body=Drug%3A%20moclobemide%0ARecord%3A%20Moclobemide_Raaflaub1984_reference%0APaper%3A%20Raaflaub_1984%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_moclobemide/Moclobemide_Raaflaub1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoclobemide%5D%20Moclobemide_Raaflaub1984_reference&amp;body=Drug%3A%20moclobemide%0ARecord%3A%20Moclobemide_Raaflaub1984_reference%0APaper%3A%20Raaflaub_1984%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moclobemide%2FMoclobemide_Raaflaub1984_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-24 01:17 UTC</sub>

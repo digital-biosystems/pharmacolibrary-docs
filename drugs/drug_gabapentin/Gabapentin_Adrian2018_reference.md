@@ -31,14 +31,14 @@ Adrian D, Papich MG, Baynes R, Stafford E, Lascelles BDX. The pharmacokinetics o
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="cl_gabapentin v1_gabapentin kabs_gabapentin tlag_gabapentin"></div>
+<div class="pk-prov-rows" hidden data-keys="cl_gabapentin v1_gabapentin tlag_gabapentin kabs_gabapentin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | CL (mL/kg/hr) | CL | 160.67 | mL/kg/hr |
 | V1 (mL/kg) | V1 | 129.09 | mL/kg |
-| K01 (1/hr) | kabs | 5.24 | 1/hr |
 | TLAG (hr) | tlag | 0.45 | hr |
+| K01 (1/hr) | kabs | 5.24 | 1/hr |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gabapentin/Gabapentin_Adrian2018_reference/Gabapentin_Adrian2018_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -56,7 +56,7 @@ Adrian D, Papich MG, Baynes R, Stafford E, Lascelles BDX. The pharmacokinetics o
 
 **The clearance plausibility check could not be computed.**
 
-The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — gabapentin: CL 161 mL/kg/hr, V1 129 mL/kg, kabs 5.24 1/hr, tlag 0.45 hr.
+The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — gabapentin: CL 161 mL/kg/hr, V1 129 mL/kg, tlag 0.45 hr, kabs 5.24 1/hr.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of kabs: this record has 5.24, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
@@ -68,8 +68,8 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | CL (mL/kg/hr) | `Q22` · CL | 160.67 | mL/kg/hr | 3.124e-06 | m3/s | L/h | review (0.7) | Adrian_2018:review |
 | V1 (mL/kg) | `Q63` · V1 | 129.09 | mL/kg | 0.009036 | m3 | L | review (0.7) | Adrian_2018:review |
-| K01 (1/hr) | `Q49` · kabs | 5.24 | 1/hr | 0.001456 | 1/s | 1/h | review (0.7) | Adrian_2018:review |
 | TLAG (hr) | `Q83` · tlag | 0.45 | hr | 1620 | s | h | review (0.7) | Adrian_2018:review |
+| K01 (1/hr) | `Q49` · kabs | 5.24 | 1/hr | 0.001456 | 1/s | 1/h | review (0.7) | Adrian_2018:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -156,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgabapentin%5D%20Gabapentin_Adrian2018_reference&body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Adrian2018_reference%0APaper%3A%20Adrian_2018%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gabapentin/Gabapentin_Adrian2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgabapentin%5D%20Gabapentin_Adrian2018_reference&amp;body=Drug%3A%20gabapentin%0ARecord%3A%20Gabapentin_Adrian2018_reference%0APaper%3A%20Adrian_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gabapentin%2FGabapentin_Adrian2018_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 06:10 UTC</sub>

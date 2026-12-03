@@ -126,15 +126,15 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | ratio | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity | fail | molnupiravir (or metabolite) | paper about another drug |  | paper subject is not molnupiravir: the screen says the paper does not model this drug: Population PK model of ASC10-A (NHC, the active metabolite shared with molnupiravir) with full numeric parameter table (CL 79.7 L/h, Vc 139 |
-| T2_covariates | skipped |  |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=molnupiravir) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | pass |  | verdict partial; agreement 0.917 (11 of 12 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | a second reader did not contradict the extraction |
+| check | status | expected | obtained | note |
+|---|---|---|---|---|
+| T0_analyte_identity | fail | molnupiravir (or metabolite) | paper about another drug | paper subject is not molnupiravir: the screen says the paper does not model this drug: Population PK model of ASC10-A (NHC, the active metabolite shared with molnupiravir) with full numeric parameter table (CL 79.7 L/h, Vc 139 |
+| T2_covariates | skipped |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=molnupiravir) | central.C | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | skipped |  |  | no second reading of this record |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -161,5 +161,5 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmolnupiravir%5D%20Molnupiravir_Lv2025_reference&body=Drug%3A%20molnupiravir%0ARecord%3A%20Molnupiravir_Lv2025_reference%0APaper%3A%20Lv_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_molnupiravir/Molnupiravir_Lv2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmolnupiravir%5D%20Molnupiravir_Lv2025_reference&amp;body=Drug%3A%20molnupiravir%0ARecord%3A%20Molnupiravir_Lv2025_reference%0APaper%3A%20Lv_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_molnupiravir%2FMolnupiravir_Lv2025_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:14 UTC</sub>

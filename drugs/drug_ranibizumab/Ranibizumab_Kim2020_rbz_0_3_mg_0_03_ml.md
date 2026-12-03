@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;S01L&quot;,&quot;href&quot;:&quot;atc/S01L.md&quot;},{&quot;label&quot;:&quot;ranibizumab&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/&quot;},{&quot;label&quot;:&quot;Kim_2020 \u00b7 rbz_0_3_mg_0_03_ml&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Crass2025_reference&quot;,&quot;label&quot;:&quot;Crass_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Crass2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Ranibizumab_Diack2024v2_reference&quot;,&quot;label&quot;:&quot;Diack_2024_2_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Diack2024v2_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Ranibizumab_Fidler2020_estimated_value_rse_interval&quot;,&quot;label&quot;:&quot;Fidler_2020_estimated_value_rse_interval&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/Ranibizumab_Fidler2020_estimated_value_rse_interval.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Diack_2021_BCVA&quot;,&quot;label&quot;:&quot;Diack_2021 \u00b7 BCVA&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_ranibizumab/pd_Diack_2021_BCVA.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -27,13 +27,13 @@ Kim HM, Park YJ, Lee S, Son JY, Hong HK, Ham MH et al. Intraocular Pharmacokinet
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted.  
+**Parameters:** 7 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab mrt_ranibizumab cmax_ranibizumab tmax_ranibizumab auc_ranibizumab v_f_ranibizumab cl_f_ranibizumab kabs_ranibizumab"></div>
+<div class="pk-prov-rows" hidden data-keys="t1_2z_ranibizumab mrt_ranibizumab cmax_ranibizumab tmax_ranibizumab auc_ranibizumab v_f_ranibizumab cl_f_ranibizumab"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,7 +44,6 @@ Kim HM, Park YJ, Lee S, Son JY, Hong HK, Ham MH et al. Intraocular Pharmacokinet
 | AUC (h × µg/mL) | AUC | 3431.81 | h × µg/mL |
 | V/F (mL) | V/F | 7.01 | mL |
 | CL/F (mL/h) | CL/F | 0.087 | mL/h |
-| KA | kabs | 0.0528 | days−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ranibizumab/Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml/Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml_provenance.json" list="off"></dbs-provenance></details>
 
@@ -62,7 +61,7 @@ Kim HM, Park YJ, Lee S, Son JY, Hong HK, Ham MH et al. Intraocular Pharmacokinet
 
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).**
 
-A reported unit could not be converted (Cmax and AUC), so that value has no SI equivalent. Extracted — ranibizumab: t1/2z 55.6 h, MRT 171 h, Cmax 23.1 µg/mL, tmax 1 h, AUC 3.43e+03 h × µg/mL, V/F 7.01 mL, CL/F 0.087 mL/h, kabs 0.0528 days−1.
+A reported unit could not be converted (Cmax and AUC), so that value has no SI equivalent. Extracted — ranibizumab: t1/2z 55.6 h, MRT 171 h, Cmax 23.1 µg/mL, tmax 1 h, AUC 3.43e+03 h × µg/mL, V/F 7.01 mL, CL/F 0.087 mL/h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 0.0528, the second reading none. That field does not shape the model.
 
@@ -79,7 +78,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | AUC (h × µg/mL) | `Q88` · AUC | 3431.81 | h × µg/mL |  |  | (h·µg)/ml | exact (1) | tbl2:row4:col3, tbl2:row4:col6, tbl2:row4:col9 |
 | V/F (mL) | `Q76` · V/F | 7.01 | mL | 7.01e-06 | m3 | ml | exact (1) | tbl2:row5:col3, tbl2:row5:col6, tbl2:row5:col9 |
 | CL/F (mL/h) | `Q27` · CL/F | 0.087 | mL/h | 2.417e-11 | m3/s | ml/h | exact (1) | tbl2:row6:col3, tbl2:row6:col6, tbl2:row6:col9 |
-| KA | `Q49` · kabs | 0.0528 | days−1 | 6.111e-07 | 1/s | 1/h | review_gapfill (0.7) | Crass_2025:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -98,7 +96,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - molar mass: none found for 'ranibizumab' — its concentrations stay mass-only
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Crass_2025's review values (primary lacked it)
 
 **Extraction notes:**
 - transposed table tbl2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
@@ -144,7 +141,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['tbl2:row6:col3', 'tbl2:row6:col6', 'tbl2:row6:col9'] |
 | C5_dimension_Q32 | pass | [mass] / [length] ** 3 |  | ['tbl2:row2:col3', 'tbl2:row2:col6', 'tbl2:row2:col9'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Crass_2025:review'] |
 | C5_dimension_Q53 | pass | [time] |  | ['tbl2:row1:col3', 'tbl2:row1:col6', 'tbl2:row1:col9', 'tbl2:row1:col12'] |
 | C5_dimension_Q56 | pass | [time] |  | ['tbl2:row3:col3', 'tbl2:row3:col6', 'tbl2:row3:col9', 'tbl2:row3:col12'] |
 | C5_dimension_Q57 | pass | [time] |  | ['tbl2:row0:col1', 'tbl2:row0:col3', 'tbl2:row0:col6', 'tbl2:row0:col9', 'tbl2:row0:col12'] |
@@ -176,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Branibizumab%5D%20Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml&body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml%0APaper%3A%20Kim_2020%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ranibizumab/Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Branibizumab%5D%20Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml&amp;body=Drug%3A%20ranibizumab%0ARecord%3A%20Ranibizumab_Kim2020_rbz_0_3_mg_0_03_ml%0APaper%3A%20Kim_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ranibizumab%2FRanibizumab_Kim2020_rbz_0_3_mg_0_03_ml%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 21:21 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01B&quot;,&quot;href&quot;:&quot;atc/L01B.md&quot;},{&quot;label&quot;:&quot;tegafur&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/&quot;},{&quot;label&quot;:&quot;Kim_2017 \u00b7 multiple_dose&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tegafur_Kim2017_multiple_dose&quot;,&quot;label&quot;:&quot;Kim_2017_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tegafur_Kim2017_single_dose&quot;,&quot;label&quot;:&quot;Kim_2017_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/Tegafur_Kim2017_single_dose.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Tegafur_Zuo2024_reference&quot;,&quot;label&quot;:&quot;Zuo_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/Tegafur_Zuo2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Tegafur_Kim2017_multiple_dose&quot;,&quot;label&quot;:&quot;Kim_2017_multiple_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Tegafur_Kim2017_single_dose&quot;,&quot;label&quot;:&quot;Kim_2017_single_dose&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_tegafur/Tegafur_Kim2017_single_dose.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 2.3, model 8.67); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 7.41) (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 2.3, model 3.23); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 3.06) (+4 more).
 
 <div class="pk-model-meta" hidden drug="tegafur" model-id="Tegafur_Kim2017_multiple_dose" status="rejected" stale="false" population="rats" measured-compound="tegafur" parameterization="apparent" topology="parent_metabolite"></div>
 
@@ -27,7 +27,7 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 5 extracted.  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose/Tegafur_Kim2017_multiple_dose.svg" alt="Tegafur_Kim2017_multiple_dose diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -35,7 +35,7 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 ## Parameters
 > ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="auclast_tegafur auc_tegafur cl_f_tegafur v_f_tegafur tmax_tegafur kabs_tegafur"></div>
+<div class="pk-prov-rows" hidden data-keys="auclast_tegafur auc_tegafur cl_f_tegafur v_f_tegafur tmax_tegafur"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
@@ -44,7 +44,6 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 | CL/F (mL/min/kg) | CL/F | 1.8 | mL/min/kg |
 | Vz/F (L/kg) | V/F | 0.5 | L/kg |
 | Tmax (h) | tmax | 2.4 | h |
-| Ka | kabs | 0.08 | h-1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose/Tegafur_Kim2017_multiple_dose_provenance.json" list="off"></dbs-provenance></details>
 
@@ -60,9 +59,9 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 2.3, model 8.67); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 7.41) (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 2.3, model 3.23); the model does not reproduce the paper's time of the peak (tmax) (paper 1.7, model 3.06) (+4 more).**
 
-Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (AUClast and AUC∞), so that value has no SI equivalent. Extracted — tegafur: AUClast 4.68e+04 ng·h/mL, AUC∞ 4.75e+04 ng·h/mL, CL/F 1.8 mL/min/kg, V/F 0.5 L/kg, tmax 2.4 h, kabs 0.08 h-1.
+Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. A reported unit could not be converted (AUClast and AUC∞), so that value has no SI equivalent. Extracted — tegafur: AUClast 4.68e+04 ng·h/mL, AUC∞ 4.75e+04 ng·h/mL, CL/F 1.8 mL/min/kg, V/F 0.5 L/kg, tmax 2.4 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 0.08, the second reading none. That field does not shape the model.
 
@@ -77,7 +76,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 | CL/F (mL/min/kg) | `Q27` · CL/F | 1.8 | mL/min/kg | 2.1e-06 | m3/s | ml/(min·kg) | exact (1) | Kim_2017_table_1:row6:col4 |
 | Vz/F (L/kg) | `Q76` · V/F | 0.5 | L/kg | 0.035 | m3 | l/kg | exact (1) | Kim_2017_table_1:row7:col4 |
 | Tmax (h) | `Q56` · tmax | 2.4 | h | 8640 | s | h | exact (1) | Kim_2017_table_1:row9:col4, Kim_2017_table_1:row15:col4 |
-| Ka | `Q49` · kabs | 0.08 | h-1 | 2.222e-05 | 1/s | 1/h | review_gapfill (0.7) | Zuo_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -87,8 +85,10 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Departures & gaps
 
 **Deviations:**
-- `defaulted_parameters`: ['Tlag']
+- `defaulted_parameters`: ['ka', 'Tlag']
 - `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+- `invented_absorption`: ka defaulted — not reported in source
+- `input_model`: first-order depot input — apparent (/F) parameterization ⇒ extravascular dosing
 
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'Tegafur' — extend the ontology if this is a real PK parameter (source ['Kim_2017_table_1:row1:col4', 'Kim_2017_table_1:row1:col5'])
@@ -103,7 +103,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - row roles (LLM): model_class=compartmental; 26/26 row label(s) assigned, 24 linked by role; re-tagged parent→5-FU ×22, parent→gimeracil ×5
 - skipped review gap-fill of V2: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is PARENT_METABOLITE (peripheral family needs ≥2C)
-- gap-filled Q49 (kabs) from Zuo_2024's review values (primary lacked it)
 - engineer: parent → metabolite not buildable on PK_3M_9C (None) — the measured compound's 1-compartment model instead
 
 **Extraction notes:**
@@ -155,7 +154,6 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | pass |  |  |  |
 | C5_dimension_Q17 | pass | [mass] * [time] / [length] ** 3 |  | ['Kim_2017_table_1:row5:col4'] |
 | C5_dimension_Q27 | pass | [length] ** 3 / [time] |  | ['Kim_2017_table_1:row6:col4'] |
-| C5_dimension_Q49 | pass | 1 / [time] |  | ['Zuo_2024:review'] |
 | C5_dimension_Q56 | pass | [time] |  | ['Kim_2017_table_1:row9:col4', 'Kim_2017_table_1:row15:col4'] |
 | C5_dimension_Q74 | pass | [mass] * [time] / [length] ** 3 |  | ['Kim_2017_table_1:row4:col4'] |
 | C5_dimension_Q76 | pass | [length] ** 3 |  | ['Kim_2017_table_1:row7:col4'] |
@@ -172,21 +170,21 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T2_covariates |  | skipped |  |  |  | no covariate effects in record |
 | T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
 | T3_output_variable |  | fail | Metabolite_C (measured=tegafur) | central.C |  | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_param_coverage |  | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
 | T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
 | T3_topology_template |  | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
 | X1_cross_check |  | pass |  | verdict partial; agreement 0.9 (9 of 10 compared fields agree, 1 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.9 | a second reader did not contradict the extraction |
-| T1_cmax | reference | skipped |  | 0.002065 |  | the transcribed record carries no number for this value |
-| T1_cmax | reference | skipped | 72.6 | 0.002065 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_cmax | reference | skipped | 40.9 | 0.002065 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
-| T1_t_half_terminal | reference | fail | 2.3 | 8.666 | 3.768 | reported 2.3 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 2.6 | 8.666 | 3.333 | reported 2.6 h→SI vs simulated h |
-| T1_t_half_terminal | reference | fail | 1.2 | 8.666 | 7.222 | reported 1.2 h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.7 | 7.414 | 4.361 | reported 1.7 h→SI vs simulated h |
-| T1_tmax | reference | fail | 0.6 | 7.414 | 12.36 | reported 0.6 h→SI vs simulated h |
-| T1_tmax | reference | fail | 3.2 | 7.414 | 2.317 | reported 3.2 h→SI vs simulated h |
-| T1_tmax | reference | fail | 1.2 | 7.414 | 6.178 | reported 1.2 h→SI vs simulated h |
+| T1_cmax | reference | skipped |  | 0.005281 |  | the transcribed record carries no number for this value |
+| T1_cmax | reference | skipped | 72.6 | 0.005281 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 40.9 | 0.005281 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_t_half_terminal | reference | fail | 2.3 | 3.226 | 1.403 | reported 2.3 h→SI vs simulated h |
+| T1_t_half_terminal | reference | pass | 2.6 | 3.226 | 1.241 | reported 2.6 h→SI vs simulated h |
+| T1_t_half_terminal | reference | fail | 1.2 | 3.226 | 2.688 | reported 1.2 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.7 | 3.057 | 1.798 | reported 1.7 h→SI vs simulated h |
+| T1_tmax | reference | fail | 0.6 | 3.057 | 5.095 | reported 0.6 h→SI vs simulated h |
+| T1_tmax | reference | pass | 3.2 | 3.057 | 0.9553 | reported 3.2 h→SI vs simulated h |
+| T1_tmax | reference | fail | 1.2 | 3.057 | 2.547 | reported 1.2 h→SI vs simulated h |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -204,7 +202,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-**Administration: oral** — 350 mg, single dose, first-order absorption (ka 0.08 /h, F 1). Dose in the paper: 350 mg.
+**Administration: oral** — 350 mg, single dose, first-order absorption (ka 0.5 /h, F 1). Dose in the paper: 350 mg.
 
 <dbs-fmusim paramsurl="drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose/Tegafur_Kim2017_multiple_dose_params.json" metaurl="assets/fmu/PK_1C_enteral.vr.json" wasmurl="assets/fmu/PK_1C_enteral.js" controlsurl="drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose/Tegafur_Kim2017_multiple_dose_sim_controls.json"></dbs-fmusim>
 
@@ -213,5 +211,5 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btegafur%5D%20Tegafur_Kim2017_multiple_dose&body=Drug%3A%20tegafur%0ARecord%3A%20Tegafur_Kim2017_multiple_dose%0APaper%3A%20Kim_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tegafur/Tegafur_Kim2017_multiple_dose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btegafur%5D%20Tegafur_Kim2017_multiple_dose&amp;body=Drug%3A%20tegafur%0ARecord%3A%20Tegafur_Kim2017_multiple_dose%0APaper%3A%20Kim_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tegafur%2FTegafur_Kim2017_multiple_dose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 17:20 UTC</sub>

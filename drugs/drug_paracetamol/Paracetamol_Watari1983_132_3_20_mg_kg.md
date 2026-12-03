@@ -204,7 +204,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | C5_dimension_Q68 | pass | 1 / [time] |  | ['Watari_1983_table_7:row1:col4'] |
 | C5_dimension_Q75 | fail | [mass] / [length] ** 3 | μM ([length]) | ['Watari_1983_table_3:row1:col4', 'Watari_1983_table_3:row2:col4', 'Watari_1983_table_3:row3:col4', 'Watari_1983_table_3:row7:col4', 'Watari_1983_table_3:row8:col4'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Gibb_2008:review'] |
-| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 8.65 | ['Watari_1983_table_3:row1:col11', 'Watari_1983_table_3:row2:col11', 'Watari_1983_table_3:row3:col11', 'Watari_1983_table_3:row4:col11', 'Watari_1983_table_3:row5:col11', 'Watari_1983_table_3:row7:col11', 'Watari_1983_table_3:row8:col11', 'Watari_1983_table_3:row9:col11', 'Watari_1983_table_3:row10:col11'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 9.16 | ['Watari_1983_table_3:row4:col10', 'Watari_1983_table_3:row5:col10', 'Watari_1983_table_3:row9:col10', 'Watari_1983_table_3:row10:col10'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 36.3 L/h | ['Watari_1983_table_3:row1:col11', 'Watari_1983_table_3:row2:col11', 'Watari_1983_table_3:row3:col11', 'Watari_1983_table_3:row4:col11', 'Watari_1983_table_3:row5:col11', 'Watari_1983_table_3:row7:col11', 'Watari_1983_table_3:row8:col11', 'Watari_1983_table_3:row9:col11', 'Watari_1983_table_3:row10:col11'] |
 | C9_phys_window_Q23 | pass | clearance within physiological range | 38.5 L/h | ['Watari_1983_table_3:row4:col10', 'Watari_1983_table_3:row5:col10', 'Watari_1983_table_3:row9:col10', 'Watari_1983_table_3:row10:col10'] |
@@ -234,5 +234,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bparacetamol%5D%20Paracetamol_Watari1983_132_3_20_mg_kg&body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Watari1983_132_3_20_mg_kg%0APaper%3A%20Watari_1983%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paracetamol/Paracetamol_Watari1983_132_3_20_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Watari1983_132_3_20_mg_kg&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Watari1983_132_3_20_mg_kg%0APaper%3A%20Watari_1983%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Watari1983_132_3_20_mg_kg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-11-20 03:00 UTC</sub>

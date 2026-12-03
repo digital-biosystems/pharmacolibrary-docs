@@ -22,20 +22,19 @@ Nauta EH, Mattie H. Dicloxacillin and cloxacillin: pharmacokinetics in healthy a
 
 **Structure:** 1-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 3 extracted.  
 **Availability:** No model was generated from this record.
 
 ## Parameters
 > ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
 
-<div class="pk-prov-rows" hidden data-keys="fab_dicloxacillin_and_cloxacillin t1_2z_dicloxacillin_and_cloxacillin cl_dicloxacillin_and_cloxacillin v_dicloxacillin_and_cloxacillin"></div>
+<div class="pk-prov-rows" hidden data-keys="fab_dicloxacillin_and_cloxacillin t1_2z_dicloxacillin_and_cloxacillin cl_dicloxacillin_and_cloxacillin"></div>
 
 | label | parameter | value | unit |
 |---|---|---|---|
 | bioavailability after oral administration of 2 gm dicloxacillin ... calculated from the area under the serum concentration-time curve | Fab | 48.8 | % of the dose |
 | T 1/2 | t1/2z | 42 | min |
 | the total plasma clearance | CL | 152.8 | ml/min |
-| VD | V | 0.31 | L kg−1 |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cloxacillin/Cloxacillin_Nauta1976_reference/Cloxacillin_Nauta1976_reference_provenance.json" list="off"></dbs-provenance></details>
 
@@ -53,7 +52,7 @@ Nauta EH, Mattie H. Dicloxacillin and cloxacillin: pharmacokinetics in healthy a
 
 **This paper's disposition core is incomplete; the clearance plausibility check could not be computed.**
 
-A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (James_2024, Nauta_1975) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. None of the extracted parameters is cloxacillin's own; they describe dicloxacillin and cloxacillin. Extracted — dicloxacillin and cloxacillin: Fab 48.8 % of the dose, t1/2z 42 min, CL 153 ml/min, V 0.31 L kg−1.
+A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Nauta_1975) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. None of the extracted parameters is cloxacillin's own; they describe dicloxacillin and cloxacillin. Extracted — dicloxacillin and cloxacillin: Fab 48.8 % of the dose, t1/2z 42 min, CL 153 ml/min.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dicloxacillin and cloxacillin, the second reading dicloxacillin, cloxacillin; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -66,7 +65,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | bioavailability after oral administration of 2 gm dicloxacillin ... calculated from the area under the serum concentration-time curve | `Q40` · Fab | 48.8 | % of the dose |  |  |  | llm_confirmed (0.6) | Nauta_1976:abstract |
 | T 1/2 | `Q57` · t1/2z | 42 | min | 2520 | s | min | space_fold (0.95) | Nauta_1976:abstract, Nauta_1976:abstract, Nauta_1976:abstract |
 | the total plasma clearance | `Q22` · CL | 152.8 | ml/min | 2.547e-06 | m3/s | L/h | review_gapfill (0.7) | Nauta_1975:review |
-| VD | `Q61` · V | 0.31 | L kg−1 | 0.0217 | m3 | L | review_gapfill (0.7) | James_2024:review |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -82,7 +80,6 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - molar mass: none found for 'dicloxacillin and cloxacillin' — its concentrations stay mass-only
 - abstract-only: no full text was available, so these values were read from the abstract's prose — reported summary statistics, not a fitted model
 - gap-filled Q22 (CL) from Nauta_1975's review values (primary lacked it)
-- gap-filled Q61 (V) from James_2024's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 
@@ -128,11 +125,9 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C0c_disposition_complete | fail |  |  |  |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Nauta_1975:review'] |
 | C5_dimension_Q57 | pass | [time] |  | ['Nauta_1976:abstract', 'Nauta_1976:abstract', 'Nauta_1976:abstract'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['James_2024:review'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 152.8 | ['Nauta_1975:review'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 9.17 L/h | ['Nauta_1975:review'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 21.7 L | ['James_2024:review'] |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -165,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcloxacillin%5D%20Cloxacillin_Nauta1976_reference&body=Drug%3A%20cloxacillin%0ARecord%3A%20Cloxacillin_Nauta1976_reference%0APaper%3A%20Nauta_1976%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cloxacillin/Cloxacillin_Nauta1976_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcloxacillin%5D%20Cloxacillin_Nauta1976_reference&amp;body=Drug%3A%20cloxacillin%0ARecord%3A%20Cloxacillin_Nauta1976_reference%0APaper%3A%20Nauta_1976%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cloxacillin%2FCloxacillin_Nauta1976_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 11:19 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N05A&quot;,&quot;href&quot;:&quot;atc/N05A.md&quot;},{&quot;label&quot;:&quot;lithium&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/&quot;},{&quot;label&quot;:&quot;Kavanagh_2025 \u00b7 bipolith&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lithium_Jermain1991_reference&quot;,&quot;label&quot;:&quot;Jermain_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Jermain1991_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Rosenthal1986_reference&quot;,&quot;label&quot;:&quot;Rosenthal_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Rosenthal1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Chen2025_reference&quot;,&quot;label&quot;:&quot;Chen_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Chen2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Christie2025_reference&quot;,&quot;label&quot;:&quot;Christie_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Christie2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Dickinson2026_reference&quot;,&quot;label&quot;:&quot;Dickinson_2026_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Dickinson2026_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Gijsen2021_reference&quot;,&quot;label&quot;:&quot;Gijsen_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Gijsen2021_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Min2025_reference&quot;,&quot;label&quot;:&quot;Min_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Min2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Morse2025_reference&quot;,&quot;label&quot;:&quot;Morse_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Morse2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Silva2023_reference&quot;,&quot;label&quot;:&quot;Silva_2023_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Silva2023_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Lithium_Jermain1991_reference&quot;,&quot;label&quot;:&quot;Jermain_1991_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Jermain1991_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Lithium_Rosenthal1986_reference&quot;,&quot;label&quot;:&quot;Rosenthal_1986_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_lithium/Lithium_Rosenthal1986_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -39,7 +39,7 @@ Kavanagh ON, Asprey E, Edelmann KA, Ritter P, Cousins DA, Wing VC. A one-compart
 |---|---|---|---|
 | Serum lithium (mmol/L) | Cavg | 0.69 | mmol/L |
 | lithium volume of distribution | V | 0.7 | L/kg |
-| CL (mL/day) | CL | 350.0 | mL/day |
+| CL (L/h) | CL | 1.236 | L/h |
 | Ka * (h−1) | kabs | 1.03 | h−1 |
 | Tlag (h) | tlag | 0.186 | h |
 
@@ -59,7 +59,7 @@ Kavanagh ON, Asprey E, Edelmann KA, Ritter P, Cousins DA, Wing VC. A one-compart
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q71 unit mmol/L ([substance] / [length] ** 3) vs [mass] / [length] ** 3.**
 
-A reported unit could not be converted (Cavg), so that value has no SI equivalent. Extracted — lithium: Cavg 0.69 mmol/L, V 0.7 L/kg, CL 350 mL/day, kabs 1.03 h−1, tlag 0.186 h.
+A reported unit could not be converted (Cavg), so that value has no SI equivalent. Extracted — lithium: Cavg 0.69 mmol/L, V 0.7 L/kg, CL 1.24 L/h, kabs 1.03 h−1, tlag 0.186 h.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 350.0, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -71,7 +71,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 |---|---|---|---|---|---|---|---|---|
 | Serum lithium (mmol/L) | `Q71` · Cavg | 0.69 | mmol/L |  |  | mM/l | llm (0.6) | table1-02698811251378508:row9:col2 |
 | lithium volume of distribution | `Q61` · V | 0.7 | L/kg | 0.049 | m3 | L | boundary (0.8) | Kavanagh_2025:discussion_prose |
-| CL (mL/day) | `Q22` · CL | 350.0 | mL/day | 4.051e-09 | m3/s | L/h | review_gapfill (0.7) | Augustin_2026:review |
+| CL (L/h) | `Q22` · CL | 1.236 | L/h | 3.433e-07 | m3/s | L/h | review_gapfill (0.7) | Aurélie_2023:review |
 | Ka * (h−1) | `Q49` · kabs | 1.03 | h−1 | 0.0002861 | 1/s | 1/h | review_gapfill (0.7) | Aurélie_2023:review |
 | Tlag (h) | `Q83` · tlag | 0.186 | h | 669.6 | s | h | review_gapfill (0.7) | Aurélie_2023:review |
 
@@ -95,7 +95,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 - held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
 - status held at "Needs review" — not promoted
 - population split: 'bipolith' subgroup of Kavanagh_2025 (paper reports 2 populations: bipolith, bliss)
-- gap-filled Q22 (CL) from Augustin_2026's review values (primary lacked it)
+- gap-filled Q22 (CL) from Aurélie_2023's review values (primary lacked it)
 - skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
 - skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
 - gap-filled Q49 (kabs) from Aurélie_2023's review values (primary lacked it)
@@ -134,13 +134,13 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 | C0_has_structural_params | pass |  | 2 |  |
 | C0b_disposition_core | pass |  |  |  |
 | C0c_disposition_complete | fail |  |  |  |
-| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Augustin_2026:review'] |
+| C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['Aurélie_2023:review'] |
 | C5_dimension_Q49 | pass | 1 / [time] |  | ['Aurélie_2023:review'] |
 | C5_dimension_Q71 | fail | [mass] / [length] ** 3 | mmol/L ([substance] / [length] ** 3) | ['table1-02698811251378508:row9:col2'] |
 | C5_dimension_Q83 | pass | [time] |  | ['Aurélie_2023:review'] |
-| C6_cl_magnitude | fail | &lt;= 90.0 L/h | 350 | ['Augustin_2026:review'] |
+| C6_cl_magnitude | pass | &lt;= 90.0 L/h | 1.236 | ['Aurélie_2023:review'] |
 | C8_topology | pass |  |  |  |
-| C9_phys_window_Q22 | pass | clearance within physiological range | 0.0146 L/h | ['Augustin_2026:review'] |
+| C9_phys_window_Q22 | pass | clearance within physiological range | 1.24 L/h | ['Aurélie_2023:review'] |
 | C9_phys_window_Q61 | pass | volume within physiological range | 49 L | ['Kavanagh_2025:discussion_prose'] |
 
 <details class="legend">
@@ -164,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blithium%5D%20Lithium_Kavanagh2025_bipolith&body=Drug%3A%20lithium%0ARecord%3A%20Lithium_Kavanagh2025_bipolith%0APaper%3A%20Kavanagh_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lithium/Lithium_Kavanagh2025_bipolith%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blithium%5D%20Lithium_Kavanagh2025_bipolith&amp;body=Drug%3A%20lithium%0ARecord%3A%20Lithium_Kavanagh2025_bipolith%0APaper%3A%20Kavanagh_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lithium%2FLithium_Kavanagh2025_bipolith%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-06 16:25 UTC</sub>

@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N02A&quot;,&quot;href&quot;:&quot;atc/N02A.md&quot;},{&quot;label&quot;:&quot;buprenorphine&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/&quot;},{&quot;label&quot;:&quot;Ng_2015 \u00b7 1000_bootstrap_replicates&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Buprenorphine_Kraft2018_reference&quot;,&quot;label&quot;:&quot;Kraft_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_i_v&quot;,&quot;label&quot;:&quot;Robertson_2005_i_v&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_otm&quot;,&quot;label&quot;:&quot;Robertson_2005_otm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Thigpen2019_reference&quot;,&quot;label&quot;:&quot;Thigpen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Walsh_2024_VAS&quot;,&quot;label&quot;:&quot;Walsh_2024 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/pd_Walsh_2024_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Buprenorphine_Kraft2018_reference&quot;,&quot;label&quot;:&quot;Kraft_2018_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Kraft2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_i_v&quot;,&quot;label&quot;:&quot;Robertson_2005_i_v&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_i_v.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Robertson2005_otm&quot;,&quot;label&quot;:&quot;Robertson_2005_otm&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Robertson2005_otm.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Buprenorphine_Thigpen2019_reference&quot;,&quot;label&quot;:&quot;Thigpen_2019_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/Buprenorphine_Thigpen2019_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Walsh_2024_VAS&quot;,&quot;label&quot;:&quot;Walsh_2024 \u00b7 VAS&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_buprenorphine/pd_Walsh_2024_VAS.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -41,7 +41,7 @@ Ng CM, Dombrowsky E, Lin H, Erlich ME, Moody DE, Barrett JS et al. Population Ph
 | θV3 (L) | V3 | 3514 | L | 2.10 (None% RSE) |
 | KM (days) | Km | 0.214 | days |  |
 | BASE | equation variable | 0.0258 |  |  |
-| mean volume of distribution | V | 2.8 | L/kg |  |
+| volume of distribution | V | 5.2 | L/kg |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_buprenorphine/Buprenorphine_Ng2015_1000_bootstrap_replicates/Buprenorphine_Ng2015_1000_bootstrap_replicates_provenance.json" list="off"></dbs-provenance></details>
 
@@ -59,7 +59,7 @@ Ng CM, Dombrowsky E, Lin H, Erlich ME, Moody DE, Barrett JS et al. Population Ph
 
 **C5 dimension mismatch on a structural parameter — unit dimension conflicts with the parameter: Q1 unit days ([time]) vs [mass] / [length] ** 3.**
 
-A reported unit could not be converted (Km), so that value has no SI equivalent. Extracted — buprenorphine: CL 157 L/hr, V2 203 L, Q 589 L/hr, V3 3.51e+03 L, Km 0.214 days, V 2.8 L/kg.
+A reported unit could not be converted (Km), so that value has no SI equivalent. Extracted — buprenorphine: CL 157 L/hr, V2 203 L, Q 589 L/hr, V3 3.51e+03 L, Km 0.214 days, V 5.2 L/kg.
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has buprenorphine, the second reading unknown; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
@@ -75,7 +75,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 | θV3 (L) | `Q77` · V3 | 3514 | L | 3.514 | m3 | l | llm_confirmed (0.6) | T2:row11:col3, T2:row11:col4 | 2.10 (None% RSE) |
 | KM (days) | `Q1` · Km | 0.214 | days |  |  | d | exact (1) | T2:row20:col3, T2:row20:col4 |  |
 | BASE | `Q900` · equation variable | 0.0258 |  |  |  |  | llm (0.6) | T2:row25:col3, T2:row25:col4 |  |
-| mean volume of distribution | `Q61` · V | 2.8 | L/kg | 0.196 | m3 | L | review_gapfill (0.7) | Tang_2021:review |  |
+| volume of distribution | `Q61` · V | 5.2 | L/kg | 0.364 | m3 | L | review_gapfill (0.7) | Thigpen_2019:review |  |
 
 <details class="legend">
 <summary>Parameter definitions</summary>
@@ -99,7 +99,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 - structure disagreement: deterministic 1C vs LLM 3C — review compartment count
 - status held at "Needs review" — not promoted
 - population split: '1000 bootstrap replicates' subgroup of Ng_2015 (paper reports 2 populations: 1000 bootstrap replicates, original data set)
-- gap-filled Q61 (V) from Tang_2021's review values (primary lacked it)
+- gap-filled Q61 (V) from Thigpen_2019's review values (primary lacked it)
 
 **Extraction notes:**
 - LLM selected parameter table(s) 2
@@ -150,13 +150,13 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | C5_dimension_Q1 | fail | [mass] / [length] ** 3 | days ([time]) | ['T2:row20:col3', 'T2:row20:col4'] |
 | C5_dimension_Q22 | pass | [length] ** 3 / [time] |  | ['T2:row8:col3', 'T2:row8:col4'] |
 | C5_dimension_Q30 | pass | [length] ** 3 / [time] |  | ['T2:row10:col3', 'T2:row10:col4'] |
-| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Tang_2021:review'] |
+| C5_dimension_Q61 | pass | [length] ** 3 |  | ['Thigpen_2019:review'] |
 | C5_dimension_Q64 | pass | [length] ** 3 |  | ['T2:row9:col3', 'T2:row9:col4'] |
 | C5_dimension_Q77 | pass | [length] ** 3 |  | ['T2:row11:col3', 'T2:row11:col4'] |
 | C6_cl_magnitude | fail | &lt;= 90.0 L/h | 157 | ['T2:row8:col3', 'T2:row8:col4'] |
 | C8_topology | pass |  |  |  |
 | C9_phys_window_Q22 | pass | clearance within physiological range | 157 L/h | ['T2:row8:col3', 'T2:row8:col4'] |
-| C9_phys_window_Q61 | pass | volume within physiological range | 196 L | ['Tang_2021:review'] |
+| C9_phys_window_Q61 | pass | volume within physiological range | 364 L | ['Thigpen_2019:review'] |
 | C9_phys_window_Q64 | pass | volume within physiological range | 203 L | ['T2:row9:col3', 'T2:row9:col4'] |
 
 <details class="legend">
@@ -180,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbuprenorphine%5D%20Buprenorphine_Ng2015_1000_bootstrap_replicates&body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Ng2015_1000_bootstrap_replicates%0APaper%3A%20Ng_2015%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_buprenorphine/Buprenorphine_Ng2015_1000_bootstrap_replicates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbuprenorphine%5D%20Buprenorphine_Ng2015_1000_bootstrap_replicates&amp;body=Drug%3A%20buprenorphine%0ARecord%3A%20Buprenorphine_Ng2015_1000_bootstrap_replicates%0APaper%3A%20Ng_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_buprenorphine%2FBuprenorphine_Ng2015_1000_bootstrap_replicates%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 04:48 UTC</sub>
