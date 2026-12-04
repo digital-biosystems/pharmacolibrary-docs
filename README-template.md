@@ -1,5 +1,5 @@
 <!-- Icons: Tabler Icons v3.50.0, MIT licence, (c) Paweł Kuna, https://tabler.io/icons -->
-### Pharmacolibrary
+### Pharmacolibrary Explorer
 
 # Mechanistic pharmacology from the literature, open and runnable.
 Built for model-informed drug development, precision dosing research and teaching.

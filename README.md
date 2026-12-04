@@ -4,7 +4,7 @@
 
 <!-- AUTOGEN:intro START — spliced from docs/README-template.md; edit THAT file, not this region -->
 <!-- Icons: Tabler Icons v3.50.0, MIT licence, (c) Paweł Kuna, https://tabler.io/icons -->
-### Pharmacolibrary
+### Pharmacolibrary Explorer
 
 # Mechanistic pharmacology from the literature, open and runnable.
 Built for model-informed drug development, precision dosing research and teaching.
@@ -90,5 +90,5 @@ Built for model-informed drug development, precision dosing research and teachin
 <p class="pnote">What each row counts, and how it relates to the Zenodo research dataset: <a href="#/pipeline">About</a>.</p>
 </div>
 
-<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 03/12/2026 12:04:00 UTC</p>
+<p class="pk-home-foot">Cite: Kulhanek T. et al., <a href="https://doi.org/10.3384/ecp21861" target="_blank" rel="noopener">Pharmacolibrary-Free Library to Model Pharmacology</a>, Modelica Conferences 2025 · Licences: <a href="#/data">per database, on Downloads</a> · Source: <a href="https://github.com/pharmacolibrary/pharmacolibrary.github.io" target="_blank" rel="noopener">GitHub</a> · Questions and problems: <a href="#/issues">issues</a> · Built 03/12/2026 19:47:53 UTC</p>
 <!-- AUTOGEN:intro END -->
