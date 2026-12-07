@@ -7,7 +7,7 @@ PK, PD and PGx models read from conference abstracts — books of abstracts and 
 | meeting | source | abstracts | with a model | filed | drugs (new) | popPK | PD | PGx |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | [WCoP 2022](/conferences/WCoP_2022) | book | 57 | 44 | 36 | 31 (2) | 11 | 7 | 0 |
-| [PAGE 2026 — Dubrovnik - Croatia](/conferences/PAGE_2026) | web | 467 | 408 | 315 | 321 (47) | 80 | 91 | 0 |
-| [PAGE 2025 — Thessaloniki - Greece](/conferences/PAGE_2025) | web | 485 | 433 | 311 | 337 (45) | 82 | 102 | 0 |
-| [PAGE 2024 — Rome - Italy](/conferences/PAGE_2024) | web | 221 | 0 | 0 | 0 (0) | 0 | 0 | 0 |
+| [PAGE 2026 — Dubrovnik - Croatia](/conferences/PAGE_2026) | web | 467 | 408 | 315 | 321 (47) | 80 | 91 | 7 |
+| [PAGE 2025 — Thessaloniki - Greece](/conferences/PAGE_2025) | web | 485 | 433 | 310 | 334 (42) | 81 | 102 | 5 |
+| [PAGE 2024 — Rome - Italy](/conferences/PAGE_2024) | web | 487 | 432 | 317 | 373 (49) | 89 | 103 | 13 |
 | [PAGE 2023 — A Coruña - Spain](/conferences/PAGE_2023) | web | 126 | 0 | 0 | 0 (0) | 0 | 0 | 0 |

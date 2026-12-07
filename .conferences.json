@@ -21,15 +21,15 @@
   "conference": "PAGE",
   "year": "2024",
   "web": true,
-  "abstracts": 221,
-  "classified": 0,
-  "model": 0,
-  "filed": 0,
-  "drugs": 0,
-  "new_drugs": 0,
-  "PK": 0,
-  "PD": 0,
-  "PGx": 0
+  "abstracts": 487,
+  "classified": 487,
+  "model": 432,
+  "filed": 317,
+  "drugs": 373,
+  "new_drugs": 49,
+  "PK": 89,
+  "PD": 103,
+  "PGx": 13
  },
  {
   "book": "PAGE_2025",
@@ -40,12 +40,12 @@
   "abstracts": 485,
   "classified": 485,
   "model": 433,
-  "filed": 311,
-  "drugs": 337,
-  "new_drugs": 45,
-  "PK": 82,
+  "filed": 310,
+  "drugs": 334,
+  "new_drugs": 42,
+  "PK": 81,
   "PD": 102,
-  "PGx": 0
+  "PGx": 5
  },
  {
   "book": "PAGE_2026",
@@ -61,7 +61,7 @@
   "new_drugs": 47,
   "PK": 80,
   "PD": 91,
-  "PGx": 0
+  "PGx": 7
  },
  {
   "book": "WCoP_2022",

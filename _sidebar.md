@@ -131,9 +131,9 @@
     - [trichloroethylene <sub>(0/6/0)</sub>](drugs/toxin_trichloroethylene/)
 - **Conference abstracts**
   - [WCoP 2022 (36/18)](/conferences/WCoP_2022)
-  - [PAGE 2026 — Dubrovnik - Croatia (315/171)](/conferences/PAGE_2026)
-  - [PAGE 2025 — Thessaloniki - Greece (311/184)](/conferences/PAGE_2025)
-  - [PAGE 2024 — Rome - Italy (0/0)](/conferences/PAGE_2024)
+  - [PAGE 2026 — Dubrovnik - Croatia (315/178)](/conferences/PAGE_2026)
+  - [PAGE 2025 — Thessaloniki - Greece (310/188)](/conferences/PAGE_2025)
+  - [PAGE 2024 — Rome - Italy (317/205)](/conferences/PAGE_2024)
   - [PAGE 2023 — A Coruña - Spain (0/0)](/conferences/PAGE_2023)
 - **Drugs by ATC**
   - **A Alimentary tract & metabolism**
@@ -6515,9 +6515,6 @@
   - [lepodisiran <sub>(0/0/0)</sub>](drugs/drug_lepodisiran/)
   - [lesigercept <sub>(0/0/0)</sub>](drugs/drug_lesigercept/)
   - [lotivibart <sub>(0/2/0)</sub>](drugs/drug_lotivibart/)
-  - [mab1 <sub>(0/0/0)</sub>](drugs/drug_mab1/)
-  - [mab2 <sub>(0/0/0)</sub>](drugs/drug_mab2/)
-  - [mab3 <sub>(0/0/0)</sub>](drugs/drug_mab3/)
   - [mazdutide <sub>(0/0/0)</sub>](drugs/drug_mazdutide/)
   - [mcarh109 <sub>(0/0/0)</sub>](drugs/drug_mcarh109/)
   - [mclb703 <sub>(0/0/0)</sub>](drugs/drug_mclb703/)
