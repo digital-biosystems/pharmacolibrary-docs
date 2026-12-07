@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:37 | 1:29 | 0/0/0 | 1/0/0 | 0/0/0 | 107,584/2,191 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 02:06 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 4,664/107 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -44,18 +44,6 @@ _not available_
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Al_2023.pdf` | Al Jalali V et al., Plasma and intraperitoneal pharmacokine…, Clinical microbiology and i… (2023) | popPK | 10 | [10.1016/j.cmi.2023.06.002](https://doi.org/10.1016/j.cmi.2023.06.002) | [37301439](https://pubmed.ncbi.nlm.nih.gov/37301439) | The study reports population PK modeling of ceftazidime but the specific numeric parameter values are not present in the provided evidence. |
-| `Tian_2026.pdf` | Tian S et al., PK/PD study of ceftazidime/avibactam in…, European journal of clinica… (2026) | popPK | 9 | [10.1007/s10096-025-05343-x](https://doi.org/10.1007/s10096-025-05343-x) | [41239168](https://pubmed.ncbi.nlm.nih.gov/41239168) | Study reports quantitative PK parameters (clearance) for ceftazidime in humans, though volume of distribution and compartmental model details are not explicitly provided in the text. |
-| `Sy_2019.pdf` | Sy SKB et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2019) | popPK | 8 | [10.1007/s40262-018-0705-y](https://doi.org/10.1007/s40262-018-0705-y) | [30097887](https://pubmed.ncbi.nlm.nih.gov/30097887) | The paper describes population PK models for ceftazidime but the provided text is an abstract/overview that lacks specific numeric parameter values (CL, V, Q). |
-
-<sub>queue written 2026-10-07 10:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -71,7 +59,10 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Nichols_2018 | irrelevant | 0 | 0 | The paper is a review focused on the PK/PD targets of the beta-lactamase inhibitor avibactam, not on the quantitative pharmacokinetic parameters of the subject drug ceftazidime. |
 | popPK | Nichols_2022 | irrelevant | 2 | 0 | This is a review of translational biology and PK/PD that reports qualitative efficacy and simulation percentages rather than original quantitative PK parameters (CL, V, Q) for ceftazidime. |
 | popPK | Qian_2026 | irrelevant | 1 | 0 | The study reports exposure-response relationships and trough concentrations (Cmin) for ceftazidime-avibactam but does not provide quantitative pharmacokinetic disposition parameters such as clearance, volume of distribution, or a compartmental model. |
+| popPK | Sanoufi_2026_PAGE | relevant | 10 | 4 | The paper is a population pharmacokinetic study of ceftazidime, but the specific numeric parameter values (CL, V) are not explicitly listed in the provided text or evidence, only described qualitatively with covariate influences. |
 | popPK | Sy_2019 | relevant | 8 | 0 | The paper describes population PK models for ceftazidime but the provided text is an abstract/overview that lacks specific numeric parameter values (CL, V, Q). |
+| popPK | VanOs_2025_PAGE | irrelevant | 2 | 0 | The paper is a PK/PD simulation study that cites existing population PK models (specifically Wang et al. 2018) for ceftazidime rather than reporting original quantitative disposition parameters for the drug itself. |
+| popPK | VanOs_2026_PAGE | irrelevant | 3 | 0 | The study simulates PK/PD for ceftazidime using a published model but does not report new quantitative PK parameter values or a new population model for the drug itself in the evidence provided. |
 | popPK | Zhanel_2019 | irrelevant | 0 | 0 | The paper is a review of cefiderocol, and ceftazidime is only mentioned as a structural or clinical comparator without any quantitative PK parameters being reported for it. |
 | popPK | de_2018 | irrelevant | 2 | 0 | This is a review article discussing clinical applications of population PK models generally, without providing specific quantitative PK parameters for ceftazidime or any other specific antibiotic. |
 
@@ -79,5 +70,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bceftazidime%5D&body=Drug%3A%20ceftazidime%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ceftazidime/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftazidime%5D&amp;body=Drug%3A%20ceftazidime%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ceftazidime%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

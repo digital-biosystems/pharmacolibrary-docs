@@ -55,6 +55,8 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Guo_2025_Weight](drugs/drug_semaglutide/pd_Guo_2025_Weight.md) | change in weight relative to baseline (ΔΔWeight) ← Semaglutide_injection · direct Emax (saturable) effect | — | Guo H et al., Comparative efficacy and safety of GLP-…, Obesity pillars (2025) | [10.1016/j.obpill.2025.100162](https://doi.org/10.1016/j.obpill.2025.100162) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kamau_2026_PAGE_energy_intake](drugs/drug_semaglutide/pd_Kamau_2026_PAGE_energy_intake.md) | energy intake ← semaglutide · inhibition effect | — | Kamau Pierre et al., TOWARDS AN INTEGRATED METABOLISM QUANTI…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Ollagnier_2026_PAGE_BW](drugs/drug_semaglutide/pd_Ollagnier_2026_PAGE_BW.md) | body weight ← semaglutide · indirect response — drug inhibits the production of body weight | — | Catherine Ollagnier et al., TRANSLATIONAL MODELING PLATFORM TO CONN…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Petri_2018_BW](drugs/drug_semaglutide/pd_Petri_2018_BW.md) | Body weight change from baseline ← semaglutide · direct linear effect | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Petri_2018_HbA1c](drugs/drug_semaglutide/pd_Petri_2018_HbA1c.md) | HbA1c change from baseline ← semaglutide · direct Emax (saturable) effect | — | Petri KCC et al., Exposure-response analysis for evaluati…, Diabetes, obesity & metabol… (2018) | [10.1111/dom.13358](https://doi.org/10.1111/dom.13358) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Strathe_2023_BW](drugs/drug_semaglutide/pd_Strathe_2023_BW.md) | body weight ← semaglutide · indirect response — drug inhibits the production of body weight | — | Strathe A et al., A model-based approach to predict indiv…, Diabetes, obesity & metabol… (2023) | [10.1111/dom.15211](https://doi.org/10.1111/dom.15211) |
@@ -98,7 +100,7 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 11:12 | 1:03:34 | 7/4/0 | 14/0/0 | 0/0/5 | 1,656,530/173,857 | einfracz / qwen3.8-27b | 70 | 12/57 | 63/7 | 0 |
+| 2026-12-07 03:20 | 0:11 | 7/4/0 | 16/0/0 | 0/0/5 | 2,662/31 | einfracz / qwen3.8-27b | 70 | 12/57 | 63/7 | 0 |
 
 ## Coverage
 
@@ -109,15 +111,14 @@ Semaglutide is a GLP-1 receptor agonist used to treat type 2 diabetes and obesit
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Lee_2023.pdf` | Lee TS et al., Novel LC-MS/MS analysis of the GLP-1 an…, Journal of chromatography.… (2023) | popPK | 9 | [10.1016/j.jchromb.2023.123688](https://doi.org/10.1016/j.jchromb.2023.123688) | [36989942](https://pubmed.ncbi.nlm.nih.gov/36989942) | The study reports pharmacokinetic parameters (half-life, bioavailability) for semaglutide in rats, with values explicitly stated in the abstract. |
 | `Yu_2025.pdf` | Yu H et al., Pharmacokinetic-pharmacodynamic (PK/PD)…, British journal of clinical… (2025) | pd | 5 | [10.1002/bcp.70093](https://doi.org/10.1002/bcp.70093) | [40344607](https://www.ncbi.nlm.nih.gov/pubmed/40344607) | metadata signals extractable PD data (PK/PD) |
 | `Tourtourikov_2026.pdf` | Tourtourikov I et al., GLP1R and OCT1 variants modulate semagl…, Pharmacogenetics and genomi… (2026) | pgx | 5 | [10.1097/FPC.0000000000000577](https://doi.org/10.1097/FPC.0000000000000577) | [40996853](https://www.ncbi.nlm.nih.gov/pubmed/40996853) | metadata signals extractable PGX data (SLC22A1) |
 
-<sub>queue written 2026-11-20 10:17 UTC</sub>
+<sub>queue written 2026-12-07 03:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -152,6 +153,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Demircan_2026 | irrelevant | 0 | 0 | The paper describes a risk prediction model for obesity complications and mentions tirzepatide, not semaglutide, with no pharmacokinetic parameters. |
 | PD | Demircan_2026 | not_relevant | 0 | 0 | The paper describes a machine learning risk prediction model (OBSCORE) for obesity complications and does not report any pharmacodynamic, exposure-response, or dose-response analysis for semaglutide. |
 | popPK | Deshmukh_2027 | irrelevant | 0 | 0 | The paper is a review of electrospun nanofibers for drug delivery and does not report pharmacokinetic parameters for semaglutide. |
+| popPK | DiazDeLeonOrtega_2025_PAGE | irrelevant | 2 | 0 | This is a PBPK simulation study focused on drug-drug interactions (DDI) of co-administered drugs (metformin, furosemide, etc.), not a study reporting quantitative disposition parameters (CL, V, ka) for semaglutide itself. |
 | popPK | Ding_2026 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of the new compound CT130, with semaglutide used only as a comparator (providing only a relative half-life comparison and no absolute quantitative disposition parameters for semaglutide itself). |
 | popPK | Dinu_2025 | irrelevant | 0 | 0 | The paper is a review of synthetic sulfonamides and natural antioxidants for diabetes management and does not report pharmacokinetic parameters for semaglutide. |
 | PD | Dinu_2025 | not_relevant | 0 | 0 | The paper is a review of sulfonamides and antioxidants for diabetes and does not contain any pharmacodynamic or exposure-response data for semaglutide. |
@@ -194,6 +196,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Long_2024 | irrelevant | 0 | 0 | This is a retrospective safety and efficacy cohort study reporting clinical outcomes (weight, HbA1c, adverse events) rather than pharmacokinetic disposition parameters (CL, V, ka, etc.). |
 | popPK | Ludwig_2026 | irrelevant | 0 | 0 | The paper is a neuroanatomical and transcriptomic study of the dorsal vagal complex in response to cagrilintide and semaglutide, focusing on gene expression and cell populations rather than pharmacokinetic parameters like clearance or volume. |
 | PD | Ludwig_2026 | not_relevant | 0 | 0 | The paper focuses on the neural mechanisms (transcriptomics and cell populations) mediating cagrilintide's effects and does not report any pharmacokinetic or pharmacodynamic modeling, exposure-response relationships, or numeric PD parameters for semaglutide. |
+| popPK | Madathil_2025_PAGE | irrelevant | 1 | 0 | The paper describes a mechanistic QSP model focused on weight loss and glucose dynamics, and while it mentions a 2-compartment PK model for semaglutide, no quantitative PK parameter values (CL, V, etc.) are reported in the text. |
 | PGx | Malluhi_2026 | not_relevant | 0 | 0 | The paper reviews the safety profile (NAION and retinopathy risk) of GLP-1 RAs based on exposure levels and formulation, but does not report any pharmacogenomic variant or genotype associated with altered pharmacokinetic or pharmacodynamic parameters. |
 | PD | Mayendraraj_2022 | not_relevant | 1 | 0 | The paper is a mechanistic review of receptor signaling pathways and does not report any quantitative pharmacodynamic or exposure-response data for semaglutide. |
 | PGx | Merrild_2026 | not_relevant | 1 | 5 | The study focuses on sex differences and the FGF21 gene knockout in mice to assess metabolic responses to glucagon, not on human pharmacogenomic variants affecting semaglutide's PK or PD. |
@@ -204,9 +207,11 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Nauck_2021 | not_relevant | 0 | 0 | The paper mentions pharmacogenomic approaches as a research area but does not report specific gene variant effects on semaglutide's PK/PD. |
 | PGx | Nicze_2026 | not_relevant | 7 | 4 | The paper is a narrative review that discusses pharmacogenomic factors (like GLP1R polymorphisms) as causes of therapy resistance, but it does not report a specific new study quantifying how a particular gene variant changes a PK or PD parameter for semaglutide. |
 | PD | Nong_2026 | not_relevant | 1 | 0 | The paper is a systematic review and network meta-analysis of clinical outcomes (benefits/harms) for obesity drugs, not a pharmacokinetic/pharmacodynamic modeling study; it does not report numeric PD parameters (e.g., Emax, EC50) or concentration-effect curves for semaglutide. |
+| popPK | Ollagnier_2026_PAGE | relevant | 4 | 0 | The study uses semaglutide's population PK in a PKPD model but relies on literature parameters (not listed) and only reports PD parameters (IC50) in the evidence. |
 | popPK | Overgaard_2019_2 | irrelevant | 2 | 0 | The study utilizes a pre-existing population PK model for semaglutide (citing reference 21) to simulate exposure for exposure-response analysis, but it does not report original quantitative PK parameter values (CL, V, etc.) in the provided text. |
 | PD | Overgaard_2021 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) model for oral semaglutide, focusing on absorption, distribution, and elimination parameters, but does not include a pharmacodynamic (PD) model or exposure-response analysis. |
 | popPK | Overgaard_2026 | relevant | 7 | 2 | The study describes a population PK analysis for semaglutide, but specific quantitative model parameters (CL, V, ka) are not present in the text; only exposure metrics (Cavg) and a qualitative mention of half-life are provided, with detailed model parameters relegated to Supporting Information. |
+| popPK | Patnaikuni_2026_PAGE | irrelevant | 3 | 0 | The paper describes a QSP/PD model for weight loss and nausea, explicitly stating that PK parameters were taken from published POPPK models (references 2,3) and does not report the specific numeric PK values (CL, V, ka) in the text provided. |
 | popPK | Petri_2018 | irrelevant | 4 | 0 | This is an exposure-response analysis of efficacy and safety, not a population pharmacokinetic study reporting quantitative PK parameters (CL, V, ka, etc.) for semaglutide, and no such numeric values are present in the evidence. |
 | popPK | Posada_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of dulaglutide and its effect on other drugs, not semaglutide. |
 | PD | Posada_2025 | not_relevant | 4 | 5 | The paper models the effect of dulaglutide on gastric emptying (a PK parameter) to predict drug-drug interactions, but does not report a pharmacodynamic exposure-response relationship for semaglutide or any other drug's therapeutic effect (e.g., glucose lowering). |
@@ -220,6 +225,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Stark_2025 | not_relevant | 2 | 0 | The paper is a case series reporting a qualitative temporal and dose-response association for an adverse event (allodynia) but provides no numeric PD parameters, concentration-effect data, or quantitative dose-response curve. |
 | popPK | Stefanakis_2026 | irrelevant | 0 | 0 | The study is a proteomic profiling analysis of liraglutide, using semaglutide only as a benchmark for protein signatures, and contains no pharmacokinetic data. |
 | popPK | Strathe_2023 | relevant | 8 | 2 | The paper develops a population PK model for semaglutide, but the specific parameter values (CL, V, etc.) are located in Supplementary Table S2, which is not included in the provided evidence. |
+| popPK | Strathe_2025_PAGE | relevant | 4 | 0 | The paper describes a Model-Informed Drug Development (MIDD) strategy using population PK/PK models for semaglutide, but it is an abstract/presentation summary that reports qualitative findings (e.g., body weight is a main covariate) without providing the specific numeric parameter values (CL, V, etc.) in the text. |
 | popPK | Strathe_2026 | relevant | 9 | 2 | The paper describes a population PK model for semaglutide, but the specific numeric parameter estimates (CL, V, ka) are located in Supplementary Tables S3 and S2 which are not included in the provided evidence, only derived exposure metrics (C_avg) are present. |
 | PGx | Taylor_2023 | not_relevant | 0 | 0 | The paper reports pharmacodynamic responses to exenatide in healthy volunteers and validates methods for a future study on semaglutide, but it does not report pharmacogenomic effects on semaglutide parameters. |
 | PGx | Taylor_2023_2 | not_relevant | 0 | 0 | The study analyzes pharmacodynamic responses to exenatide, not semaglutide, and while it mentions an ongoing study for semaglutide, it does not report results for that drug. |

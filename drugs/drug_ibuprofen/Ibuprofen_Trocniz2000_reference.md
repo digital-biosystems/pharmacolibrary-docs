@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax) (paper 1.9, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0346, model 0.0231) (+2 more).
+> The model does not reproduce the paper's time of the peak (tmax) (paper 1.9, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0346, model 0.0231) (+3 more).
 
 <div class="pk-model-meta" hidden drug="ibuprofen" model-id="Ibuprofen_Trocniz2000_reference" status="needs_review" stale="false" population="healthy adults and febrile children" measured-compound="ibuprofen" parameterization="mechanistic" topology="2C"></div>
 
@@ -59,7 +59,7 @@ Trocóniz IF, Armenteros S, Planelles MV, Benítez J, Calvo R, Domínguez R. Pha
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax) (paper 1.9, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0346, model 0.0231) (+2 more).**
+**The model does not reproduce the paper's time of the peak (tmax) (paper 1.9, model 2.41); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.0346, model 0.0231) (+3 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — ibuprofen: kabs 0.82 h⁻¹, tlag 1.33 h, Fab 0.63, V1 4.4 L, CLb 4.05 L/h, Q 2.09 L/h, V2 6.62 L.
 
@@ -153,7 +153,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.917 | cross-check contradicted by a second reader: verdict disputed; agreement 0.917 (11 of 12 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | fail | 0.0346 | 0.02309 | 0.6675 | reported 34.6 mg/L→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0311 | 0.02309 | 0.7426 | reported 31.1 mg/L→SI vs simulated kg/m3 |
 | T1_tmax | reference | fail | 1.9 | 2.411 | 1.269 | reported 1.9 hours→SI vs simulated h |

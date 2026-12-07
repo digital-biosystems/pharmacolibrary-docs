@@ -47,7 +47,7 @@ Saxagliptin is a dipeptidyl peptidase-4 inhibitor used to treat type 2 diabetes 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:15 | 1:19 | 1/0/0 | 1/0/0 | 0/0/0 | 99,521/3,582 | einfracz / qwen3.8-27b | 11 | 1/10 | 9/2 | 0 |
+| 2026-12-07 03:18 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 1,875/72 | einfracz / qwen3.8-27b | 11 | 1/10 | 9/2 | 0 |
 
 ## Coverage
 
@@ -72,7 +72,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Golightly_2012.pdf` | Golightly LK et al., Comparative clinical pharmacokinetics o…, Clinical pharmacokinetics (2012) | pgx | 7 | [10.1007/BF03261927](https://doi.org/10.1007/BF03261927) | [22686547](https://www.ncbi.nlm.nih.gov/pubmed/22686547) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Upreti_2011.pdf` | Upreti VV et al., Effect of rifampicin on the pharmacokin…, British journal of clinical… (2011) | pgx | 7 | [10.1111/j.1365-2125.2011.03937.x](https://doi.org/10.1111/j.1365-2125.2011.03937.x) | [21651615](https://www.ncbi.nlm.nih.gov/pubmed/21651615) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 16:14 UTC</sub>
+<sub>queue written 2026-12-07 03:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +94,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Mansour_2022 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (sildenafil) rather than a pharmacogenomic effect. |
 | PGx | Patel_2011 | not_relevant | 0 | 0 | The paper reports drug-drug interactions (CYP3A4 inhibitors), not pharmacogenomic effects (gene variants/genotypes). |
 | PGx | Pilon_2026 | not_relevant | 5 | 4 | The study identifies genetic associations with PD outcomes (HbA1c/hypoglycemia) but lacks specific fitted effect sizes for PK parameters or defined PD drug response mechanisms. |
+| popPK | Qadir_2025_PAGE | irrelevant | 2 | 1 | The paper describes a PBPK simulation study but does not provide specific numeric parameter values (CL, V, ka) for saxagliptin in the evidence, only qualitative trends for AUC. |
 | PGx | Scheen_2010 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions mediated by CYP3A4/5 enzymes, not genetic polymorphisms or pharmacogenomic effects. |
 | PGx | Sivadas_2024 | not_relevant | 0 | 0 | The paper reports allele frequencies of PGx variants and predicts drug-drug-gene interaction risks in the Indian population, but it does not report measured PK/PD parameter changes for saxagliptin in response to specific genotypes. |
 | PGx | Song_2026 | not_relevant | 0 | 0 | The study compares reactive metabolite formation of saxagliptin across different in vitro cell models (HLMs, CHHs, HHOs) without investigating gene variants or genotypes. |

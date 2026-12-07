@@ -20,12 +20,13 @@ Letermovir is a direct-acting antiviral medication used to prevent cytomegalovir
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| letermovir | parent | 572.561 | C29H28F4N4O4 | DrugBank | — | Prohn_2021, Royston_2025 |
+| letermovir | parent | 572.561 | C29H28F4N4O4 | DrugBank | — | Prohn_2021, Royston_2025, Tahtsidou_2025_PAGE |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Tahtsidou_2025_PAGE_reference](drugs/drug_letermovir/Letermovir_Tahtsidou2025_reference.md) | — | 1-compartment (no model) | 1 | Chrisoula Tahtsidou et al., Population pharmacokinetics of orally a…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Prohn_2021_reference](drugs/drug_letermovir/Letermovir_Prohn2021_reference.md) | — | 3-compartment (no model) | 11 (+2 cov.) | Prohn M et al., Population pharmacokinetics of letermov…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12593](https://doi.org/10.1002/psp4.12593) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Royston_2025_reference](drugs/drug_letermovir/Letermovir_Royston2025_reference.md) | — | 1-compartment (no model) | 0 | Royston L et al., Population pharmacokinetic analysis of…, Antimicrobial agents and ch… (2025) | [10.1128/aac.00697-25](https://doi.org/10.1128/aac.00697-25) |
 
@@ -47,27 +48,24 @@ Letermovir is a direct-acting antiviral medication used to prevent cytomegalovir
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:52 | 5:04 | 0/2/0 | 1/0/0 | 0/0/0 | 260,715/13,696 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
+| 2026-12-07 02:38 | 0:30 | 1/2/0 | 1/0/0 | 0/0/0 | 16,977/4,872 | einfracz / qwen3.8-27b | 9 | 2/7 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 29 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **screened:** 3  ·  **relevant:** 3
+- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tahtsidou_2026.pdf` | Tahtsidou C et al., Model-based assessment of letermovir ph…, The Journal of antimicrobia… (2026) | popPK | 9 | [10.1093/jac/dkaf427](https://doi.org/10.1093/jac/dkaf427) | [41491673](https://pubmed.ncbi.nlm.nih.gov/41491673) | The paper reports a population PK study for letermovir in humans, but specific quantitative model parameters (CL, V, etc.) are not explicitly provided in the text, only concentration medians and qualitative model changes. |
-| `Asari_2022.pdf` | Asari K et al., Pharmacokinetics, Safety, and Tolerabil…, Clinical pharmacology in dr… (2022) | popPK | 8 | [10.1002/cpdd.1081](https://doi.org/10.1002/cpdd.1081) | [35238179](https://pubmed.ncbi.nlm.nih.gov/35238179) | The study reports population pharmacokinetic findings for letermovir in humans, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract evidence. |
-| `Groll_2024.pdf` | Groll AH et al., Pharmacokinetics, Safety, and Efficacy…, The Pediatric infectious di… (2024) | popPK | 5 | [10.1097/INF.0000000000004208](https://doi.org/10.1097/INF.0000000000004208) | [38241643](https://pubmed.ncbi.nlm.nih.gov/38241643) | The paper reports exposure metrics (AUC) for letermovir in adolescents but does not list specific compartmental PK parameter values (CL, V, Q) in the provided text; it references population PK simulations rather than providing the model parameter estimates for this cohort. |
-| `Prohn_2022.pdf` | Prohn M et al., Exposure-Response Analyses of Letermovi…, Clinical pharmacology and t… (2022) | popPK | 5 | [10.1002/cpt.2456](https://doi.org/10.1002/cpt.2456) | [34674258](https://pubmed.ncbi.nlm.nih.gov/34674258) | The study reports exposure-response analyses based on a population PK model but does not provide the specific numeric PK parameters (CL, V, etc.) in the evidence, only stating they were derived from a model. |
+| `Tahtsidou_2025_PAGE.pdf` | Chrisoula Tahtsidou et al., Population pharmacokinetics of orally a…, PAGE (2025) | popPK | 10 |  |  | The paper is a population pharmacokinetic study of letermovir and explicitly reports numeric values for V1/F (6.81 L), bioavailability reductions, and clearance reductions due to covariates. |
 
-<sub>queue written 2026-10-07 13:49 UTC</sub>
+<sub>queue written 2026-12-07 02:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,4 +92,4 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bletermovir%5D&amp;body=Drug%3A%20letermovir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_letermovir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 13:49 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:37 UTC</sub>

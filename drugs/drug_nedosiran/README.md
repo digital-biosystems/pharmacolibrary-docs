@@ -23,6 +23,7 @@ Nedosiran is a small interfering RNA medication used to treat primary hyperoxalu
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gamallo_2025_PAGE_Uox_Cr](drugs/drug_nedosiran/pd_Gamallo_2025_PAGE_Uox_Cr.md) | spot urine oxalate-to-creatinine ratio ← nedosiran · indirect response — drug inhibits the production of spot urine oxalate-to-creatinine ratio | — | Pablo Gamallo et al., Population PK/PD modelling and simulati…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hoppe_2022_Uox](drugs/drug_nedosiran/pd_Hoppe_2022_Uox.md) | 24-hour urinary oxalate excretion ← nedosiran · indirect response — drug inhibits the production of 24-hour urinary oxalate excretion | — | Hoppe B et al., Safety, pharmacodynamics, and exposure-…, Kidney international (2022) | [10.1016/j.kint.2021.08.015](https://doi.org/10.1016/j.kint.2021.08.015) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2024_24_h_U_ox](drugs/drug_nedosiran/pd_Zhang_2024_24_h_U_ox.md) | 24-h urinary oxalate ← nedosiran · indirect response — drug inhibits the production of 24-h urinary oxalate | — | Zhang S et al., Nedosiran population pharmacokinetic an…, British journal of clinical… (2024) | [10.1111/bcp.16194](https://doi.org/10.1111/bcp.16194) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2025_Uox_Cr](drugs/drug_nedosiran/pd_Zhang_2025_Uox_Cr.md) | spot urine oxalate-to-creatinine ratio ← nedosiran · indirect response — drug inhibits the production of spot urine oxalate-to-creatinine ratio | — | Zhang S et al., Population Pharmacokinetic and Pharmaco…, Clinical pharmacokinetics (2025) | [10.1007/s40262-025-01540-1](https://doi.org/10.1007/s40262-025-01540-1) |
@@ -39,7 +40,7 @@ Nedosiran is a small interfering RNA medication used to treat primary hyperoxalu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:54 | 1:00 | 1/0/0 | 3/0/0 | 0/0/0 | 89,074/2,822 | einfracz / qwen3.8-27b | 4 | 1/3 | 4/0 | 0 |
+| 2026-12-07 02:57 | 0:08 | 1/0/0 | 4/0/0 | 0/0/0 | 8,329/1,422 | einfracz / qwen3.8-27b | 4 | 1/3 | 4/0 | 0 |
 
 ## Coverage
 
@@ -50,19 +51,21 @@ Nedosiran is a small interfering RNA medication used to treat primary hyperoxalu
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Gamallo_2025_PAGE.pdf` | Pablo Gamallo et al., Population PK/PD modelling and simulati…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for nedosiran but the specific numeric parameter values (CL, V, etc.) are not provided in the text, which states they are comparable to previous estimates. |
 | `Amrite_2023.pdf` | Amrite A et al., Safety, Pharmacokinetics, and Exposure-…, Clinical pharmacology in dr… (2023) | pd | 5 | [10.1002/cpdd.1320](https://doi.org/10.1002/cpdd.1320) | [37605486](https://www.ncbi.nlm.nih.gov/pubmed/37605486) | metadata signals extractable PD data (Exposure-Response) |
 
-<sub>queue written 2026-10-07 17:53 UTC</sub>
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Amrite_2023 | irrelevant | 0 | 0 | no_text gate: only 120 chars of text extracted (&lt; 400) |
+| popPK | Gamallo_2025_PAGE | relevant | 10 | 0 | The paper reports a population PK model for nedosiran but the specific numeric parameter values (CL, V, etc.) are not provided in the text, which states they are comparable to previous estimates. |
 | PGx | Gupta_2022 | not_relevant | 0 | 0 | The paper mentions nedosiran as a therapy in PH1 but does not report any pharmacogenomic effect of gene variants on its pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Hoppe_2022 | relevant | 7 | 2 | The study develops a population PK model for nedosiran and reports qualitative PK metrics (half-life range, linear PK), but specific numeric parameter values (CL, V, Q, theta) are referenced in Supplementary Table S6 which is not provided in the evidence. |
 

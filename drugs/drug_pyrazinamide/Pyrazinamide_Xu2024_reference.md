@@ -157,32 +157,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_modelica.zip" download>Pyrazinamide_Xu2024_reference_modelica.zip</a> <span class="pk-size">(4.8 kB)</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_fmi.zip" download>Pyrazinamide_Xu2024_reference_fmi.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_matlab.zip" download>Pyrazinamide_Xu2024_reference_matlab.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_matlab_simbio.zip" download>Pyrazinamide_Xu2024_reference_matlab_simbio.zip</a> <span class="pk-size">(3.2 kB)</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_sbml.zip" download>Pyrazinamide_Xu2024_reference_sbml.zip</a> <span class="pk-size">(2.7 kB)</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference/Pyrazinamide_Xu2024_reference_cellml.zip" download>Pyrazinamide_Xu2024_reference_cellml.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
 </tbody></table>
-<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p>No model archives available.</p>
 </div></div>
-
-## How to cite
-
-**Source paper** (the parameters are its): Xu AY, Velásquez GE, Zhang N, Chang VK, Phillips PPJ, Nahid P et al. Pyrazinamide Safety, Efficacy, and Dosing for Treating Drug-Susceptible Pulmonary Tuberculosis: A Phase 3, Randomized Controlled Clinical Trial. American journal of respiratory and critical care medicine 210(11):1358–1369 (2024). [doi:10.1164/rccm.202401-0165OC](https://doi.org/10.1164/rccm.202401-0165OC)
-
-**This record:** Pharmacolibrary, model `Pyrazinamide_Xu2024_reference`. <https://pharmacolibrary.github.io/#/drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference>
-
-```bibtex
-@misc{pharmacolibrary_PyrazinamideXu2024reference,
-  title  = {{Pharmacolibrary model Pyrazinamide_Xu2024_reference}},
-  author = {{Pharmacolibrary}},
-  url    = {https://pharmacolibrary.github.io/#/drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference},
-  note   = {Parameters from doi:10.1164/rccm.202401-0165OC},
-}
-```
-
-Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
@@ -191,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpyrazinamide%5D%20Pyrazinamide_Xu2024_reference&body=Drug%3A%20pyrazinamide%0ARecord%3A%20Pyrazinamide_Xu2024_reference%0APaper%3A%20Xu_2024%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pyrazinamide/Pyrazinamide_Xu2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpyrazinamide%5D%20Pyrazinamide_Xu2024_reference&amp;body=Drug%3A%20pyrazinamide%0ARecord%3A%20Pyrazinamide_Xu2024_reference%0APaper%3A%20Xu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pyrazinamide%2FPyrazinamide_Xu2024_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-13 11:45 UTC</sub>

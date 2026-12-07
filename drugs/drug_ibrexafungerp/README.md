@@ -14,9 +14,19 @@ Ibrexafungerp is an antifungal medication used to treat vaginal yeast infections
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q27273787](https://www.wikidata.org/wiki/Q27273787), [Wikipedia](https://en.wikipedia.org/wiki/Ibrexafungerp?oldid=1328963319) (CC BY-SA 4.0), DrugBank's routes and dosage forms and the WHO ATC classification; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| ibrexafungerp | parent | 730.051 | C44H67N5O4 | DrugBank | [46871657](https://pubchem.ncbi.nlm.nih.gov/compound/46871657) | Wang_2025_PAGE_3 |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wang_2025_PAGE_3_reference](drugs/drug_ibrexafungerp/Ibrexafungerp_Wang2025_reference.md) | — | 2-compartment (no model) | 6 | Qianwen Wang et al., Population Pharmacokinetics Modelling o…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -30,13 +40,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:26 | 0:03 | 0/0/0 | 0/0/0 | 0/0/0 | 6,010/157 | einfracz / qwen3.8-27b | 2 | 0/0 | 2/0 | 0 |
+| 2026-12-07 02:27 | 0:21 | 1/0/0 | 0/0/0 | 0/0/0 | 11,359/3,332 | einfracz / qwen3.8-27b | 2 | 0/0 | 2/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 5 matched, 5 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -45,19 +55,20 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Spec_2019.pdf` | Spec A et al., MSG-10: a Phase 2 study of oral ibrexaf…, The Journal of antimicrobia… (2019) | popPK | 9 | [10.1093/jac/dkz277](https://doi.org/10.1093/jac/dkz277) | [31304536](https://pubmed.ncbi.nlm.nih.gov/31304536) | The paper describes a population pharmacokinetic analysis for ibrexafungerp, but the abstract only reports the predicted proportion of patients achieving target exposure and dose recommendations, without providing specific numeric values for clearance, volume, or other PK parameters which are likely in the full text or supplementary materials not fully detailed in the evidence. |
+| `Wang_2025_PAGE_3.pdf` | Qianwen Wang et al., Population Pharmacokinetics Modelling o…, PAGE (2025) | popPK | 10 |  |  | The evidence contains explicit quantitative population pharmacokinetic parameters (CL, V2, Q, V3, MTT, F1) for ibrexafungerp in healthy human volunteers. |
 
-<sub>queue written 2026-10-07 12:26 UTC</sub>
+<sub>queue written 2026-12-07 02:26 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Spec_2019 | relevant | 9 | 2 | The paper describes a population pharmacokinetic analysis for ibrexafungerp, but the abstract only reports the predicted proportion of patients achieving target exposure and dose recommendations, without providing specific numeric values for clearance, volume, or other PK parameters which are likely in the full text or supplementary materials not fully detailed in the evidence. |
+| popPK | Yang_2026_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for ibrexafungerp validated with clinical PK data, but specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the provided evidence. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bibrexafungerp%5D&body=Drug%3A%20ibrexafungerp%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ibrexafungerp/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibrexafungerp%5D&amp;body=Drug%3A%20ibrexafungerp%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ibrexafungerp%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:26 UTC</sub>

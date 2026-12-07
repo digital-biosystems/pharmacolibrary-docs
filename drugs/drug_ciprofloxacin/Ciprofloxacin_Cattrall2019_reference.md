@@ -43,7 +43,7 @@ Cattrall JWS, Asín-Prieto E, Freeman J, Trocóniz IF, Kirby A. A pharmacokineti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.357). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Cattrall JWS, Asín-Prieto E, Freeman J, Trocóniz IF, Kirby A. A pharmacokineti
 
 Extracted — ciprofloxacin: Fab 69, fu 25, CL 12.9 L/h, kabs 2.25 1/h, tlag 0.33 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ciprofloxacin, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ciprofloxacin, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -114,14 +114,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (5/10 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.357 (5/14 fields) | 9 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['fosfomycin trometamol', 'fosfomycin', 'hydrolysis']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[cl]` | 12.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[pd target].parameter_id` | Q900 | Q38 | mismatch |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_q900_category]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[weighttvvb]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | ciprofloxacin | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | ciprofloxacin | unknown | mismatch |

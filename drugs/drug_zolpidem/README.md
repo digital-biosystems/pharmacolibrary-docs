@@ -21,7 +21,7 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| zolpidem | parent | 307.389 | C19H21N3O | DrugBank | [5732](https://pubchem.ncbi.nlm.nih.gov/compound/5732) | Cha_2024, Kim_2026, Stockmann_2014 |
+| zolpidem | parent | 307.389 | C19H21N3O | DrugBank | [5732](https://pubchem.ncbi.nlm.nih.gov/compound/5732) | Cha_2024, Kim_2025_PAGE, Kim_2026, Stockmann_2014 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Cha_2024 · CL/F</text><circle cx="269.8" cy="30.0" r="4" fill="#ef6c00"><title>Cha_2024 · CL/F: 16.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kim_2026 · CL/F</text><circle cx="279.3" cy="46.0" r="4" fill="#ef6c00"><title>Kim_2026 · CL/F: 18 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Yoon_2021 · CL/F</text><circle cx="305.6" cy="62.0" r="4" fill="#ef6c00"><title>Yoon_2021 · CL/F: 21.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="90" stroke="#ddd"/><text x="365.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stockmann_2014 · V ·/kg</text><circle cx="285.2" cy="30.0" r="4" fill="#ef6c00"><title>Stockmann_2014 · V ·/kg: 3.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Cha_2024 · V/F</text><circle cx="503.3" cy="46.0" r="4" fill="#ef6c00"><title>Cha_2024 · V/F: 61.7 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kim_2026 · V/F</text><circle cx="506.1" cy="62.0" r="4" fill="#ef6c00"><title>Kim_2026 · V/F: 64 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Yoon_2021 · V/F</text><circle cx="523.3" cy="78.0" r="4" fill="#ef6c00"><title>Yoon_2021 · V/F: 80.3 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Cha_2024 · CL/F</text><circle cx="269.8" cy="30.0" r="4" fill="#ef6c00"><title>Cha_2024 · CL/F: 16.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Kim_2025_PAGE · CL/F</text><circle cx="279.3" cy="46.0" r="4" fill="#78909c"><title>Kim_2025_PAGE · CL/F: 18 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kim_2026 · CL/F</text><circle cx="279.3" cy="62.0" r="4" fill="#ef6c00"><title>Kim_2026 · CL/F: 18 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Yoon_2021 · CL/F</text><circle cx="305.6" cy="78.0" r="4" fill="#ef6c00"><title>Yoon_2021 · CL/F: 21.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stockmann_2014 · V ·/kg</text><circle cx="285.2" cy="30.0" r="4" fill="#ef6c00"><title>Stockmann_2014 · V ·/kg: 3.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Cha_2024 · V/F</text><circle cx="503.3" cy="46.0" r="4" fill="#ef6c00"><title>Cha_2024 · V/F: 61.7 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Kim_2025_PAGE · V/F</text><circle cx="506.1" cy="62.0" r="4" fill="#78909c"><title>Kim_2025_PAGE · V/F: 64 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Kim_2026 · V/F</text><circle cx="506.1" cy="78.0" r="4" fill="#ef6c00"><title>Kim_2026 · V/F: 64 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Yoon_2021 · V/F</text><circle cx="523.3" cy="94.0" r="4" fill="#ef6c00"><title>Yoon_2021 · V/F: 80.3 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_reference](drugs/drug_zolpidem/Zolpidem_Kim2025_reference.md) | — | 1-compartment (no model) | 6 | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_tmax</sub> | [Cha_2024_reference](drugs/drug_zolpidem/Zolpidem_Cha2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Cha HJ et al., Development of a Web Application for Si…, Pharmaceutics (2024) | [10.3390/pharmaceutics16050689](https://doi.org/10.3390/pharmaceutics16050689) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Kim_2026_reference](drugs/drug_zolpidem/Zolpidem_Kim2026_reference.md) | — | 1-compartment (no model) | 6 | Kim HC et al., Population Pharmacokinetic-Pharmacodyna…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70208](https://doi.org/10.1002/psp4.70208) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Stockmann_2014_reference](drugs/drug_zolpidem/Zolpidem_Stockmann2014_reference.md) | — | 1-compartment (no model) | 3 | Stockmann C et al., Preliminary assessment of zolpidem phar…, Therapeutic drug monitoring (2014) | [10.1097/FTD.0000000000000017](https://doi.org/10.1097/FTD.0000000000000017) |
@@ -48,6 +49,9 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_CRT](drugs/drug_zolpidem/pd_Kim_2025_PAGE_CRT.md) | choice reaction test time ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_DSST](drugs/drug_zolpidem/pd_Kim_2025_PAGE_DSST.md) | digital symbol substitution test score ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_VAS](drugs/drug_zolpidem/pd_Kim_2025_PAGE_VAS.md) | sedation visual analogue scale score ← zolpidem · direct sigmoid Emax (Hill) effect | — | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2026_CRT](drugs/drug_zolpidem/pd_Kim_2026_CRT.md) | choice reaction time ← zolpidem · direct sigmoid Emax (Hill) effect | — | Kim HC et al., Population Pharmacokinetic-Pharmacodyna…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70208](https://doi.org/10.1002/psp4.70208) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Kim_2026_DSST](drugs/drug_zolpidem/pd_Kim_2026_DSST.md) | digit symbol substitution test ← zolpidem · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Kim HC et al., Population Pharmacokinetic-Pharmacodyna…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70208](https://doi.org/10.1002/psp4.70208) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2026_VAS](drugs/drug_zolpidem/pd_Kim_2026_VAS.md) | sedation visual analog scale ← zolpidem · direct sigmoid Emax (Hill) effect | — | Kim HC et al., Population Pharmacokinetic-Pharmacodyna…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70208](https://doi.org/10.1002/psp4.70208) |
@@ -66,13 +70,13 @@ Zolpidem is a nonbenzodiazepine hypnotic used for the short-term treatment of in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 08:29 | 0:05 | 4/0/0 | 5/0/0 | 0/0/0 | 3,968/154 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 03:34 | 3:12 | 5/0/0 | 8/0/0 | 0/0/0 | 32,939/8,860 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 61 matched, 20 returned
-- **screened:** 6  ·  **relevant:** 5
-- **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
+- **screened:** 7  ·  **relevant:** 6
+- **records:** 5  ·  extracted 1  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -81,14 +85,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `de_2010.pdf` | de Haas SL et al., Pharmacokinetics, pharmacodynamics and…, Journal of psychopharmacolo… (2010) | popPK | 7 | [10.1177/0269881109106898](https://doi.org/10.1177/0269881109106898) | [19648220](https://pubmed.ncbi.nlm.nih.gov/19648220) | The study reports PK parameters (Tmax, t1/2) for zolpidem in humans, but lacks detailed compartmental model parameters (CL, V, ka) in the provided text. |
+| `Kim_2025_PAGE.pdf` | Hyun Chul Kim et al., Population pharmacokinetic-pharmacodyna…, PAGE (2025) | popPK | 10 |  |  | The study is a population PK/PD analysis of zolpidem in humans, and the specific numeric parameter values (CL, V, ka, etc.) are explicitly stated in the text. |
 
-<sub>queue written 2026-11-24 08:29 UTC</sub>
+<sub>queue written 2026-12-07 03:31 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Danielak_2026_PAGE | irrelevant | 2 | 0 | The paper uses zolpidem only as a case study to demonstrate PBPK bioequivalence simulation software for dissolution safe spaces, without reporting original population-PK parameter estimates for the drug. |
 | popPK | Drover_2000 | relevant | 8 | 3 | The study reports zolpidem pharmacokinetics (half-life) but uses a noncompartmental method and lacks detailed volume/clearance values in the provided evidence. |
 | PGx | Drover_2000 | not_relevant | 0 | 0 | The study compares the PK/PD of two drugs (zaleplon vs zolpidem) in healthy volunteers and does not involve genetic variants or pharmacogenomics. |
 | popPK | Feigenspan_2004 | irrelevant | 0 | 0 | The study is an electrophysiological investigation of GABAA receptors in mouse retinal cells where zolpidem is used as a pharmacological probe, not a pharmacokinetic study. |
@@ -122,4 +127,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzolpidem%5D&amp;body=Drug%3A%20zolpidem%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zolpidem%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 08:27 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:31 UTC</sub>

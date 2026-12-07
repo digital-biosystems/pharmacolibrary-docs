@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;amodiaquine&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amodiaquine_Ding2020_reference&quot;,&quot;label&quot;:&quot;Ding_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bocci_2020_CPE&quot;,&quot;label&quot;:&quot;Bocci_2020 \u00b7 CPE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/pd_Bocci_2020_CPE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Amodiaquine_ObengAdjei2022_reference&quot;,&quot;label&quot;:&quot;ObengAdjei_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Amodiaquine_Ding2020_reference&quot;,&quot;label&quot;:&quot;Ding_2020_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Bocci_2020_CPE&quot;,&quot;label&quot;:&quot;Bocci_2020 \u00b7 CPE&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_amodiaquine/pd_Bocci_2020_CPE.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # amodiaquine
 
@@ -21,9 +21,15 @@ Amodiaquine is an antimalarial drug used to treat malaria. It is given as oral t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| amodiaquine | parent | 355.861 | C20H22ClN3O | DrugBank | [2165](https://pubchem.ncbi.nlm.nih.gov/compound/2165) | Ali_2018, Ding_2020, Ding_2024, Stepniewska_2009 |
-| desethylamodiaquine | metabolite | 327.812 | C18H18ClN3O | PubChem | [122068](https://pubchem.ncbi.nlm.nih.gov/compound/122068) | Ali_2018, Ding_2020, Ding_2024, Stepniewska_2009 |
+| amodiaquine | parent | 355.861 | C20H22ClN3O | DrugBank | [2165](https://pubchem.ncbi.nlm.nih.gov/compound/2165) | Ali_2018, Ding_2020, Ding_2024, ObengAdjei_2022_WCoP, Stepniewska_2009 |
+| desethylamodiaquine | metabolite | 327.812 | C18H18ClN3O | PubChem | [122068](https://pubchem.ncbi.nlm.nih.gov/compound/122068) | Ali_2018, Ding_2020, Ding_2024, ObengAdjei_2022_WCoP, Stepniewska_2009 |
 | dihydroartemisinin | metabolite | 284.9 | — | the paper | — | Stepniewska_2009 |
+
+## Start here
+
+> **ObengAdjei_2022_WCoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> paediatric patients with sickle cell disease and acute uncomplicated malaria. [Run it in the simulator](drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md?tab=Simulation) · [record](drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## popPK records
 
@@ -33,6 +39,7 @@ Amodiaquine is an antimalarial drug used to treat malaria. It is given as oral t
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [↳ typical_valuea](drugs/drug_amodiaquine/Amodiaquine_Ali2018_typical_valuea.md) | — | parent + metabolite (no model) | 15 (+2 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [Ding_2024_nonmem_estimates_rse_a](drugs/drug_amodiaquine/Amodiaquine_Ding2024_nonmem_estimates_rse_a.md) | — | parent + metabolite (no model) | 10 (+1 cov.) | Ding J et al., Population pharmacokinetics of amodiaqu…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13211](https://doi.org/10.1002/psp4.13211) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q81 — no SI value to build from</sub> | [↳ nonmem_population_estimates_rse_a](drugs/drug_amodiaquine/Amodiaquine_Ding2024_nonmem_population_estimates_rse_a.md) | — | parent + metabolite (no model) | 9 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [ObengAdjei_2022_WCoP_reference](drugs/drug_amodiaquine/Amodiaquine_ObengAdjei2022_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | George Obeng Adjei et al., Population pharmacokinetic characterist…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [Ding_2020_reference](drugs/drug_amodiaquine/Amodiaquine_Ding2020_reference.md) | ▶ model + simulator | 3-compartment, oral | 12 | Ding J et al., Adherence and Population Pharmacokineti…, Clinical pharmacology and t… (2020) | [10.1002/cpt.1707](https://doi.org/10.1002/cpt.1707) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Stepniewska_2009_reference](drugs/drug_amodiaquine/Amodiaquine_Stepniewska2009_reference.md) | — | general linear (no model) | 8 (+2 cov.) | Stepniewska K et al., Population pharmacokinetics of artesuna…, Malaria journal (2009) | [10.1186/1475-2875-8-200](https://doi.org/10.1186/1475-2875-8-200) |
 
@@ -47,7 +54,7 @@ Amodiaquine is an antimalarial drug used to treat malaria. It is given as oral t
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -57,13 +64,13 @@ Amodiaquine is an antimalarial drug used to treat malaria. It is given as oral t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:57 | 0:04 | 4/2/0 | 4/0/0 | 0/0/0 | 3,815/159 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
+| 2026-12-06 23:33 | 0:02 | 5/2/0 | 4/0/0 | 0/0/0 | 1,852/86 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 52 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 6  ·  extracted 0  ·  needs review 4  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -72,9 +79,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Tarning_2012.pdf` | Tarning J et al., Population pharmacokinetic and pharmaco…, Antimicrobial agents and ch… (2012) | popPK | 10 | [10.1128/AAC.01242-12](https://doi.org/10.1128/AAC.01242-12) | [22926572](https://pubmed.ncbi.nlm.nih.gov/22926572) | The study reports a population PK model for amodiaquine, but the extracted evidence contains only abstract text without the specific numeric parameter values (CL, V, etc.). |
+| `Wellin_2026_PAGE.pdf` | Lisa Wellin et al., POPULATION PHARMACOKINETIC MODELLING TO…, PAGE (2026) | popPK | 9 |  |  | The study reports quantitative performance metrics (power, Type I error) derived from a simulation based on a published amodiaquine PK model, but the specific PK parameter values (CL, V, ka) are from a cited reference and not explicitly listed in the text. |
 
-<sub>queue written 2026-11-23 17:57 UTC</sub>
+<sub>queue written 2026-12-06 23:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -102,6 +109,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Persoons_2021 | not_relevant | 0 | 0 | The paper reports in vitro anti-coronavirus activity of quinolines, not pharmacogenomic effects on amodiaquine's PK/PD. |
 | popPK | Tarning_2012 | relevant | 10 | 0 | The study reports a population PK model for amodiaquine, but the extracted evidence contains only abstract text without the specific numeric parameter values (CL, V, etc.). |
 | PGx | Tarning_2012 | not_relevant | 0 | 0 | The study investigates the impact of pregnancy and physiological factors (weight, age) on PK/PD, but does not analyze any gene variants or genotypes. |
+| popPK | Wellin_2026_PAGE | relevant | 9 | 3 | The study reports quantitative performance metrics (power, Type I error) derived from a simulation based on a published amodiaquine PK model, but the specific PK parameter values (CL, V, ka) are from a cited reference and not explicitly listed in the text. |
 | popPK | de_2018 | irrelevant | 0 | 0 | This is a population PK study of sulfadoxine and pyrimethamine; amodiaquine is only mentioned as a co-administered drug in SMC, with no amodiaquine PK parameters reported. |
 
 
@@ -109,4 +117,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamodiaquine%5D&amp;body=Drug%3A%20amodiaquine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amodiaquine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 05:41 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-06 16:45 UTC</sub>

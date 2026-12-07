@@ -68,7 +68,7 @@ Nifedipine is a dihydropyridine calcium channel blocker used to treat angina, hy
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:03 | 22:03 | 3/4/0 | 4/0/0 | 0/0/0 | 333,263/66,054 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 2/3 | 4/1 | 0 |
+| 2026-12-07 00:35 | 0:00 | 3/4/0 | 4/0/0 | 0/0/0 | 2,212/86 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
@@ -76,22 +76,6 @@ Nifedipine is a dihydropyridine calcium channel blocker used to treat angina, hy
 - **screened:** 9  ·  **relevant:** 9
 - **records:** 7  ·  extracted 1  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chung_1987.pdf` | Chung M et al., Clinical pharmacokinetics of nifedipine…, The American journal of med… (1987) | popPK | 10 | [10.1016/0002-9343(87)90630-9](https://doi.org/10.1016/0002-9343(87)90630-9) | [3503594](https://pubmed.ncbi.nlm.nih.gov/3503594) | The text explicitly reports quantitative pharmacokinetic parameters for nifedipine, including clearance (450-700 ml/min), volume of distribution (0.62-0.77 L/kg), and half-life (~2 hours). |
-| `Krecic-Shepard_2000.pdf` | Krecic-Shepard ME et al., Race and sex influence clearance of nif…, Clinical pharmacology and t… (2000) | popPK | 10 | [10.1067/mcp.2000.108678](https://doi.org/10.1067/mcp.2000.108678) | [10976544](https://pubmed.ncbi.nlm.nih.gov/10976544) | The study reports quantitative population pharmacokinetic parameters (clearance) for nifedipine in humans, with specific numeric values provided in the abstract. |
-| `Li_2025.pdf` | Li Y et al., Population Pharmacokinetics of Nifedipi…, Journal of clinical pharmac… (2025) | popPK | 10 | [10.1002/jcph.70087](https://doi.org/10.1002/jcph.70087) | [40857211](https://pubmed.ncbi.nlm.nih.gov/40857211) | The study reports quantitative population PK parameters (CL, V, variability) for nifedipine in humans, with values explicitly stated in the abstract. |
-| `ter_2015.pdf` | ter Laak MA et al., Pharmacokinetics of nifedipine slow-rel…, International journal of cl… (2015) | popPK | 10 | [10.5414/CP202215](https://doi.org/10.5414/CP202215) | [25407260](https://pubmed.ncbi.nlm.nih.gov/25407260) | The study reports quantitative pharmacokinetic parameters (half-life and volume of distribution) for nifedipine in pregnant women, with specific numeric values provided in the abstract. |
-| `Blea_1997.pdf` | Blea CW et al., Effect of nifedipine on fetal and mater…, American journal of obstetr… (1997) | popPK | 8 | [10.1016/s0002-9378(97)70622-7](https://doi.org/10.1016/s0002-9378(97)70622-7) | [9125622](https://pubmed.ncbi.nlm.nih.gov/9125622) | The study reports quantitative pharmacokinetic parameters for nifedipine in ewes, including metabolic clearance rates (80.0 and 79.8 ml/min/kg) and half-life components (2.87 and 63.57 minutes) derived from a two-compartment model. |
-| `Chien_2004.pdf` | Chien SC et al., Pharmacokinetics of nifedipine in Taiwa…, Biopharmaceutics & drug dis… (2004) | popPK | 8 | [10.1002/bdd.386](https://doi.org/10.1002/bdd.386) | [14872555](https://pubmed.ncbi.nlm.nih.gov/14872555) | The study reports quantitative non-compartmental pharmacokinetic parameters (Cmax, AUC, T1/2, Tmax) for nifedipine in humans. |
-| `Niu_2021.pdf` | Niu W et al., Investigating the interaction between n…, British journal of clinical… (2021) | popPK | 8 | [10.1111/bcp.14684](https://doi.org/10.1111/bcp.14684) | [33269470](https://pubmed.ncbi.nlm.nih.gov/33269470) | The study develops a PBPK model for nifedipine, but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed in the provided text, only predicted exposure changes (Cmax/AUC folds). |
-
-<sub>queue written 2026-10-07 03:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,6 +88,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Mohammed_2020 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of magnesium sulfate's effects on chicken ductus arteriosus, using nifedipine only as a tool compound (L-type calcium channel blocker) and reporting no pharmacokinetic parameters for nifedipine. |
 | popPK | Niu_2021 | relevant | 8 | 2 | The study develops a PBPK model for nifedipine, but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed in the provided text, only predicted exposure changes (Cmax/AUC folds). |
 | popPK | Smith_2024 | irrelevant | 0 | 0 | The study is a clinical efficacy trial comparing blood pressure outcomes, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Vu_2026_PAGE | irrelevant | 2 | 0 | The study is a methodological PBPK modeling paper using nifedipine only as a validation case for an enzyme kinetics framework, reporting prediction metrics (RMSE, AFE) rather than explicit population PK parameter estimates (CL, V, Q, ka). |
 | popPK | Wasilewicz_2024 | irrelevant | 0 | 0 | The study investigates the postsynaptic effects of a Drosophila neuropeptide, using nifedipine only as a pharmacological tool to block L-type channels, not as the subject of pharmacokinetic analysis. |
 | popPK | Yukawa_2001 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for digoxin, not nifedipine (nifedipine is only mentioned as a co-administered drug affecting digoxin clearance). |
 | popPK | Zimmerman_2004 | irrelevant | 0 | 0 | The paper focuses on sirolimus pharmacokinetics and drug interactions, with nifedipine mentioned only as a non-interacting co-administered drug. |

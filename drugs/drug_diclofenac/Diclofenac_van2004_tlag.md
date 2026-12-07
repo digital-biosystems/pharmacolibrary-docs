@@ -45,7 +45,7 @@ van der Marel CD, Anderson BJ, Rømsing J, Jacqz-Aigrain E, Tibboel D. Diclofena
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ van der Marel CD, Anderson BJ, Rømsing J, Jacqz-Aigrain E, Tibboel D. Diclofena
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Auler_1997, Kim_2016) cannot stand in for this paper's evidence. Extracted — 4'-hydroxydiclofenac: CLfm 0.122 L/h/kg; diclofenac: tlag 0.071 h, V 6 L/kg, CL 3.5 ml min -1 kg -1, kabs 0.94 h À1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has diclofenac → 4'-hydroxydiclofenac (metabolism); diclofenac → 5'-hydroxydiclofenac (metabolism), the second reading diclofenac → 4β-hydroxydiclofenac (metabolism); diclofenac → 5β-hydroxydiclofenac (metabolism); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has diclofenac → 4'-hydroxydiclofenac (metabolism); diclofenac → 5'-hydroxydiclofenac (metabolism), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -115,15 +115,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['diclofenac', "4'-hydroxydiclofenac", 'metabolism'], ['diclofenac', "5'-hydroxydiclofenac", 'metabolism']] | [['diclofenac', '4β-hydroxydiclofenac', 'metabolism'], ['diclofenac', '5β-hydroxydiclofenac', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl2d4oh]` | 0.122 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['diclofenac', "4'-hydroxydiclofenac", 'metabolism'], ['diclofenac', "5'-hydroxydiclofenac", 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[cl2d4oh]` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl2d4oh]` | 0.122 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clt]` | 3.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.94 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tabs].parameter_id` | Q83 | Q95 | mismatch |
 | `gpt-oss-120b` | `parameters[tabs].value` | 0.071 | 1 | mismatch |
 | `gpt-oss-120b` | `parameters[tlag]` |  | 1 | only_one_extracted |

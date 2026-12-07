@@ -43,7 +43,7 @@ Hirai T, Aoyama T, Tsuji Y, Itoh T, Matsumoto Y, Iwamoto T. Kinetic-pharmacodyna
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Hirai T, Aoyama T, Tsuji Y, Itoh T, Matsumoto Y, Iwamoto T. Kinetic-pharmacodyna
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aoyama_2022, Gomeni_2026) cannot stand in for this paper's evidence. Extracted — warfarin: MTT 118 h, CL 0.348 L/h, V 14.3 L, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has warfarin, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has warfarin, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -101,14 +101,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (3/6 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl]` | 0.348 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mtt1]` |  | 28.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mtt2]` | 118.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | warfarin | unknown | mismatch |
 
 </details>

@@ -210,5 +210,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvoriconazole%5D%20Voriconazole_Tilen2022_reference&body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Tilen2022_reference%0APaper%3A%20Tilen_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_voriconazole/Voriconazole_Tilen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Tilen2022_reference&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Tilen2022_reference%0APaper%3A%20Tilen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Tilen2022_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 13:03 UTC</sub>

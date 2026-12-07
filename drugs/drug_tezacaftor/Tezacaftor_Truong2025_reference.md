@@ -48,7 +48,7 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.231), gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Truong NH, Benaboud S, Bouazza N, Barboura M, Bardin E, Miralles M et al. Elexac
 
 Extracted — tezacaftor: tlag 0.7 h, kabs 0.42 h−1, CL/F 13.4 L/h/70 kg, V/F 183 L/70 kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has elexacaftor/tezacaftor/ivacaftor, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -98,14 +98,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.231 (3/13 fields) | 10 |
 | `gpt-oss-120b` | not confirmed | 0.182 (2/11 fields) | 9 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>19 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -118,6 +119,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[v/f]` |  | 29.3 | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | elexacaftor/tezacaftor/ivacaftor | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | tezacaftor | unknown | mismatch |
+| `kimi-k3.1-pro` | `model.parameterization` | apparent | mechanistic | mismatch |
+| `kimi-k3.1-pro` | `parameters[cl/f]` | 13.4 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[elx auc0-24]` |  | 172.9 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[elx c max]` |  | 9.29 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[elx c trough]` |  | 5.05 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[iva auc0-12]` |  | 14.1 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[k a]` | 0.42 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[t lag]` | 0.70 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[tez auc0-24]` |  | 100.8 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[v/f]` | 183 |  | only_one_extracted |
 
 </details>
 
@@ -154,7 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.182 (2 of 11 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.182 | cross-check contradicted by a second reader: verdict disputed; agreement 0.182 (2 of 11 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.182 (5 of 24 compared fields agree, 16 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.182 | cross-check contradicted by a second reader: verdict disputed; agreement 0.182 (5 of 24 compared fields agree, 16 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

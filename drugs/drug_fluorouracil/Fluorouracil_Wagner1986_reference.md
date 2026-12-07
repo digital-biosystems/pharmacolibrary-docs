@@ -41,7 +41,7 @@ Wagner JG, Gyves JW, Stetson PL, Walker-Andrews SC, Wollner IS, Cochran MK et al
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Wagner JG, Gyves JW, Stetson PL, Walker-Andrews SC, Wollner IS, Cochran MK et al
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — fluorouracil: Q2 0.189 kg X min, CL 256 L/h, V 161 L, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil, the second reading fluorouracil; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil, the second reading fluorouracil; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -99,15 +99,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.286 (2/7 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl5fu]` | 256.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mean q2 value]` | 0.189 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q1]` |  | 0.0803 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[q2]` |  | 0.189 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | 5-fluorouracil | fluorouracil | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | fluorouracil | mismatch |
 

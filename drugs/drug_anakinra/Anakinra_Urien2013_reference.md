@@ -51,7 +51,7 @@ Urien S, Bardin C, Bader-Meunier B, Mouy R, Compeyrot-Lacassagne S, Foissac F et
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by kimi-k3.1-pro (partly confirmed, agreement 0.667), gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Urien S, Bardin C, Bader-Meunier B, Mouy R, Compeyrot-Lacassagne S, Foissac F et
 
 The base model was simulated, not the covariate effects the record defines. Extracted — anakinra: CL/F 6.24 L h-1 70 kg-1, V/F 65.2 L, kabs 0.38 h-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].rse_percent`: this record has 8, the second reading none; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[cl/f].rse_percent`: this record has 8, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -107,14 +107,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | partly confirmed | 0.667 (10/15 fields) | 5 |
 | `gpt-oss-120b` | partly confirmed | 0.667 (10/15 fields) | 5 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -123,6 +124,11 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[ka].rse_percent` | 19 |  | mismatch |
 | `gpt-oss-120b` | `parameters[v/f].rse_percent` | 12 |  | mismatch |
 | `gpt-oss-120b` | `parameters[v_tv_v_bw_70_v].rse_percent` | 16 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[cl/f].rse_percent` | 8 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[cl_tv_cl_bw_70_cl].rse_percent` | 14 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[ka].rse_percent` | 19 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[v/f].rse_percent` | 12 |  | mismatch |
+| `kimi-k3.1-pro` | `parameters[v_tv_v_bw_70_v].rse_percent` | 16 |  | mismatch |
 
 </details>
 
@@ -159,7 +165,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (10 of 15 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (10 of 15 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.667 (20 of 30 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.667 | cross-check contradicted by a second reader: verdict disputed; agreement 0.667 (20 of 30 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

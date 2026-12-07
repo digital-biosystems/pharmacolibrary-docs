@@ -42,7 +42,7 @@ Heinz N, Flasch H. Comparison of the pharmacokinetics of digoxin and dihydrodigo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (cat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">cat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Heinz N, Flasch H. Comparison of the pharmacokinetics of digoxin and dihydrodigo
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. None of the extracted parameters is digoxin's own; they describe digoxin and dihydrodigoxin. Extracted — digoxin and dihydrodigoxin: t1/2β 4.6 h, kabs 0.1 /min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has digoxin and dihydrodigoxin, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has dihydrodigoxin → dihydrodigoxin acid (metabolism), the second reading digoxin → dihydrodigoxin (metabolism); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,17 +93,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (1/6 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['dihydrodigoxin', 'dihydrodigoxin acid', 'metabolism']] | [['digoxin', 'dihydrodigoxin', 'metabolism'], ['dihydrodigoxin', 'dihydrodigoxin acid', 'interconversion']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['dihydrodigoxin', 'dihydrodigoxin acid', 'metabolism']] | [['digoxin', 'dihydrodigoxin', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[beta half-life in plasma of dihydrodigoxin after initial rapid distribution]` | 4.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[beta half-life in plasma of dihydrodigoxin after initial rapid distribution]` |  | 4.6 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | digoxin and dihydrodigoxin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | digoxin and dihydrodigoxin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[brain, cortex]` |  | 0.009 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c o]` |  | 0.235 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[kzl h 1]` |  | 0.910 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[right ventricle]` |  | 0.074 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[skeletal muscle]` |  | 0.050 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v,, 1]` |  | 0.43 | only_one_extracted |
 
 </details>
 

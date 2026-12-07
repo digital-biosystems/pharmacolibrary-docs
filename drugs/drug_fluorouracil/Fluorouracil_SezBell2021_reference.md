@@ -46,7 +46,7 @@ Sáez-Belló M, Mangas-Sanjuán V, Martínez-Gómez MA, López-Montenegro Soria 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.263). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Sáez-Belló M, Mangas-Sanjuán V, Martínez-Gómez MA, López-Montenegro Soria 
 
 Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — fluorouracil: tlag 0.28 h, kabs 2.07 h-1, CL 284 L/h, V2 433 L, V3 1 L, Q 64.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has capecitabine, the second reading 5-FU; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has capecitabine, the second reading 5-fluorouracil; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -115,24 +115,30 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.263 (5/19 fields) | 14 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-deoxy-5-fluorouridine", 'metabolism'], ["5'-deoxy-5-fluorouridine", '5-fluorouracil', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[5'-dfur]` |  | 5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[beta_cl4_rs2271862]` |  | 40 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[5-fu]` |  | 5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cap]` |  | 6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl0 cap].covariate_forms` | [] | ['linear_fractional', 'linear_fractional'] | mismatch |
 | `gpt-oss-120b` | `parameters[cl0 cap].value` | 284 | 12 | mismatch |
 | `gpt-oss-120b` | `parameters[cl2]` | 64 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag].covariate_forms` | [] | ['linear_fractional'] | mismatch |
+| `gpt-oss-120b` | `parameters[theta_cl_3_rs6720173]` |  | 28 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_4_rs2271862]` |  | 40 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_tlag_oxalipatin]` |  | 8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v2 cap].value` | 433 | 13 | mismatch |
 | `gpt-oss-120b` | `parameters[v4 5-fu]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | capecitabine | 5-FU | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | capecitabine | 5-fluorouracil | mismatch |
 
 </details>
 

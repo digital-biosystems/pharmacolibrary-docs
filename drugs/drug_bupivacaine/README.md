@@ -21,7 +21,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| bupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [2474](https://pubchem.ncbi.nlm.nih.gov/compound/2474) | Araneda_2025, Eljebari_2014, Storgaard_2024 |
+| bupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [2474](https://pubchem.ncbi.nlm.nih.gov/compound/2474) | Araneda_2025, Eljebari_2014, Smeijsters_2025_PAGE, Storgaard_2024 |
 | levobupivacaine | metabolite | 288.435 | C18H28N2O | PubChem | [92253](https://pubchem.ncbi.nlm.nih.gov/compound/92253) | Araneda_2025 |
 
 ## Start here
@@ -32,7 +32,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Venkatachalam_2022 · CL</text><circle cx="199.2" cy="30.0" r="4" fill="#ef6c00"><title>Venkatachalam_2022 · CL: 0.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Eljebari_2014 · CL</text><circle cx="510.4" cy="46.0" r="4" fill="#ef6c00"><title>Eljebari_2014 · CL: 55.8 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Venkatachalam_2022 · V</text><circle cx="278.0" cy="30.0" r="4" fill="#ef6c00"><title>Venkatachalam_2022 · V: 5.677 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Eljebari_2014 · V</text><circle cx="438.2" cy="46.0" r="4" fill="#ef6c00"><title>Eljebari_2014 · V: 134 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Venkatachalam_2022 · CL</text><circle cx="199.2" cy="30.0" r="4" fill="#ef6c00"><title>Venkatachalam_2022 · CL: 0.12 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Smeijsters_2025_PAGE · CL</text><circle cx="487.1" cy="46.0" r="4" fill="#78909c"><title>Smeijsters_2025_PAGE · CL: 35.2 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Eljebari_2014 · CL</text><circle cx="510.4" cy="62.0" r="4" fill="#ef6c00"><title>Eljebari_2014 · CL: 55.8 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Venkatachalam_2022 · V</text><circle cx="278.0" cy="30.0" r="4" fill="#ef6c00"><title>Venkatachalam_2022 · V: 5.677 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Eljebari_2014 · V</text><circle cx="438.2" cy="46.0" r="4" fill="#ef6c00"><title>Eljebari_2014 · V: 134 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Smeijsters_2025_PAGE · V</text><circle cx="497.8" cy="62.0" r="4" fill="#78909c"><title>Smeijsters_2025_PAGE · V: 435 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="sheep" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span> | [Smeijsters_2025_PAGE_reference](drugs/drug_bupivacaine/Bupivacaine_Smeijsters2025_reference.md) | — | 1-compartment (no model) | 3 | Erin H. Smeijsters et al., Population pharmacokinetic model for a…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: negative parameter value(s): ka=-7.056e-05</sub> | [Araneda_2025_reference](drugs/drug_bupivacaine/Bupivacaine_Araneda2025_reference.md) | held back | 1-compartment, oral | 5 | Araneda A et al., Pharmacokinetic modelling and simulatio…, British journal of anaesthe… (2025) | [10.1016/j.bja.2025.05.047](https://doi.org/10.1016/j.bja.2025.05.047) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Eljebari_2014_reference](drugs/drug_bupivacaine/Bupivacaine_Eljebari2014_reference.md) | — | 1-compartment (no model) | 6 | Eljebari H et al., Population pharmacokinetics of bupivaca…, Indian journal of pharmacol… (2014) | [10.4103/0253-7613.129318](https://doi.org/10.4103/0253-7613.129318) |
 | <span class="pk-rf" hidden data-species="cattle" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Venkatachalam_2022_reference](drugs/drug_bupivacaine/Bupivacaine_Venkatachalam2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Venkatachalam D et al., Pharmacokinetics and efficacy of a nove…, Frontiers in veterinary sci… (2022) | [10.3389/fvets.2022.1060951](https://doi.org/10.3389/fvets.2022.1060951) |
@@ -70,25 +71,24 @@ Bupivacaine is an amide local anesthetic used to manage pain. It is administered
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:57 | 2:01 | 3/1/0 | 8/0/0 | 0/0/0 | 210,500/22,173 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 01:58 | 0:17 | 4/1/0 | 8/0/0 | 0/0/0 | 10,919/2,979 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 103 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Araneda_2025.pdf` | Araneda A et al., Pharmacokinetic modelling and simulatio…, British journal of anaesthe… (2025) | popPK | 9 | [10.1016/j.bja.2025.05.047](https://doi.org/10.1016/j.bja.2025.05.047) | [40640046](https://pubmed.ncbi.nlm.nih.gov/40640046) | The study reports quantitative PK parameters (V, CL, t1/2) for bupivacaine/levobupivacaine in humans, with specific numeric values present in the abstract/results text. |
-| `Grindy_2023.pdf` | Grindy S et al., Hydrogel device for analgesic drugs wit…, Journal of controlled relea… (2023) | popPK | 8 | [10.1016/j.jconrel.2023.07.022](https://doi.org/10.1016/j.jconrel.2023.07.022) | [37451545](https://pubmed.ncbi.nlm.nih.gov/37451545) | The study reports pharmacokinetic parameters estimated from an in-vitro elution model for bupivacaine, but the specific numeric values are not explicitly listed in the provided evidence text. |
+| `Smeijsters_2025_PAGE.pdf` | Erin H. Smeijsters et al., Population pharmacokinetic model for a…, PAGE (2025) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for bupivacaine in sheep, with specific numeric values for clearance (35.2 L/h), volume of distribution (435 L), and absorption rate constants provided directly in the text. |
 
-<sub>queue written 2026-10-07 03:55 UTC</sub>
+<sub>queue written 2026-12-07 01:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -115,4 +115,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbupivacaine%5D&amp;body=Drug%3A%20bupivacaine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bupivacaine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 03:55 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 01:58 UTC</sub>

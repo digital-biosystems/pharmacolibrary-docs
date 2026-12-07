@@ -41,7 +41,7 @@ Gaete LE, Ortiz M, Soto J, Saavedra I. [Amiodarone absorption and elimination af
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Gaete LE, Ortiz M, Soto J, Saavedra I. [Amiodarone absorption and elimination af
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has amiodarone, the second reading unknown; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
+Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -90,34 +90,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (3/18 fields) | 15 |
+| `gpt-oss-120b` | confirmed | 1.0 (11/11 fields) | none |
 
-<details><summary>15 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absolute bioavailability]` | 68.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absolute bioavailability]` |  | 68.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` | 1.17 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` |  | 1.17 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[distribution volume]` | 2.99 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[distribution volume]` |  | 2.99 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half life]` | 7.53 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half life]` |  | 7.53 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k a]` | 0.82 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` | 3.25 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` |  | 3.25 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[total body clearance]` | 4.25 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[total body clearance]` |  | 4.25 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | amiodarone | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | amiodarone | unknown | mismatch |
-
-</details>
+_All readers agree on the compared fields of this record._
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -144,15 +124,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=amiodarone) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=amiodarone) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | pass |  | verdict confirmed; agreement 1.0 (11 of 11 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>

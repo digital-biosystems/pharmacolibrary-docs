@@ -74,7 +74,7 @@ Ertapenem is a carbapenem antibiotic used to treat conditions like sepsis, urina
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:05 | 22:03 | 3/6/0 | 8/0/0 | 0/0/0 | 956,148/78,742 | einfracz / qwen3.8-27b | 27 | 3/21 | 27/0 | 0 |
+| 2026-12-07 02:20 | 0:01 | 3/6/0 | 8/0/0 | 0/0/0 | 2,057/95 | einfracz / qwen3.8-27b | 27 | 3/21 | 27/0 | 0 |
 
 ## Coverage
 
@@ -83,35 +83,12 @@ Ertapenem is a carbapenem antibiotic used to treat conditions like sepsis, urina
 - **records:** 9  ·  extracted 0  ·  needs review 3  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Boulamery_2014.pdf` | Boulamery A et al., Population pharmacokinetics of ertapene…, Fundamental & clinical phar… (2014) | popPK | 10 | [10.1111/fcp.12017](https://doi.org/10.1111/fcp.12017) | [23647486](https://pubmed.ncbi.nlm.nih.gov/23647486) | The paper is a population PK study of ertapenem in rats, but the specific numeric parameter values are not present in the provided evidence. |
-| `Burkhardt_2007.pdf` | Burkhardt O et al., Ertapenem in critically ill patients wi…, The Journal of antimicrobia… (2007) | popPK | 10 | [10.1093/jac/dkl485](https://doi.org/10.1093/jac/dkl485) | [17185298](https://pubmed.ncbi.nlm.nih.gov/17185298) | The study reports quantitative population PK parameters (Vz, CL, AUC, Cmax) for ertapenem in humans, with specific values provided in the abstract and results text. |
-| `Cardone_2012.pdf` | Cardone KE et al., Ertapenem pharmacokinetics and pharmaco…, Antimicrobial agents and ch… (2012) | popPK | 10 | [10.1128/AAC.05515-11](https://doi.org/10.1128/AAC.05515-11) | [22083473](https://pubmed.ncbi.nlm.nih.gov/22083473) | The paper is a population PK study for ertapenem and explicitly reports numeric values for clearance, central volume, and peritoneal volume in the abstract. |
-| `Eyler_2014.pdf` | Eyler RF et al., Pharmacokinetics of ertapenem in critic…, Antimicrobial agents and ch… (2014) | popPK | 10 | [10.1128/AAC.02090-12](https://doi.org/10.1128/AAC.02090-12) | [24323468](https://pubmed.ncbi.nlm.nih.gov/24323468) | The study describes a population PK model for ertapenem, but no quantitative parameter values (CL, V, etc.) are present in the provided evidence. |
-| `Goutelle_2018.pdf` | Goutelle S et al., Population pharmacokinetics and probabi…, The Journal of antimicrobia… (2018) | popPK | 10 | [10.1093/jac/dkx477](https://doi.org/10.1093/jac/dkx477) | [29244077](https://pubmed.ncbi.nlm.nih.gov/29244077) | The paper describes a population PK study of ertapenem in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract evidence. |
-| `Housman_2022.pdf` | Housman ST et al., Ertapenem Concentrations in Obese Patie…, Surgical infections (2022) | popPK | 10 | [10.1089/sur.2022.005](https://doi.org/10.1089/sur.2022.005) | [35638999](https://pubmed.ncbi.nlm.nih.gov/35638999) | The study is a population PK study of ertapenem in humans, reporting Cmax, AUC, and half-life, but specific clearance (CL) or volume (V) parameter estimates are not explicitly listed in the provided text. |
-| `Lakota_2018.pdf` | Lakota EA et al., Population Pharmacokinetic Analyses for…, Antimicrobial agents and ch… (2018) | popPK | 10 | [10.1128/AAC.00784-18](https://doi.org/10.1128/AAC.00784-18) | [30061283](https://pubmed.ncbi.nlm.nih.gov/30061283) | The abstract provides specific equations for clearance (CL) and central volume (Vc) including intercepts and covariate powers, representing quantitative PK parameters. |
-| `Wiskirchen_2013.pdf` | Wiskirchen DE et al., Comparative pharmacokinetics, pharmacod…, Pharmacotherapy (2013) | popPK | 10 | [10.1002/phar.1197](https://doi.org/10.1002/phar.1197) | [23400916](https://pubmed.ncbi.nlm.nih.gov/23400916) | The abstract explicitly reports numeric values for clearance, central volume, and transfer constants from a two-compartment model in healthy human volunteers. |
-| `Wittau_2017.pdf` | Wittau M et al., Population Pharmacokinetics and Target…, Antimicrobial agents and ch… (2017) | popPK | 10 | [10.1128/AAC.00952-16](https://doi.org/10.1128/AAC.00952-16) | [27795367](https://pubmed.ncbi.nlm.nih.gov/27795367) | The study is a population PK analysis of ertapenem in humans, and key quantitative parameters (total clearance 12.3 L/h, Vss 57.8 L) are explicitly reported in the abstract text. |
-| `Zhou_2014.pdf` | Zhou J et al., Pharmacokinetics of ertapenem in outpat…, The Journal of antimicrobia… (2014) | popPK | 10 | [10.1093/jac/dku143](https://doi.org/10.1093/jac/dku143) | [24797063](https://pubmed.ncbi.nlm.nih.gov/24797063) | The study explicitly reports quantitative pharmacokinetic parameters (Vd, CL, t1/2) for ertapenem in the abstract. |
-| `van_2017_2.pdf` | van Rijn SP et al., Pharmacokinetic Modeling and Limited Sa…, Antimicrobial agents and ch… (2017) | popPK | 10 | [10.1128/AAC.01783-16](https://doi.org/10.1128/AAC.01783-16) | [28137814](https://pubmed.ncbi.nlm.nih.gov/28137814) | The paper reports a population PK model for ertapenem in humans, but the specific numeric parameter values (CL, V, Q) are not present in the provided abstract text. |
-| `Chambers_2019.pdf` | Chambers J et al., Ertapenem for osteoarticular infections…, European journal of clinica… (2019) | popPK | 9 | [10.1007/s00228-018-2597-z](https://doi.org/10.1007/s00228-018-2597-z) | [30511329](https://pubmed.ncbi.nlm.nih.gov/30511329) | The study reports a population PK model for ertapenem in humans, but specific quantitative parameter values (e.g., CL, V) are not explicitly listed in the text, only ratios and simulation outcomes. |
-| `Chen_2006.pdf` | Chen M et al., Comparative pharmacokinetics and pharma…, Antimicrobial agents and ch… (2006) | popPK | 9 | [10.1128/AAC.50.4.1222-1227.2006](https://doi.org/10.1128/AAC.50.4.1222-1227.2006) | [16569832](https://pubmed.ncbi.nlm.nih.gov/16569832) | The paper reports a population pharmacokinetic study of ertapenem, but the specific numeric parameter values (CL, V, etc.) are not present in the abstract text provided, only qualitative comparisons. |
-| `Liebchen_2014.pdf` | Liebchen U et al., Unbound fraction of ertapenem in intens…, The Journal of antimicrobia… (2014) | popPK | 8 | [10.1093/jac/dku226](https://doi.org/10.1093/jac/dku226) | [24962030](https://pubmed.ncbi.nlm.nih.gov/24962030) | The study reports quantitative PK parameters (concentrations, unbound fraction) and uses a compartmental model for ertapenem in humans, but specific numeric values for clearance (CL), volume (V), or rate constants are not provided in the text, likely residing in figures or supplementary data not included. |
-| `Roubaud_2019.pdf` | Roubaud Baudron C et al., Is the subcutaneous route an alternativ…, The Journal of antimicrobia… (2019) | popPK | 7 | [10.1093/jac/dkz385](https://doi.org/10.1093/jac/dkz385) | [31730164](https://pubmed.ncbi.nlm.nih.gov/31730164) | Reports PK parameters (AUC, Cmax/Cmin) and mentions population PK analysis for ertapenem, but specific CL/V/F values are not explicitly detailed in the abstract. |
-
-<sub>queue written 2026-10-07 10:51 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Adler_2026 | irrelevant | 0 | 0 | The paper is an in-vitro study of phage-antibiotic interactions on bacterial growth and MICs, not a pharmacokinetic study of ertapenem. |
+| popPK | Annane_2025_PAGE | irrelevant | 2 | 0 | The paper is a review of population pharmacokinetics in obese adults; while ertapenem is mentioned as one of several beta-lactams, no specific quantitative PK parameter values (CL, V, etc.) for ertapenem are provided in the text, only broad ranges for classes. |
 | popPK | Bader_2019 | irrelevant | 2 | 0 | The paper is a PK-PD simulation study using a previously developed model and does not report the original quantitative disposition parameters (CL, V, ka, etc.) for ertapenem. |
 | popPK | Boulamery_2014 | relevant | 10 | 0 | The paper is a population PK study of ertapenem in rats, but the specific numeric parameter values are not present in the provided evidence. |
 | popPK | Chambers_2019 | relevant | 9 | 3 | The study reports a population PK model for ertapenem in humans, but specific quantitative parameter values (e.g., CL, V) are not explicitly listed in the text, only ratios and simulation outcomes. |

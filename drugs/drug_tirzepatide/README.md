@@ -63,7 +63,7 @@ Tirzepatide is a neuropeptide analogue that acts as a gastric inhibitory polypep
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 04:58 | 7:49 | 0/1/0 | 2/0/0 | 0/0/5 | 160,427/16,465 | ollama / qwen3.8:27b-mtp-q8_0 | 10 | 0/10 | 10/0 | 1 |
+| 2026-12-07 00:59 | 0:01 | 0/1/0 | 2/0/0 | 0/0/5 | 4,502/105 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 1 |
 
 ## Coverage
 
@@ -85,6 +85,7 @@ Tirzepatide is a neuropeptide analogue that acts as a gastric inhibitory polypep
 | PGx | Kuryłowicz_2026 | not_relevant | 2 | 0 | The paper is a narrative review that mentions a GWAS on GLP1R/GIPR variants but explicitly states the findings are hypothesis-generating and unreplicated, without providing specific quantitative PK/PD effect sizes for tirzepatide. |
 | PGx | Lang_2026 | not_relevant | 0 | 0 | The paper is a clinical case series reporting weight loss outcomes in patients with hypothalamic obesity and does not report any pharmacogenomic effects on PK or PD parameters. |
 | PGx | Nicze_2026 | not_relevant | 2 | 3 | The paper is a narrative review discussing general factors in obesity treatment failure and mentions pharmacogenomic variants qualitatively, but it does not report specific quantitative PK/PD parameter changes for tirzepatide. |
+| popPK | Patnaikuni_2026_PAGE | irrelevant | 2 | 0 | The paper presents a QSP/PD modeling study where tirzepatide PK parameters are cited from previous popPK models rather than reported as original quantitative data for tirzepatide. |
 | PGx | Shin_2026 | not_relevant | 5 | 5 | The paper is a narrative review summarizing genetic predictors of clinical efficacy (glycemic/weight response) rather than reporting a specific pharmacokinetic or pharmacodynamic parameter change driven by a gene variant. |
 | popPK | Sikorska_2026 | irrelevant | 0 | 0 | The paper is a clinical service evaluation reporting weight loss and metabolic outcomes, containing no pharmacokinetic parameters (CL, V, ka, etc.) for tirzepatide. |
 | PGx | Song_2025 | not_relevant | 2 | 2 | The paper is a review that discusses hypothetical gene-disease-drug interaction models and qualitative associations (e.g., reduced weight loss) without reporting fitted quantitative pharmacokinetic or pharmacodynamic effect sizes for specific genotypes. |

@@ -40,7 +40,7 @@ Sumner DJ, Russell AJ. Digoxin pharmacokinetics: multicompartmental analysis and
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Sumner DJ, Russell AJ. Digoxin pharmacokinetics: multicompartmental analysis and
 
 The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of digoxin extra-renal clearance: this record has none, the second reading 47; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of digoxin extra-renal clearance: this record has none, the second reading 47; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,17 +93,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
+| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[digoxin extra-renal clearance]` |  | 47 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[oral dose]` |  | 0.25 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[oral loading dose]` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[glomerular filtration rate]` |  | 110 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[plasma half-life]` |  | 2.39 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[renal clearance of digoxin]` |  | 119 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the renal clearance of digoxin]` | 119 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total clearance]` |  | 157 | only_one_extracted |
 
 </details>
 

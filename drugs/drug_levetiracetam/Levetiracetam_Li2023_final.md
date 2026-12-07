@@ -227,5 +227,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D%20Levetiracetam_Li2023_final&body=Drug%3A%20levetiracetam%0ARecord%3A%20Levetiracetam_Li2023_final%0APaper%3A%20Li_2023%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levetiracetam/Levetiracetam_Li2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D%20Levetiracetam_Li2023_final&amp;body=Drug%3A%20levetiracetam%0ARecord%3A%20Levetiracetam_Li2023_final%0APaper%3A%20Li_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levetiracetam%2FLevetiracetam_Li2023_final%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-07 07:04 UTC</sub>

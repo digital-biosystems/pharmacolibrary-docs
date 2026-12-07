@@ -18,6 +18,12 @@ Itacitinib is a Janus-associated kinase inhibitor under investigation for the tr
 
 _not available_
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ivanova_2025_PAGE_TNFa](drugs/drug_itacitinib/pd_Ivanova_2025_PAGE_TNFa.md) | TNFα ← itacitinib · indirect response — drug inhibits the loss of TNFα | — | Olga Ivanova et al., Analysis of Itacitinib effect on the bi…, PAGE (2025) | — |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -30,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:57 | 0:44 | 0/0/0 | 0/0/0 | 0/0/0 | 1,301/128 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:35 | 0:09 | 0/0/0 | 1/0/0 | 0/0/0 | 8,518/1,467 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -48,7 +54,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Chen_2023.pdf` | Chen X et al., Itacitinib Population Pharmacokinetics…, Journal of clinical pharmac… (2023) | pd | 5 | [10.1002/jcph.2202](https://doi.org/10.1002/jcph.2202) | [36601737](https://www.ncbi.nlm.nih.gov/pubmed/36601737) | metadata signals extractable PD data (Exposure-Response) |
 | `Barbour_2019.pdf` | Barbour AM et al., Effect of Itraconazole or Rifampin on I…, Journal of clinical pharmac… (2019) | pgx | 7 | [10.1002/jcph.1484](https://doi.org/10.1002/jcph.1484) | [31282592](https://www.ncbi.nlm.nih.gov/pubmed/31282592) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 
-<sub>queue written 2026-10-06 23:57 UTC</sub>
+<sub>queue written 2026-12-07 02:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -56,11 +62,12 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | PGx | Barbour_2019 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (CYP3A inhibitors/inducers) rather than genetic variants or pharmacogenomic effects. |
 | popPK | Chen_2023 | irrelevant | 0 | 0 | no_text gate: only 109 chars of text extracted (&lt; 400) |
+| popPK | Ivanova_2025_PAGE | irrelevant | 2 | 0 | The study focuses on pharmacodynamic modeling of TNF-alpha and utilizes a previously developed PK model without reporting new quantitative disposition parameter estimates for itacitinib in the text. |
 | PGx | Rosenberg_2022 | not_relevant | 0 | 0 | The paper reports a case study of itacitinib efficacy in aplastic anemia associated with a STAT1 variant, but does not report changes in specific pharmacokinetic or pharmacodynamic parameters of the drug attributable to the genetic variant. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bitacitinib%5D&body=Drug%3A%20itacitinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_itacitinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bitacitinib%5D&amp;body=Drug%3A%20itacitinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_itacitinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -81,7 +81,7 @@ Trastuzumab emtansine is an antibody-drug conjugate and HER2 inhibitor used to t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:15 | 34:29 | 11/6/0 | 3/5/0 | 0/0/0 | 1,107,753/45,520 | ollama / qwen3.8:27b-mtp-q8_0 | 38 | 3/28 | 38/0 | 0 |
+| 2026-12-07 03:26 | 0:02 | 11/6/0 | 3/5/0 | 0/0/0 | 4,560/108 | einfracz / qwen3.8-27b | 38 | 3/28 | 38/0 | 0 |
 
 ## Coverage
 
@@ -89,28 +89,6 @@ Trastuzumab emtansine is an antibody-drug conjugate and HER2 inhibitor used to t
 - **screened:** 8  ·  **relevant:** 8
 - **records:** 17  ·  extracted 0  ·  needs review 11  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chen_2017.pdf` | Chen SC et al., Population pharmacokinetics of trastuzu…, Cancer chemotherapy and pha… (2017) | popPK | 10 | [10.1007/s00280-017-3443-1](https://doi.org/10.1007/s00280-017-3443-1) | [29043411](https://pubmed.ncbi.nlm.nih.gov/29043411) | The paper reports a population PK model for trastuzumab emtansine with specific numeric values for clearance, volume, and distribution parameters in the abstract. |
-| `Chen_2017_2.pdf` | Chen SC et al., Population pharmacokinetics and exposur…, British journal of clinical… (2017) | popPK | 10 | [10.1111/bcp.13381](https://doi.org/10.1111/bcp.13381) | [28733983](https://pubmed.ncbi.nlm.nih.gov/28733983) | The paper reports a population pharmacokinetic analysis for trastuzumab emtansine, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which only describes the model fit and exposure-response results. |
-| `Chudasama_2012.pdf` | Chudasama VL et al., Semi-mechanistic population pharmacokin…, Clinical pharmacology and t… (2012) | popPK | 10 | [10.1038/clpt.2012.153](https://doi.org/10.1038/clpt.2012.153) | [22968044](https://pubmed.ncbi.nlm.nih.gov/22968044) | The paper describes a population PK model for T-DM1, but the specific numeric parameter values are not present in the provided abstract/evidence. |
-| `Gupta_2012.pdf` | Gupta M et al., Clinical implications of pathophysiolog…, Journal of clinical pharmac… (2012) | popPK | 10 | [10.1177/0091270011403742](https://doi.org/10.1177/0091270011403742) | [21953571](https://pubmed.ncbi.nlm.nih.gov/21953571) | The abstract explicitly reports quantitative population PK parameters (CL, Vc, Vp, Q) for trastuzumab emtansine in humans. |
-| `Lu_2013.pdf` | Lu D et al., An integrated multiple-analyte pharmaco…, Clinical pharmacokinetics (2013) | popPK | 10 | [10.1007/s40262-013-0060-y](https://doi.org/10.1007/s40262-013-0060-y) | [23553425](https://pubmed.ncbi.nlm.nih.gov/23553425) | The paper reports a population PK model for T-DM1 in humans with specific numeric clearance values (deconjugation ~0.4 L/day, proteolytic ~0.3 L/day) provided in the abstract. |
-| `Jumbe_2010.pdf` | Jumbe NL et al., Modeling the efficacy of trastuzumab-DM…, Journal of pharmacokinetics… (2010) | popPK | 9 | [10.1007/s10928-010-9156-2](https://doi.org/10.1007/s10928-010-9156-2) | [20424896](https://pubmed.ncbi.nlm.nih.gov/20424896) | The paper describes a two-compartment PK model for T-DM1 in mice, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Li_2016.pdf` | Li C et al., Ethnic sensitivity assessment of the an…, Cancer chemotherapy and pha… (2016) | popPK | 9 | [10.1007/s00280-016-3099-2](https://doi.org/10.1007/s00280-016-3099-2) | [27423671](https://pubmed.ncbi.nlm.nih.gov/27423671) | The paper reports a population PK model for T-DM1, but specific quantitative parameter values (CL, V, etc.) are not listed in the provided text, only summary exposure metrics like AUC. |
-| `Lu_2019.pdf` | Lu D et al., Pharmacokinetics of trastuzumab emtansi…, Cancer chemotherapy and pha… (2019) | popPK | 9 | [10.1007/s00280-019-03852-z](https://doi.org/10.1007/s00280-019-03852-z) | [31102024](https://pubmed.ncbi.nlm.nih.gov/31102024) | The study reports population PK model-predicted exposure metrics (Cmax, Ctrough, AUC) for T-DM1, but specific disposition parameters like clearance (CL) and volume (V) are not explicitly listed in the provided text. |
-| `Ait-Oudhia_2017.pdf` | Ait-Oudhia S et al., A Mechanism-Based PK/PD Model for Hemat…, The AAPS journal (2017) | popPK | 8 | [10.1208/s12248-017-0113-5](https://doi.org/10.1208/s12248-017-0113-5) | [28646408](https://pubmed.ncbi.nlm.nih.gov/28646408) | The paper reports a compartmental PK model for T-DM1 (trastuzumab emtansine) with specific parameters like half-life and payload release rate, but lacks detailed clearance/volume values. |
-| `Bender_2014.pdf` | Bender B et al., A mechanistic pharmacokinetic model elu…, The AAPS journal (2014) | popPK | 8 | [10.1208/s12248-014-9618-3](https://doi.org/10.1208/s12248-014-9618-3) | [24917179](https://pubmed.ncbi.nlm.nih.gov/24917179) | The paper describes a mechanistic PK model for T-DM1 in preclinical species (rats and monkeys) and mentions specific findings like 2-fold faster clearance, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided evidence text. |
-| `Lu_2012.pdf` | Lu D et al., Drug interaction potential of trastuzum…, Current drug metabolism (2012) | popPK | 8 | [10.2174/138920012802138688](https://doi.org/10.2174/138920012802138688) | [22475266](https://pubmed.ncbi.nlm.nih.gov/22475266) | The study reports population PK parameters (clearance, volume) for T-DM1 in humans, but the specific numeric values are not present in the provided abstract text. |
-| `Singh_2017.pdf` | Singh AP et al., Application of a PK-PD Modeling and Sim…, The AAPS journal (2017) | popPK | 8 | [10.1208/s12248-017-0071-y](https://doi.org/10.1208/s12248-017-0071-y) | [28374319](https://pubmed.ncbi.nlm.nih.gov/28374319) | The paper describes a PK-PD model for T-DM1 and mentions allometric scaling of monkey PK to predict human PK, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
-| `Wada_2014.pdf` | Wada R et al., Mechanistic pharmacokinetic/pharmacodyn…, Cancer chemotherapy and pha… (2014) | popPK | 8 | [10.1007/s00280-014-2561-2](https://doi.org/10.1007/s00280-014-2561-2) | [25186956](https://pubmed.ncbi.nlm.nih.gov/25186956) | The paper describes a mechanistic PK/PD model for T-DM1 in mice, but the specific numeric parameter values are not present in the provided text. |
-
-<sub>queue written 2026-10-07 21:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -132,6 +110,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Fukae_2024 | irrelevant | 0 | 0 | The paper reports population pharmacokinetic parameters for valemetostat, not trastuzumab emtansine. |
 | popPK | Gao_2026 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for Trastuzumab Rezetecan (SHR-A1811), not Trastuzumab Emtansine (T-DM1), which is only mentioned as a comparator in the introduction. |
 | popPK | Garzone_2012 | irrelevant | 0 | 0 | The paper is a commentary criticizing the modeling approach of another study and does not report original quantitative PK parameters for trastuzumab emtansine. |
+| popPK | Gazzin_2025_PAGE | irrelevant | 0 | 0 | The paper describes a clinical trial simulation for study design optimization using pre-existing PK/PD models, but it does not report original quantitative disposition parameters (CL, V, etc.) for trastuzumab emtansine. |
 | popPK | Gibiansky_2014 | irrelevant | 2 | 0 | The paper is a theoretical modeling framework that uses simulated data from T-DM1, and no original quantitative PK parameter values for the drug are provided in the evidence. |
 | popPK | Gordon_2015 | irrelevant | 0 | 0 | The paper is a general review of antibody-drug conjugate design challenges and does not report specific pharmacokinetic parameters for trastuzumab emtansine. |
 | popPK | Grinda_2026 | irrelevant | 0 | 0 | The paper reports patient-reported outcomes (GI toxicity) for a clinical trial and contains no pharmacokinetic parameters (CL, V, etc.) for trastuzumab emtansine. |
@@ -161,6 +140,7 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Singh_2017 | relevant | 8 | 0 | The paper describes a PK-PD model for T-DM1 and mentions allometric scaling of monkey PK to predict human PK, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
 | PGx | Takegawa_2017 | not_relevant | 0 | 0 | The paper discusses drug resistance mechanisms (ABC transporter upregulation) and efficacy of a different drug (DS-8201a) in cell lines, but does not report pharmacogenomic effects on PK/PD parameters of trastuzumab emtansine. |
 | popPK | Talkington_2025 | irrelevant | 0 | 0 | The paper is a review of machine learning in PBPK modeling and does not report specific quantitative PK parameters for trastuzumab emtansine. |
+| popPK | Tan_2026_PAGE | irrelevant | 4 | 2 | The paper uses an external population PK model (sourced from EMA reports) for simulation and dosing optimization, but does not report original quantitative disposition parameters (CL, V, etc.) for trastuzumab emtansine within the provided text. |
 | popPK | Unuofin_2026 | irrelevant | 0 | 0 | The paper is a review of breast cancer epidemiology and treatment paradigms and does not contain any pharmacokinetic data or quantitative disposition parameters for trastuzumab emtansine. |
 | popPK | Wada_2014 | relevant | 8 | 2 | The paper describes a mechanistic PK/PD model for T-DM1 in mice, but the specific numeric parameter values are not present in the provided text. |
 | popPK | Wali_2025 | irrelevant | 0 | 0 | The paper is a narrative review of antibody-drug conjugates in breast cancer and does not report original quantitative pharmacokinetic parameters for trastuzumab emtansine. |

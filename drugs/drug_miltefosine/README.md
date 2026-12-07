@@ -21,7 +21,7 @@ Miltefosine is a phospholipid compound indicated for leishmaniasis and specific 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| miltefosine | parent | 407.576 | C21H46NO4P | DrugBank | [3599](https://pubchem.ncbi.nlm.nih.gov/compound/3599) | Dorlo_2008, Dorlo_2017, Kip_2018, Madu_2023, Palić_2020, Verrest_2023 |
+| miltefosine | parent | 407.576 | C21H46NO4P | DrugBank | [3599](https://pubchem.ncbi.nlm.nih.gov/compound/3599) | Dorlo_2008, Dorlo_2017, Kip_2018, Madu_2023, MazariegosHerrera_2026_PAGE, Palić_2020, Verrest_2023 |
 
 ## Start here
 
@@ -47,6 +47,7 @@ Miltefosine is a phospholipid compound indicated for leishmaniasis and specific 
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Dorlo_2008_reference](drugs/drug_miltefosine/Miltefosine_Dorlo2008_reference.md) | — | 2-compartment (no model) | 3 | Dorlo TP et al., Pharmacokinetics of miltefosine in Old…, Antimicrobial agents and ch… (2008) | [10.1128/AAC.00014-08](https://doi.org/10.1128/AAC.00014-08) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Dorlo_2012_reference](drugs/drug_miltefosine/Miltefosine_Dorlo2012_reference.md) | — | 1-compartment (no model) | 0 | Dorlo TP et al., Optimal dosing of miltefosine in childr…, Antimicrobial agents and ch… (2012) | [10.1128/AAC.00292-12](https://doi.org/10.1128/AAC.00292-12) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Kip_2018_reference](drugs/drug_miltefosine/Miltefosine_Kip2018_reference.md) | — | 1-compartment (no model) | 1 | Kip AE et al., Simultaneous population pharmacokinetic…, The Journal of antimicrobia… (2018) | [10.1093/jac/dky143](https://doi.org/10.1093/jac/dky143) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [MazariegosHerrera_2026_PAGE_reference](drugs/drug_miltefosine/Miltefosine_MazariegosHerrera2026_reference.md) | — | 1-compartment (no model) | 5 | Andrés Mazariegos Herrera et al., An individual patient data meta-analysi…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -69,14 +70,24 @@ Miltefosine is a phospholipid compound indicated for leishmaniasis and specific 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:13 | 0:06 | 5/3/0 | 4/0/0 | 0/0/0 | 3,925/162 | einfracz / qwen3.8-27b | 13 | 2/11 | 13/0 | 0 |
+| 2026-12-07 00:30 | 0:49 | 5/4/0 | 4/0/0 | 0/0/0 | 24,087/6,894 | einfracz / qwen3.8-27b | 13 | 2/11 | 13/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 71 matched, 20 returned
-- **screened:** 8  ·  **relevant:** 7
-- **records:** 8  ·  extracted 2  ·  needs review 3  ·  rejected 3  ·  stale 0
+- **screened:** 9  ·  **relevant:** 8
+- **records:** 9  ·  extracted 2  ·  needs review 3  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `MazariegosHerrera_2026_PAGE.pdf` | Andrés Mazariegos Herrera et al., An individual patient data meta-analysi…, PAGE (2026) | popPK | 10 |  |  | The abstract reports a population PK model with specific numeric values for mean transit time, half-life, and bioavailability, but standard clearance and volume parameters are not explicitly listed in the text. |
+
+<sub>queue written 2026-12-07 00:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,6 +95,7 @@ Miltefosine is a phospholipid compound indicated for leishmaniasis and specific 
 |---|---|---|---|---|---|
 | popPK | Brannigan_2025 | irrelevant | 0 | 0 | This is a structural/biochemical study of a Leishmania deubiquitinase; miltefosine is only mentioned as a comparator drug in EC50 viability assays, with no PK parameters. |
 | popPK | Chu_2026 | irrelevant | 3 | 2 | Reports skin-to-plasma concentration ratios and PK target attainment, but no disposition parameters (CL, V, half-life, or PK model) for miltefosine; numeric values present are ratios, not PK parameters. |
+| popPK | Chu_2026_PAGE | relevant | 6 | 1 | The paper reports simulation results based on a miltefosine population PK model, but the specific numeric parameter values (CL, V, etc.) are cited as "previously developed" and not listed in the provided evidence. |
 | PGx | Dorlo_2008 | not_relevant | 0 | 0 | The study characterizes the pharmacokinetics of miltefosine in a patient group but does not investigate any gene variants, genotypes, or genetic phenotypes as covariates. |
 | popPK | Dorlo_2012 | relevant | 9 | 3 | The paper reports a population PK model for miltefosine with specific variability metrics (49.6% to 32.1%) and Cmax (18.8 μg/ml), but does not provide the primary parameter estimates for clearance or volume in the text provided. |
 | PGx | Dorlo_2012 | not_relevant | 0 | 0 | The study focuses on allometric scaling by body weight/fat-free mass for PK modeling and does not report the impact of any gene variant or genotype on PK/PD parameters. |
@@ -105,4 +117,4 @@ Miltefosine is a phospholipid compound indicated for leishmaniasis and specific 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmiltefosine%5D&amp;body=Drug%3A%20miltefosine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_miltefosine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 01:09 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:30 UTC</sub>

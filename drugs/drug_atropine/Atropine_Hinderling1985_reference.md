@@ -41,7 +41,7 @@ Hinderling PH, Gundert-Remy U, Schmidlin O. Integrated pharmacokinetics and phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss:120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Hinderling PH, Gundert-Remy U, Schmidlin O. Integrated pharmacokinetics and phar
 
 A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — atropine: Vss 210 L, CLR 660 mL/min, fe 29 % of the dose.
 
-A second, independent reading of the paper (`gpt-oss:120b`) disagrees on which compound was dosed: this record has atropine, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading atropine → tropine (metabolism); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,20 +91,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss:120b` | not confirmed | 0.2 (2/10 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss:120b` | `parameters[renal plasma clearance]` | 660 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[renal plasma clearance]` |  | 660 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[steady-state volume of distribution]` | 210 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[steady-state volume of distribution]` |  | 210 | only_one_extracted |
-| `gpt-oss:120b` | `parameters[urinary excretion of tropine]` | 29 |  | only_one_extracted |
-| `gpt-oss:120b` | `parameters[urinary excretion of tropine]` |  | 29 | only_one_extracted |
-| `gpt-oss:120b` | `screen.dose_compound` | atropine | unknown | mismatch |
-| `gpt-oss:120b` | `screen.primary_analyte` | atropine | unknown | mismatch |
+| `gpt-oss-120b` | `model.links` | [] | [['atropine', 'tropine', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[renal plasma clearance]` |  | 660 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[renal plasma clearance]` | 660 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[steady-state volume of distribution]` |  | 210 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[steady-state volume of distribution]` | 210 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[urinary excretion of tropine]` | 29 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[urinary excretion of tropine]` |  | 29 | only_one_extracted |
 
 </details>
 
@@ -157,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batropine%5D%20Atropine_Hinderling1985_reference&body=Drug%3A%20atropine%0ARecord%3A%20Atropine_Hinderling1985_reference%0APaper%3A%20Hinderling_1985%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_atropine/Atropine_Hinderling1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batropine%5D%20Atropine_Hinderling1985_reference&amp;body=Drug%3A%20atropine%0ARecord%3A%20Atropine_Hinderling1985_reference%0APaper%3A%20Hinderling_1985%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atropine%2FAtropine_Hinderling1985_reference%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>Pharmacolibrary · extracted 2026-10-04 13:06 UTC</sub>

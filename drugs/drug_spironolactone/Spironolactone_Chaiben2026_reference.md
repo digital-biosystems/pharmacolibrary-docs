@@ -41,7 +41,7 @@ Chaiben S, Gandia P, Duly-Bouhanick B, Goldwirt L, Concordet D. Blood Never Lies
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Chaiben S, Gandia P, Duly-Bouhanick B, Goldwirt L, Concordet D. Blood Never Lies
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — spironolactone: CL 629 L/h, V 1.81e+03 L, V2 517 L, Q 89.9 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q312: this record has 40.7, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q312: this record has 40.7, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -81,22 +81,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (6/12 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.667 (8/12 fields) | 4 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q312]` | 40.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q351]` | 17 | 217 | mismatch |
 | `gpt-oss-120b` | `values[Q57]` | 2 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q61]` |  | 448 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q77]` | 777 | 777 | mismatch |
+| `gpt-oss-120b` | `values[Q61]` |  | 189 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 0.66 |  | only_one_extracted |
 
 </details>

@@ -88,7 +88,7 @@ Edoxaban is a direct factor Xa inhibitor used to treat atrial fibrillation and p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 15:06 | 25:37 | 2/3/0 | 11/0/0 | 0/0/2 | 423,097/78,661 | ollama / qwen3.8:27b-mtp-q8_0 | 18 | 1/18 | 18/0 | 0 |
+| 2026-12-07 02:16 | 0:02 | 2/3/0 | 11/0/0 | 0/0/2 | 3,183/142 | einfracz / qwen3.8-27b | 18 | 1/18 | 18/0 | 0 |
 
 ## Coverage
 
@@ -99,15 +99,10 @@ Edoxaban is a direct factor Xa inhibitor used to treat atrial fibrillation and p
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Edwina_2025.pdf` | Edwina AE et al., Population pharmacokinetics of edoxaban…, Journal of thrombosis and h… (2025) | popPK | 10 | [10.1016/j.jtha.2025.06.023](https://doi.org/10.1016/j.jtha.2025.06.023) | [40617502](https://pubmed.ncbi.nlm.nih.gov/40617502) | The abstract explicitly reports quantitative population PK parameters (ka, CL, V1, V2) for edoxaban in geriatric patients. |
-| `Shimizu_2017.pdf` | Shimizu T et al., Population Pharmacokinetics of Edoxaban…, Clinical pharmacology in dr… (2017) | popPK | 10 | [10.1002/cpdd.329](https://doi.org/10.1002/cpdd.329) | [28032482](https://pubmed.ncbi.nlm.nih.gov/28032482) | The paper describes a population pharmacokinetic model for edoxaban, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Song_2014.pdf` | Song S et al., Population pharmacokinetic-pharmacodyna…, Journal of clinical pharmac… (2014) | popPK | 10 | [10.1002/jcph.306](https://doi.org/10.1002/jcph.306) | [24706516](https://pubmed.ncbi.nlm.nih.gov/24706516) | The paper describes a population PK model for edoxaban, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Yin_2014.pdf` | Yin OQ et al., Population pharmacokinetics and dose-ex…, Clinical drug investigation (2014) | popPK | 10 | [10.1007/s40261-014-0229-7](https://doi.org/10.1007/s40261-014-0229-7) | [25186833](https://pubmed.ncbi.nlm.nih.gov/25186833) | The paper reports a population PK model for edoxaban in humans with specific quantitative values for bioavailability, clearance covariate effects, and lag time, though central parameter estimates (like mean CL or V) are not explicitly listed in the provided text. |
-| `Yin_2014_2.pdf` | Yin OQ et al., Edoxaban population pharmacokinetics an…, European journal of clinica… (2014) | popPK | 10 | [10.1007/s00228-014-1736-4](https://doi.org/10.1007/s00228-014-1736-4) | [25168620](https://pubmed.ncbi.nlm.nih.gov/25168620) | The paper is a population PK study of edoxaban in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, only qualitative changes and bioavailability. |
 | `Wang_2025.pdf` | Wang D et al., Relevance of selected pharmacogenetic p…, British journal of clinical… (2025) | pgx | 8 | [10.1002/bcp.70078](https://doi.org/10.1002/bcp.70078) | [40400080](https://www.ncbi.nlm.nih.gov/pubmed/40400080) | metadata signals extractable PGX data (ABCB1, PK/PD-context) |
 | `Abrignani_2021.pdf` | Abrignani MG et al., Gastroprotection in patients on antipla…, European journal of interna… (2021) | pgx | 7 | [10.1016/j.ejim.2020.11.014](https://doi.org/10.1016/j.ejim.2020.11.014) | [33279389](https://www.ncbi.nlm.nih.gov/pubmed/33279389) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 | `Grymonprez_2023.pdf` | Grymonprez M et al., Impact of P-glycoprotein and CYP3A4-int…, European heart journal. Car… (2023) | pgx | 7 | [10.1093/ehjcvp/pvad070](https://doi.org/10.1093/ehjcvp/pvad070) | [37791408](https://www.ncbi.nlm.nih.gov/pubmed/37791408) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
@@ -119,7 +114,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Verstraete_2026.pdf` | Verstraete A et al., Direct oral anticoagulant use and drug-…, Journal of thrombosis and h… (2026) | pgx | 7 | [10.1016/j.jtha.2026.06.038](https://doi.org/10.1016/j.jtha.2026.06.038) | [42413824](https://www.ncbi.nlm.nih.gov/pubmed/42413824) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Mega_2015.pdf` | Mega JL et al., Genetics and the clinical response to w…, Lancet (London, England) (2015) | pgx | 5 | [10.1016/S0140-6736(14)61994-2](https://doi.org/10.1016/S0140-6736(14)61994-2) | [25769357](https://www.ncbi.nlm.nih.gov/pubmed/25769357) | metadata signals extractable PGX data (CYP2C9) |
 
-<sub>queue written 2026-10-05 14:42 UTC</sub>
+<sub>queue written 2026-12-07 02:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -137,6 +132,8 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Hirai_2022 | not_relevant | 2 | 5 | The study reports a drug-drug interaction (cyclosporine) and lists genotypes for one bleeding patient, but does not report a quantitative pharmacogenomic effect size or genotype-stratified PK/PD parameters. |
 | PGx | Hirai_2026 | not_relevant | 0 | 0 | The paper is a narrative review on drug-drug interactions between anticoagulants and calcineurin inhibitors, mentioning pharmacogenomic profiles only as a general variability factor without reporting specific gene-variant effects on edoxaban PK/PD. |
 | PGx | Jin_2024 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (DDI) between kinase inhibitors and anticoagulants, not pharmacogenomic effects of gene variants on edoxaban. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Edoxaban is used only as a P-gp substrate probe in a multi-drug DDI network modeling study, and no specific numeric PK parameter values for edoxaban are provided in the text. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper discusses network-based PBPK modeling for drug-drug interactions (DDIs) and does not report pharmacogenomic effects (gene variants) on PK/PD parameters. |
 | PGx | Kirchhof_2013 | not_relevant | 0 | 0 | The paper is a clinical practice guide summarizing general pharmacokinetic considerations (drug interactions, renal function) but does not report specific pharmacogenomic effects of gene variants on edoxaban PK/PD parameters. |
 | PGx | Lippi_2014 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions between antibiotics and DOACs, not pharmacogenomic effects of gene variants on edoxaban PK/PD. |
 | popPK | Lu_2020 | irrelevant | 1 | 0 | The study focuses on the reversal of anticoagulation by andexanet alfa, reporting pharmacodynamic endpoints (anti-FXa activity, thrombin generation) rather than quantitative pharmacokinetic disposition parameters (CL, V, ka) for edoxaban. |

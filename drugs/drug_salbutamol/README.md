@@ -101,7 +101,7 @@ Salbutamol is a selective beta-2-adrenergic receptor agonist used to treat asthm
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 04:19 | 1:00:47 | 6/9/0 | 27/0/0 | 0/0/0 | 2,096,909/234,120 | einfracz / qwen3.8-27b | 70 | 35/14 | 20/50 | 1 |
+| 2026-12-07 03:18 | 0:02 | 6/9/0 | 27/0/0 | 0/0/0 | 1,895/92 | einfracz / qwen3.8-27b | 70 | 35/14 | 20/50 | 1 |
 
 ## Coverage
 
@@ -112,14 +112,13 @@ Salbutamol is a selective beta-2-adrenergic receptor agonist used to treat asthm
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Du_2001.pdf` | Du XL et al., [Studies on the pharmacokinetics and re…, Yao xue xue bao = Acta phar… (2001) | popPK | 10 |  | [12579942](https://pubmed.ncbi.nlm.nih.gov/12579942) | The paper reports quantitative pharmacokinetic parameters (Cmax, Tmax, T1/2) for salbutamol in humans. |
-| `Du_2002.pdf` | Du XL et al., Pharmacokinetics and relative bioavaila…, Acta pharmacologica Sinica (2002) | popPK | 10 |  | [12100764](https://pubmed.ncbi.nlm.nih.gov/12100764) | The study reports quantitative pharmacokinetic parameters (Tmax, Cmax, half-life, AUC) for salbutamol in human volunteers, which are directly readable in the evidence provided. |
+| `Marques_2025_PAGE.pdf` | Marques et al., Improving Individualized Salbutamol Tre…, PAGE (2025) | popPK | 9 |  |  | The paper describes a population PK model for salbutamol, but the extracted evidence contains only statistical fit indices (BICc, -2LL) and qualitative covariate relationships, lacking specific numeric values for clearance, volume, or half-life which are likely in figures or supplementary tables not provided. |
 
-<sub>queue written 2026-11-20 03:24 UTC</sub>
+<sub>queue written 2026-12-07 03:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -194,6 +193,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Marques_2024_2 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (popPK) model for salbutamol, focusing on concentration-time profiles and covariates affecting PK parameters, but it does not report any pharmacodynamic (PD) data, exposure-response relationships, or numeric PD parameters (e.g., Emax, EC50). |
 | popPK | Marques_2024_3 | irrelevant | 0 | 0 | The paper is a general review of in silico approaches in precision medicine and does not report any quantitative pharmacokinetic parameters for salbutamol. |
 | PD | Marques_2024_3 | not_relevant | 1 | 0 | The paper is a general review of in silico approaches and mentions salbutamol only in the context of a PBPK model for drug-drug interactions, without reporting any specific pharmacodynamic (PD) parameters or exposure-response relationships for salbutamol. |
+| popPK | Marques_2025_PAGE | relevant | 9 | 0 | The paper describes a population PK model for salbutamol, but the extracted evidence contains only statistical fit indices (BICc, -2LL) and qualitative covariate relationships, lacking specific numeric values for clearance, volume, or half-life which are likely in figures or supplementary tables not provided. |
 | popPK | Matera_2011 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological assessment of salbutamol's effects on isolated equine bronchi, reporting functional potency (EC50/Emax) rather than pharmacokinetic disposition parameters. |
 | popPK | May_1985 | irrelevant | 0 | 0 | The study is an in-vitro receptor binding and functional assay, not a pharmacokinetic study, and reports no disposition parameters (CL, V, ka, etc.) for salbutamol. |
 | popPK | McCoy_2021 | irrelevant | 0 | 0 | The paper focuses on a computational link prediction model for drug discovery in COVID-19 and does not report any pharmacokinetic parameters for salbutamol. |
@@ -258,6 +258,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Walter_1984 | not_relevant | 0 | 0 | The paper focuses on the pharmacodynamics of pindolol isomers; salbutamol is only mentioned as an agonist used to test antagonist potency, with no exposure-response or dose-response analysis for salbutamol itself. |
 | PD | Wang_2015 | not_relevant | 0 | 0 | The paper describes the synthesis of haptens and antibodies for ractopamine detection via ELISA; it does not report any pharmacodynamic or exposure-response relationship for salbutamol. |
 | PD | Ward_1981 | not_relevant | 3 | 2 | The paper reports a qualitative dose-response for ipratropium (max effect at 500mcg) and a clinical comparison with salbutamol, but it does not provide a concentration-effect or dose-response curve for salbutamol itself, nor does it report numeric PD parameters (EC50, Emax, etc.) for salbutamol. |
+| popPK | Wen_2025_PAGE | relevant | 8 | 4 | The paper describes a population PBPK model for salbutamol and reports key parameters (Kp,u,lung and Peff), but standard systemic PK parameters like CL and V are only described qualitatively as being fixed from a prior study without numeric values provided in the evidence. |
 | popPK | Wettey_2006 | irrelevant | 0 | 0 | The paper reports in vitro mechanistic data (IC50, EC50) for salbutamol's effect on CXCL8 production, not pharmacokinetic disposition parameters. |
 | popPK | Wilson_1984 | irrelevant | 0 | 0 | The study reports pharmacodynamic parameters (EC50, pA2) for salbutamol in rats, not pharmacokinetic disposition parameters. |
 | popPK | Wright_1997 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics of CP-80,633, and salbutamol is used only as a pretreatment agent in in vitro/in vivo bronchorelaxant assays, with no PK parameters for salbutamol reported. |

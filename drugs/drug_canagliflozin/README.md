@@ -69,7 +69,7 @@ Canagliflozin is a sodium-glucose co-transporter 2 inhibitor used to manage type
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:21 | 0:27 | 1/1/0 | 3/0/0 | 0/0/1 | 8,859/680 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 4/3 | 6/1 | 0 |
+| 2026-12-06 23:45 | 0:01 | 1/1/0 | 3/0/0 | 0/0/1 | 5,284/108 | einfracz / qwen3.8-27b | 7 | 4/3 | 6/1 | 0 |
 
 ## Coverage
 
@@ -80,23 +80,18 @@ Canagliflozin is a sodium-glucose co-transporter 2 inhibitor used to manage type
 
 ## Full-text requests
 
-_11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Elenjickal_2025.pdf` | Elenjickal EJ et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-025-01571-8](https://doi.org/10.1007/s40262-025-01571-8) | [40952584](https://pubmed.ncbi.nlm.nih.gov/40952584) | The paper reports a population PK model for canagliflozin in humans with specific numeric values for V/F (80.7 L in men, 49.1 L in women) and AUC changes, though other parameters like CL and Ka are described qualitatively or as covariate effects without explicit base values in the text. |
-| `Hoeben_2016.pdf` | Hoeben E et al., Population Pharmacokinetic Modeling of…, Clinical pharmacokinetics (2016) | popPK | 10 | [10.1007/s40262-015-0307-x](https://doi.org/10.1007/s40262-015-0307-x) | [26293616](https://pubmed.ncbi.nlm.nih.gov/26293616) | The paper describes a population PK model for canagliflozin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Devineni_2015.pdf` | Devineni D et al., Clinical Pharmacokinetic, Pharmacodynam…, Clinical pharmacokinetics (2015) | popPK | 8 | [10.1007/s40262-015-0285-z](https://doi.org/10.1007/s40262-015-0285-z) | [26041408](https://pubmed.ncbi.nlm.nih.gov/26041408) | The paper reports key quantitative PK parameters for canagliflozin in humans, including half-life (10.6 and 13.1 h), bioavailability (65%), and excretion percentages, but lacks specific clearance (CL) or volume (V) values. |
-| `Devineni_2015_2.pdf` | Devineni D et al., Single- and multiple-dose pharmacokinet…, International journal of cl… (2015) | popPK | 8 | [10.5414/CP202218](https://doi.org/10.5414/CP202218) | [25500487](https://pubmed.ncbi.nlm.nih.gov/25500487) | The study reports PK parameters for canagliflozin in humans, but specific numeric values for clearance, volume, or half-life are not present in the provided text, only qualitative descriptions and PD parameters. |
-| `Wang_2021.pdf` | Wang XN et al., Evaluation of influence of telmisartan…, Annals of palliative medici… (2021) | popPK | 8 | [10.21037/apm-21-65](https://doi.org/10.21037/apm-21-65) | [33752434](https://pubmed.ncbi.nlm.nih.gov/33752434) | The study reports quantitative PK parameters for canagliflozin in rats and mice, but the specific numeric values are not present in the provided evidence text. |
-| `de_2017.pdf` | de Winter W et al., Dynamic population pharmacokinetic-phar…, British journal of clinical… (2017) | popPK | 8 | [10.1111/bcp.13180](https://doi.org/10.1111/bcp.13180) | [28138980](https://pubmed.ncbi.nlm.nih.gov/28138980) | The paper describes a population PK/PD model for canagliflozin, but the specific numeric PK parameter values (CL, V, etc.) are not present in the provided evidence, which focuses on HbA1c efficacy outcomes. |
+| `Goeyvaerts_2026_PAGE.pdf` | Nele Goeyvaerts et al., Population Pharmacokinetic and Pharmaco…, PAGE (2026) | popPK | 9 |  |  | The paper describes a population PK model for canagliflozin, but the specific parameter values are stated to be fixed to adult model estimates (referenced in citation [3]) and are not explicitly listed in the provided text. |
 | `Dunne_2015.pdf` | Dunne A et al., The method of averaging applied to phar…, Journal of pharmacokinetics… (2015) | pd | 5 | [10.1007/s10928-015-9426-0](https://doi.org/10.1007/s10928-015-9426-0) | [26142076](https://www.ncbi.nlm.nih.gov/pubmed/26142076) | metadata signals extractable PD data (indirectresponse) |
 | `Chen_2023.pdf` | Chen X et al., Quantitative effects of sodium-glucose…, Expert review of clinical p… (2023) | pd | 4 | [10.1080/17512433.2023.2256224](https://doi.org/10.1080/17512433.2023.2256224) | [37669251](https://www.ncbi.nlm.nih.gov/pubmed/37669251) | metadata signals extractable PD data (Emax) |
 | `Francke_2015.pdf` | Francke S et al., In vitro metabolism of canagliflozin in…, Journal of clinical pharmac… (2015) | pgx | 8 | [10.1002/jcph.506](https://doi.org/10.1002/jcph.506) | [25827774](https://www.ncbi.nlm.nih.gov/pubmed/25827774) | metadata signals extractable PGX data (UGT1A9, PK/PD-context) |
 | `Mamidi_2017.pdf` | Mamidi RNVS et al., In vitro and physiologically-based phar…, British journal of clinical… (2017) | pgx | 7 | [10.1111/bcp.13186](https://doi.org/10.1111/bcp.13186) | [27862160](https://www.ncbi.nlm.nih.gov/pubmed/27862160) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Pattanawongsa_2015.pdf` | Pattanawongsa A et al., Inhibition of Human UDP-Glucuronosyltra…, Drug metabolism and disposi… (2015) | pgx | 7 | [10.1124/dmd.115.065870](https://doi.org/10.1124/dmd.115.065870) | [26180128](https://www.ncbi.nlm.nih.gov/pubmed/26180128) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 
-<sub>queue written 2026-10-04 22:23 UTC</sub>
+<sub>queue written 2026-12-06 23:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -114,6 +109,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Dunne_2015 | irrelevant | 0 | 0 | no_text gate: only 91 chars of text extracted (&lt; 400) |
 | PD | Dunne_2015 | not_relevant | 0 | 0 | The paper describes a statistical method for averaging PK/PD models and does not report specific pharmacodynamic data or numeric PD parameters for canagliflozin. |
 | PGx | Eden_2025 | not_relevant | 2 | 0 | The paper is a systematic review that mentions genetic polymorphism as a focus area but the provided text only reports effects of renal impairment and drug interactions, with no specific data or fitted effect sizes for gene variants. |
+| popPK | Goeyvaerts_2026_PAGE | relevant | 9 | 2 | The paper describes a population PK model for canagliflozin, but the specific parameter values are stated to be fixed to adult model estimates (referenced in citation [3]) and are not explicitly listed in the provided text. |
 | PGx | Golovina_2023 | not_relevant | 5 | 2 | The paper is a review that mentions a small Phase 1 study showing higher plasma levels of canagliflozin in UGT2B4*2 carriers, but it does not provide specific quantitative effect sizes or fitted parameters for canagliflozin. |
 | popPK | Hoeben_2016 | relevant | 10 | 0 | The paper describes a population PK model for canagliflozin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | PGx | Kaur_2021 | not_relevant | 2 | 1 | The text is an abstract of a review article that discusses pharmacogenomics in general terms but does not report specific quantitative pharmacogenomic effects on PK/PD parameters for canagliflozin. |
@@ -139,5 +135,5 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcanagliflozin%5D&body=Drug%3A%20canagliflozin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_canagliflozin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanagliflozin%5D&amp;body=Drug%3A%20canagliflozin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canagliflozin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 22:24 UTC</sub>

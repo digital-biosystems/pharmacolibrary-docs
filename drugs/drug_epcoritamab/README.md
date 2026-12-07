@@ -44,7 +44,7 @@ Epcoritamab is a monoclonal antibody used to treat diffuse large B-cell lymphoma
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:51 | 3:10 | 1/0/0 | 1/0/0 | 0/0/0 | 25,620/3,982 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 23:59 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 4,677/113 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -53,16 +53,6 @@ Epcoritamab is a monoclonal antibody used to treat diffuse large B-cell lymphoma
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Li_2025.pdf` | Li T et al., Population Pharmacokinetics of Epcorita…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-024-01464-2](https://doi.org/10.1007/s40262-024-01464-2) | [39708278](https://pubmed.ncbi.nlm.nih.gov/39708278) | The paper reports quantitative population PK parameters including apparent clearance, volume of distribution, and half-life for epcoritamab in humans. |
-
-<sub>queue written 2026-11-23 21:50 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -70,6 +60,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Li_2022 | relevant | 8 | 1 | The paper describes a population physiologically-based PK model for epcoritamab and references specific parameter values (CL, V, Q, etc.) in Tables S1 and S2, which are not included in the provided evidence. |
 | PGx | Li_2022 | not_relevant | 0 | 0 | The paper describes a population PK/PD model for epcoritamab dose selection but does not report the influence of specific gene variants or genotypes on PK/PD parameters. |
 | PGx | Li_2025 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics for epcoritamab, analyzing covariates such as age, weight, and organ function, but does not investigate any genetic variants or pharmacogenomic factors. |
+| popPK | Schiavone_2026_PAGE | irrelevant | 2 | 0 | The paper describes a modeling framework and mentions reproducing epcoritamab PK in cynomolgus monkeys but does not report specific numeric disposition parameters (CL, V, etc.) in the provided text. |
 
 
 </details>

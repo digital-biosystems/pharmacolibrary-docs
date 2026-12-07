@@ -43,7 +43,7 @@ Courlet P, Guidi M, Alves Saldanha S, Stader F, Traytel A, Cavassini M et al. Ph
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.182). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by kimi-k3.1-pro (partly confirmed, agreement 0.182), gpt-oss-120b (?, agreement 0.0). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Courlet P, Guidi M, Alves Saldanha S, Stader F, Traytel A, Cavassini M et al. Ph
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — rosuvastatin: CL 122 L·h−1, V1 144 L, V2 1.61e+03 L, Q 69 L·h−1, kabs 0.306 h−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q19: this record has none, the second reading 41; it also differs on 8 more fields. That field does not shape the model.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on parameter Q19: this record has none, the second reading 82; it also differs on 8 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,21 +89,22 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.182 (2/11 fields) | 9 |
+| `kimi-k3.1-pro` | partly confirmed | 0.182 (2/11 fields) | 9 |
+| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
 
 <details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q19]` |  | 41 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 122 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q30]` | 69 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q317]` | 0 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q33]` |  | 143 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q54]` |  | 5 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q63]` | 144 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q64]` | 1610 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q84]` |  | 48 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q19]` |  | 82 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q22]` | 122 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q30]` | 69 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q317]` | 0 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q63]` | 144 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q64]` | 1610 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q74]` |  | 164 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q88]` |  | 41 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q900]` |  | -3.88 | only_one_extracted |
 
 </details>
 

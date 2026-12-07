@@ -67,7 +67,7 @@ Cefazolin is a first-generation cephalosporin antibiotic used to treat bacterial
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:57 | 6:20 | 4/4/0 | 2/0/0 | 0/0/0 | 316,058/15,415 | einfracz / qwen3.8-27b | 9 | 1/7 | 9/0 | 0 |
+| 2026-12-07 02:06 | 0:00 | 4/4/0 | 2/0/0 | 0/0/0 | 2,049/74 | einfracz / qwen3.8-27b | 9 | 1/7 | 9/0 | 0 |
 
 ## Coverage
 
@@ -76,30 +76,19 @@ Cefazolin is a first-generation cephalosporin antibiotic used to treat bacterial
 - **records:** 8  ·  extracted 0  ·  needs review 4  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Liu_2024.pdf` | Liu S et al., Morphomics-informed population pharmaco…, Pharmacotherapy (2024) | popPK | 10 | [10.1002/phar.2878](https://doi.org/10.1002/phar.2878) | [37728152](https://pubmed.ncbi.nlm.nih.gov/37728152) | The paper is a relevant population PK study for cefazolin in humans, but specific quantitative parameter estimates (CL, V) are not listed in the provided abstract evidence. |
-| `Ryan_2022.pdf` | Ryan RL et al., Plasma and Interstitial Fluid Pharmacok…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/aac.00419-22](https://doi.org/10.1128/aac.00419-22) | [35762797](https://pubmed.ncbi.nlm.nih.gov/35762797) | The study reports quantitative PK parameters (clearance, volume of distribution) for cefazolin in a population of bariatric surgery patients. |
-| `Scala-Bertola_2025.pdf` | Scala-Bertola J et al., Population pharmacokinetics of cefazoli…, Biomedicine & pharmacothera… (2025) | popPK | 10 | [10.1016/j.biopha.2025.118150](https://doi.org/10.1016/j.biopha.2025.118150) | [40393279](https://pubmed.ncbi.nlm.nih.gov/40393279) | The paper describes a population pharmacokinetic model of cefazolin with numeric median concentrations, but specific model parameter estimates (CL, V, Q) are not listed in the provided evidence. |
-| `Pelligand_2024.pdf` | Pelligand L et al., Population pharmacokinetic meta-analysi…, Veterinary journal (London,… (2024) | popPK | 8 | [10.1016/j.tvjl.2024.106136](https://doi.org/10.1016/j.tvjl.2024.106136) | [38759725](https://pubmed.ncbi.nlm.nih.gov/38759725) | The study is a population PK analysis of cefazolin in dogs, but the specific numeric PK parameter values (CL, V) are not listed in the provided text, only dosing intervals and timing are reported. |
-
-<sub>queue written 2026-10-07 10:52 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abdul-Mutakabbir_2020 | irrelevant | 2 | 4 | Cefazolin is used as a comparator/co-administered agent in an in vitro PK/PD model, not as the primary subject for population PK parameter estimation, although simulated human PK values are provided. |
 | popPK | Ahmed_2024 | irrelevant | 2 | 2 | The study focuses on in vitro protein binding and antibacterial growth inhibition rather than reporting quantitative pharmacokinetic disposition parameters (CL, V, etc.). |
+| popPK | Annane_2025_PAGE | irrelevant | 3 | 2 | This is a review article that reports aggregated ranges for cephalosporins (including cefazolin) rather than specific quantitative population-PK parameter estimates for cefazolin as a standalone subject. |
 | popPK | Bahnasawy_2025 | irrelevant | 0 | 0 | The study is an in vitro PK/PD modeling analysis of bacterial killing dynamics and protein binding, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | popPK | Dallmann_2019 | irrelevant | 2 | 1 | This is a review article that only qualitatively cites cefazolin PK parameters from other studies without providing original quantitative data or model values. |
 | popPK | Del_2024 | irrelevant | 2 | 0 | The study focuses on cephalothin as the subject drug in dogs, and cefazolin is only mentioned as a related class drug without providing specific quantitative PK parameters for cefazolin. |
 | popPK | Liu_2024 | relevant | 10 | 2 | The paper is a relevant population PK study for cefazolin in humans, but specific quantitative parameter estimates (CL, V) are not listed in the provided abstract evidence. |
 | popPK | Mancheño-Losa_2025 | irrelevant | 0 | 0 | The study is an in-vitro PK/PD biofilm efficacy trial where cefazolin serves only as a comparator antibiotic, and the paper does not report population pharmacokinetic parameters (CL, V, etc.) for cefazolin. |
+| popPK | MannaSemereGebreyesus_2022_WCoP | relevant | 10 | 4 | The study reports a compartmental PK model for cefazolin and provides specific numeric estimates for clearance and volume for a typical patient, though the full parameter table is not included in the evidence. |
 | popPK | Moine_2013 | irrelevant | 3 | 0 | This is a pharmacodynamic simulation study that cites literature for PK parameters, but no specific numeric PK values for cefazolin are provided in the text. |
 | popPK | Pelligand_2024 | relevant | 8 | 2 | The study is a population PK analysis of cefazolin in dogs, but the specific numeric PK parameter values (CL, V) are not listed in the provided text, only dosing intervals and timing are reported. |
 | popPK | Scala-Bertola_2025 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model of cefazolin with numeric median concentrations, but specific model parameter estimates (CL, V, Q) are not listed in the provided evidence. |
@@ -111,5 +100,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefazolin%5D&body=Drug%3A%20cefazolin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefazolin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefazolin%5D&amp;body=Drug%3A%20cefazolin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefazolin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:52 UTC</sub>

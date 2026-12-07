@@ -76,7 +76,7 @@ Sorafenib is a protein kinase inhibitor used to treat hepatocellular carcinoma, 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:19 | 0:06 | 8/2/0 | 4/4/0 | 0/0/0 | 3,809/214 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
+| 2026-12-07 03:20 | 0:02 | 8/2/0 | 4/4/0 | 0/0/0 | 3,535/35 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
 
 ## Coverage
 
@@ -109,6 +109,7 @@ Sorafenib is a protein kinase inhibitor used to treat hepatocellular carcinoma, 
 | PGx | Solms_2017 | not_relevant | 0 | 0 | The study focuses on the exposure-response relationship of regorafenib and does not report any gene variant/genotype/phenotype affecting PK or PD parameters. |
 | popPK | Theerawatanasirikul_2024 | irrelevant | 0 | 0 | The study investigates the antiviral mechanism and protein interactions of sorafenib in BHK-21 cells, reporting no pharmacokinetic parameters (CL, V, ka, etc.). |
 | PGx | Theerawatanasirikul_2024 | not_relevant | 0 | 0 | The paper investigates the antiviral activity of sorafenib against Foot-and-Mouth Disease Virus (FMDV), not the effect of genetic variants on sorafenib's pharmacokinetics or pharmacodynamics. |
+| PGx | Tosca_2026_PAGE | not_relevant | 0 | 0 | The paper does not report a pharmacogenomic effect on a PK or PD parameter for sorafenib; the genetic covariates mentioned (BRAF, ESR1) were for other drugs (Encorafenib, Imlunestrant). |
 | popPK | Vogel_2021 | irrelevant | 0 | 0 | The study focuses on patient-reported quality of life outcomes in a clinical trial comparing lenvatinib and sorafenib, with no pharmacokinetic parameters reported. |
 | PGx | Vogel_2021 | not_relevant | 0 | 0 | The study evaluates patient-reported outcomes (HRQOL) comparing lenvatinib and sorafenib and contains no pharmacogenomic analysis or reporting of genetic effects on PK/PD. |
 | popPK | Wang_2021 | irrelevant | 3 | 0 | The study focuses on warfarin PK/PD and DDI with sorafenib; sorafenib is the perpetrator drug, and while a PBPK model for sorafenib was fitted, no quantitative sorafenib PK parameters (CL, V, etc.) are reported in the evidence, only DDI predictions for warfarin. |

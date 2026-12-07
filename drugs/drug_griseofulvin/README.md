@@ -32,7 +32,7 @@ Griseofulvin is an antifungal antibiotic used to treat dermatophytoses, includin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:21 | 1:29 | 0/1/0 | 0/0/0 | 0/0/0 | 22,424/2,319 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 02:25 | 0:00 | 0/1/0 | 0/0/0 | 0/0/0 | 1,793/95 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -41,23 +41,13 @@ Griseofulvin is an antifungal antibiotic used to treat dermatophytoses, includin
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Bates_1975.pdf` | Bates TR et al., Apparent absorption kinetics of microni…, Journal of pharmaceutical s… (1975) | popPK | 9 | [10.1002/jps.2600640910](https://doi.org/10.1002/jps.2600640910) | [1185560](https://pubmed.ncbi.nlm.nih.gov/1185560) | The study reports quantitative PK parameters (one-compartment model, zero-order absorption) for griseofulvin in rats, but no specific numeric values (CL, V, ka, etc.) are present in the provided evidence. |
-| `Schäfer-Korting_1987.pdf` | Schäfer-Korting M, Pharmacokinetics of griseofulvin in blo…, Drug metabolism and disposi… (1987) | popPK | 9 |  | [2886314](https://pubmed.ncbi.nlm.nih.gov/2886314) | The study reports quantitative PK parameters (half-lives, Cmax) for griseofulvin in rats, though specific clearance and volume values are not explicitly listed in the text. |
-
-<sub>queue written 2026-10-07 13:20 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Bailly_2026 | irrelevant | 0 | 0 | The paper is a review of antifungal mechanisms of action in plants and does not report pharmacokinetic parameters for griseofulvin. |
 | popPK | Bates_1975 | relevant | 9 | 0 | The study reports quantitative PK parameters (one-compartment model, zero-order absorption) for griseofulvin in rats, but no specific numeric values (CL, V, ka, etc.) are present in the provided evidence. |
+| popPK | Fraczkiewicz_2025_PAGE | irrelevant | 1 | 0 | Griseofulvin is only one of several comedications used to test a PBPK gastric emptying model, and no specific quantitative disposition parameters (CL, V, ka, etc.) for griseofulvin are reported in the evidence, only a qualitative description of a ~20% effect. |
 | popPK | Ríos-Santamarina_1998 | irrelevant | 0 | 0 | The paper reports in vitro bronchodilator activity (relaxation percentages) of griseofulvin, not pharmacokinetic parameters. |
 | popPK | Sato_1995 | irrelevant | 0 | 0 | The provided evidence contains only software metadata and no scientific content regarding griseofulvin pharmacokinetics. |
 | popPK | Wang_2010 | irrelevant | 0 | 0 | The paper is a natural product isolation and identification study reporting antifungal activity (EC50) of griseofulvin, not a pharmacokinetic study. |

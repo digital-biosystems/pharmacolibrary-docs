@@ -42,7 +42,7 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.125). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Cirincione B, Edwards J, Mager DE. Population Pharmacokinetics of an Extended-Re
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Cirincione_2017_2) cannot stand in for this paper's evidence. A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — exenatide: kabs 77.9 1/day, Fab 83 %, CL 5.06 l h−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q1: this record has 567, the second reading none; it also differs on 6 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl_egfr: this record has none, the second reading 0.838; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,24 +89,31 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.125 (1/8 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.222 (4/18 fields) | 14 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q1]` | 567 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q22]` | 110 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q306]` | 0.722 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q338]` | 0.0872 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q60]` |  | 2.4 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q61]` | 7.03 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q66]` | 0.037 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl_egfr]` |  | 0.838 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cld]` |  | 89.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clint]` |  | 110 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f1].value` | 83 | 1.18 | mismatch |
+| `gpt-oss-120b` | `parameters[fret(mdstudy)]` |  | 15.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fret(single-dose study)]` |  | 8.86 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka].value` | 77.9 | 3.85 | mismatch |
+| `gpt-oss-120b` | `parameters[km]` |  | 567 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ktr1]` |  | 0.105 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[linear clearance]` | 5.06 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[n2]` |  | 26.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vcint]` |  | 7.03 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vmax]` |  | 0.0372 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vp]` |  | 7.04 | only_one_extracted |
 
 </details>
 

@@ -49,7 +49,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:14 | 1:08 | 0/0/0 | 0/2/0 | 0/0/1 | 10,472/661 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 03:25 | 0:01 | 0/0/0 | 0/2/0 | 0/0/1 | 4,726/109 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -60,26 +60,27 @@ _not available_
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ly_2021.pdf` | Ly N et al., Pharmacokinetic and Pharmacodynamic Mod…, Journal of clinical pharmac… (2021) | popPK | 10 | [10.1002/jcph.1803](https://doi.org/10.1002/jcph.1803) | [33368307](https://pubmed.ncbi.nlm.nih.gov/33368307) | The paper describes a population PK model for tezepelumab in humans, but the specific numeric parameter estimates (CL, V, Q, ka) are not present in the provided evidence text. |
-| `Zheng_2024.pdf` | Zheng Y et al., Population Pharmacokinetic Modeling and…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.2433](https://doi.org/10.1002/jcph.2433) | [38632826](https://pubmed.ncbi.nlm.nih.gov/38632826) | The study reports a population PK model for tezepelumab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
+| `Paparsenos_2025_PAGE.pdf` | Caterina Paparsenos et al., Population Pharmacokinetic and Exposure…, PAGE (2025) | popPK | 8 |  |  | The study describes a population PK model for tezepelumab in humans, but the specific numeric parameter values (e.g., CL, V) are not listed in the text, only qualitative descriptions and exposure-response outcomes are provided. |
 
-<sub>queue written 2026-10-07 22:13 UTC</sub>
+<sub>queue written 2026-12-07 03:25 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Cendrós_2026_PAGE | relevant | 10 | 1 | The paper describes a population PK model for tezepelumab but does not provide the specific numeric parameter values (CL, V, Q, etc.) in the text, only stating that estimates changed by &lt;10%. |
 | PGx | Fukahori_2026 | not_relevant | 5 | 0 | The paper is a study protocol for a pharmacogenetic trial that proposes testing the influence of the PAI-1 polymorphism on the efficacy of tezepelumab (primary and secondary endpoints like AAER, FEV1), but it does not report the results, data, or fitted effect sizes from the study. |
 | popPK | Ly_2021 | relevant | 10 | 3 | The paper describes a population PK model for tezepelumab in humans, but the specific numeric parameter estimates (CL, V, Q, ka) are not present in the provided evidence text. |
+| popPK | Paparsenos_2025_PAGE | relevant | 8 | 2 | The study describes a population PK model for tezepelumab in humans, but the specific numeric parameter values (e.g., CL, V) are not listed in the text, only qualitative descriptions and exposure-response outcomes are provided. |
 | popPK | Zheng_2024 | relevant | 10 | 0 | The study reports a population PK model for tezepelumab, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btezepelumab%5D&body=Drug%3A%20tezepelumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tezepelumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btezepelumab%5D&amp;body=Drug%3A%20tezepelumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tezepelumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

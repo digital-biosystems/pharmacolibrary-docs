@@ -66,7 +66,7 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:48 | 4:27 | 4/5/0 | 7/0/0 | 0/0/0 | 229,851/17,763 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
+| 2026-12-07 00:52 | 0:01 | 4/5/0 | 7/0/0 | 0/0/0 | 1,466/89 | einfracz / qwen3.8-27b | 13 | 3/10 | 12/1 | 0 |
 
 ## Coverage
 
@@ -77,24 +77,17 @@ Sumatriptan is a triptan medication that works as a serotonin receptor agonist t
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Christensen_2003.pdf` | Christensen ML et al., Pharmacokinetics of sumatriptan nasal s…, Journal of clinical pharmac… (2003) | popPK | 10 |  | [12856385](https://pubmed.ncbi.nlm.nih.gov/12856385) | The evidence explicitly reports quantitative non-compartmental and population pharmacokinetic parameters for sumatriptan in human adolescents. |
-| `Christensen_2004.pdf` | Christensen ML et al., Pharmacokinetics of sumatriptan nasal s…, Journal of clinical pharmac… (2004) | popPK | 10 | [10.1177/0091270004263467](https://doi.org/10.1177/0091270004263467) | [15051742](https://pubmed.ncbi.nlm.nih.gov/15051742) | The evidence contains explicit quantitative PK parameters for sumatriptan in children, including clearance, volume of distribution, half-life, and population model variability. |
-| `Cosson_1999.pdf` | Cosson VF et al., Mixed effect modeling of sumatriptan ph…, Journal of pharmacokinetics… (1999) | popPK | 10 | [10.1023/a:1020601906027](https://doi.org/10.1023/a:1020601906027) | [10567953](https://pubmed.ncbi.nlm.nih.gov/10567953) | The paper reports quantitative population PK parameters (CL, Vss) for sumatriptan in humans, with values explicitly stated in the abstract text. |
-| `Fox_2010.pdf` | Fox AW, Subcutaneous sumatriptan pharmacokineti…, Headache (2010) | popPK | 8 | [10.1111/j.1526-4610.2009.01568.x](https://doi.org/10.1111/j.1526-4610.2009.01568.x) | [19925626](https://pubmed.ncbi.nlm.nih.gov/19925626) | The paper describes a compartmental pharmacokinetic model of subcutaneous sumatriptan in humans and provides quantitative parameters such as AUC, specific plasma concentrations, and time points in the text. |
-| `Fullerton_1999.pdf` | Fullerton T et al., The pharmacodynamics of sumatriptan in…, Journal of clinical pharmac… (1999) | popPK | 8 | [10.1177/00912709922007525](https://doi.org/10.1177/00912709922007525) | [9987697](https://pubmed.ncbi.nlm.nih.gov/9987697) | The study fits a two-compartment PK model for sumatriptan, but the evidence text only provides fit statistics (r-squared) and qualitative descriptions, with no explicit numeric values for CL, V, or ka provided in the excerpt. |
-| `Maas_2006.pdf` | Maas HJ et al., Prediction of headache response in migr…, Cephalalgia : an internatio… (2006) | popPK | 8 | [10.1111/j.1468-2982.2005.01050.x](https://doi.org/10.1111/j.1468-2982.2005.01050.x) | [16556242](https://pubmed.ncbi.nlm.nih.gov/16556242) | The study utilizes population pharmacokinetics for sumatriptan in humans, but the provided evidence only lists the potency (EC50) and disease model parameters, without reporting specific numeric values for CL, V, ka, or t1/2. |
-| `Maas_2008.pdf` | Maas HJ et al., Relevance of absorption rate and lag ti…, Clinical pharmacokinetics (2008) | popPK | 8 | [10.2165/00003088-200847020-00007](https://doi.org/10.2165/00003088-200847020-00007) | [18193920](https://pubmed.ncbi.nlm.nih.gov/18193920) | The paper describes a population PK model and simulation study for sumatriptan, but specific quantitative disposition parameter values (CL, V, ka, etc.) are not provided in the text, only a lag time reference. |
 | `Gilibili_2026.pdf` | Gilibili RR et al., Investigating organic cation transporte…, Drug metabolism and disposi… (2026) | pgx | 8 | [10.1016/j.dmd.2025.100220](https://doi.org/10.1016/j.dmd.2025.100220) | [41529637](https://www.ncbi.nlm.nih.gov/pubmed/41529637) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Kashihara_2017.pdf` | Kashihara Y et al., Small-Dosing Clinical Study: Pharmacoki…, Journal of pharmaceutical s… (2017) | pgx | 8 | [10.1016/j.xphs.2017.03.010](https://doi.org/10.1016/j.xphs.2017.03.010) | [28322941](https://www.ncbi.nlm.nih.gov/pubmed/28322941) | metadata signals extractable PGX data (ABCG2, PK/PD-context) |
 | `Morse_2020.pdf` | Morse BL et al., Pharmacokinetics of Organic Cation Tran…, Drug metabolism and disposi… (2020) | pgx | 8 | [10.1124/dmd.119.088781](https://doi.org/10.1124/dmd.119.088781) | [31771949](https://www.ncbi.nlm.nih.gov/pubmed/31771949) | metadata signals extractable PGX data (SLC22A1, PK/PD-context) |
 | `Varma_2023.pdf` | Varma MVS, Genetic variation in organic cation tra…, Expert opinion on drug meta… (2023) | pgx | 8 | [10.1080/17425255.2023.2202813](https://doi.org/10.1080/17425255.2023.2202813) | [37070463](https://www.ncbi.nlm.nih.gov/pubmed/37070463) | metadata signals extractable PGX data (SLC47A1, PK/PD-context) |
 | `Moore_2002.pdf` | Moore KH et al., The pharmacokinetics of sumatriptan whe…, Clinical therapeutics (2002) | pgx | 7 | [10.1016/s0149-2918(02)85134-7](https://doi.org/10.1016/s0149-2918(02)85134-7) | [12017403](https://www.ncbi.nlm.nih.gov/pubmed/12017403) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 15:44 UTC</sub>
+<sub>queue written 2026-12-07 00:52 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,6 +115,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | McConnachie_2023 | irrelevant | 0 | 0 | The study is an in vitro receptor pharmacology/binding study of dihydroergotamine (DHE) with sumatriptan used only as a comparator for receptor activity, reporting no pharmacokinetic disposition parameters (CL, V, ka, etc.) for sumatriptan. |
 | PD | McConnachie_2023 | not_relevant | 0 | 0 | The paper focuses on the receptor pharmacology of dihydroergotamine (DHE) and only provides a single qualitative screening point for sumatriptan (10 μM) without any dose-response curve or numeric PD parameters. |
 | PGx | Mehrotra_2007 | not_relevant | 4 | 2 | The study investigates the association between 5-HT1B receptor variants and clinical response (binary outcomes like 'good response' vs 'no response'), but it reports a negative finding (no major determinants) and does not quantify specific PK/PD parameters or provide fitted effect sizes. |
+| popPK | Miles_2026_PAGE | irrelevant | 3 | 2 | The paper describes a PBPK modeling framework but does not report specific numeric PK parameter values (CL, V, ka) for sumatriptan in the text; it states systemic parameters were estimated from IV data and oral parameters adopted from published analyses, which are not provided here. |
 | PGx | Moore_2002 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction with clarithromycin, not a pharmacogenomic effect of a gene variant on sumatriptan pharmacokinetics. |
 | PGx | Morse_2020 | not_relevant | 0 | 0 | The study focuses on animal models (mice) and in vitro hepatocytes, and while it references human pharmacogenetics, it does not report specific pharmacokinetic data or effect sizes for humans. |
 | PGx | Morse_2021 | not_relevant | 5 | 2 | The paper reports PK changes in Oct1 knockout rodents (animal model), not in human subjects based on genetic variants. |

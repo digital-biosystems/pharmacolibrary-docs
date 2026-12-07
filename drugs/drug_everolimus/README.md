@@ -63,7 +63,7 @@ Everolimus is an immunosuppressant and mTOR inhibitor used to treat various canc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:05 | 0:04 | 9/2/0 | 0/0/0 | 0/0/0 | 4,125/168 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 00:04 | 0:02 | 9/2/0 | 0/0/0 | 0/0/0 | 4,580/96 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -96,6 +96,7 @@ Everolimus is an immunosuppressant and mTOR inhibitor used to treat various canc
 | PGx | Schmucki_2024 | not_relevant | 0 | 0 | The paper reports clinical outcomes (eGFR changes) associated with mTOR inhibitor use but does not investigate gene variants or genotypes affecting pharmacokinetics or pharmacodynamics. |
 | popPK | Shihab_2014 | irrelevant | 2 | 0 | The paper is a review that discusses general pharmacokinetic concepts and therapeutic windows but does not provide specific quantitative disposition parameters (such as clearance, volume, or half-life values) for everolimus. |
 | PGx | Shihab_2014 | not_relevant | 0 | 0 | The paper is a review focusing on pharmacokinetic interactions between mTOR inhibitors and tacrolimus, and does not report pharmacogenomic effects (gene variants) on everolimus PK/PD. |
+| PGx | Tosca_2026_PAGE | not_relevant | 0 | 0 | The paper describes a PK/PD translational model but does not analyze the impact of patient genotypes or pharmacogenomic variants on PK/PD parameters for everolimus. |
 
 
 </details>

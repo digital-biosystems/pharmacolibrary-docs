@@ -21,7 +21,7 @@ Ruxolitinib is a Janus kinase inhibitor used to treat conditions such as myelofi
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ruxolitinib | parent | 306.365 | C17H18N6 | DrugBank | [25126798](https://pubchem.ncbi.nlm.nih.gov/compound/25126798) | Tachet_2026 |
+| ruxolitinib | parent | 306.365 | C17H18N6 | DrugBank | [25126798](https://pubchem.ncbi.nlm.nih.gov/compound/25126798) | Tachet_2025_PAGE, Tachet_2026 |
 
 ## Start here
 
@@ -36,6 +36,7 @@ Ruxolitinib is a Janus kinase inhibitor used to treat conditions such as myelofi
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Polepally_2026_reference](drugs/drug_ruxolitinib/Ruxolitinib_Polepally2026_reference.md) | ▶ model + simulator | 2-compartment, oral | 6 | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hurwitz_2021_reference](drugs/drug_ruxolitinib/Ruxolitinib_Hurwitz2021_reference.md) | — | 1-compartment (no model) | 0 | Hurwitz SJ et al., Pharmacokinetics of Ruxolitinib in HIV…, Journal of clinical pharmac… (2021) | [10.1002/jcph.1930](https://doi.org/10.1002/jcph.1930) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Isberner_2021_reference](drugs/drug_ruxolitinib/Ruxolitinib_Isberner2021_reference.md) | — | 1-compartment (no model) | 0 | Isberner N et al., Ruxolitinib exposure in patients with a…, Cancer chemotherapy and pha… (2021) | [10.1007/s00280-021-04351-w](https://doi.org/10.1007/s00280-021-04351-w) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Tachet_2025_PAGE_reference](drugs/drug_ruxolitinib/Ruxolitinib_Tachet2025_reference.md) | — | 1-compartment (no model) | 6 | Jérémie Tachet et al., Optimizing ruxolitinib therapy using a…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Tachet_2026_reference](drugs/drug_ruxolitinib/Ruxolitinib_Tachet2026_reference.md) | — | 1-compartment (no model) | 4 | Tachet J et al., Ruxolitinib Pharmacokinetics and Exposu…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70367](https://doi.org/10.1002/cpt.70367) |
 
 ## Pharmacodynamics (PD)
@@ -44,6 +45,7 @@ Ruxolitinib is a Janus kinase inhibitor used to treat conditions such as myelofi
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Polepally_2026_PLT](drugs/drug_ruxolitinib/pd_Polepally_2026_PLT.md) | platelet count ← ruxolitinib · indirect response — drug inhibits the loss of platelet count | model (no simulator) | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Polepally_2026_SV](drugs/drug_ruxolitinib/pd_Polepally_2026_SV.md) | spleen volume ← ruxolitinib · indirect response — drug inhibits the production of spleen volume | model (no simulator) | Polepally AR et al., Semi-Mechanistic PK/PD Modeling of Plat…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70260](https://doi.org/10.1002/psp4.70260) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Tachet_2025_PAGE_AE](drugs/drug_ruxolitinib/pd_Tachet_2025_PAGE_AE.md) | adverse events (AEs) ← ruxolitinib · categorical (graded) response model | — | Jérémie Tachet et al., Optimizing ruxolitinib therapy using a…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,13 +59,13 @@ Ruxolitinib is a Janus kinase inhibitor used to treat conditions such as myelofi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:57 | 5:27 | 1/3/0 | 2/0/0 | 0/0/0 | 257,583/19,693 | einfracz / qwen3.8-27b | 9 | 3/6 | 7/2 | 0 |
+| 2026-12-07 03:18 | 2:57 | 1/4/0 | 3/0/0 | 0/0/0 | 27,969/7,342 | einfracz / qwen3.8-27b | 9 | 3/6 | 7/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 16 matched, 15 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -72,9 +74,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hurwitz_2021.pdf` | Hurwitz SJ et al., Pharmacokinetics of Ruxolitinib in HIV…, Journal of clinical pharmac… (2021) | popPK | 10 | [10.1002/jcph.1930](https://doi.org/10.1002/jcph.1930) | [34169526](https://pubmed.ncbi.nlm.nih.gov/34169526) | The paper reports a population PK model for ruxolitinib in humans with specific quantitative parameters, including apparent oral clearance values (12.9 and 22.5 L/hr). |
+| `Tachet_2025_PAGE.pdf` | Jérémie Tachet et al., Optimizing ruxolitinib therapy using a…, PAGE (2025) | popPK | 10 |  |  | The text explicitly reports quantitative population PK parameters for ruxolitinib, including clearance (14.5 L/h), volume (78 L), and absorption rate (4.25 h⁻¹). |
 
-<sub>queue written 2026-10-07 07:52 UTC</sub>
+<sub>queue written 2026-12-07 03:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,12 +89,14 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Deshpande_2012 | irrelevant | 0 | 0 | The paper is an in vitro mechanistic study on JAK2 mutations conferring resistance to ruxolitinib and reports EC50 values in cell lines, not pharmacokinetic disposition parameters (CL, V, t1/2). |
 | popPK | Febvre-James_2018 | irrelevant | 0 | 0 | The study is in-vitro mechanistic research investigating the effect of ruxolitinib on gene expression, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Li_2023 | irrelevant | 0 | 0 | no_text gate: only 155 chars of text extracted (&lt; 400) |
+| popPK | Sinclair_2025_PAGE | relevant | 9 | 0 | The paper describes a PK/PD modeling strategy for ruxolitinib in pediatric GvHD, but no quantitative parameter values are reported in the text. |
 | popPK | Tachet_2025 | irrelevant | 0 | 0 | This is a protocol for a prospective observational study that describes the methodology for future pharmacokinetic modeling but does not report any original quantitative PK parameter values for ruxolitinib. |
 | popPK | Waitman_2024 | irrelevant | 0 | 0 | The study focuses on the synthesis and in vitro/in silico activity of hybrid kinase-HDAC inhibitors, using ruxolitinib only as a pharmacophore reference, and does not report ruxolitinib's PK parameters. |
+| popPK | Wojciechowski_2026_PAGE | irrelevant | 2 | 0 | The study describes a dose-concentration relationship for topical ruxolitinib cream and does not report standard compartmental PK parameters (CL, V, t1/2) or provide readable numeric values for these parameters in the text. |
 
 
 </details>
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bruxolitinib%5D&amp;body=Drug%3A%20ruxolitinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ruxolitinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:53 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:15 UTC</sub>

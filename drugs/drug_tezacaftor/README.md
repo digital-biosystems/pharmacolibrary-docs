@@ -69,7 +69,7 @@ Tezacaftor is a respiratory system medication prescribed to treat cystic fibrosi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:30 | 18:44 | 2/1/0 | 1/0/0 | 0/0/2 | 801,594/44,578 | einfracz / qwen3.8-27b | 39 | 5/31 | 39/0 | 0 |
+| 2026-12-07 00:58 | 0:00 | 2/1/0 | 1/0/0 | 0/0/2 | 1,886/80 | einfracz / qwen3.8-27b | 39 | 5/31 | 39/0 | 0 |
 
 ## Coverage
 
@@ -77,20 +77,6 @@ Tezacaftor is a respiratory system medication prescribed to treat cystic fibrosi
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Guimbellot_2025.pdf` | Guimbellot JS et al., Elexacaftor-tezacaftor-ivacaftor pharma…, Journal of cystic fibrosis… (2025) | popPK | 10 | [10.1016/j.jcf.2025.03.010](https://doi.org/10.1016/j.jcf.2025.03.010) | [40121139](https://pubmed.ncbi.nlm.nih.gov/40121139) | The study reports pharmacokinetic parameters for tezacaftor in humans, but the specific numeric values are not present in the provided evidence. |
-| `Kunzelmann_2026.pdf` | Kunzelmann AK et al., Real-world population pharmacokinetic m…, Journal of cystic fibrosis… (2026) | popPK | 10 | [10.1016/j.jcf.2026.07.1984](https://doi.org/10.1016/j.jcf.2026.07.1984) | [42532735](https://pubmed.ncbi.nlm.nih.gov/42532735) | The paper describes a population PK model for tezacaftor, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Magnas_2025.pdf` | Magnas P et al., Population Pharmacokinetics of Elexacaf…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-025-01516-1](https://doi.org/10.1007/s40262-025-01516-1) | [40405059](https://pubmed.ncbi.nlm.nih.gov/40405059) | Study describes a population PK model for tezacaftor in humans and reports the range of AUC0-24h values (38.0-207.7 mg⋅h/L) in the evidence. |
-| `Vonk_2025.pdf` | Vonk SEM et al., Real-world pharmacokinetics of elexacaf…, Journal of cystic fibrosis… (2025) | popPK | 10 | [10.1016/j.jcf.2025.03.008](https://doi.org/10.1016/j.jcf.2025.03.008) | [40089408](https://pubmed.ncbi.nlm.nih.gov/40089408) | The paper describes a population PK study for tezacaftor (as part of ETI) in humans, but the specific numeric parameter values are not present in the provided abstract evidence. |
-| `Hong_2023.pdf` | Hong E et al., Safety of elexacaftor/tezacaftor/ivacaf…, Pharmacotherapy (2023) | popPK | 7 | [10.1002/phar.2786](https://doi.org/10.1002/phar.2786) | [36866442](https://pubmed.ncbi.nlm.nih.gov/36866442) | The paper describes PBPK models for tezacaftor which contain quantitative disposition parameters, but specific numeric values are not present in the provided text. |
-
-<sub>queue written 2026-10-07 18:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,6 +121,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kogias_2026 | not_relevant | 5 | 2 | The paper reports a difference in clinical response (PD) between CFTR genotype groups (F/F vs non-F), but provides no fitted quantitative effect size or parameter linking the specific variant to the magnitude of the response. |
 | popPK | Kunzelmann_2026 | relevant | 10 | 0 | The paper describes a population PK model for tezacaftor, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | popPK | Lonabaugh_2024 | irrelevant | 0 | 0 | The study reports on the impact of elexacaftor-tezacaftor-ivacaftor on cholesterol levels and does not contain any pharmacokinetic parameters for tezacaftor. |
+| popPK | Magnas_2026_PAGE | relevant | 4 | 3 | The study presents a PBPK model for tezacaftor in pregnancy, but the extracted evidence only contains summary exposure metrics (percent decrease, AUC ratios) rather than explicit standard disposition parameters (CL, V, Q, ka). |
 | popPK | Mainz_2022 | irrelevant | 0 | 0 | The paper is a clinical study on gastrointestinal symptom scores in cystic fibrosis patients and does not report any pharmacokinetic parameters for tezacaftor. |
 | PGx | Mall_2022 | not_relevant | 0 | 0 | The paper reports a clinical efficacy and safety trial in a specific CFTR genotype subgroup but does not contain pharmacokinetic or pharmacodynamic data linking specific gene variants to drug exposure or response parameters. |
 | PGx | Mall_2025 | not_relevant | 0 | 0 | The paper evaluates clinical efficacy and safety in a pediatric population but does not report a pharmacokinetic or pharmacodynamic effect specifically caused by a gene variant or genotype. |

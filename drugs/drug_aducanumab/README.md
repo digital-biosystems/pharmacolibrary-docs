@@ -25,6 +25,7 @@ Aducanumab is a monoclonal antibody anti-dementia drug indicated for Alzheimer's
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kandadi_2022_SUVR](drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md) | composite SUVR ← aducanumab · indirect response — drug stimulates the loss of composite SUVR | — | Kandadi Muralidharan K et al., Population pharmacokinetics and standar…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12728](https://doi.org/10.1002/psp4.12728) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanMaanen_2025_PAGE_SUVR_Centiloid](drugs/drug_aducanumab/pd_VanMaanen_2025_PAGE_SUVR_Centiloid.md) | amyloid plaque ← aducanumab · indirect response — drug stimulates the loss of amyloid plaque | — | Eline Van Maanen et al., Joint Exposure-Response Analysis of PET…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_2025_CL](drugs/drug_aducanumab/pd_van_2025_CL.md) | amyloid plaque burden ← aducanumab · indirect response — drug stimulates the production of amyloid plaque burden | — | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Muralidharan_2022_ARIA_E](drugs/drug_aducanumab/pd_Muralidharan_2022_ARIA_E.md) | first incidence of ARIA-E ← aducanumab · time-to-event model | — | Muralidharan KK et al., A Time-to-Event Exposure-Response Model…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2047](https://doi.org/10.1002/jcph.2047) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Muralidharan_2022_ARIA_E_2](drugs/drug_aducanumab/pd_Muralidharan_2022_ARIA_E_2.md) | time to ARIA-E resolution ← aducanumab · time-to-event model | — | Muralidharan KK et al., A Time-to-Event Exposure-Response Model…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2047](https://doi.org/10.1002/jcph.2047) |
@@ -41,7 +42,7 @@ Aducanumab is a monoclonal antibody anti-dementia drug indicated for Alzheimer's
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:17 | 1:52 | 0/2/0 | 4/0/0 | 0/0/0 | 47,221/9,817 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 01:48 | 0:09 | 0/2/0 | 5/0/0 | 0/0/0 | 6,938/1,732 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 

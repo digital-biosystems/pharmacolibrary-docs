@@ -71,7 +71,7 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:04 | 2:49 | 3/3/0 | 8/0/0 | 0/0/0 | 221,103/12,808 | einfracz / qwen3.8-27b | 16 | 11/5 | 8/0 | 0 |
+| 2026-12-07 02:36 | 0:01 | 3/3/0 | 8/0/0 | 0/0/0 | 4,075/76 | einfracz / qwen3.8-27b | 16 | 11/5 | 8/0 | 0 |
 
 ## Coverage
 
@@ -80,20 +80,6 @@ Lamotrigine is a phenyltriazine anticonvulsant prescribed for epilepsy and bipol
 - **records:** 6  ·  extracted 0  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Castel-Branco_2005.pdf` | Castel-Branco MM et al., Lamotrigine pharmacokinetic/pharmacodyn…, Fundamental & clinical phar… (2005) | popPK | 10 | [10.1111/j.1472-8206.2005.00380.x](https://doi.org/10.1111/j.1472-8206.2005.00380.x) | [16313279](https://pubmed.ncbi.nlm.nih.gov/16313279) | The study reports quantitative PK parameters (Vd, kabs, kel) for lamotrigine in rats, with values explicitly listed in the abstract. |
-| `Chan_2001.pdf` | Chan V et al., Population pharmacokinetics of lamotrig…, Therapeutic drug monitoring (2001) | popPK | 10 | [10.1097/00007691-200112000-00006](https://doi.org/10.1097/00007691-200112000-00006) | [11802095](https://pubmed.ncbi.nlm.nih.gov/11802095) | The study is a population PK analysis of lamotrigine in humans, and the abstract provides specific numeric values for apparent clearance (2.14 L/h) and volume of distribution (78.1 L/kg). |
-| `Grasela_1999.pdf` | Grasela TH et al., Population pharmacokinetics of lamotrig…, Journal of clinical pharmac… (1999) | popPK | 10 | [10.1177/00912709922007949](https://doi.org/10.1177/00912709922007949) | [10197296](https://pubmed.ncbi.nlm.nih.gov/10197296) | The paper reports a population PK model for lamotrigine in humans, and the abstract provides specific quantitative parameter estimates such as the population mean apparent oral clearance (1 mL/min/kg) and effects of covariates. |
-| `Yang_2024.pdf` | Yang H et al., Population Pharmacokinetics of Lamotrig…, Therapeutic drug monitoring (2024) | popPK | 10 | [10.1097/FTD.0000000000001207](https://doi.org/10.1097/FTD.0000000000001207) | [38666475](https://pubmed.ncbi.nlm.nih.gov/38666475) | The paper reports a population PK model for lamotrigine, but the specific numeric parameter values (clearance, etc.) are missing from the provided text (indicated by the phrase "were and for" in the abstract). |
-| `Ramsay_1991.pdf` | Ramsay RE et al., Pharmacokinetics and safety of lamotrig…, Epilepsy research (1991) | popPK | 9 | [10.1016/0920-1211(91)90012-5](https://doi.org/10.1016/0920-1211(91)90012-5) | [1817959](https://pubmed.ncbi.nlm.nih.gov/1817959) | The abstract explicitly reports quantitative mean pharmacokinetic parameters for lamotrigine (half-life, volume of distribution, and clearance). |
-
-<sub>queue written 2026-10-07 07:02 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -101,12 +87,15 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Barbieri_2003 | irrelevant | 0 | 0 | The study is a mechanistic in-vitro and in-vivo investigation of CHF3381 using lamotrigine only as a positive control for sodium channel blockade, with no pharmacokinetic parameters reported for lamotrigine. |
 | popPK | Calabresi_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological experiment on rat brain slices investigating neuroprotection and glutamate release, not a pharmacokinetic study of lamotrigine. |
 | popPK | Citraro_2016 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic interactions and seizure severity in mice, explicitly stating that plasma and brain levels of AEDs (including lamotrigine) were not significantly influenced, and no quantitative PK parameters (CL, V, t1/2) are reported. |
+| popPK | Costa_2025_PAGE | irrelevant | 2 | 0 | The paper describes a PBPK modeling study focused on drug-drug interactions, but no quantitative pharmacokinetic parameter values (CL, V, ka, etc.) for lamotrigine are present in the evidence. |
 | popPK | Della_2000 | irrelevant | 2 | 0 | The study is a PK-PD modeling paper that describes the methods but does not provide specific quantitative lamotrigine PK parameter values in the text, and the evidence suggests no numeric data is present. |
+| popPK | Ernest_2026_PAGE | irrelevant | 0 | 0 | The paper describes a software application for PBPK reporting using a lamotrigine/valproic acid project as a methodological example, but it does not report original quantitative disposition parameters (CL, V, etc.) for lamotrigine. |
 | popPK | Falcão_2012 | irrelevant | 1 | 0 | The study focuses on the population PK of eslicarbazepine, reporting only a minor change in lamotrigine clearance as a secondary outcome without providing quantitative PK parameter values for lamotrigine. |
 | popPK | Jia_2025 | irrelevant | 4 | 0 | The study performs external validation of published models but does not report original quantitative PK parameter estimates (CL, V, etc.) in the provided evidence, only validation metrics. |
 | popPK | Kim_2017 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiology paper investigating lamotrigine's effect on 5-HT3 receptor currents in NCB-20 cells, not a pharmacokinetic study. |
 | popPK | Kumar_2020 | irrelevant | 0 | 0 | The study uses lamotrigine as a kindling agent to establish a drug-resistant epilepsy model and reports no compartmental PK parameters (CL, V, ka) or quantitative disposition values, only comparing relative bioavailability levels without numeric data. |
 | popPK | Methaneethorn_2020 | irrelevant | 8 | 2 | This is a systematic review that summarizes ranges of PK parameters (CL, Vd, Ka) from 19 studies but does not report specific population PK model parameters (e.g., typical values with RSEs) for a single model, and the detailed numeric values for the included studies are in the tables of the original papers, not fully extracted here. |
+| popPK | Rahim_2025_PAGE | irrelevant | 5 | 2 | The paper describes a PBPK model for lamotrigine but only reports validation metrics (fold error, exposure ratios) and qualitative trends (fold-changes in DDI) rather than quantitative disposition parameters (CL, V, ka). |
 | popPK | Shah_2021 | irrelevant | 3 | 4 | The study reports gamma scintigraphy biodistribution metrics (AUC in %radioactivity/g, T1/2) in animals rather than standard quantitative compartmental pharmacokinetic parameters (CL, V, Q) or population PK models for lamotrigine. |
 | popPK | Tompson_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of retigabine, with lamotrigine serving only as a co-administered drug affecting retigabine's clearance. |
 | popPK | Vivekanandam_2024 | irrelevant | 0 | 0 | This is a clinical efficacy trial comparing mexiletine and lamotrigine for myotonia, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.). |

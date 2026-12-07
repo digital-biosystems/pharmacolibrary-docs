@@ -33,6 +33,9 @@ Norepinephrine is an adrenergic agent used to treat neurogenic shock. It is admi
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ching_1998_Venous_diameter](drugs/drug_norepinephrine/pd_Ching_1998_Venous_diameter.md) | Venous diameter ← norepinephrine · direct Emax (saturable) effect | — | Ching MI et al., Vasoreactivity in pre- and postmenopaus…, Journal of clinical pharmac… (1998) | [10.1002/j.1552-4604.1998.tb04404.x](https://doi.org/10.1002/j.1552-4604.1998.tb04404.x) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2025_PAGE_2_HR](drugs/drug_norepinephrine/pd_Li_2025_PAGE_2_HR.md) | heart rate ← norepinephrine · indirect response — drug inhibits the loss of heart rate | — | Yingxue Li et al., Mechanism-based Pharmacodynamic Model f…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2025_PAGE_2_SV](drugs/drug_norepinephrine/pd_Li_2025_PAGE_2_SV.md) | stroke volume ← norepinephrine · indirect response — drug stimulates the production of stroke volume | — | Yingxue Li et al., Mechanism-based Pharmacodynamic Model f…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Li_2025_PAGE_2_TPR](drugs/drug_norepinephrine/pd_Li_2025_PAGE_2_TPR.md) | total peripheral resistance ← norepinephrine · indirect response — drug stimulates the production of total peripheral resistance | — | Yingxue Li et al., Mechanism-based Pharmacodynamic Model f…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_BI](drugs/drug_norepinephrine/pd_Yoo_2015_BI.md) | Bispectral index ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_DAP](drugs/drug_norepinephrine/pd_Yoo_2015_DAP.md) | Diastolic arterial pressure ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Yoo_2015_HR](drugs/drug_norepinephrine/pd_Yoo_2015_HR.md) | Heart rate ← norepinephrine · direct sigmoid Emax (Hill) effect | — | Yoo H et al., Mechanism-based population pharmacokine…, European journal of clinica… (2015) | [10.1007/s00228-015-1913-0](https://doi.org/10.1007/s00228-015-1913-0) |
@@ -67,7 +70,7 @@ Norepinephrine is an adrenergic agent used to treat neurogenic shock. It is admi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:43 | 3:30 | 0/1/0 | 8/0/0 | 0/0/2 | 95,815/20,295 | einfracz / qwen3.8-27b | 14 | 1/13 | 13/1 | 0 |
+| 2026-12-07 02:58 | 0:18 | 0/1/0 | 11/0/0 | 0/0/2 | 6,730/2,737 | einfracz / qwen3.8-27b | 14 | 1/13 | 13/1 | 0 |
 
 ## Coverage
 

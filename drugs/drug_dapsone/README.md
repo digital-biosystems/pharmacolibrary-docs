@@ -70,7 +70,7 @@ Dapsone is a sulfone antibiotic used primarily to treat leprosy and certain skin
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:47 | 6:04 | 6/1/0 | 5/0/0 | 0/0/0 | 224,330/49,534 | einfracz / qwen3.8-27b | 17 | 5/2 | 7/0 | 0 |
+| 2026-12-06 23:49 | 0:00 | 6/1/0 | 5/0/0 | 0/0/0 | 2,235/74 | einfracz / qwen3.8-27b | 17 | 5/2 | 7/0 | 0 |
 
 ## Coverage
 
@@ -78,17 +78,6 @@ Dapsone is a sulfone antibiotic used primarily to treat leprosy and certain skin
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 7  ·  extracted 1  ·  needs review 5  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Mirochnick_2001.pdf` | Mirochnick M et al., Population pharmacokinetics of dapsone…, Clinical pharmacology and t… (2001) | popPK | 10 | [10.1067/mcp.2001.115891](https://doi.org/10.1067/mcp.2001.115891) | [11452241](https://pubmed.ncbi.nlm.nih.gov/11452241) | The abstract explicitly reports quantitative population PK parameter estimates for dapsone (V/F, CL/F, ka). |
-| `Zuidema_1986_2.pdf` | Zuidema J et al., Clinical pharmacokinetics of dapsone, Clinical pharmacokinetics (1986) | popPK | 8 | [10.2165/00003088-198611040-00003](https://doi.org/10.2165/00003088-198611040-00003) | [3530584](https://pubmed.ncbi.nlm.nih.gov/3530584) | The text is a review that explicitly includes specific numeric pharmacokinetic parameters (absorption half-life, elimination half-life, volume of distribution) for dapsone in humans. |
-
-<sub>queue written 2026-10-07 07:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,6 +93,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Tingle_1993 | irrelevant | 1 | 0 | The study is an in-vitro mechanistic investigation of dapsone-induced toxicity using a three-compartment model, not a pharmacokinetic study reporting quantitative disposition parameters like clearance or volume. |
 | popPK | Tsai_2025 | irrelevant | 0 | 0 | This is a pharmacodynamic study measuring vasorelaxation in porcine coronary arteries, not a pharmacokinetic study of dapsone. |
 | popPK | Vage_1994 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic assay of dapsone metabolites measuring methemoglobin formation, not a pharmacokinetic study of dapsone disposition. |
+| popPK | VanDyk_2026_PAGE | irrelevant | 2 | 1 | This is a simulation-based dosing strategy paper using a pre-existing tool, reporting only relative exposure percentages and recommended doses rather than original quantitative PK parameters (CL, V, ka) for dapsone. |
 
 
 </details>

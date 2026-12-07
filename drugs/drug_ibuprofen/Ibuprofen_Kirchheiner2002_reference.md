@@ -56,7 +56,7 @@ Kirchheiner J, Meineke I, Freytag G, Meisel C, Roots I, Brockmöller J. Enantios
 
 A reported unit could not be converted (CL), so that value has no SI equivalent. None of the extracted parameters is ibuprofen's own; they describe racemic ibuprofen. Extracted — racemic ibuprofen: CL 0.062 3, V 10.9 L, kabs 23.7 h -1, tlag 0.1 hours.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has racemic ibuprofen, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has racemic ibuprofen, the second reading ibuprofen (racemic); it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -95,7 +95,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -105,14 +105,14 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[common variance of clearance]` |  | 0.062 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[common variance of clearance]` | 0.062 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cyp2c9 allele-specific partial clearance of racemic ibuprofen]` |  | 1.89 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[first-order absorption rate constant]` | 1.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag time]` | 34.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution (l) - racemic ibuprofen]` |  | 10.9 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[volume of distribution]` | 10.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of distribution]` |  | 10.9 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | racemic ibuprofen | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | racemic ibuprofen | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | racemic ibuprofen | ibuprofen (racemic) | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | racemic ibuprofen | ibuprofen (racemic) | mismatch |
 
 </details>
 

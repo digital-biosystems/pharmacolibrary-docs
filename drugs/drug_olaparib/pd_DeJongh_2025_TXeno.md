@@ -162,5 +162,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bolaparib%5D%20pd_DeJongh_2025_TXeno&body=Drug%3A%20olaparib%0ARecord%3A%20pd_DeJongh_2025_TXeno%0APaper%3A%20DeJongh_2025%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_olaparib/pd_DeJongh_2025_TXeno%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolaparib%5D%20pd_DeJongh_2025_TXeno&amp;body=Drug%3A%20olaparib%0ARecord%3A%20pd_DeJongh_2025_TXeno%0APaper%3A%20DeJongh_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olaparib%2Fpd_DeJongh_2025_TXeno%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [olaparib](drugs/drug_olaparib/)</sub>

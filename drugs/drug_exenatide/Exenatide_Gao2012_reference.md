@@ -43,7 +43,7 @@ Gao W, Jusko WJ. Target-mediated pharmacokinetic and pharmacodynamic model of ex
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.312). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Gao W, Jusko WJ. Target-mediated pharmacokinetic and pharmacodynamic model of ex
 
 Extracted — exenatide: CL 3.62 ml/min, V1 43.2 ml.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q3: this record has 0.0966, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q26: this record has none, the second reading 3.44; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -86,22 +86,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.312 (5/16 fields) | 11 |
+| `gpt-oss-120b` | not confirmed | 0.222 (4/18 fields) | 14 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `values[Q26]` |  | 3.44 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q303]` | 0.00273 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q329]` | 0.0207 | 0.0153 | mismatch |
 | `gpt-oss-120b` | `values[Q32]` | 4.67 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q330]` | 0.0153 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q331]` |  | 0.826 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q333]` | 5.21 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q352]` | 0.208 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q3]` | 0.0966 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q40]` | 1 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q47]` | 0.0839 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q57]` |  | 7 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q61]` |  | 0.208 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q63]` | 43.2 |  | only_one_extracted |
 
 </details>

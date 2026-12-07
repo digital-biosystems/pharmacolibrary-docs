@@ -67,7 +67,7 @@ Ranitidine belongs to the class of histamine H2 receptor antagonists that lower 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 11:32 | 4:33 | 1/0/0 | 1/0/0 | 0/0/2 | 78,214/8,690 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-07 03:09 | 0:03 | 1/0/0 | 1/0/0 | 0/0/2 | 3,183/135 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
@@ -78,14 +78,10 @@ Ranitidine belongs to the class of histamine H2 receptor antagonists that lower 
 
 ## Full-text requests
 
-_19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hawwa_2013.pdf` | Hawwa AF et al., Prophylactic ranitidine treatment in cr…, British journal of clinical… (2013) | popPK | 10 | [10.1111/j.1365-2125.2012.04473.x](https://doi.org/10.1111/j.1365-2125.2012.04473.x) | [23016949](https://pubmed.ncbi.nlm.nih.gov/23016949) | The paper reports a population pharmacokinetic study of ranitidine in critically ill children with explicit numeric values for clearance, volume of distribution, absorption rate, and bioavailability in the abstract. |
-| `Castañeda-Hernández_1996.pdf` | Castañeda-Hernández G et al., Pharmacokinetics of oral ranitidine in…, Archives of medical research (1996) | popPK | 9 |  | [8854394](https://pubmed.ncbi.nlm.nih.gov/8854394) | The study reports quantitative non-compartmental pharmacokinetic parameters (Cmax, Tmax, t1/2, AUC) for ranitidine in humans. |
-| `Koch_1997.pdf` | Koch KM et al., Pharmacokinetics and pharmacodynamics o…, European journal of clinica… (1997) | popPK | 9 | [10.1007/s002280050279](https://doi.org/10.1007/s002280050279) | [9218931](https://pubmed.ncbi.nlm.nih.gov/9218931) | The study reports a two-compartment PK model and qualitative changes in clearance and volume for ranitidine in humans, but specific numeric parameter values are not present in the provided abstract text. |
-| `Schaiquevich_2002.pdf` | Schaiquevich P et al., Comparison of two compartmental models…, Pharmacological research (2002) | popPK | 8 | [10.1006/phrs.2002.0954](https://doi.org/10.1006/phrs.2002.0954) | [12123628](https://pubmed.ncbi.nlm.nih.gov/12123628) | The paper describes compartmental PK modeling of ranitidine in humans and rats, but no specific numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
 | `Dolton_2012.pdf` | Dolton MJ et al., Multicenter study of posaconazole thera…, Antimicrobial agents and ch… (2012) | pd | 5 | [10.1128/AAC.00802-12](https://doi.org/10.1128/AAC.00802-12) | [22890761](https://www.ncbi.nlm.nih.gov/pubmed/22890761) | metadata signals extractable PD data (exposure-response) |
 | `Mathôt_1999.pdf` | Mathôt RA et al., Pharmacodynamic modeling of the acid in…, Clinical pharmacology and t… (1999) | pd | 5 | [10.1053/cp.1999.v66.99988](https://doi.org/10.1053/cp.1999.v66.99988) | [10460068](https://www.ncbi.nlm.nih.gov/pubmed/10460068) | metadata signals extractable PD data (Pharmacodynamicmodel) |
 | `Mishra_1994.pdf` | Mishra Y et al., In-vitro interaction between H2 antagon…, The Journal of pharmacy and… (1994) | pd | 4 | [10.1111/j.2042-7158.1994.tb03779.x](https://doi.org/10.1111/j.2042-7158.1994.tb03779.x) | [7913133](https://www.ncbi.nlm.nih.gov/pubmed/7913133) | metadata signals extractable PD data (EC50) |
@@ -102,7 +98,7 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Ohno_2007.pdf` | Ohno Y et al., General framework for the quantitative…, Clinical pharmacokinetics (2007) | pgx | 7 | [10.2165/00003088-200746080-00005](https://doi.org/10.2165/00003088-200746080-00005) | [17655375](https://www.ncbi.nlm.nih.gov/pubmed/17655375) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Parri_2013.pdf` | Parri MS et al., Pantoprazole significantly interferes w…, International journal of ca… (2013) | pgx | 5 | [10.1016/j.ijcard.2012.05.080](https://doi.org/10.1016/j.ijcard.2012.05.080) | [22727972](https://www.ncbi.nlm.nih.gov/pubmed/22727972) | metadata signals extractable PGX data (CYP2C19*2) |
 
-<sub>queue written 2026-10-04 11:29 UTC</sub>
+<sub>queue written 2026-12-07 03:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -127,6 +123,8 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Ji_2021 | irrelevant | 0 | 0 | Ranitidine is used only as a co-administered acid-reducing agent to assess drug-drug interactions with pemigatinib, not as the subject drug for PK parameter estimation. |
 | PGx | Johansson_2014 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions between vandetanib and ranitidine, not the effect of a gene variant on ranitidine pharmacokinetics. |
 | PGx | Kakuda_2011 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions involving etravirine and ranitidine, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Ranitidine is mentioned only as a weak CYP3A4 inhibitor in a network PBPK context, and no specific quantitative PK parameters (CL, V, ka, etc.) for ranitidine are provided in the text. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper describes general PBPK models for DDI prediction and does not report pharmacogenomic effects or specific PK parameters for ranitidine. |
 | popPK | Koch_1997 | relevant | 9 | 2 | The study reports a two-compartment PK model and qualitative changes in clearance and volume for ranitidine in humans, but specific numeric parameter values are not present in the provided abstract text. |
 | PGx | Labbé_1999 | not_relevant | 0 | 0 | The paper discusses the pharmacokinetics of mexiletine, not ranitidine, and only mentions ranitidine as a drug that does not modify mexiletine's disposition. |
 | PGx | Lemahieu_2005 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (gastric acid suppressants affecting tacrolimus/CYP3A4), not the impact of a gene variant on ranitidine's PK/PD. |
@@ -164,5 +162,5 @@ _19 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Branitidine%5D&body=Drug%3A%20ranitidine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ranitidine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Branitidine%5D&amp;body=Drug%3A%20ranitidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ranitidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 11:29 UTC</sub>

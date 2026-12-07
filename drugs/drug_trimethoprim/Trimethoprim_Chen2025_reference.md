@@ -43,7 +43,7 @@ Chen B, Chen Y, Chen M, Mao Y, Huang Y, Zhou L et al. Population pharmacokinetic
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.429). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Chen B, Chen Y, Chen M, Mao Y, Huang Y, Zhou L et al. Population pharmacokinetic
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Extracted — trimethoprim: Vnorm 0.3 L/kg, CL 0.18 L/kg/h, CL_CRRT 0.41 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none → none (none), the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has trimethoprim-sulfamethoxazole, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,20 +93,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.429 (3/7 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['none', 'none', 'none']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[dcldcrrt].value` | 0.59 | 0.41 | mismatch |
-| `gpt-oss-120b` | `parameters[tv cl].value` | 0.11 | 0.18 | mismatch |
-| `gpt-oss-120b` | `parameters[tv v].value` | 8.22 | 0.30 | mismatch |
+| `gpt-oss-120b` | `parameters[dcldcrrt].rse_percent` |  | 15.81 | mismatch |
+| `gpt-oss-120b` | `parameters[dcldcrrt].value` | 0.41 | 0.59 | mismatch |
+| `gpt-oss-120b` | `parameters[tv cl].rse_percent` |  | 5.0 | mismatch |
+| `gpt-oss-120b` | `parameters[tv cl].value` | 0.18 | 0.02 | mismatch |
+| `gpt-oss-120b` | `parameters[tv v].rse_percent` |  | 3.95 | mismatch |
+| `gpt-oss-120b` | `parameters[tv v].value` | 0.30 | 0.32 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | trimethoprim-sulfamethoxazole | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | trimethoprim | unknown | mismatch |
 
 </details>
 

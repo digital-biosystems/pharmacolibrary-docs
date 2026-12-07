@@ -40,7 +40,7 @@ Leven C, Padelli M, Carré JL, Bellissant E, Misery L. Immune Checkpoint Inhibit
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.7). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Leven C, Padelli M, Carré JL, Bellissant E, Misery L. Immune Checkpoint Inhibit
 
 Extracted — pembrolizumab: CL 0.36 L/day, V1 3.11 L, V2 4.15 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q57: this record has 27.4, the second reading 14.7; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q31: this record has none, the second reading 20; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -84,12 +84,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.7 (7/10 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.5 (6/12 fields) | 6 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `values[Q31]` |  | 20 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q321]` |  | 0.54 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q322]` | 0.54 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q57]` | 27.4 | 14.7 | mismatch |
 | `gpt-oss-120b` | `values[Q59]` |  | 27.4 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q60]` |  | 25 | only_one_extracted |

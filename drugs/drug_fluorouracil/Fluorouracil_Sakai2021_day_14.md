@@ -48,7 +48,7 @@ Sakai S, Kobuchi S, Ito Y, Sakaeda T. A Physiologically Based Pharmacokinetic-Ph
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Sakai S, Kobuchi S, Ito Y, Sakaeda T. A Physiologically Based Pharmacokinetic-Ph
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Deyme_2019) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — fluorouracil: kabs 0.37 h -1, V 161 L; 5'-DFCR: λ1 2e+03; 5'-DFUR: kel 96.4.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading capecitabine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading capecitabine; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -107,17 +107,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (3/9 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-dfcr", 'metabolism'], ["5'-dfcr", "5'-dfur", 'metabolism'], ["5'-dfur", '5-fluorouracil', 'metabolism']] | [['capecitabine', '5′-dfcr', 'metabolism'], ['5′-dfcr', '5′-dfur', 'metabolism'], ['5′-dfur', '5-fu', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[α]` |  | 1998.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[α]` | 1998.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[β]` |  | 96.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[α]` |  | 1998.0 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[β]` | 96.4 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[β]` |  | 96.4 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[γ]` |  | 55.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[δ]` |  | 0.36 | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | capecitabine | mismatch |
 
 </details>

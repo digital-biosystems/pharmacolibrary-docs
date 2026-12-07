@@ -48,7 +48,7 @@ Tolbutamide is a first-generation sulfonylurea anti-diabetic medication used for
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 05:09 | 8:17 | 1/0/0 | 3/0/0 | 0/0/0 | 145,295/20,800 | ollama / qwen3.8:27b-mtp-q8_0 | 16 | 14/2 | 4/0 | 0 |
+| 2026-12-07 01:00 | 0:00 | 1/0/0 | 3/0/0 | 0/0/0 | 1,746/79 | einfracz / qwen3.8-27b | 16 | 14/2 | 4/0 | 0 |
 
 ## Coverage
 
@@ -56,19 +56,6 @@ Tolbutamide is a first-generation sulfonylurea anti-diabetic medication used for
 - **screened:** 13  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kirchheiner_2002.pdf` | Kirchheiner J et al., Impact of CYP2C9 and CYP2C19 polymorphi…, Pharmacogenetics (2002) | popPK | 10 | [10.1097/00008571-200203000-00004](https://doi.org/10.1097/00008571-200203000-00004) | [11875364](https://pubmed.ncbi.nlm.nih.gov/11875364) | The study reports quantitative population pharmacokinetic parameters (oral clearance) for tolbutamide in humans, with specific numeric values provided in the abstract. |
-| `Nishimura_1998_2.pdf` | Nishimura N et al., Effects of Sho-saiko-to on the pharmaco…, The Journal of pharmacy and… (1998) | popPK | 9 | [10.1111/j.2042-7158.1998.tb06181.x](https://doi.org/10.1111/j.2042-7158.1998.tb06181.x) | [9530993](https://pubmed.ncbi.nlm.nih.gov/9530993) | The study reports a two-compartment PK model for tolbutamide in rats, but specific numeric parameter values (CL, V, ka, etc.) are not present in the provided text. |
-| `Horiuchi_2014.pdf` | Horiuchi M et al., Effects of peritoneal dialysis on pharm…, Drug metabolism and pharmac… (2014) | popPK | 8 | [10.2133/dmpk.dmpk-13-rg-067](https://doi.org/10.2133/dmpk.dmpk-13-rg-067) | [24025988](https://pubmed.ncbi.nlm.nih.gov/24025988) | The study reports a pharmacokinetic model for tolbutamide in rats, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Jayasagar_2000.pdf` | Jayasagar G et al., Effect of clarithromycin on the pharmac…, Drug metabolism and drug in… (2000) | popPK | 8 | [10.1515/dmdi.2000.16.3.207](https://doi.org/10.1515/dmdi.2000.16.3.207) | [11116754](https://pubmed.ncbi.nlm.nih.gov/11116754) | The study reports qualitative changes (percent increases) in tolbutamide PK parameters but lacks the specific numeric values for clearance, volume, or half-life in the provided text. |
-
-<sub>queue written 2026-10-05 05:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -85,6 +72,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Jayasagar_2000 | relevant | 8 | 2 | The study reports qualitative changes (percent increases) in tolbutamide PK parameters but lacks the specific numeric values for clearance, volume, or half-life in the provided text. |
 | popPK | Jonkers_2001 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of tolbutamide's effect on intracellular calcium in mouse beta-cells, not a pharmacokinetic study. |
 | popPK | Lee_1993 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic effects of tolbutamide on blood pressure and vascular reactivity, not its pharmacokinetic disposition parameters. |
+| popPK | Marin_2026_PAGE | irrelevant | 0 | 0 | The paper describes a general AI methodology for PK and mentions tolbutamide only as one of many test compounds in a benchmark, without reporting specific quantitative PK parameter values (CL, V, ka, etc.) for tolbutamide. |
 | popPK | Melnick_2011 | irrelevant | 0 | 0 | The study is a neurophysiological investigation of glucose sensing in rat neurons where tolbutamide is used only as a pharmacological tool to test K_ATP channel involvement, not as a subject for PK analysis. |
 | PD | Melnick_2011 | not_relevant | 1 | 0 | The paper reports glucose concentration-response parameters (EC50, Hill slope) for hypothalamic neurons, but tolbutamide is only used qualitatively to test K_ATP channel involvement without providing numeric PD parameters for the drug itself. |
 | popPK | Nishimura_1998_2 | relevant | 9 | 2 | The study reports a two-compartment PK model for tolbutamide in rats, but specific numeric parameter values (CL, V, ka, etc.) are not present in the provided text. |

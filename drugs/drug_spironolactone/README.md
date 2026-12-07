@@ -59,7 +59,7 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 19:12 | 28:15 | 12/0/0 | 0/0/0 | 0/0/0 | 393,729/89,128 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 3/5 | 8/0 | 0 |
+| 2026-12-07 00:52 | 0:01 | 12/0/0 | 0/0/0 | 0/0/0 | 4,490/130 | einfracz / qwen3.8-27b | 8 | 3/5 | 8/0 | 0 |
 
 ## Coverage
 
@@ -77,6 +77,7 @@ Spironolactone is a potassium-sparing diuretic and aldosterone antagonist used t
 | popPK | Chai_2005 | irrelevant | 0 | 0 | The study investigates the nongenomic pharmacodynamic effects of aldosterone on heart tissue, using spironolactone only as a receptor antagonist control, and reports no pharmacokinetic parameters. |
 | popPK | Chaiben_2026 | relevant | 8 | 2 | The paper uses a published population PK model for spironolactone and canrenone for simulations, but the specific numeric parameter values are in Table 1 which is not included in the provided evidence. |
 | popPK | Chen_2013 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of digoxin, with spironolactone mentioned only as a co-medication affecting digoxin clearance. |
+| popPK | Diemer_2026_PAGE | irrelevant | 4 | 0 | The paper describes a PBPK-QSP model in dogs that includes a two-compartment PK model for spironolactone, but the specific numeric parameter values (CL, V, Q) are not provided in the text; they are only mentioned as being "informed by publicly available data" or embedded in the software platform. |
 | popPK | Fedorova_2015 | irrelevant | 0 | 0 | The study investigates the mechanistic effects of spironolactone on vascular fibrosis and blood pressure, not its pharmacokinetic disposition parameters. |
 | popPK | Guyonnet_2010 | irrelevant | 0 | 0 | The paper is a consensus statement on feline cardiomyopathy and does not contain pharmacokinetic data for spironolactone. |
 | popPK | Harada_2001 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of gene expression where spironolactone is used as a pharmacological antagonist, not a pharmacokinetic study. |

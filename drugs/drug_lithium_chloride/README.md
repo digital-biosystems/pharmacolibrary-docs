@@ -56,7 +56,7 @@ Lithium chloride is an antimanic agent used for treating mood disorders. It is a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:08 | 0:05 | 2/1/0 | 2/0/0 | 0/0/0 | 4,382/180 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 02:45 | 0:01 | 2/1/0 | 2/0/0 | 0/0/0 | 4,426/98 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -69,6 +69,9 @@ Lithium chloride is an antimanic agent used for treating mood disorders. It is a
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2025_PAGE_2 | irrelevant | 2 | 1 | The paper is a conceptual/methodological review on Finite Absorption Time (F.A.T.) modeling; it references LiCl data from an external study [17] to demonstrate absolute bioavailability estimation but does not provide the specific quantitative PK disposition parameters (CL, V, Q, ka) for lithium chloride in this text. |
+| popPK | Alimpertis_2026_PAGE_2 | irrelevant | 2 | 1 | The study analyzes a literature LiCl PK study in rats to demonstrate FTPK software, but the evidence text provides no quantitative PK parameter values (e.g., clearance, volume, half-life) for lithium, only qualitative bioavailability results. |
+| popPK | Alimpertis_2026_PAGE_3 | irrelevant | 2 | 1 | The paper is a methodological demonstration of software (FTPK) using lithium chloride in rats, reporting only bioavailability estimates rather than standard PK parameters (CL, V, ka). |
 | popPK | Bolognini_2013 | irrelevant | 0 | 0 | The study uses lithium chloride as an emetic agent to induce vomiting in animal models, not to study its pharmacokinetics. |
 | PGx | Bolognini_2013 | not_relevant | 0 | 0 | The paper studies the pharmacology of cannabidiolic acid using lithium chloride as an emetic agent in animal models; it does not investigate pharmacogenomics or human PK/PD parameters of lithium chloride. |
 | popPK | Burgdorf_2001 | irrelevant | 0 | 0 | Lithium chloride is used as a conditioning agent for behavioral aversion studies, not as a subject for pharmacokinetic modeling or parameter estimation. |
@@ -81,6 +84,7 @@ Lithium chloride is an antimanic agent used for treating mood disorders. It is a
 | PGx | Luconi_2001 | not_relevant | 0 | 0 | The paper investigates the effect of a PI3K inhibitor on sperm motility and mentions lithium chloride only as a negative control agent, not as the subject of a pharmacogenomic study. |
 | popPK | López-Meraz_2014 | irrelevant | 0 | 0 | This study investigates the effect of status epilepticus on ultrasonic vocalizations in rat pups, using lithium chloride as an inducing agent, and does not report pharmacokinetic parameters for lithium. |
 | PGx | López-Meraz_2014 | not_relevant | 0 | 0 | The paper investigates the effect of a seizure model (lithium-pilocarpine) on behavioral outcomes (ultrasonic vocalizations) in rats and does not report any pharmacogenomic analysis of lithium chloride. |
+| popPK | Macheras_2025_PAGE | irrelevant | 2 | 0 | The paper is a methodological discussion on PK metrics (Cmax/AUC) using LiCl data only as a simulation/case study example, without reporting specific quantitative disposition parameters (CL, V, etc.) for lithium chloride in the provided text. |
 | PGx | Martin_2018 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of lithium chloride in horses and compares measurement methods, but it does not assess any pharmacogenomic effects or genetic variants. |
 | popPK | Morrisett_1987 | irrelevant | 0 | 0 | The study investigates the proconvulsant effects of lithium on status epilepticus in rats, not its pharmacokinetic disposition parameters. |
 | PGx | Morrisett_1987 | not_relevant | 0 | 0 | The paper investigates the physiological effects of lithium chloride in rats using cholinergic agonists and does not report any pharmacogenomic analysis (gene variants/genotypes) affecting pharmacokinetic or pharmacodynamic parameters. |
@@ -113,5 +117,5 @@ Lithium chloride is an antimanic agent used for treating mood disorders. It is a
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blithium_chloride%5D&body=Drug%3A%20lithium_chloride%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lithium_chloride/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blithium_chloride%5D&amp;body=Drug%3A%20lithium_chloride%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lithium_chloride%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-24 00:07 UTC</sub>

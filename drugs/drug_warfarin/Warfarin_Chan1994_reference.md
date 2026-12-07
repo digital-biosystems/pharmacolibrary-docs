@@ -49,7 +49,7 @@ Chan E, McLachlan A, O'Reilly R, Rowland M. Stereochemical aspects of warfarin d
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.636). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -106,13 +106,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.636 (7/11 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.667 (8/12 fields) | 4 |
 
 <details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['warfarin', 'pca', 'interconversion']] | mismatch |
+| `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vu (l kg-1) r]` |  | 24.7 | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | racemic warfarin | warfarin | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | warfarin enantiomers | warfarin | mismatch |

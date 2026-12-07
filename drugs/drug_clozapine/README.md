@@ -60,6 +60,7 @@ Clozapine is an atypical antipsychotic medication primarily used to treat schizo
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Parker_2001_theta](drugs/drug_clozapine/pd_Parker_2001_theta.md) | theta frequency band amplitude ← clozapine · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Parker TJ et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of pharmaco… (2001) | [10.1038/sj.bjp.0703791](https://doi.org/10.1038/sj.bjp.0703791) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Rammes_2009_charge](drugs/drug_clozapine/pd_Rammes_2009_charge.md) | 5-HT-induced inward current charge through 5-HT3A receptors (inhibition by clozapine) ← clozapine · direct sigmoid Emax (Hill) effect | — | Rammes G et al., Identification of a domain which affect…, PloS one (2009) | [10.1371/journal.pone.0006715](https://doi.org/10.1371/journal.pone.0006715) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Rammes_2009_peak_amplitude](drugs/drug_clozapine/pd_Rammes_2009_peak_amplitude.md) | 5-HT-induced peak inward current amplitude through 5-HT3A receptors (inhibition by clozapine) ← clozapine · direct sigmoid Emax (Hill) effect | — | Rammes G et al., Identification of a domain which affect…, PloS one (2009) | [10.1371/journal.pone.0006715](https://doi.org/10.1371/journal.pone.0006715) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Zhang_2025_PAGE_RO](drugs/drug_clozapine/pd_Zhang_2025_PAGE_RO.md) | dopamine D2 receptor occupancy ← clozapine · target-mediated drug disposition | — | Mengxu Zhang et al., Predicting Clozapine Brain Extracellula…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Shang_2014_PANSS](drugs/drug_clozapine/pd_Shang_2014_PANSS.md) | Positive and Negative Syndrome Scale score ← cumulated clozapine area under the curve · direct Emax (saturable) effect | ▶ model + simulator | Shang DW et al., Population pharmacokinetic/pharmacodyna…, Therapeutic drug monitoring (2014) | [10.1097/FTD.0000000000000014](https://doi.org/10.1097/FTD.0000000000000014) |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Johnson_2014_CAT](drugs/drug_clozapine/pd_Johnson_2014_CAT.md) | catalepsy severity (CAT) ← dopamine D2 receptor occupancy (clozapine) · model not identified | — | Johnson M et al., Dopamine D2 receptor occupancy as a pre…, Pharmaceutical research (2014) | [10.1007/s11095-014-1358-7](https://doi.org/10.1007/s11095-014-1358-7) |
 
@@ -88,7 +89,7 @@ Clozapine is an atypical antipsychotic medication primarily used to treat schizo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:57 | 0:07 | 1/12/0 | 9/1/0 | 0/0/1 | 3,744/157 | einfracz / qwen3.8-27b | 23 | 4/7 | 10/1 | 0 |
+| 2026-12-07 02:09 | 0:13 | 1/12/0 | 10/1/0 | 0/0/1 | 10,277/1,328 | einfracz / qwen3.8-27b | 23 | 4/7 | 10/1 | 0 |
 
 ## Coverage
 
@@ -96,6 +97,16 @@ Clozapine is an atypical antipsychotic medication primarily used to treat schizo
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 13  ·  extracted 1  ·  needs review 0  ·  rejected 12  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Zhang_2025_PAGE.pdf` | Mengxu Zhang et al., Predicting Clozapine Brain Extracellula…, PAGE (2025) | popPK | 6 |  |  | The paper describes a PBPK model for clozapine brain disposition in rats and humans, but specific numeric PK parameter values (CL, V, ka) are not explicitly listed in the provided text, only predicted concentrations and validation metrics. |
+
+<sub>queue written 2026-12-07 02:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -161,6 +172,7 @@ Clozapine is an atypical antipsychotic medication primarily used to treat schizo
 | popPK | Stankiewicz_2022 | irrelevant | 0 | 0 | PK parameters are for a novel mGlu4 PAM (compound 52) in mice; clozapine is only a behavioural reference drug, no clozapine PK values present. |
 | popPK | Zeng_1997 | irrelevant | 0 | 0 | The paper describes in vitro receptor binding and functional assays (cAMP accumulation) rather than pharmacokinetic disposition parameters. |
 | PGx | Zeng_1997 | not_relevant | 0 | 0 | The paper reports the pharmacological mechanism of clozapine on muscarinic m4 receptors but does not investigate the effect of any gene variant or genotype on PK/PD parameters. |
+| popPK | Zhang_2025_PAGE | relevant | 6 | 2 | The paper describes a PBPK model for clozapine brain disposition in rats and humans, but specific numeric PK parameter values (CL, V, ka) are not explicitly listed in the provided text, only predicted concentrations and validation metrics. |
 | popPK | de_2026 | irrelevant | 3 | 2 | TDM concentration analysis with mixed-effects models of serum levels, not a PK disposition model; no CL/V/ka or compartmental parameter values reported. |
 
 

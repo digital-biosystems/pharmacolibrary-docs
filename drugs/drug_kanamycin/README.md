@@ -72,7 +72,7 @@ Kanamycin is an aminoglycoside antibiotic used to treat upper respiratory tract 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 13:23 | 13:48 | 6/2/0 | 7/0/0 | 0/0/0 | 413,850/29,815 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
+| 2026-12-07 02:36 | 0:02 | 6/2/0 | 7/0/0 | 0/0/0 | 3,155/35 | einfracz / qwen3.8-27b | 26 | 7/4 | 11/0 | 0 |
 
 ## Coverage
 

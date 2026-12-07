@@ -77,7 +77,7 @@ Pregabalin is a gabapentinoid anticonvulsant and analgesic used for epilepsy, ne
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:20 | 5:09 | 2/4/0 | 8/0/0 | 1/0/0 | 272,175/19,023 | einfracz / qwen3.8-27b | 19 | 2/18 | 19/0 | 0 |
+| 2026-12-07 00:43 | 0:02 | 2/4/0 | 8/0/0 | 1/0/0 | 4,932/118 | einfracz / qwen3.8-27b | 19 | 2/18 | 19/0 | 0 |
 
 ## Coverage
 
@@ -85,18 +85,6 @@ Pregabalin is a gabapentinoid anticonvulsant and analgesic used for epilepsy, ne
 - **screened:** 18  ·  **relevant:** 7
 - **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Bockbrader_2011.pdf` | Bockbrader HN et al., Population pharmacokinetics of pregabal…, Epilepsia (2011) | popPK | 10 | [10.1111/j.1528-1167.2010.02933.x](https://doi.org/10.1111/j.1528-1167.2010.02933.x) | [21269291](https://pubmed.ncbi.nlm.nih.gov/21269291) | The paper reports a population PK model for pregabalin, but the specific numeric parameter estimates (CL/F, V, ka) are not present in the provided evidence text. |
-| `Chew_2019.pdf` | Chew M et al., Population Pharmacokinetics of Pregabal…, Journal of clinical pharmac… (2019) | popPK | 10 | [10.1002/jcph.1450](https://doi.org/10.1002/jcph.1450) | [31183879](https://pubmed.ncbi.nlm.nih.gov/31183879) | The paper is a population PK study of pregabalin ER in humans, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided text evidence. |
-| `Feng_2001.pdf` | Feng MR et al., Brain microdialysis and PK/PD correlati…, European journal of drug me… (2001) | popPK | 8 | [10.1007/BF03190385](https://doi.org/10.1007/BF03190385) | [11554426](https://pubmed.ncbi.nlm.nih.gov/11554426) | Reports quantitative BBB permeability (CLin/CLout) and PK/PD parameters (ECe50, Keo) for pregabalin in rats. |
-
-<sub>queue written 2026-10-07 07:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,6 +97,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Aylón_2026 | not_relevant | 0 | 0 | The paper is a review that explicitly categorizes pregabalin as having "not enough information" regarding P-glycoprotein substrate status and does not report any gene variant effects on PK or PD parameters. |
 | popPK | Bae_2016 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for topiramate, not pregabalin, which is only listed as a concomitant medication. |
 | PD | Bender_2009 | not_relevant | 2 | 0 | The paper focuses on population PK modeling and simulation for study design; it does not report actual PD data or numeric PD parameters (Emax, EC50) for pregabalin, only simulating the precision of future PD estimates. |
+| popPK | Bertayli_2026_PAGE | irrelevant | 1 | 0 | The study is a pharmacodynamic (PD) modeling analysis of analgesic synergy and clinical utility; although a pregabalin PK model is mentioned, no specific quantitative PK parameters (CL, V, ka) for pregabalin are reported in the provided evidence. |
 | popPK | Bockbrader_2011 | irrelevant | 10 | 0 | The paper reports a population PK model for pregabalin, but the specific numeric parameter estimates (CL/F, V, ka) are not present in the provided evidence text. |
 | PGx | Bollinger_2025 | not_relevant | 0 | 0 | The paper states that the genetic profile cannot explain the treatment failure of pregabalin, implying no specific pharmacogenomic effect on its PK or PD was identified or reported. |
 | PGx | Chan_2014 | not_relevant | 0 | 0 | The paper investigates the substrate status of the drug via a protein transporter, not a human gene variant altering a PK/PD parameter. |

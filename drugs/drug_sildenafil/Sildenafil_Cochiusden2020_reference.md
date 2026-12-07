@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="sildenafil" model-id="Sildenafil_Cochiusden2020_reference" status="needs_review" stale="false" population="" measured-compound="sildenafil" parameterization="mechanistic" topology="2C"></div>
 
@@ -54,7 +54,7 @@ Cochius-den Otter SCM, Kipfmueller F, de Winter BCM, Allegaert K, Tibboel D, Mue
 
 ### Reviewer guidance
 
-**param_derived: model built from a non-compartmental / descriptive PK analysis, not a model the paper fitted.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — sildenafil: CL 6.7 L/h, V1 75.1 L, V2 10 L, Q 44.3 L/h.
 
@@ -85,7 +85,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q22]` | 6.7 | 5.2 | mismatch |
-| `gpt-oss-120b` | `values[Q30]` | 44.3 | 221 | mismatch |
+| `gpt-oss-120b` | `values[Q30]` | 44.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q312]` | 50.3 | 51.3 | mismatch |
 | `gpt-oss-120b` | `values[Q313]` | 0.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q315]` | 0.57 |  | only_one_extracted |
@@ -132,15 +132,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=sildenafil) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=sildenafil) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.25 | cross-check contradicted by a second reader: verdict disputed; agreement 0.25 (3 of 12 compared fields agree, 5 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

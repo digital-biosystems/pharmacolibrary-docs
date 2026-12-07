@@ -42,7 +42,7 @@ Yukawa E, Suematu F, Yukawa M, Minemoto M, Ohdo S, Higuchi S et al. Population p
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Yukawa E, Suematu F, Yukawa M, Minemoto M, Ohdo S, Higuchi S et al. Population p
 
 A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — digoxin: V1 1.83 L/kg, V2 22.6 L/kg, Q 0.629 L/h/kg, kabs 0.1 /min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has digoxin, the second reading unknown; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of concentration: this record has none, the second reading 1.19; it also differs on 1 more field. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,27 +93,19 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (2/12 fields) | 10 |
+| `gpt-oss-120b` | partly confirmed | 0.8 (8/10 fields) | 2 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q]` | 0.629 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q]` |  | 0.629 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` | 1.83 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` |  | 1.83 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` | 22.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` |  | 22.6 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | digoxin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | digoxin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[concentration]` |  | 1.19 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
 
 </details>
 

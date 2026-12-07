@@ -69,7 +69,7 @@ Metoclopramide is a dopamine antagonist that works as a prokinetic to treat cond
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 14:11 | 17:43 | 3/0/0 | 1/0/0 | 0/0/3 | 218,170/55,637 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 6/7 | 13/0 | 0 |
+| 2026-12-07 02:51 | 0:00 | 3/0/0 | 1/0/0 | 0/0/3 | 2,088/74 | einfracz / qwen3.8-27b | 13 | 6/7 | 13/0 | 0 |
 
 ## Coverage
 
@@ -80,17 +80,10 @@ Metoclopramide is a dopamine antagonist that works as a prokinetic to treat cond
 
 ## Full-text requests
 
-_23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bateman_1978.pdf` | Bateman DN et al., Pharmacokinetic and concentration-effec…, British journal of clinical… (1978) | popPK | 10 | [10.1111/j.1365-2125.1978.tb04604.x](https://doi.org/10.1111/j.1365-2125.1978.tb04604.x) | [728283](https://pubmed.ncbi.nlm.nih.gov/728283) | The study reports quantitative pharmacokinetic parameters (clearance, half-lives) for metoclopramide in humans, with values explicitly provided in the text. |
-| `Huhn_1992.pdf` | Huhn JC et al., Pharmacokinetics of metoclopramide in g…, Journal of veterinary pharm… (1992) | popPK | 10 | [10.1111/j.1365-2885.1992.tb00982.x](https://doi.org/10.1111/j.1365-2885.1992.tb00982.x) | [1573702](https://pubmed.ncbi.nlm.nih.gov/1573702) | The study reports quantitative pharmacokinetic parameters (half-life, volume of distribution) for metoclopramide in goats, with specific numeric values provided in the text. |
-| `Jones_1994.pdf` | Jones RD et al., Bioavailability and pharmacokinetics of…, Journal of veterinary pharm… (1994) | popPK | 10 | [10.1111/j.1365-2885.1994.tb00224.x](https://doi.org/10.1111/j.1365-2885.1994.tb00224.x) | [8040934](https://pubmed.ncbi.nlm.nih.gov/8040934) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-lives) for metoclopramide in cattle with specific numeric values provided in the text. |
-| `Kearns_1988.pdf` | Kearns GL et al., Metoclopramide pharmacokinetics and pha…, Journal of pediatric gastro… (1988) | popPK | 10 | [10.1097/00005176-198811000-00005](https://doi.org/10.1097/00005176-198811000-00005) | [3199269](https://pubmed.ncbi.nlm.nih.gov/3199269) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, elimination rate constant, half-life) for metoclopramide in infants. |
-| `Ross-Lee_1981.pdf` | Ross-Lee LM et al., Single-dose pharmacokinetics of metoclo…, European journal of clinica… (1981) | popPK | 10 | [10.1007/BF00542101](https://doi.org/10.1007/BF00542101) | [7286058](https://pubmed.ncbi.nlm.nih.gov/7286058) | The paper reports quantitative single-dose pharmacokinetic parameters (CL, V, t1/2) for metoclopramide in humans with all values explicitly listed in the text. |
-| `Kearns_1998.pdf` | Kearns GL et al., Pharmacokinetics of metoclopramide in n…, Journal of clinical pharmac… (1998) | popPK | 9 | [10.1002/j.1552-4604.1998.tb04400.x](https://doi.org/10.1002/j.1552-4604.1998.tb04400.x) | [9549642](https://pubmed.ncbi.nlm.nih.gov/9549642) | The study reports a compartmental PK model for metoclopramide in neonates, but the specific numeric parameter values (CL, Vd, ka) are not listed in the provided abstract text, only relative comparisons to adult values. |
-| `Vlase_2006.pdf` | Vlase L et al., Pharmacokinetic interaction between flu…, Biopharmaceutics & drug dis… (2006) | popPK | 9 | [10.1002/bdd.510](https://doi.org/10.1002/bdd.510) | [16770757](https://pubmed.ncbi.nlm.nih.gov/16770757) | The study reports quantitative non-compartmental pharmacokinetic parameters (Cmax, AUC, t1/2) for metoclopramide in humans. |
 | `Dolton_2012.pdf` | Dolton MJ et al., Multicenter study of posaconazole thera…, Antimicrobial agents and ch… (2012) | pd | 5 | [10.1128/AAC.00802-12](https://doi.org/10.1128/AAC.00802-12) | [22890761](https://www.ncbi.nlm.nih.gov/pubmed/22890761) | metadata signals extractable PD data (exposure-response) |
 | `Corsi_1991.pdf` | Corsi M et al., Pharmacological analysis of 5-hydroxytr…, British journal of pharmaco… (1991) | pd | 4 | [10.1111/j.1476-5381.1991.tb12494.x](https://doi.org/10.1111/j.1476-5381.1991.tb12494.x) | [1797331](https://www.ncbi.nlm.nih.gov/pubmed/1797331) | metadata signals extractable PD data (EC50) |
 | `Eglen_1990.pdf` | Eglen RM et al., Characterization of 5-HT3 and 'atypical…, British journal of pharmaco… (1990) | pd | 4 | [10.1111/j.1476-5381.1990.tb14113.x](https://doi.org/10.1111/j.1476-5381.1990.tb14113.x) | [2076474](https://www.ncbi.nlm.nih.gov/pubmed/2076474) | metadata signals extractable PD data (EC50) |
@@ -108,7 +101,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Livezey_2014.pdf` | Livezey MR et al., Metoclopramide is metabolized by CYP2D6…, Xenobiotica; the fate of fo… (2014) | pgx | 5 | [10.3109/00498254.2013.835885](https://doi.org/10.3109/00498254.2013.835885) | [24010633](https://www.ncbi.nlm.nih.gov/pubmed/24010633) | metadata signals extractable PGX data (CYP2D6) |
 | `Parkman_2012.pdf` | Parkman HP et al., Clinical response and side effects of m…, Journal of clinical gastroe… (2012) | pgx | 5 | [10.1097/MCG.0b013e3182522624](https://doi.org/10.1097/MCG.0b013e3182522624) | [22688145](https://www.ncbi.nlm.nih.gov/pubmed/22688145) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-10-04 13:54 UTC</sub>
+<sub>queue written 2026-12-07 02:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -147,6 +140,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Pottier_2016 | not_relevant | 0 | 0 | The study investigates the effect of pharmacological P-gp inhibition (tariquidar) on metoclopramide brain kinetics in rats, not the effect of a genetic variant or genotype. |
 | PGx | Rao_2010 | not_relevant | 2 | 0 | The paper is a review that mentions pharmacogenetics as a potential mechanism for tardive dyskinesia risk but does not report specific quantitative effects of gene variants on metoclopramide PK or PD parameters. |
 | PGx | Rauers_2010 | not_relevant | 0 | 0 | The study analyzes CYP2D6 variants for tramadol metabolism, not metoclopramide, and does not report pharmacogenomic effects on metoclopramide PK or PD. |
+| popPK | Righetti_2025_PAGE | irrelevant | 0 | 0 | The paper is a mechanistic modeling study evaluating fraction unbound in brain homogenates and does not report pharmacokinetic parameters like clearance, volume, or half-life for metoclopramide. |
 | PGx | Sternieri_2006 | not_relevant | 0 | 0 | The paper is a review of drug-drug interactions and mentions metoclopramide only as a CYP substrate in the context of interaction risks, without reporting any pharmacogenomic effects on its PK or PD parameters. |
 | PGx | Tod_2011 | not_relevant | 0 | 0 | The paper focuses on CYP2D6-mediated drug-drug interactions and predictive modeling, not on pharmacogenomic effects of gene variants on metoclopramide PK/PD. |
 | PGx | Tonini_1999 | not_relevant | 0 | 0 | The paper is a review of cardiac adverse effects and drug-drug interactions (CYP3A4 inhibition) but does not report pharmacogenomic effects of specific gene variants on metoclopramide PK/PD. |

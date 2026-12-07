@@ -21,7 +21,8 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ethionamide | parent | 166.243 | C8H10N2S | DrugBank | [2761171](https://pubchem.ncbi.nlm.nih.gov/compound/2761171) | Al-Shaer_2020, Auclair_2001, Zhu_2002 |
+| ethionamide | parent | 166.243 | C8H10N2S | DrugBank | [2761171](https://pubchem.ncbi.nlm.nih.gov/compound/2761171) | Al-Shaer_2020, Auclair_2001, Boulou_2022_WCoP, Zhu_2002 |
+| ethionamide sulfoxide | metabolite | 182.241 | C8H10N2OS | PubChem | [71316501](https://pubchem.ncbi.nlm.nih.gov/compound/71316501) | Boulou_2022_WCoP |
 
 ## Start here
 
@@ -43,6 +44,7 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Zhu_2002_reference](drugs/drug_ethionamide/Ethionamide_Zhu2002_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Zhu M et al., Population pharmacokinetics of ethionam…, Tuberculosis (Edinburgh, Sc… (2002) | [10.1054/tube.2002.0330](https://doi.org/10.1054/tube.2002.0330) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Auclair_2001_reference](drugs/drug_ethionamide/Ethionamide_Auclair2001_reference.md) | — | 1-compartment (no model) | 3 | Auclair B et al., Pharmacokinetics of ethionamide adminis…, Antimicrobial agents and ch… (2001) | [10.1128/AAC.45.3.810-814.2001](https://doi.org/10.1128/AAC.45.3.810-814.2001) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Bjugård_2020_reference](drugs/drug_ethionamide/Ethionamide_Bjugrd2020_reference.md) | — | 1-compartment (no model) | 0 | Bjugård Nyberg H et al., Population Pharmacokinetics and Dosing…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.01984-19](https://doi.org/10.1128/AAC.01984-19) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Boulou_2022_WCoP_reference](drugs/drug_ethionamide/Ethionamide_Boulou2022_reference.md) | — | parent + metabolite (no model) | 10 | Boulou et al., Population pharmacokinetics of ethionam…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mugabo_2021_reference](drugs/drug_ethionamide/Ethionamide_Mugabo2021_reference.md) | — | 1-compartment (no model) | 0 | Mugabo P et al., Ethionamide population pharmacokinetics…, British journal of clinical… (2021) | [10.1111/bcp.14795](https://doi.org/10.1111/bcp.14795) |
 
 ## Pharmacodynamics (PD)
@@ -77,28 +79,24 @@ Ethionamide is an antituberculosis antibiotic in the thioamide family used to tr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:16 | 18:22 | 2/3/0 | 2/0/0 | 0/0/1 | 899,784/38,492 | einfracz / qwen3.8-27b | 37 | 4/30 | 37/0 | 0 |
+| 2026-12-07 00:01 | 0:00 | 2/4/0 | 2/0/0 | 0/0/1 | 1,828/69 | einfracz / qwen3.8-27b | 37 | 4/30 | 37/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 287 matched, 90 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Auclair_2001.pdf` | Auclair B et al., Pharmacokinetics of ethionamide adminis…, Antimicrobial agents and ch… (2001) | popPK | 10 | [10.1128/AAC.45.3.810-814.2001](https://doi.org/10.1128/AAC.45.3.810-814.2001) | [11181366](https://pubmed.ncbi.nlm.nih.gov/11181366) | The study reports quantitative population PK parameters (Ka, V/F, CL/F, half-life) for ethionamide in humans directly in the text. |
-| `Bjugård_2020.pdf` | Bjugård Nyberg H et al., Population Pharmacokinetics and Dosing…, Antimicrobial agents and ch… (2020) | popPK | 10 | [10.1128/AAC.01984-19](https://doi.org/10.1128/AAC.01984-19) | [31871093](https://pubmed.ncbi.nlm.nih.gov/31871093) | The study reports a population PK model for ethionamide in children with quantitative typical values for clearance (8.88 L/h) and volume of distribution (21.4 L) provided in the abstract. |
-| `Chirehwa_2021.pdf` | Chirehwa MT et al., Effect of Isoniazid Intake on Ethionami…, Antimicrobial agents and ch… (2021) | popPK | 10 | [10.1128/AAC.00278-21](https://doi.org/10.1128/AAC.00278-21) | [34310215](https://pubmed.ncbi.nlm.nih.gov/34310215) | The study describes the PK model and reports that isoniazid reduced clearance by 31%, but the absolute quantitative parameter values (e.g., median clearance and volume in L/h/kg) are not provided in the text evidence. |
-| `Mugabo_2021.pdf` | Mugabo P et al., Ethionamide population pharmacokinetics…, British journal of clinical… (2021) | popPK | 10 | [10.1111/bcp.14795](https://doi.org/10.1111/bcp.14795) | [33620754](https://pubmed.ncbi.nlm.nih.gov/33620754) | The paper reports a population PK model for ethionamide in humans with all key numeric parameter values (lag-time, ka, V/F, Cl/F) explicitly provided in the text. |
-| `Zhu_2002.pdf` | Zhu M et al., Population pharmacokinetics of ethionam…, Tuberculosis (Edinburgh, Sc… (2002) | popPK | 10 | [10.1054/tube.2002.0330](https://doi.org/10.1054/tube.2002.0330) | [12356460](https://pubmed.ncbi.nlm.nih.gov/12356460) | The paper reports quantitative population pharmacokinetic parameters (CL, V, t1/2) for ethionamide in the provided text. |
+| `Liu_2026_PAGE.pdf` | Chenyao Liu et al., Population pharmacokinetics–driven opti…, PAGE (2026) | popPK | 7 |  |  | The paper describes a population PK model for ethionamide in mice, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 
-<sub>queue written 2026-10-07 13:09 UTC</sub>
+<sub>queue written 2026-12-07 00:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -125,6 +123,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Koele_2025 | irrelevant | 0 | 0 | The study reports population PK parameters for the antituberculosis drug BTZ-043, not ethionamide. |
 | popPK | Kulkarni_2026 | irrelevant | 0 | 0 | The paper describes machine learning models for predicting antibiotic resistance (MIC) in Mycobacterium tuberculosis, not pharmacokinetic parameters for ethionamide. |
 | popPK | Lee_2025 | irrelevant | 0 | 0 | The paper focuses on the population pharmacokinetics of moxifloxacin, not ethionamide. |
+| popPK | Liu_2026_PAGE | relevant | 7 | 0 | The paper describes a population PK model for ethionamide in mice, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | popPK | Mehta_2022 | irrelevant | 0 | 0 | The paper focuses on a QSP model of autophagy for host-directed therapy with metformin in tuberculosis, with no mention or data regarding ethionamide pharmacokinetics. |
 | PGx | Mpagama_2018 | not_relevant | 0 | 0 | The paper discusses pharmacogenetic variations of the M. tuberculosis pathogen (e.g., inhA/katG mutations) affecting drug susceptibility (MIC), not human pharmacogenomic variants affecting drug PK/PD. |
 | popPK | Mukherjee_2025 | irrelevant | 4 | 0 | The study is a pediatric PK analysis of ethionamide but does not report specific quantitative disposition parameters (CL, V, t1/2) in the evidence, only mentioning Cmax/MIC ratios and non-compartmental analysis. |
@@ -163,4 +162,4 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethionamide%5D&amp;body=Drug%3A%20ethionamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ethionamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 13:10 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-06 16:51 UTC</sub>

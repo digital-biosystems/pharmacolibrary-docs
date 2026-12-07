@@ -55,6 +55,7 @@ Bisoprolol is a selective beta-1 blocker used to treat high blood pressure, angi
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_bisoprolol/pd_Croixmarie_2025_PAGE_SBP.md) | systolic BP ← bisoprolol · indirect response — drug inhibits the production of systolic BP | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Kutumova_2022_Activity_of_stress_receptors](drugs/drug_bisoprolol/pd_Kutumova_2022_Activity_of_stress_receptors.md) | Activity of stress receptors biomarker turnover ← bisoprolol | — | Kutumova E et al., Mathematical modeling of antihypertensi…, Frontiers in physiology (2022) | [10.3389/fphys.2022.1070115](https://doi.org/10.3389/fphys.2022.1070115) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Kutumova_2022_Renin_secretion_rate](drugs/drug_bisoprolol/pd_Kutumova_2022_Renin_secretion_rate.md) | Renin secretion rate biomarker turnover ← bisoprolol | — | Kutumova E et al., Mathematical modeling of antihypertensi…, Frontiers in physiology (2022) | [10.3389/fphys.2022.1070115](https://doi.org/10.3389/fphys.2022.1070115) |
 
@@ -79,7 +80,7 @@ Bisoprolol is a selective beta-1 blocker used to treat high blood pressure, angi
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -89,7 +90,7 @@ Bisoprolol is a selective beta-1 blocker used to treat high blood pressure, angi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:24 | 27:33 | 11/0/0 | 2/0/0 | 0/0/7 | 467,297/75,110 | ollama / qwen3.8:27b-mtp-q8_0 | 28 | 32/8 | 14/14 | 0 |
+| 2026-12-07 01:57 | 0:08 | 11/0/0 | 3/0/0 | 0/0/7 | 9,121/1,066 | einfracz / qwen3.8-27b | 28 | 32/8 | 14/14 | 0 |
 
 ## Coverage
 
@@ -97,6 +98,16 @@ Bisoprolol is a selective beta-1 blocker used to treat high blood pressure, angi
 - **screened:** 31  ·  **relevant:** 8
 - **records:** 11  ·  extracted 0  ·  needs review 11  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Croixmarie_2025_PAGE.pdf` | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for bisoprolol (two-compartment with first-order absorption), but no numeric parameter values (CL, V, ka, etc.) are present in the provided abstract or evidence. |
+
+<sub>queue written 2026-12-07 01:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +123,7 @@ Bisoprolol is a selective beta-1 blocker used to treat high blood pressure, angi
 | PGx | Brodde_2003 | not_relevant | 0 | 0 | The paper is a general review of beta-blocker pharmacology and drug interactions, and does not report specific pharmacogenomic effects on bisoprolol PK/PD parameters. |
 | PGx | Chan_2021 | not_relevant | 0 | 0 | The study explicitly reports no significant effect of CYP2D6 or CYP3A5 polymorphisms on bisoprolol pharmacokinetics or pharmacodynamics. |
 | PD | Chaturvedi_2014 | not_relevant | 0 | 0 | This is a systematic review and meta-analysis of clinical trials, not a population pharmacodynamic modeling study; it reports aggregate treatment effects rather than estimated individual-level PD parameters or exposure-response relationships. |
+| popPK | Croixmarie_2025_PAGE | relevant | 10 | 0 | The paper describes a population PK model for bisoprolol (two-compartment with first-order absorption), but no numeric parameter values (CL, V, ka, etc.) are present in the provided abstract or evidence. |
 | popPK | Cullum_2023 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological analysis of receptor kinetics and does not report pharmacokinetic disposition parameters for bisoprolol. |
 | PD | Cullum_2023 | not_relevant | 1 | 2 | The paper reports in vitro kinetic pharmacology (concentration-response curves) in cell lines, not a population pharmacodynamic or exposure-response model in humans/animals. |
 | PGx | Fukao_2014 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of metoprolol, not bisoprolol. |

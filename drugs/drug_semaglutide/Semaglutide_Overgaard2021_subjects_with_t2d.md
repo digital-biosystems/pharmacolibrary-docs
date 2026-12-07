@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template.
+> model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template (+1 more).
 
 <div class="pk-model-meta" hidden drug="semaglutide" model-id="Semaglutide_Overgaard2021_subjects_with_t2d" status="model_quarantined" stale="false" population="healthy volunteers and subjects with renal or hepatic impairment and type 2 diabetes" measured-compound="semaglutide" parameterization="mechanistic" topology="3C"></div>
 
@@ -48,7 +48,7 @@ Overgaard RV, Navarria A, Ingwersen SH, Bækdal TA, Kildemoes RJ. Clinical Pharm
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,11 +58,11 @@ Overgaard RV, Navarria A, Ingwersen SH, Bækdal TA, Kildemoes RJ. Clinical Pharm
 
 ### Reviewer guidance
 
-**model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template.**
+**model_quarantined: the record is a 3C model but reports no second peripheral compartment (Q3, V3): its parameters fill 2 compartment(s); t3_topology_template (+1 more).**
 
 A reported unit could not be converted (Fab), so that value has no SI equivalent. Extracted — semaglutide: CL 0.039 L/h, V1 3.7 L, V2 4.2 L, V 7.9 L, Q 0.31 L/h, kabs 2.09 h−1, Fab 0.69 %, t1/2z 145 h.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 0.039, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -101,14 +101,22 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (13/13 fields) | none |
+| `gpt-oss-120b` | not confirmed | 0.769 (10/13 fields) | 3 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>3 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl].value` | 0.039 |  | mismatch |
+| `gpt-oss-120b` | `parameters[f].value` | 0.69 |  | mismatch |
+| `gpt-oss-120b` | `parameters[vtotal].value` | 7.9 |  | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -139,17 +147,17 @@ _All readers agree on the compared fields of this record._
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=semaglutide) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
-| T3_topology_template |  | fail | 3C → PK_3C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | pass |  | all deviations documented+quantified | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | skipped | 1 | 145.5 | unresolved time unit 'week' |
-| T1_t_half_terminal | reference | skipped | 1 | 145.5 | unresolved time unit 'week' |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=semaglutide) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 3C → PK_3C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.769 (10 of 13 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.769 | cross-check contradicted by a second reader: verdict disputed; agreement 0.769 (10 of 13 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | skipped | 1 | 145.5 |  | unresolved time unit 'week' |
+| T1_t_half_terminal | reference | skipped | 1 | 145.5 |  | unresolved time unit 'week' |
 
 <details class="legend">
 <summary>Validation definitions</summary>

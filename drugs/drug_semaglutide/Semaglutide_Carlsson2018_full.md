@@ -57,7 +57,7 @@ A person extracted this paper's parameters by hand for the benchmark ground trut
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769), gpt-5.6-luna (confirmed, agreement 1.0). Primary extraction retained.">cross-check: disputed 1/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846), gpt-5.6-luna (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓ (majority) 1/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -71,7 +71,7 @@ A person extracted this paper's parameters by hand for the benchmark ground trut
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — semaglutide: CLR 997, kabs 0.0286 h-1, CL/F 0.0478 L/h, V/F 12.2 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of maintenance dose: this record has none, the second reading 634; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of maintenance dose: this record has none, the second reading 978; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -172,27 +172,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  1 of 2 readers agree  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  1 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.769 (30/39 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.846 (33/39 fields) | 6 |
 | `gpt-5.6-luna` | confirmed | 1.0 (36/36 fields) | none |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[maintenance dose]` |  | 634 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[renal function b].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'power'] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'power'] | mismatch |
+| `gpt-oss-120b` | `parameters[maintenance dose]` |  | 978 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[renal function b].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'power'] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'power'] | mismatch |
 | `gpt-oss-120b` | `parameters[renal function b].parameter_id` | Q26 | Q23 | mismatch |
+| `gpt-oss-120b` | `parameters[renal function b].value` | 997 | 33 | mismatch |
 | `gpt-oss-120b` | `parameters[renal_mild_impairment]` | 0.948 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[renal_moderate_impairment]` | 0.955 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[renal_severe_impairment]` | 0.920 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_renal_mild_impairment]` |  | 0.948 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_renal_severe_impairment]` |  | 0.920 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q79_renal_moderate_impairment]` |  | 0.955 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_q79_renal_mild_impairment]` |  | 0.948 | only_one_extracted |
 
 </details>
 

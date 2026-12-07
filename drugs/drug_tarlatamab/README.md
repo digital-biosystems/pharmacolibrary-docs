@@ -49,7 +49,7 @@ Tarlatamab is a monoclonal antibody used to treat small cell lung carcinoma. The
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:05 | 4:29 | 1/0/0 | 6/0/0 | 0/0/0 | 116,437/6,422 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 03:21 | 0:00 | 1/0/0 | 6/0/0 | 0/0/0 | 1,999/77 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -57,17 +57,6 @@ Tarlatamab is a monoclonal antibody used to treat small cell lung carcinoma. The
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** True
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kong_2025.pdf` | Kong S et al., Population Pharmacokinetics of Tarlatam…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-025-01499-z](https://doi.org/10.1007/s40262-025-01499-z) | [40261494](https://pubmed.ncbi.nlm.nih.gov/40261494) | The paper reports a population PK model for tarlatamab with explicit numeric values for clearance (0.649 L/day), central volume (3.44 L), and half-life (11.2 days) in the abstract. |
-| `Minocha_2024.pdf` | Minocha M et al., Pharmacokinetics of Tarlatamab, a Delta…, Clinical pharmacokinetics (2024) | popPK | 8 | [10.1007/s40262-024-01451-7](https://doi.org/10.1007/s40262-024-01451-7) | [39589690](https://pubmed.ncbi.nlm.nih.gov/39589690) | The study reports quantitative PK parameters (half-life) for tarlatamab in humans, but specific values for clearance and volume are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-10-07 21:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -80,6 +69,8 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ma_2025 | irrelevant | 0 | 0 | The study evaluates the pharmacokinetics of YL201 (a B7H3-targeting ADC), not tarlatamab. |
 | popPK | Minocha_2024 | relevant | 8 | 4 | The study reports quantitative PK parameters (half-life) for tarlatamab in humans, but specific values for clearance and volume are not explicitly listed in the provided text. |
 | popPK | Paz-Ares_2023 | relevant | 4 | 2 | The paper reports a terminal elimination half-life of 5.7 days for tarlatamab in humans, but lacks other quantitative disposition parameters like clearance or volume of distribution. |
+| popPK | Penney_2025_PAGE | irrelevant | 2 | 0 | The paper presents a predictive modeling methodology for T-Cell Engagers and mentions tarlatamab only as one of several constructs where predictions were inaccurate, without reporting specific quantitative PK parameters for tarlatamab. |
+| popPK | Shchelokov_2026_PAGE | irrelevant | 2 | 0 | This is a QSP modeling study for CRS prediction that relies on a previously published PK model [1]; no original numeric PK parameter values (CL, V, etc.) for tarlatamab are reported in the provided evidence. |
 
 
 </details>

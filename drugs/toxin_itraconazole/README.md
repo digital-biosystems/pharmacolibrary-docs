@@ -21,9 +21,22 @@ Itraconazole is only found in individuals that have used or taken this drug. It 
 
 <p><small>Also: CAS 84625-61-6 · <a href="https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:6076">ChEBI 6076</a></small></p>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| Itraconazole | parent | 705.641 | C35H38Cl2N8O4 | PubChem | [55283](https://pubchem.ncbi.nlm.nih.gov/compound/55283) | Tian_2026 |
+| Hydroxy-Itraconazole | metabolite | 721.64 | C35H38Cl2N8O5 | PubChem | [108222](https://pubchem.ncbi.nlm.nih.gov/compound/108222) | Tian_2026 |
+| Keto-Itraconazole | metabolite | 719.624 | C35H36Cl2N8O5 | PubChem | [45039625](https://pubchem.ncbi.nlm.nih.gov/compound/45039625) | Tian_2026 |
+| N-desalkyl-Itraconazole | metabolite | — (mass units only) | — | — | — | — |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Tian_2026_reference](drugs/toxin_itraconazole/Itraconazole_Tian2026_reference.md) | — | general linear (no model) | 7 (+2 cov.) | Tian G et al., A Physiologically Based Pharmacokinetic…, CPT: pharmacometrics & syst… (2026) | [10.1002/psp4.70298](https://doi.org/10.1002/psp4.70298) |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,13 +50,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| not captured | not captured | 0/0/0 | 0/0/0 | 0/0/0 | not captured | not captured | 64 | 0/37 | 64/0 | 0 |
+| not captured | not captured | 0/1/0 | 0/0/0 | 0/0/0 | not captured | not captured | 64 | 2/62 | 64/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1285 matched, 210 returned
-- **screened:** 9  ·  **relevant:** 9
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 36  ·  **relevant:** 9
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -68,7 +81,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Lehr_2010.pdf` | Lehr T et al., Semi-mechanistic population pharmacokin…, Clinical pharmacokinetics (2010) | popPK | 8 | [10.2165/11317210-000000000-00000](https://doi.org/10.2165/11317210-000000000-00000) | [20000889](https://pubmed.ncbi.nlm.nih.gov/20000889) | The paper reports pharmacokinetic parameters for itraconazole, but the specific numeric values for the one-compartment model parameters (clearance, volume, rate constants) are not explicitly stated in the text, likely residing in the supplementary material or full results section of the original publication. |
 | `Le_1992.pdf` | Le Conte P et al., Tissue distribution and antifungal effe…, The American review of resp… (1992) | popPK | 6 | [10.1164/ajrccm/145.2_Pt_1.424](https://doi.org/10.1164/ajrccm/145.2_Pt_1.424) | [1310577](https://pubmed.ncbi.nlm.nih.gov/1310577) | The paper reports tissue distribution and serum levels of itraconazole in mice, which constitutes kinetic data, but the specific numeric concentrations are not present in the provided abstract/evidence text. |
 
-<sub>queue written 2026-11-15 03:32 UTC</sub>
+<sub>queue written 2026-12-05 12:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -152,5 +165,5 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bitraconazole%5D&body=Drug%3A%20itraconazole%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_itraconazole/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bitraconazole%5D&amp;body=Drug%3A%20itraconazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_itraconazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-05 12:50 UTC</sub>

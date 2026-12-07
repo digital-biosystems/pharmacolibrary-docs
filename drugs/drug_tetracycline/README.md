@@ -74,7 +74,7 @@ Tetracycline is a broad-spectrum antibiotic used to treat various bacterial infe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:28 | 7:50 | 2/1/0 | 8/0/0 | 0/0/2 | 962,261/65,716 | einfracz / qwen3.8-27b | 62 | 13/52 | 58/4 | 0 |
+| 2026-12-07 03:25 | 0:02 | 2/1/0 | 8/0/0 | 0/0/2 | 3,204/29 | einfracz / qwen3.8-27b | 62 | 13/52 | 58/4 | 0 |
 
 ## Coverage
 

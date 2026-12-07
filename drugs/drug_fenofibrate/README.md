@@ -83,25 +83,14 @@ Fenofibrate is a fibrate medication used to treat high cholesterol and related l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:09 | 50:41 | 1/0/0 | 1/0/0 | 0/0/17 | 974,531/76,242 | ollama / qwen3.8:27b-mtp-q8_0 | 58 | 10/41 | 54/4 | 0 |
+| 2026-12-07 02:21 | 0:03 | 1/0/0 | 1/0/0 | 0/0/17 | 11,627/343 | einfracz / qwen3.8-27b | 58 | 10/41 | 54/4 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 258 matched, 151 returned
-- **screened:** 1  ·  **relevant:** 1
+- **screened:** 2  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Xu_2014.pdf` | Xu Y et al., Study on the release of fenofibrate nan…, Drug development and indust… (2014) | popPK | 8 | [10.3109/03639045.2013.794828](https://doi.org/10.3109/03639045.2013.794828) | [23692349](https://pubmed.ncbi.nlm.nih.gov/23692349) | The study reports in vivo PK in rats using a one-compartment model, but specific numeric parameter values (CL, V, t1/2) are not present in the provided text, only correlation equations. |
-| `Yun_2006.pdf` | Yun HY et al., The effects of food on the bioavailabil…, Clinical pharmacokinetics (2006) | popPK | 8 | [10.2165/00003088-200645040-00007](https://doi.org/10.2165/00003088-200645040-00007) | [16584288](https://pubmed.ncbi.nlm.nih.gov/16584288) | The study reports PK parameters for fenofibrate (specifically its metabolite fenofibric acid) in humans, but the evidence only provides fold-changes in AUC and Cmax, lacking specific numeric values for clearance, volume, or half-life. |
-
-<sub>queue written 2026-10-07 10:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -179,6 +168,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Tamada_2009 | not_relevant | 0 | 0 | The paper describes a computational method for identifying autocrine pathways in transcriptome networks using fenofibrate as a case study, but it does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Tintle_2018 | not_relevant | 0 | 0 | The paper is a methodological overview of a workshop (GAW20) and does not report specific pharmacogenomic effect sizes or results for fenofibrate. |
 | PGx | Tojcic_2009 | not_relevant | 2 | 5 | The study reports in vitro enzyme kinetics and notes that common genetic variants did not significantly alter FA glucuronidation rates in liver microsomes, failing to demonstrate a significant pharmacogenomic effect on PK parameters. |
+| popPK | Toulitsis_2025_PAGE | irrelevant | 2 | 2 | The paper digitizes previously published data to model absorption rates (ka/input rates) but does not report systemic disposition parameters (CL, V, half-life) for fenofibrate. |
 | PGx | Tuteja_2014 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (lomitapide) and does not report pharmacogenomic effects (gene variants) on fenofibrate PK/PD. |
 | PGx | Večeřa_2011 | not_relevant | 0 | 0 | The paper investigates the effect of fenofibrate on CYP enzyme expression (drug-drug interaction mechanism) in rats, not the effect of a genetic variant on fenofibrate's PK or PD. |
 | PGx | Wakelee_2012 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (bexarotene affecting atorvastatin/fenofibrate PK), not a pharmacogenomic effect (gene variant/genotype) on fenofibrate. |

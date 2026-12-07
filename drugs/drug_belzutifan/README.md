@@ -56,7 +56,7 @@ Belzutifan is an antineoplastic agent indicated for von Hippel-Lindau disease an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 23:26 | 2:31 | 3/1/0 | 0/0/0 | 0/0/0 | 64,927/2,710 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 01:56 | 0:00 | 3/1/0 | 0/0/0 | 0/0/0 | 1,854/63 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -65,25 +65,16 @@ Belzutifan is an antineoplastic agent indicated for von Hippel-Lindau disease an
 - **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Marathe_2024.pdf` | Marathe DD et al., Exposure-Response Analyses for Belzutif…, Journal of clinical pharmac… (2024) | popPK | 8 | [10.1002/jcph.2459](https://doi.org/10.1002/jcph.2459) | [38752556](https://pubmed.ncbi.nlm.nih.gov/38752556) | The paper describes a population pharmacokinetic model for belzutifan used for exposure-response analysis, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-
-<sub>queue written 2026-10-07 23:24 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Falkenhagen_2025_PAGE | irrelevant | 0 | 0 | The paper is a methodological study on automated model development tools using simulated data and does not report original pharmacokinetic parameters for belzutifan. |
 | popPK | Marathe_2024 | relevant | 8 | 0 | The paper describes a population pharmacokinetic model for belzutifan used for exposure-response analysis, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbelzutifan%5D&body=Drug%3A%20belzutifan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_belzutifan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelzutifan%5D&amp;body=Drug%3A%20belzutifan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belzutifan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 23:24 UTC</sub>

@@ -101,39 +101,24 @@ Methylprednisolone is a synthetic glucocorticoid used to treat conditions such a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 00:29 | 1:02:00 | 6/2/0 | 21/0/0 | 0/0/2 | 1,357,298/68,251 | ollama / qwen3.8:27b-mtp-q8_0 | 51 | 4/42 | 49/2 | 0 |
+| 2026-12-07 02:51 | 0:04 | 6/2/0 | 21/0/0 | 0/0/2 | 5,501/201 | einfracz / qwen3.8-27b | 51 | 4/42 | 49/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 733 matched, 185 returned
-- **screened:** 9  ·  **relevant:** 9
+- **screened:** 10  ·  **relevant:** 10
 - **records:** 8  ·  extracted 0  ·  needs review 6  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Barth_2004.pdf` | Barth J et al., Population pharmacokinetics of methylpr…, International journal of cl… (2004) | popPK | 10 | [10.5414/cpp42504](https://doi.org/10.5414/cpp42504) | [15487809](https://pubmed.ncbi.nlm.nih.gov/15487809) | The study is a population PK analysis of methylprednisolone in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, only concentration means. |
-| `Slayter_1996.pdf` | Slayter KL et al., Oral contraceptive effects on methylpre…, Clinical pharmacology and t… (1996) | popPK | 10 | [10.1016/S0009-9236(96)80009-9](https://doi.org/10.1016/S0009-9236(96)80009-9) | [8653994](https://pubmed.ncbi.nlm.nih.gov/8653994) | The study reports quantitative pharmacokinetic parameters (clearance and half-life) for methylprednisolone in humans, with specific numeric values provided in the abstract. |
-| `Uhl_2002.pdf` | Uhl A et al., Pharmacokinetics and pharmacodynamics o…, Journal of clinical pharmac… (2002) | popPK | 10 | [10.1046/j.1365-2710.2002.00422.x](https://doi.org/10.1046/j.1365-2710.2002.00422.x) | [12174030](https://pubmed.ncbi.nlm.nih.gov/12174030) | The study reports quantitative pharmacokinetic parameters (half-life, clearance, volume of distribution) for methylprednisolone in humans with specific numeric values provided in the abstract. |
-| `Yates_2001.pdf` | Yates CR et al., Time-variant increase in methylpredniso…, Journal of clinical pharmac… (2001) | popPK | 10 | [10.1177/00912700122010276](https://doi.org/10.1177/00912700122010276) | [11304898](https://pubmed.ncbi.nlm.nih.gov/11304898) | The paper reports a population pharmacokinetic model for methylprednisolone with explicit numeric values for clearance, volume of distribution, and time-dependent parameters in the abstract. |
-| `Yu_2025.pdf` | Yu R et al., Meta-Analysis and Mechanism-Based Model…, Journal of veterinary pharm… (2025) | popPK | 10 | [10.1111/jvp.13504](https://doi.org/10.1111/jvp.13504) | [40059579](https://pubmed.ncbi.nlm.nih.gov/40059579) | The study reports quantitative PK parameters (clearance, bioavailability, IC50) for methylprednisolone in horses derived from a meta-analysis and mechanistic modeling. |
-| `Booker_2002.pdf` | Booker BM et al., Pharmacokinetic and pharmacodynamic int…, Clinical pharmacology and t… (2002) | popPK | 9 | [10.1067/mcp.2002.127944](https://doi.org/10.1067/mcp.2002.127944) | [12386639](https://pubmed.ncbi.nlm.nih.gov/12386639) | The study reports quantitative pharmacokinetic parameters (clearance, half-life, AUC) for methylprednisolone in humans, with specific numeric values provided in the abstract. |
-| `Jin_2009.pdf` | Jin JY et al., Pharmacodynamics of glucose regulation…, Biopharmaceutics & drug dis… (2009) | popPK | 9 | [10.1002/bdd.643](https://doi.org/10.1002/bdd.643) | [19156931](https://pubmed.ncbi.nlm.nih.gov/19156931) | The study reports a two-compartment PK model for methylprednisolone in rats, but the specific numeric parameter values are not present in the provided evidence. |
-| `Ayyar_2017.pdf` | Ayyar VS et al., Mechanistic Multi-Tissue Modeling of Gl…, The Journal of pharmacology… (2017) | popPK | 8 | [10.1124/jpet.117.242990](https://doi.org/10.1124/jpet.117.242990) | [28729456](https://pubmed.ncbi.nlm.nih.gov/28729456) | The study describes a two-compartment PK model for methylprednisolone in rats, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence. |
-| `Daley-Yates_1997.pdf` | Daley-Yates PT et al., Pharmacokinetic and pharmacodynamic ass…, British journal of clinical… (1997) | popPK | 8 | [10.1046/j.1365-2125.1997.00598.x](https://doi.org/10.1046/j.1365-2125.1997.00598.x) | [9205819](https://pubmed.ncbi.nlm.nih.gov/9205819) | The study reports pharmacokinetic parameters (Cmax, AUC, tmax) for methylprednisolone, but specific numeric values for clearance, volume, or half-life are not explicitly listed in the provided text, only relative bioequivalence ratios. |
-| `Fang_2011.pdf` | Fang J et al., Dynamic modeling of methylprednisolone…, Journal of pharmacokinetics… (2011) | popPK | 8 | [10.1007/s10928-011-9194-4](https://doi.org/10.1007/s10928-011-9194-4) | [21394487](https://pubmed.ncbi.nlm.nih.gov/21394487) | The study reports a two-compartment PK model for methylprednisolone in rats, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Hong_2007.pdf` | Hong Y et al., Population pharmacokinetic/pharmacodyna…, Pharmaceutical research (2007) | popPK | 8 | [10.1007/s11095-006-9232-x](https://doi.org/10.1007/s11095-006-9232-x) | [17385022](https://pubmed.ncbi.nlm.nih.gov/17385022) | The study is a population PK/PD modeling study for methylprednisolone, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Jin_2009_2.pdf` | Jin JY et al., Pharmacodynamics of glucose regulation…, Biopharmaceutics & drug dis… (2009) | popPK | 8 | [10.1002/bdd.642](https://doi.org/10.1002/bdd.642) | [19156669](https://pubmed.ncbi.nlm.nih.gov/19156669) | The study describes a two-compartment PK model for methylprednisolone in rats, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence. |
-| `Patel_1993.pdf` | Patel PM et al., Pharmacokinetics of high dose methylpre…, Hematological oncology (1993) | popPK | 8 | [10.1002/hon.2900110206](https://doi.org/10.1002/hon.2900110206) | [8406379](https://pubmed.ncbi.nlm.nih.gov/8406379) | The study reports pharmacokinetic parameters for methylprednisolone, but specific quantitative values for clearance, volume, or half-life are not explicitly listed in the provided text, only peak levels and bioavailability. |
-| `Ramakrishnan_2002.pdf` | Ramakrishnan R et al., Pharmacodynamics and pharmacogenomics o…, The Journal of pharmacology… (2002) | popPK | 8 | [10.1124/jpet.300.1.245](https://doi.org/10.1124/jpet.300.1.245) | [11752123](https://pubmed.ncbi.nlm.nih.gov/11752123) | The study describes a two-compartment PK model for methylprednisolone in rats, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence. |
-| `Rouster-Stevens_2008.pdf` | Rouster-Stevens KA et al., Pharmacokinetic study of oral prednisol…, Arthritis and rheumatism (2008) | popPK | 8 | [10.1002/art.23341](https://doi.org/10.1002/art.23341) | [18240180](https://pubmed.ncbi.nlm.nih.gov/18240180) | The study reports quantitative non-compartmental PK parameters (AUC, Cmax, half-life) for intravenous methylprednisolone in humans, though specific clearance and volume values are not explicitly listed in the text. |
-| `Sukumaran_2011.pdf` | Sukumaran S et al., Mechanistic modeling of the effects of…, The Journal of pharmacology… (2011) | popPK | 8 | [10.1124/jpet.111.179960](https://doi.org/10.1124/jpet.111.179960) | [21398515](https://pubmed.ncbi.nlm.nih.gov/21398515) | The study describes a two-compartment PK model for methylprednisolone in rats, but no specific numeric parameter values (CL, V, etc.) are provided in the evidence. |
+| `Kotsiopoulou_2025_PAGE.pdf` | Marina Kotsiopoulou et al., Is flip-flop kinetics a myth?, PAGE (2025) | popPK | 8 |  |  | The paper reports specific elimination rate constants and model parameters for methylprednisolone (via prodrugs) digitized from existing literature figures to test a kinetic hypothesis. |
 
-<sub>queue written 2026-10-07 23:53 UTC</sub>
+<sub>queue written 2026-12-07 02:51 UTC</sub>
 
 ## Screened and excluded
 

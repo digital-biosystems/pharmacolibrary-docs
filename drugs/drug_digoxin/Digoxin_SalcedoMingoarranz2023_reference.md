@@ -39,7 +39,7 @@ Salcedo-Mingoarranz AL, Medellín-Garibay SE, Barcia-Hernández E, García-Díaz
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.143). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Salcedo-Mingoarranz AL, Medellín-Garibay SE, Barcia-Hernández E, García-Díaz
 
 The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has digoxin, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].value`: this record has none, the second reading 4.55; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -95,24 +95,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.143 (2/14 fields) | 12 |
+| `gpt-oss-120b` | not confirmed | 0.5 (5/10 fields) | 5 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cg/36.4]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dose]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k/4.3]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 1.22 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 1.22 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ld]` |  | 0.83 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd/f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd/f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | digoxin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | digoxin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[cl/f].value` |  | 4.55 | mismatch |
+| `gpt-oss-120b` | `parameters[dose]` |  | 0.144 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ld]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd/f].value` |  | 355 | mismatch |
 
 </details>
 

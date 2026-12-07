@@ -51,7 +51,7 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.769). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Höffken G, Lode H, Prinzing C, Borner K, Koeppe P. Pharmacokinetics of ciproflo
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — ciprofloxacin: Cmax 2.65 mg/liter, tmax 69.4 min, V 353 liters/ 100 kg, t1/2α 58.8 min, t1/2β 285 min, AUC∞ 12.2 mg · h/liter, CL 12.9 L/h, kabs 2.25 1/h, … (+1).
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 12.9, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -112,14 +112,22 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (10/10 fields) | none |
+| `gpt-oss-120b` | partly confirmed | 0.769 (10/13 fields) | 3 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>3 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl]` | 12.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>
@@ -158,7 +166,7 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | pass |  | verdict partial; agreement 0.769 (10 of 13 compared fields agree, 3 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.769 | a second reader did not contradict the extraction |
 | T1_t_half_beta | reference | fail | 3 | 13.28 | 4.426 | reported 180.0 min→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 3.067 | 13.28 | 4.33 | reported 184.0 min→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 3.433 | 13.28 | 3.867 | reported 206.0 min→SI vs simulated h |

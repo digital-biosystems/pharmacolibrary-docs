@@ -80,6 +80,8 @@ Morphine is an opioid analgesic used to treat pain, dyspnea, and fibromyalgia. I
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Simons_2023_V_E55](drugs/drug_morphine/pd_Simons_2023_V_E55.md) | ventilation at an extrapolated isohypercapnic level of 55 mmHg ← morphine · direct sigmoid Emax (Hill) effect | — | Simons P et al., Respiratory Effects of Biased Ligand Ol…, Anesthesiology (2023) | [10.1097/ALN.0000000000004473](https://doi.org/10.1097/ALN.0000000000004473) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Xiberras_2025_PAGE_rescue_morphine](drugs/drug_morphine/pd_Xiberras_2025_PAGE_rescue_morphine.md) | hazard for rescue morphine ← morphine · direct log-linear effect | — | Maria Xiberras et al., Repeated time to event modelling of mor…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Xiberras_2026_PAGE_rescue_morphine_administration](drugs/drug_morphine/pd_Xiberras_2026_PAGE_rescue_morphine_administration.md) | rescue morphine administration ← morphine · direct log-linear effect | — | Maria Xiberras et al., Pharmacodynamics of morphine and parace…, PAGE (2026) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -145,7 +147,7 @@ Morphine is an opioid analgesic used to treat pain, dyspnea, and fibromyalgia. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 08:44 | 1:39:47 | 17/10/0 | 1/0/0 | 0/0/40 | 1,851,882/431,533 | einfracz / qwen3.8-27b | 109 | 56/24 | 34/65 | 0 |
+| 2026-12-07 02:56 | 0:14 | 17/10/0 | 3/0/0 | 0/0/40 | 6,650/1,289 | einfracz / qwen3.8-27b | 109 | 56/24 | 34/65 | 0 |
 
 ## Coverage
 
@@ -153,20 +155,6 @@ Morphine is an opioid analgesic used to treat pain, dyspnea, and fibromyalgia. I
 - **screened:** 24  ·  **relevant:** 21
 - **records:** 27  ·  extracted 3  ·  needs review 14  ·  rejected 10  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ekblom_1993.pdf` | Ekblom M et al., Modeling of tolerance development and r…, The Journal of pharmacology… (1993) | popPK | 9 |  | [8331561](https://pubmed.ncbi.nlm.nih.gov/8331561) | The study reports quantitative pharmacokinetic parameters (Clearance CL) and pharmacodynamic parameters (equilibration rates) for morphine in rats, with values explicitly listed in the abstract. |
-| `Chen_2022.pdf` | Chen JH et al., Pharmacokinetics and transplacental tra…, Journal of ethnopharmacology (2022) | popPK | 8 | [10.1016/j.jep.2022.115623](https://doi.org/10.1016/j.jep.2022.115623) | [36007718](https://pubmed.ncbi.nlm.nih.gov/36007718) | The study reports quantitative PK parameters for morphine (as a codeine metabolite) in pregnant rats, including AUC ratios and compartmental modeling, though specific CL/V values may be limited or in figures. |
-| `Timcenko_1995.pdf` | Timcenko A et al., Estimation of pharmacokinetic model par…, Proceedings. Symposium on C… (1995) | popPK | 8 |  | [8563327](https://pubmed.ncbi.nlm.nih.gov/8563327) | The study reports pharmacokinetic models for morphine in human anesthesia patients, but no numeric parameter values are present in the provided evidence. |
-| `Moss_2023.pdf` | Moss L et al., Neurocognitive Effect of Biased µ-Opioi…, Anesthesiology (2023) | popPK | 7 | [10.1097/ALN.0000000000004758](https://doi.org/10.1097/ALN.0000000000004758) | [37656771](https://pubmed.ncbi.nlm.nih.gov/37656771) | The study performs population PK-PD analysis for morphine in humans, reporting effect-site concentration values (C50), but specific numerical disposition parameters (CL, V, etc.) are not explicitly listed in the provided text. |
-| `Mu_2024.pdf` | Mu RJ et al., PBPK-PD model for predicting morphine p…, Acta pharmacologica Sinica (2024) | popPK | 6 | [10.1038/s41401-024-01255-2](https://doi.org/10.1038/s41401-024-01255-2) | [38570601](https://pubmed.ncbi.nlm.nih.gov/38570601) | The paper describes a PBPK model for morphine in humans and validates it against clinical data, but the specific numeric parameter values are not provided in the extracted text or evidence. |
-
-<sub>queue written 2026-11-20 07:10 UTC</sub>
 
 ## Screened and excluded
 
@@ -184,6 +172,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Bardol_2025 | irrelevant | 2 | 0 | The study focuses on the PK/PD of clonidine and midazolam, treating morphine only as a background analgesic/co-medication for which no quantitative PK parameters are reported in the evidence. |
 | PD | Bardol_2025 | not_relevant | 4 | 2 | The paper reports that no significant effect of morphine was found on the pharmacodynamic endpoint (COMFORT-B score), and while a PK model for morphine was developed, no numeric PD parameters (Emax, EC50) for morphine are reported or derivable. |
 | popPK | Bedair_2023 | irrelevant | 0 | 0 | The study is a pharmacodynamic assessment of antinociception and withdrawal symptoms, reporting no quantitative pharmacokinetic parameters (CL, V, ka, etc.) for morphine. |
+| popPK | Bertayli_2026_PAGE | relevant | 6 | 2 | The study updates a 3-compartment morphine PK model in humans but does not provide the specific numeric parameter values (CL, V, etc.) in the text. |
 | PGx | Bhatt_2019 | not_relevant | 0 | 0 | The paper focuses on UGT enzyme ontogeny (development), and while a UGT2B15 genotype is associated with altered activity, no pharmacokinetic or pharmacodynamic parameters for morphine linked to a gene variant are reported. |
 | popPK | Capparelli_2005 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of an immune globulin (INH-A21) for Staphylococcal antibodies, not morphine. |
 | popPK | Chavkin_1982 | irrelevant | 0 | 0 | The study is an in vitro pharmacological analysis of opiate receptor reserve and tolerance in guinea pig ilea, reporting no population pharmacokinetic parameters for morphine. |
@@ -287,6 +276,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Widjaja_2024 | not_relevant | 5 | 2 | The paper is a systematic review summarizing general effects, and the provided text lacks specific extracted quantitative results for morphine. |
 | popPK | Williams_2016 | irrelevant | 0 | 0 | This is a pharmacological study on a novel naltrexamine derivative (BNAP) using in vitro binding and functional assays; it does not report pharmacokinetic parameters for morphine. |
 | PGx | Woodside_1984 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction between captopril and sodium nitroprusside, with no mention of genetic variants or pharmacogenomics. |
+| popPK | Xiberras_2026_PAGE | irrelevant | 3 | 0 | The study focuses on pharmacodynamics (pain rescue events) and uses a previously published PK model without reporting new morphine PK parameter values in the provided text. |
 | PGx | Xu_1995 | not_relevant | 0 | 0 | The paper investigates the metabolism of ethylmorphine and codeine to morphine in rat hepatocytes, not the pharmacokinetic or pharmacodynamic profile of morphine itself, and the genetic difference is modeled by rat strain (inbred) rather than a human gene variant affecting morphine. |
 | popPK | Yang_2024 | irrelevant | 1 | 0 | The study focuses on naloxone PK/PD and uses morphine only as a co-administered opioid in simulations, without reporting original quantitative morphine disposition parameters. |
 | PD | Yang_2024 | not_relevant | 4 | 2 | The paper uses published morphine PK/PD models for simulations but does not report or derive new numeric PD parameters for morphine in the text. |

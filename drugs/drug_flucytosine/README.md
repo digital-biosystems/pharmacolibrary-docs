@@ -21,7 +21,7 @@ Flucytosine is a nucleoside analogue antifungal used to treat fungal infections 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| flucytosine | parent | 129.093 | C4H4FN3O | DrugBank | [3366](https://pubchem.ncbi.nlm.nih.gov/compound/3366) | Stott_2023, Vermes_2000 |
+| flucytosine | parent | 129.093 | C4H4FN3O | DrugBank | [3366](https://pubchem.ncbi.nlm.nih.gov/compound/3366) | Cho_2025_PAGE, Cho_2026_PAGE, Stott_2023, Thomas_2025_PAGE, Vermes_2000 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Flucytosine is a nucleoside analogue antifungal used to treat fungal infections 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stott_2023 · CL/F</text><circle cx="443.8" cy="30.0" r="4" fill="#ef6c00"><title>Stott_2023 · CL/F: 5.31 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stott_2023 · CL/F</text><circle cx="459.3" cy="46.0" r="4" fill="#ef6c00"><title>Stott_2023 · CL/F: 5.88 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Vermes_2000 · V ·/kg</text><circle cx="392.4" cy="30.0" r="4" fill="#ef6c00"><title>Vermes_2000 · V ·/kg: 37.87 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stott_2023 · V/F</text><circle cx="249.2" cy="46.0" r="4" fill="#ef6c00"><title>Stott_2023 · V/F: 14.76 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Stott_2023 · V/F</text><circle cx="275.1" cy="62.0" r="4" fill="#ef6c00"><title>Stott_2023 · V/F: 17.5 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Thomas_2025_PAGE · CL</text><circle cx="504.2" cy="30.0" r="4" fill="#78909c"><title>Thomas_2025_PAGE · CL: 7.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stott_2023 · CL/F</text><circle cx="443.8" cy="46.0" r="4" fill="#ef6c00"><title>Stott_2023 · CL/F: 5.31 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Stott_2023 · CL/F</text><circle cx="459.3" cy="62.0" r="4" fill="#ef6c00"><title>Stott_2023 · CL/F: 5.88 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Cho_2025_PAGE · CL/F</text><circle cx="468.3" cy="78.0" r="4" fill="#78909c"><title>Cho_2025_PAGE · CL/F: 6.24 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Vermes_2000 · V ·/kg</text><circle cx="291.2" cy="30.0" r="4" fill="#ef6c00"><title>Vermes_2000 · V ·/kg: 37.87 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Thomas_2025_PAGE · V</text><circle cx="386.7" cy="46.0" r="4" fill="#78909c"><title>Thomas_2025_PAGE · V: 133 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Stott_2023 · V/F</text><circle cx="219.6" cy="62.0" r="4" fill="#ef6c00"><title>Stott_2023 · V/F: 14.76 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Stott_2023 · V/F</text><circle cx="232.5" cy="78.0" r="4" fill="#ef6c00"><title>Stott_2023 · V/F: 17.5 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Cho_2025_PAGE · V1/F</text><circle cx="310.8" cy="94.0" r="4" fill="#78909c"><title>Cho_2025_PAGE · V1/F: 49 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,9 +39,12 @@ Flucytosine is a nucleoside analogue antifungal used to treat fungal infections 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cho_2025_PAGE_reference](drugs/drug_flucytosine/Flucytosine_Cho2025_reference.md) | — | 2-compartment (no model) | 5 | Youjung Cho et al., Population pharmacokinetics of the anti…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Thomas_2025_PAGE_reference](drugs/drug_flucytosine/Flucytosine_Thomas2025_reference.md) | — | 1-compartment (no model) | 3 | Charlotte M Thomas et al., Pharmacokinetics of Flucytosine in HIV-…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Stott_2023_mean](drugs/drug_flucytosine/Flucytosine_Stott2023_mean.md) | ▶ model + simulator | 1-compartment, oral | 4 | Stott KE et al., Population pharmacokinetics and CSF pen…, The Journal of antimicrobia… (2023) | [10.1093/jac/dkad038](https://doi.org/10.1093/jac/dkad038) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [↳ median](drugs/drug_flucytosine/Flucytosine_Stott2023_median.md) | ▶ model + simulator | 1-compartment, oral | 4 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl left at base-class defaults</sub> | [Vermes_2000_reference](drugs/drug_flucytosine/Flucytosine_Vermes2000_reference.md) | held back | 1-compartment, IV | 4 | Vermes A et al., Population pharmacokinetics of flucytos…, Therapeutic drug monitoring (2000) | [10.1097/00007691-200012000-00006](https://doi.org/10.1097/00007691-200012000-00006) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Cho_2026_PAGE_reference](drugs/drug_flucytosine/Flucytosine_Cho2026_reference.md) | — | 1-compartment (no model) | 2 | Youjung Cho et al., Characterization and comparison of abso…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="mouse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Hope_2006_reference](drugs/drug_flucytosine/Flucytosine_Hope2006_reference.md) | — | 1-compartment (no model) | 3 | Hope WW et al., Derivation of an in vivo drug exposure…, Antimicrobial agents and ch… (2006) | [10.1128/AAC.00369-06](https://doi.org/10.1128/AAC.00369-06) |
 | <span class="pk-rf" hidden data-species="mouse" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">mouse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Stegman_1999_reference](drugs/drug_flucytosine/Flucytosine_Stegman1999_reference.md) | — | general linear (no model) | 0 | Stegman LD et al., Noninvasive quantitation of cytosine de…, Proceedings of the National… (1999) | [10.1073/pnas.96.17.9821](https://doi.org/10.1073/pnas.96.17.9821) |
 
@@ -57,13 +60,13 @@ Flucytosine is a nucleoside analogue antifungal used to treat fungal infections 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:19 | 10:27 | 3/2/0 | 0/0/0 | 0/0/0 | 159,592/28,626 | ollama / qwen3.8:27b-mtp-q8_0 | 15 | 2/3 | 5/0 | 0 |
+| 2026-12-07 02:23 | 0:26 | 5/3/0 | 0/0/0 | 0/0/0 | 14,469/4,774 | einfracz / qwen3.8-27b | 15 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 4  ·  **relevant:** 3
-- **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
+- **screened:** 7  ·  **relevant:** 6
+- **records:** 8  ·  extracted 2  ·  needs review 3  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -72,9 +75,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Vermes_2000.pdf` | Vermes A et al., Population pharmacokinetics of flucytos…, Therapeutic drug monitoring (2000) | popPK | 10 | [10.1097/00007691-200012000-00006](https://doi.org/10.1097/00007691-200012000-00006) | [11128235](https://pubmed.ncbi.nlm.nih.gov/11128235) | The study reports quantitative population pharmacokinetic parameters (Vd, Cl, k12, k21) for flucytosine in humans with values explicitly listed in the abstract. |
+| `Cho_2025_PAGE.pdf` | Youjung Cho et al., Population pharmacokinetics of the anti…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for flucytosine with all key quantitative parameters (CL/F, V1/F, V2/F, MTT, Q) explicitly stated in the text. |
 
-<sub>queue written 2026-10-07 13:09 UTC</sub>
+<sub>queue written 2026-12-07 02:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,4 +95,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflucytosine%5D&amp;body=Drug%3A%20flucytosine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flucytosine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 13:10 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:23 UTC</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
-> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00119, model 0.00118); the model does not reproduce the paper's terminal half-life (paper 4.35, model 4.36).
+> The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00119, model 0.00118); the model does not reproduce the paper's terminal half-life (paper 4.35, model 4.36) (+1 more).
 
 <div class="pk-model-meta" hidden drug="ciprofloxacin" model-id="Ciprofloxacin_Papich2017_reference" status="needs_review" stale="false" population="clinical canine patients" measured-compound="ciprofloxacin" parameterization="apparent" topology="1C"></div>
 
@@ -64,13 +64,13 @@ Papich MG. Ciprofloxacin Pharmacokinetics in Clinical Canine Patients. Journal o
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00119, model 0.00118); the model does not reproduce the paper's terminal half-life (paper 4.35, model 4.36).**
+**The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00119, model 0.00118); the model does not reproduce the paper's terminal half-life (paper 4.35, model 4.36) (+1 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. A reported unit could not be converted (t1/2_ratio), so that value has no SI equivalent. Extracted — ciprofloxacin: kabs 0.39 1/h, V/F 10.7 L/kg, kel 0.16 1/h, allometric_exponent 0.55, tmax 3.88 hour, AUC 13.8 μg·h/mL, Cmax 1.19 μg/mL, CL/F 1.71 L/kg/h, … (+2).
 
 A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[dvdweight].parameter_id`: this record has Q319, the second reading Q61; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
-<sub>reviewed by rule template (no LLM)</sub>
+<sub>the checker's own wording — not yet put into words by an LLM</sub>
 
 ### All parameter columns
 
@@ -164,7 +164,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.875 (14 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.875 | cross-check contradicted by a second reader: verdict disputed; agreement 0.875 (14 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | pass | 0.00119 | 0.001182 | 0.9934 | reported 1.19 μg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | pass | 0.00119 | 0.001182 | 0.9934 | reported 1.19 μg/mL→SI vs simulated kg/m3 |
 | T1_cmax | reference | fail | 0.0044 | 0.001182 | 0.2687 | reported 4.4 μg/mL→SI vs simulated kg/m3 |

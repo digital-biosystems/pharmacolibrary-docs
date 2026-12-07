@@ -55,7 +55,7 @@ Mesalazine is an aminosalicylate anti-inflammatory drug used to treat conditions
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:45 | 10:13 | 1/1/0 | 1/0/0 | 0/0/0 | 186,987/30,702 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 2/2 | 4/0 | 0 |
+| 2026-12-07 02:48 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 4,418/96 | einfracz / qwen3.8-27b | 14 | 2/2 | 4/0 | 0 |
 
 ## Coverage
 
@@ -64,20 +64,11 @@ Mesalazine is an aminosalicylate anti-inflammatory drug used to treat conditions
 - **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhang_2022.pdf` | Zhang Y et al., Population pharmacokinetics and IVIVC f…, Journal of controlled relea… (2022) | popPK | 9 | [10.1016/j.jconrel.2022.04.024](https://doi.org/10.1016/j.jconrel.2022.04.024) | [35461968](https://pubmed.ncbi.nlm.nih.gov/35461968) | The study performs a population PK analysis of mesalazine, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text, which only reports variability coefficients. |
-
-<sub>queue written 2026-10-04 19:36 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2025_PAGE_2 | irrelevant | 2 | 0 | The paper is a conceptual/methodological poster about Finite Absorption Time (F.A.T.) and PBFTPK models; it mentions mesalazine only as a case study for IVIVC strategy but does not report specific quantitative PK parameters (CL, V, ka) for mesalazine in the provided text. |
 | popPK | Kumar_2021 | irrelevant | 0 | 0 | The study is a pharmacodynamic assessment of intestinal transit and smooth muscle contractility, not a pharmacokinetic study, and mesalazine is used only as a reference drug. |
 | PD | Kumar_2021 | not_relevant | 0 | 0 | The paper reports pharmacodynamic effects of roxithromycin and mesalazine on intestinal transit and cholinergic responsiveness (EC50 of acetylcholine), but does not report a concentration-effect or dose-response relationship for mesalazine itself (i.e., no mesalazine exposure linked to effect magnitude). |
 | popPK | Lin_2021_2 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of azathioprine's metabolite (6-TGN), and mesalazine is only mentioned as a covariate affecting clearance, not as the subject drug. |

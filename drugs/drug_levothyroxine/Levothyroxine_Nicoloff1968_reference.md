@@ -41,7 +41,7 @@ Nicoloff JT, Dowling JT. Studies of peripheral thyroxine distribution in thyroto
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Nicoloff JT, Dowling JT. Studies of peripheral thyroxine distribution in thyroto
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Inada_1975) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — levothyroxine: CLint 33, V 46.6 liters/60 kg body wt.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2.27: this record has 39.5, the second reading none; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has thyroxine, the second reading levothyroxine; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -147,19 +147,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (4/6 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.286 (2/7 fields) | 5 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[2.27]` | 39.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[2.60]` | 33.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total distribution volume of t3]` | 46.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | thyroxine | levothyroxine | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | thyroxine | levothyroxine | mismatch |
 
 </details>
 

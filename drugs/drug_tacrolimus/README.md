@@ -21,7 +21,7 @@ Tacrolimus is an immunosuppressive macrolide used to prevent organ rejection and
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tacrolimus | parent | 804.018 | C44H69NO12 | DrugBank | [445643](https://pubchem.ncbi.nlm.nih.gov/compound/445643) | Chen_2023, Franken_2022, Paschier_2023, Xiang_2025 |
+| tacrolimus | parent | 804.018 | C44H69NO12 | DrugBank | [445643](https://pubchem.ncbi.nlm.nih.gov/compound/445643) | Chen_2023, Franken_2022, Hoffert_2026_PAGE, Paschier_2023, Xiang_2025 |
 
 ## Start here
 
@@ -46,6 +46,7 @@ Tacrolimus is an immunosuppressive macrolide used to prevent organ rejection and
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: the record is a 2C model but reports no peripheral parameter…</sub> | [Paschier_2023_reference](drugs/drug_tacrolimus/Tacrolimus_Paschier2023_reference.md) | held back | 1-compartment, oral | 4 | Paschier A et al., Tacrolimus population pharmacokinetics…, British journal of clinical… (2023) | [10.1111/bcp.15857](https://doi.org/10.1111/bcp.15857) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q47 — no SI value to build from</sub><br><sub>blocking: C2_base_Q27 failed (ratio 1.3644)</sub> | [Xiang_2025_base](drugs/drug_tacrolimus/Tacrolimus_Xiang2025_base.md) | — | 1-compartment (no model) | 4 | Xiang Q et al., Population Pharmacokinetic/Pharmacodyna…, Drug design, development an… (2025) | [10.2147/DDDT.S542786](https://doi.org/10.2147/DDDT.S542786) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q47 — no SI value to build from</sub> | [↳ final](drugs/drug_tacrolimus/Tacrolimus_Xiang2025_final.md) | — | 1-compartment (no model) | 4 (+3 cov.) |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Hoffert_2026_PAGE_reference](drugs/drug_tacrolimus/Tacrolimus_Hoffert2026_reference.md) | — | 1-compartment (no model) | 8 | Yannick Hoffert et al., A population pharmacokinetics and expos…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -54,6 +55,7 @@ Tacrolimus is an immunosuppressive macrolide used to prevent organ rejection and
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chen_2023_TS](drugs/drug_tacrolimus/pd_Chen_2023_TS.md) | Total quantitative score (TS) of quantitative MG scores ← tacrolimus · direct Emax (saturable) effect | — | Chen D et al., Population PK/PD model of tacrolimus fo…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12966](https://doi.org/10.1002/psp4.12966) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Xiang_2025_FPG](drugs/drug_tacrolimus/pd_Xiang_2025_FPG.md) | fasting plasma glucose ← tacrolimus · direct linear effect | ▶ model + simulator | Xiang Q et al., Population Pharmacokinetic/Pharmacodyna…, Drug design, development an… (2025) | [10.2147/DDDT.S542786](https://doi.org/10.2147/DDDT.S542786) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Xiang_2025_eGFR](drugs/drug_tacrolimus/pd_Xiang_2025_eGFR.md) | estimated glomerular filtration rate ← tacrolimus · direct Emax (saturable) effect | ▶ model + simulator | Xiang Q et al., Population Pharmacokinetic/Pharmacodyna…, Drug design, development an… (2025) | [10.2147/DDDT.S542786](https://doi.org/10.2147/DDDT.S542786) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Hoffert_2026_PAGE_biopsy_proven_rejection](drugs/drug_tacrolimus/pd_Hoffert_2026_PAGE_biopsy_proven_rejection.md) | biopsy proven rejection ← tacrolimus · time-to-event model | — | Yannick Hoffert et al., A population pharmacokinetics and expos…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,41 +69,38 @@ Tacrolimus is an immunosuppressive macrolide used to prevent organ rejection and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:41 | 9:02 | 7/0/0 | 3/0/0 | 0/0/0 | 275,649/46,633 | einfracz / qwen3.8-27b | 23 | 5/6 | 10/1 | 0 |
+| 2026-12-07 03:21 | 0:01 | 7/1/0 | 4/0/0 | 0/0/0 | 1,559/79 | einfracz / qwen3.8-27b | 23 | 5/6 | 10/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 396 matched, 20 returned
-- **screened:** 6  ·  **relevant:** 5
-- **records:** 7  ·  extracted 1  ·  needs review 6  ·  rejected 0  ·  stale 0
+- **screened:** 7  ·  **relevant:** 6
+- **records:** 8  ·  extracted 1  ·  needs review 6  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Umpiérrez_2026.pdf` | Umpiérrez M et al., Accelerating tacrolimus model-informed…, British journal of clinical… (2026) | popPK | 10 | [10.1002/bcp.70447](https://doi.org/10.1002/bcp.70447) | [41673983](https://pubmed.ncbi.nlm.nih.gov/41673983) | The study evaluates tacrolimus population PK models in kidney transplant recipients, but the specific quantitative parameter values (CL, V, etc.) are not provided in the extracted text or evidence. |
-| `Lloberas_2023.pdf` | Lloberas N et al., A prospective controlled, randomized cl…, Kidney international (2023) | popPK | 8 | [10.1016/j.kint.2023.06.021](https://doi.org/10.1016/j.kint.2023.06.021) | [37391040](https://pubmed.ncbi.nlm.nih.gov/37391040) | The paper describes a population pharmacokinetic study of tacrolimus in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Lancia_2015.pdf` | Lancia P et al., Choosing the right dose of tacrolimus, Archives of disease in chil… (2015) | popPK | 5 | [10.1136/archdischild-2013-305888](https://doi.org/10.1136/archdischild-2013-305888) | [25416736](https://pubmed.ncbi.nlm.nih.gov/25416736) | The text describes a population pharmacokinetic-pharmacogenetic model for tacrolimus, but no quantitative parameter values (CL, V, etc.) are provided in the evidence. |
-
-<sub>queue written 2026-10-07 15:33 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abdel-Kahaar_2023_2 | irrelevant | 0 | 0 | The paper is a review of voclosporin pharmacokinetics, and while tacrolimus is mentioned as a comparator with some PK/PD values, it is not the subject drug. |
+| popPK | Ali_2022_WCoP | relevant | 10 | 0 | The paper describes a population pharmacokinetic study of tacrolimus in humans, but the specific numeric parameter values (CL, V, etc.) are not provided in the extracted text. |
+| popPK | Berrah_2025_PAGE | irrelevant | 3 | 0 | The paper is a methodological simulation/case study on residual error handling in MAPBE using a previously published model, and it does not report original quantitative population PK parameter values (CL, V, etc.) for tacrolimus. |
+| popPK | Berrah_2026_PAGE | irrelevant | 2 | 0 | The study is a methodological paper on an AI framework, where tacrolimus is only a simulated dataset used for benchmarking, and no original quantitative PK parameter values for tacrolimus are reported (only theophylline estimates are given). |
 | popPK | Brunet_2019_2 | irrelevant | 2 | 0 | This is a consensus/review report discussing therapeutic drug monitoring strategies and recommendations rather than reporting original quantitative population PK parameter estimates (CL, V, etc.). |
 | popPK | Chen_2021 | irrelevant | 0 | 0 | The study is a model-based meta-analysis of the efficacy (proteinuria reduction) of tacrolimus, not a pharmacokinetic study; it reports pharmacodynamic parameters (Emax, ET50) but no disposition parameters (CL, V, ka) for the drug. |
+| popPK | Cole_2025_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for tacrolimus and reports fold-error metrics and a predicted infant dose, but specific numeric PK parameters (CL, Vd, Ka) are not explicitly listed in the text, appearing to be embedded in the model validation or figures not provided. |
 | popPK | Coste_2023 | irrelevant | 0 | 0 | The study measures drug concentrations in blood and tissues but does not report pharmacokinetic disposition parameters (such as clearance, volume of distribution, or rate constants) for tacrolimus. |
+| popPK | Fernández_2022_WCoP | relevant | 10 | 0 | The paper describes a population pharmacokinetic model for tacrolimus with specific parameters (CL/F, V, ka), but the numeric estimates are not provided in the text or abstract. |
 | popPK | Fontova_2023 | irrelevant | 3 | 2 | The study reports non-compartmental PK parameters (AUC, Cmax, t1/2z) for tacrolimus in a compartmental (intracellular vs. whole blood) context, but lacks the standard quantitative disposition parameters (CL, V, Q) or population PK model required for extraction. |
+| popPK | Heida_2026_PAGE | irrelevant | 5 | 0 | The paper evaluates the predictive performance of an existing tacrolimus PK model (citing Schijvens et al.) but does not report original numeric disposition parameters (CL, V, Q, ka) for tacrolimus; it only reports bias and imprecision metrics (MPE, NRMSE). |
 | popPK | Hoffert_2024 | relevant | 5 | 2 | This is a review of population PK models for tacrolimus which provides qualitative overviews and references original studies, but specific numeric parameter values are largely contained in referenced figures or supplementary tables not fully provided in the text. |
 | popPK | Kirubakaran_2020 | irrelevant | 0 | 0 | This is a systematic review that summarizes the findings of other studies but does not report original quantitative pharmacokinetic parameter values (CL, V, etc.) for tacrolimus in the provided text. |
 | popPK | Lancia_2015 | relevant | 5 | 0 | The text describes a population pharmacokinetic-pharmacogenetic model for tacrolimus, but no quantitative parameter values (CL, V, etc.) are provided in the evidence. |
 | popPK | Lloberas_2023 | relevant | 8 | 0 | The paper describes a population pharmacokinetic study of tacrolimus in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
+| popPK | Maurel_2026_PAGE | irrelevant | 3 | 0 | This is a methodological study evaluating a neural network algorithm (Latent ODE) for AUC prediction; it does not report new quantitative PK parameter values (CL, V, Q, ka) for tacrolimus, nor are the specific numerical parameter estimates from the referenced models provided in the evidence. |
+| PGx | Maurel_2026_PAGE | not_relevant | 0 | 0 | The paper focuses on a machine learning method (Latent Neural-ODE) for predicting AUC and does not report specific quantitative effects of gene variants on PK/PD parameters. |
 | popPK | Paintaud_2004 | irrelevant | 0 | 0 | The text is a conceptual review discussing biomarkers and PK-PD modeling principles for immunosuppressants in general, containing no original quantitative PK parameter values for tacrolimus. |
+| popPK | Perazzolo_2025_PAGE | relevant | 4 | 1 | The study uses tacrolimus as the subject for a methodological demonstration but relies on synthetic data generated from parameters found in another study (Chen et al. 2023) rather than reporting original quantitative PK parameters derived from observed data. |
 | popPK | Shihab_2014 | irrelevant | 0 | 0 | The paper is a review discussing pharmacokinetic interactions and clinical outcomes in renal transplantation, and it does not report original quantitative PK parameter values (CL, V, Q, ka) for tacrolimus. |
 | popPK | Umpiérrez_2026 | relevant | 10 | 0 | The study evaluates tacrolimus population PK models in kidney transplant recipients, but the specific quantitative parameter values (CL, V, etc.) are not provided in the extracted text or evidence. |
 | popPK | Wang_2023 | irrelevant | 2 | 1 | This is a systematic review summarizing other studies, and while it reports a range for CL/F, it does not present original quantitative population PK parameter estimates (fixed effect values, variances) from a primary modeling study. |
@@ -113,4 +112,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D&amp;body=Drug%3A%20tacrolimus%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 15:37 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:52 UTC</sub>

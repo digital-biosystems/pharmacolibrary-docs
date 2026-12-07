@@ -66,7 +66,7 @@ Trametinib is a protein kinase inhibitor and MEK inhibitor used to treat various
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 08:06 | 0:04 | 2/3/0 | 2/0/0 | 0/0/0 | 3,725/169 | einfracz / qwen3.8-27b | 13 | 0/5 | 5/0 | 0 |
+| 2026-12-07 01:00 | 0:01 | 2/3/0 | 2/0/0 | 0/0/0 | 5,037/114 | einfracz / qwen3.8-27b | 13 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -75,20 +75,11 @@ Trametinib is a protein kinase inhibitor and MEK inhibitor used to treat various
 - **records:** 5  ·  extracted 1  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Takada_2024.pdf` | Takada M et al., Population Pharmacokinetics, Pharmacody…, Veterinary and comparative… (2024) | popPK | 8 | [10.1111/vco.12989](https://doi.org/10.1111/vco.12989) | [38889903](https://pubmed.ncbi.nlm.nih.gov/38889903) | The study is a pharmacokinetic assessment in dogs, but specific disposition parameters (CL, Vd) are not provided, only steady-state concentration and qualitative saturation kinetics. |
-
-<sub>queue written 2026-11-24 08:06 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chen_2026_PAGE | irrelevant | 1 | 0 | The study focuses on naporafenib PK/PD, with trametinib serving as a comparator/co-administered agent and its PK model based on a prior publication, so no new trametinib PK parameters are reported. |
 | popPK | Goldwirt_2021_2 | relevant | 3 | 0 | The study reports individual Bayesian-estimated AUC and Ctrough for trametinib, which are quantitative exposure parameters, but the specific numeric values are not provided in the abstract or evidence text. |
 | PGx | Goldwirt_2021_2 | not_relevant | 0 | 0 | The study reports pharmacokinetic-pharmacodynamic relationships for the drugs but does not investigate genetic variants or their impact on PK/PD parameters. |
 | popPK | Groenland_2023 | irrelevant | 2 | 1 | The study reports exposure-response relationships and concentration thresholds (Cmin) for efficacy, but does not provide quantitative population pharmacokinetic parameters (CL, V, Q, ka) or a compartmental model. |

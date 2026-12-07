@@ -62,7 +62,7 @@ Cefotaxime is a third-generation cephalosporin antibiotic used to treat bacteria
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:24 | 7:48 | 5/4/0 | 0/0/0 | 0/0/0 | 380,608/25,035 | einfracz / qwen3.8-27b | 12 | 2/10 | 12/0 | 1 |
+| 2026-12-07 02:06 | 0:01 | 5/4/0 | 0/0/0 | 0/0/0 | 2,179/106 | einfracz / qwen3.8-27b | 12 | 2/10 | 12/0 | 1 |
 
 ## Coverage
 
@@ -73,30 +73,31 @@ Cefotaxime is a third-generation cephalosporin antibiotic used to treat bacteria
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Béranger_2018.pdf` | Béranger A et al., Population Pharmacokinetic Model to Opt…, Clinical pharmacokinetics (2018) | popPK | 10 | [10.1007/s40262-017-0602-9](https://doi.org/10.1007/s40262-017-0602-9) | [28980166](https://pubmed.ncbi.nlm.nih.gov/28980166) | The study reports a population pharmacokinetic model for cefotaxime in critically ill children with explicit median values for clearance and volume of distribution. |
-| `Guerrini_1986.pdf` | Guerrini VH et al., Pharmacokinetics of cefotaxime in the d…, The Veterinary record (1986) | popPK | 10 | [10.1136/vr.119.4.81](https://doi.org/10.1136/vr.119.4.81) | [3750783](https://pubmed.ncbi.nlm.nih.gov/3750783) | The study reports specific pharmacokinetic parameters including clearance, volume of distribution, and half-life for cefotaxime. |
-| `Kemmerich_1983.pdf` | Kemmerich B et al., Comparative pharmacokinetics of cefoper…, Antimicrobial agents and ch… (1983) | popPK | 10 | [10.1128/AAC.23.3.429](https://doi.org/10.1128/AAC.23.3.429) | [6303213](https://pubmed.ncbi.nlm.nih.gov/6303213) | The study reports quantitative PK parameters (half-life, volume, recovery) for cefotaxime in humans, though specific clearance values are not explicitly listed in the text. |
+| `Abdalla_2025_PAGE.pdf` | Seef Abdalla et al., Pharmacokinetics of Cefotaxime and its…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for cefotaxime in children and neonates with specific covariates (eGFR, sickle cell disease), but the evidence provided contains only relative changes (percentages) rather than the absolute numeric parameter values (CL, V, Q) which are likely in the full paper or tables not included here. |
 
-<sub>queue written 2026-10-07 10:17 UTC</sub>
+<sub>queue written 2026-12-07 02:06 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Abdalla_2025_PAGE | relevant | 10 | 4 | The paper describes a population PK model for cefotaxime in children and neonates with specific covariates (eGFR, sickle cell disease), but the evidence provided contains only relative changes (percentages) rather than the absolute numeric parameter values (CL, V, Q) which are likely in the full paper or tables not included here. |
 | popPK | Goutelle_2023 | irrelevant | 0 | 0 | This is a PK/PD simulation study using literature-derived models for dosing optimization, not a primary pharmacokinetic study reporting original quantitative disposition parameter values for cefotaxime. |
 | popPK | Guilhaumou_2023 | irrelevant | 1 | 0 | The study reports PK/PD target attainment percentages and dose adequacy ratios for cefotaxime in ICU patients but does not provide quantitative population pharmacokinetic parameters (such as clearance, volume of distribution, or half-life) for the drug. |
 | popPK | Gustafsson_2001 | irrelevant | 2 | 0 | The study uses an in vitro kinetic model to investigate PK-PD relationships (T&gt;MIC, Emax) rather than reporting quantitative in vivo disposition parameters (CL, V) for cefotaxime. |
 | popPK | Morales_2022 | irrelevant | 2 | 0 | This is a scoping review of therapeutic drug monitoring targets; it discusses cefotaxime qualitatively but does not report original quantitative population-PK parameter estimates (e.g., CL, V) for cefotaxime. |
 | popPK | Olofsson_2005 | irrelevant | 0 | 0 | This is an in vitro pharmacodynamic study focused on resistance selection and does not report pharmacokinetic disposition parameters for cefotaxime. |
+| popPK | Rahim_2026_PAGE | irrelevant | 2 | 0 | The paper describes a PBPK model and simulation of pediatric dosing in renal impairment but does not report observed quantitative disposition parameters (e.g., CL, V) for cefotaxime, only fold errors and simulated dose recommendations. |
 | popPK | Smekal_2022 | irrelevant | 2 | 1 | The study measures PK/PD target attainment (concentration vs MIC) but does not report quantitative pharmacokinetic parameter estimates (CL, V, half-life) or compartmental models for cefotaxime. |
 | popPK | Song_2018 | irrelevant | 2 | 0 | This is a pharmacodynamic Monte Carlo simulation study evaluating dosing regimens, not a study reporting original population pharmacokinetic parameter estimates (CL, V, etc.) for cefotaxime. |
 | popPK | Torumkuney_2025 | irrelevant | 0 | 0 | The paper is an antibiotic resistance surveillance study reporting MICs and susceptibility rates, not a pharmacokinetic study with disposition parameters for cefotaxime. |
 | popPK | Torumkuney_2025_2 | irrelevant | 0 | 0 | The paper is an antibiotic resistance surveillance study reporting MICs and susceptibility breakpoints, not a pharmacokinetic study of cefotaxime. |
 | popPK | Torumkuney_2025_3 | irrelevant | 0 | 0 | The paper is an antibiotic resistance surveillance study (MIC data) and does not report pharmacokinetic parameters for cefotaxime. |
+| popPK | VanOs_2026_PAGE | irrelevant | 2 | 0 | The paper is a PK/PD simulation study that applies a pre-existing published population PK model for cefotaxime (reference 10) but does not present original PK parameter estimates or quantitative disposition data within the provided text. |
 | popPK | Wang_2020 | irrelevant | 0 | 0 | Cefotaxime is mentioned only as a resistance phenotype marker (cefotaxime-resistant) for bacteria, not as the subject drug for PK parameter estimation. |
 | popPK | Yalcin_2022 | irrelevant | 2 | 3 | This is a literature review where cefotaxime is only one of 11 drugs discussed, and it lacks a population PK model or primary quantitative parameter estimation for cefotaxime itself. |
 | popPK | de_2018 | irrelevant | 0 | 0 | The paper is a general review of clinical applications of antibiotic PK models and does not report specific quantitative pharmacokinetic parameters for cefotaxime. |
@@ -105,5 +106,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcefotaxime%5D&body=Drug%3A%20cefotaxime%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_cefotaxime/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefotaxime%5D&amp;body=Drug%3A%20cefotaxime%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefotaxime%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 10:17 UTC</sub>

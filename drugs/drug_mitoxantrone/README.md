@@ -21,7 +21,7 @@ Mitoxantrone is an anthracenedione antineoplastic agent used to treat multiple s
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| mitoxantrone | parent | 444.481 | C22H28N4O6 | DrugBank | [4212](https://pubchem.ncbi.nlm.nih.gov/compound/4212) | Brandon_2026, Ehninger_1985, Hu_1992, Lacayo_2002, Launay_1989, Xu_2024 |
+| mitoxantrone | parent | 444.481 | C22H28N4O6 | DrugBank | [4212](https://pubchem.ncbi.nlm.nih.gov/compound/4212) | Brandon_2025_PAGE_2, Brandon_2026, Ehninger_1985, Hu_1992, Lacayo_2002, Launay_1989, Xu_2024 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Mitoxantrone is an anthracenedione antineoplastic agent used to treat multiple s
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ehninger_1985 · CL</text><circle cx="306.2" cy="30.0" r="4" fill="#ef6c00"><title>Ehninger_1985 · CL: 21.48 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Launay_1989 · CL</text><circle cx="319.2" cy="46.0" r="4" fill="#78909c"><title>Launay_1989 · CL: 23.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Brandon_2026 · CL</text><circle cx="397.3" cy="62.0" r="4" fill="#ef6c00"><title>Brandon_2026 · CL: 39.1 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Hu_1992 · CL</text><circle cx="417.2" cy="78.0" r="4" fill="#ef6c00"><title>Hu_1992 · CL: 44.58 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="277.5" y1="18" x2="277.5" y2="106" stroke="#ddd"/><text x="277.5" y="120" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="452.5" y1="18" x2="452.5" y2="106" stroke="#ddd"/><text x="452.5" y="120" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lacayo_2002 · V</text><circle cx="265.4" cy="30.0" r="4" fill="#ef6c00"><title>Lacayo_2002 · V: 7.266 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Launay_1989 · V</text><circle cx="416.3" cy="46.0" r="4" fill="#78909c"><title>Launay_1989 · V: 385.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ehninger_1985 · V</text><circle cx="503.2" cy="62.0" r="4" fill="#ef6c00"><title>Ehninger_1985 · V: 3792 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Hu_1992 · V</text><circle cx="513.9" cy="78.0" r="4" fill="#ef6c00"><title>Hu_1992 · V: 5037 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Brandon_2026 · V1</text><circle cx="309.5" cy="94.0" r="4" fill="#ef6c00"><title>Brandon_2026 · V1: 23.2 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Ehninger_1985 · CL</text><circle cx="306.2" cy="30.0" r="4" fill="#ef6c00"><title>Ehninger_1985 · CL: 21.48 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Launay_1989 · CL</text><circle cx="319.2" cy="46.0" r="4" fill="#78909c"><title>Launay_1989 · CL: 23.4 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Brandon_2025_PAGE_2 · CL</text><circle cx="389.3" cy="62.0" r="4" fill="#78909c"><title>Brandon_2025_PAGE_2 · CL: 37.1 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Brandon_2026 · CL</text><circle cx="397.3" cy="78.0" r="4" fill="#ef6c00"><title>Brandon_2026 · CL: 39.1 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Hu_1992 · CL</text><circle cx="417.2" cy="94.0" r="4" fill="#ef6c00"><title>Hu_1992 · CL: 44.58 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="277.5" y1="18" x2="277.5" y2="106" stroke="#ddd"/><text x="277.5" y="120" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="452.5" y1="18" x2="452.5" y2="106" stroke="#ddd"/><text x="452.5" y="120" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Lacayo_2002 · V</text><circle cx="265.4" cy="30.0" r="4" fill="#ef6c00"><title>Lacayo_2002 · V: 7.266 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Launay_1989 · V</text><circle cx="416.3" cy="46.0" r="4" fill="#78909c"><title>Launay_1989 · V: 385.5 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Ehninger_1985 · V</text><circle cx="503.2" cy="62.0" r="4" fill="#ef6c00"><title>Ehninger_1985 · V: 3792 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Hu_1992 · V</text><circle cx="513.9" cy="78.0" r="4" fill="#ef6c00"><title>Hu_1992 · V: 5037 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Brandon_2026 · V1</text><circle cx="309.5" cy="94.0" r="4" fill="#ef6c00"><title>Brandon_2026 · V1: 23.2 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Mitoxantrone is an anthracenedione antineoplastic agent used to treat multiple s
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brandon_2025_PAGE_2_reference](drugs/drug_mitoxantrone/Mitoxantrone_Brandon2025_reference.md) | — | 1-compartment (no model) | 5 | Andrew Brandon et al., Population pharmacokinetics of mitoxant…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Launay_1989_reference](drugs/drug_mitoxantrone/Mitoxantrone_Launay1989_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Launay MC et al., Population pharmacokinetics of mitoxant…, Journal of pharmaceutical s… (1989) | [10.1002/jps.2600781020](https://doi.org/10.1002/jps.2600781020) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Brandon_2026_reference](drugs/drug_mitoxantrone/Mitoxantrone_Brandon2026_reference.md) | ▶ model + simulator | 2-compartment, IV | 4 (+2 cov.) | Brandon AM et al., Population pharmacokinetics and dose-re…, British journal of clinical… (2026) | [10.1002/bcp.70436](https://doi.org/10.1002/bcp.70436) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Ehninger_1985_reference](drugs/drug_mitoxantrone/Mitoxantrone_Ehninger1985_reference.md) | — | 1-compartment (no model) | 4 | Ehninger G et al., The pharmacokinetics and metabolism of…, Investigational new drugs (1985) | [10.1007/BF00174157](https://doi.org/10.1007/BF00174157) |
@@ -72,13 +73,13 @@ Mitoxantrone is an anthracenedione antineoplastic agent used to treat multiple s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:04 | 0:47 | 5/4/0 | 5/1/0 | 0/0/0 | 18,088/5,292 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
+| 2026-12-07 02:56 | 0:45 | 6/4/0 | 5/1/0 | 0/0/0 | 29,022/6,565 | einfracz / qwen3.8-27b | 7 | 1/6 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 52 matched, 20 returned
-- **screened:** 8  ·  **relevant:** 7
-- **records:** 9  ·  extracted 1  ·  needs review 4  ·  rejected 4  ·  stale 0
+- **screened:** 9  ·  **relevant:** 8
+- **records:** 10  ·  extracted 2  ·  needs review 4  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -87,9 +88,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Xu_2024.pdf` | Xu G et al., Population pharmacokinetics of free and…, European journal of clinica… (2024) | popPK | 10 | [10.1007/s00228-024-03711-8](https://doi.org/10.1007/s00228-024-03711-8) | [38904799](https://pubmed.ncbi.nlm.nih.gov/38904799) | The paper reports a population pharmacokinetic model for mitoxantrone with specific numeric values for clearance, volume, and release rate provided in the abstract. |
+| `Brandon_2025_PAGE_2.pdf` | Andrew Brandon et al., Population pharmacokinetics of mitoxant…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for mitoxantrone in children with explicit numeric values for clearance (37.1 L/h), intercompartmental clearance (29.1 L/h), and volume (118 L) provided in the text. |
 
-<sub>queue written 2026-11-24 04:04 UTC</sub>
+<sub>queue written 2026-12-07 02:55 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,4 +129,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmitoxantrone%5D&amp;body=Drug%3A%20mitoxantrone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mitoxantrone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 04:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:55 UTC</sub>

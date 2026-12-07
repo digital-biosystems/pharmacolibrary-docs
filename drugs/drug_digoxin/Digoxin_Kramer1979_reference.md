@@ -41,7 +41,7 @@ Kramer WG, Kolibash AJ, Lewis RP, Bathala MS, Visconti JA, Reuning RH. Pharmacok
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Kramer WG, Kolibash AJ, Lewis RP, Bathala MS, Visconti JA, Reuning RH. Pharmacok
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — digoxin: CL 3.6 ml/min/kg, t1/2z 42 hr, kabs 0.1 /min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of apparent ka: this record has 2.29, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 0.1, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -86,21 +86,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (4/8 fields) | 4 |
+| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[apparent ka]` | 2.29 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[terminal t1/2]` | 42 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[terminal tl/2]` |  | 42 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[total body clearance of digoxin]` | 3.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v]` | 0.418 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total body clearance ofdigoxin]` |  | 3.6 | only_one_extracted |
 
 </details>
 

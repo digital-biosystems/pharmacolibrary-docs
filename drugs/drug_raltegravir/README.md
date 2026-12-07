@@ -56,7 +56,7 @@ Raltegravir is an antiretroviral integrase inhibitor used to manage HIV infectio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:19 | 0:03 | 3/1/0 | 0/0/0 | 0/0/0 | 3,912/170 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 03:09 | 0:00 | 3/1/0 | 0/0/0 | 0/0/0 | 1,988/67 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -69,6 +69,7 @@ Raltegravir is an antiretroviral integrase inhibitor used to manage HIV infectio
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Castillo_2025_PAGE | irrelevant | 2 | 0 | The study is a PBPK simulation comparing dosing metrics and does not report quantitative PK parameter values (CL, V, Q, ka) for raltegravir. |
 | popPK | Cheung_2022 | irrelevant | 0 | 0 | The paper is an in-vitro molecular study assessing phenotypic resistance (EC50/fold changes) to raltegravir, not a pharmacokinetic study reporting disposition parameters (CL, V, etc.). |
 | PGx | Cheung_2022 | not_relevant | 0 | 0 | The paper investigates resistance to raltegravir due to HIV viral integrase mutations, not human host pharmacogenomic variants affecting PK or PD. |
 | popPK | Clarke_2020 | relevant | 9 | 0 | The study describes a population PK analysis and dose selection for raltegravir in neonates, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |

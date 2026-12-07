@@ -21,7 +21,7 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lenvatinib | parent | 426.86 | C21H19ClN4O4 | DrugBank | [9823820](https://pubchem.ncbi.nlm.nih.gov/compound/9823820) | Gupta_2016, Hu_2022, Majid_2024, Tamai_2017 |
+| lenvatinib | parent | 426.86 | C21H19ClN4O4 | DrugBank | [9823820](https://pubchem.ncbi.nlm.nih.gov/compound/9823820) | Bos_2026_PAGE, Gupta_2016, Hu_2022, Majid_2024, Tamai_2017 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hu_2022 · CL</text><circle cx="443.5" cy="30.0" r="4" fill="#ef6c00"><title>Hu_2022 · CL: 5.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Majid_2024 · CL/F</text><circle cx="469.3" cy="46.0" r="4" fill="#ef6c00"><title>Majid_2024 · CL/F: 6.28 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Tamai_2017 · CL/F</text><circle cx="472.9" cy="62.0" r="4" fill="#ef6c00"><title>Tamai_2017 · CL/F: 6.43 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Tamai_2017 · CL/F</text><circle cx="474.5" cy="78.0" r="4" fill="#ef6c00"><title>Tamai_2017 · CL/F: 6.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tamai_2017 · V1/F</text><circle cx="420.6" cy="30.0" r="4" fill="#ef6c00"><title>Tamai_2017 · V1/F: 45.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Majid_2024 · V1/F</text><circle cx="422.0" cy="46.0" r="4" fill="#ef6c00"><title>Majid_2024 · V1/F: 46 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Tamai_2017 · V1/F</text><circle cx="425.2" cy="62.0" r="4" fill="#ef6c00"><title>Tamai_2017 · V1/F: 47 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Hu_2022 · CL</text><circle cx="443.5" cy="30.0" r="4" fill="#ef6c00"><title>Hu_2022 · CL: 5.3 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bos_2026_PAGE · CL</text><circle cx="471.0" cy="46.0" r="4" fill="#ef6c00"><title>Bos_2026_PAGE · CL: 6.35 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Majid_2024 · CL/F</text><circle cx="469.3" cy="62.0" r="4" fill="#ef6c00"><title>Majid_2024 · CL/F: 6.28 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Tamai_2017 · CL/F</text><circle cx="472.9" cy="78.0" r="4" fill="#ef6c00"><title>Tamai_2017 · CL/F: 6.43 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Tamai_2017 · CL/F</text><circle cx="474.5" cy="94.0" r="4" fill="#ef6c00"><title>Tamai_2017 · CL/F: 6.5 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Tamai_2017 · V1/F</text><circle cx="420.6" cy="30.0" r="4" fill="#ef6c00"><title>Tamai_2017 · V1/F: 45.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Majid_2024 · V1/F</text><circle cx="422.0" cy="46.0" r="4" fill="#ef6c00"><title>Majid_2024 · V1/F: 46 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Tamai_2017 · V1/F</text><circle cx="425.2" cy="62.0" r="4" fill="#ef6c00"><title>Tamai_2017 · V1/F: 47 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Bos_2026_PAGE_reference](drugs/drug_lenvatinib/Lenvatinib_Bos2026_reference.md) | — | 1-compartment (no model) | 1 | Alieke Bos et al., A REPEATED TIME-TO-EVENT ANALYSIS OF LE…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Hu_2022_reference](drugs/drug_lenvatinib/Lenvatinib_Hu2022_reference.md) | — | 1-compartment (no model) | 1 | Hu Y et al., Population Pharmacokinetic Modeling of…, Journal of clinical pharmac… (2022) | [10.1002/jcph.2103](https://doi.org/10.1002/jcph.2103) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Majid_2024_reference](drugs/drug_lenvatinib/Lenvatinib_Majid2024_reference.md) | model (no simulator) | 2-compartment general linear | 10 (+1 cov.) | Majid O et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13130](https://doi.org/10.1002/psp4.13130) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T3_topology_template</sub> | [Tamai_2017_base_base_model_population_mean_rse](drugs/drug_lenvatinib/Lenvatinib_Tamai2017_base_base_model_population_mean_rse.md) | ▶ model + simulator | 3-compartment, oral | 8 (+1 cov.) | Tamai T et al., Dose Finding of Lenvatinib in Subjects…, Journal of clinical pharmac… (2017) | [10.1002/jcph.917](https://doi.org/10.1002/jcph.917) |
@@ -51,6 +52,7 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bos_2026_PAGE_DLT](drugs/drug_lenvatinib/pd_Bos_2026_PAGE_DLT.md) | dose-limiting toxicities (DLTs) ← lenvatinib · time-to-event model | — | Alieke Bos et al., A REPEATED TIME-TO-EVENT ANALYSIS OF LE…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hayato_2018_AE](drugs/drug_lenvatinib/pd_Hayato_2018_AE.md) | dose-altering AEs ← lenvatinib · categorical (graded) response model | — | Hayato S et al., Exposure-response analysis and simulati…, Cancer chemotherapy and pha… (2018) | [10.1007/s00280-018-3687-4](https://doi.org/10.1007/s00280-018-3687-4) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hayato_2018_y](drugs/drug_lenvatinib/pd_Hayato_2018_y.md) | sum of diameters of all target lesions ← lenvatinib · direct Emax (saturable) effect | ▶ model + simulator | Hayato S et al., Exposure-response analysis and simulati…, Cancer chemotherapy and pha… (2018) | [10.1007/s00280-018-3687-4](https://doi.org/10.1007/s00280-018-3687-4) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Majid_2024_Ang_2](drugs/drug_lenvatinib/pd_Majid_2024_Ang_2.md) | Ang-2 ← lenvatinib · indirect response — drug inhibits the production of Ang-2 | model (no simulator) | Majid O et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13130](https://doi.org/10.1002/psp4.13130) |
@@ -72,14 +74,24 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:27 | 0:06 | 4/3/0 | 8/0/0 | 0/0/0 | 5,461/160 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 00:21 | 0:50 | 5/3/0 | 9/0/0 | 0/0/0 | 27,369/6,524 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 15 matched, 14 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 7  ·  extracted 0  ·  needs review 4  ·  rejected 3  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 8  ·  extracted 0  ·  needs review 5  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Bos_2026_PAGE.pdf` | Alieke Bos et al., A REPEATED TIME-TO-EVENT ANALYSIS OF LE…, PAGE (2026) | popPK | 9 |  |  | The paper reports a population PK model for lenvatinib with a specific clearance value (6.35 L/h) provided in the text, but other parameters (V, Q, etc.) are not explicitly listed numerically in the evidence. |
+
+<sub>queue written 2026-12-07 00:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,4 +116,4 @@ Lenvatinib is a protein kinase inhibitor used to treat renal cell carcinoma and 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenvatinib%5D&amp;body=Drug%3A%20lenvatinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenvatinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 23:26 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:20 UTC</sub>

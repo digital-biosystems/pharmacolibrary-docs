@@ -55,7 +55,7 @@ Elvitegravir is an antiviral integrase inhibitor used to treat HIV infection. It
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:58 | 4:28 | 1/0/0 | 3/0/0 | 0/0/0 | 270,855/16,667 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:17 | 0:01 | 1/0/0 | 3/0/0 | 0/0/0 | 5,343/115 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -63,17 +63,6 @@ Elvitegravir is an antiviral integrase inhibitor used to treat HIV infection. It
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Barceló_2016.pdf` | Barceló C et al., Population pharmacokinetic analysis of…, The Journal of antimicrobia… (2016) | popPK | 10 | [10.1093/jac/dkw050](https://doi.org/10.1093/jac/dkw050) | [27029846](https://pubmed.ncbi.nlm.nih.gov/27029846) | The abstract explicitly reports quantitative population pharmacokinetic parameters, including clearance (7.6 L/h) and volume of distribution (61 L), for elvitegravir in humans. |
-| `Prathipati_2017.pdf` | Prathipati PK et al., Pharmacokinetic and Tissue Distribution…, Pharmaceutical research (2017) | popPK | 8 | [10.1007/s11095-017-2255-7](https://doi.org/10.1007/s11095-017-2255-7) | [28905173](https://pubmed.ncbi.nlm.nih.gov/28905173) | Reports quantitative PK parameters (AUC, half-life) for elvitegravir in mice, but lacks compartmental model parameters like CL or Vd which are required for population-PK extraction. |
-
-<sub>queue written 2026-10-07 12:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,6 +78,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Seki_2015 | irrelevant | 0 | 0 | The study is an in vitro virology/resistance study assessing the barrier to resistance for dolutegravir, with no pharmacokinetic parameters for elvitegravir reported. |
 | popPK | Shiroishi-Wakatsuki_2019 | irrelevant | 0 | 0 | no_text gate: only 287 chars of text extracted (&lt; 400) |
 | popPK | Thurman_2023 | relevant | 5 | 2 | The study reports qualitative PK profiles (concentrations over time) for elvitegravir but does not provide quantitative disposition parameters (CL, V) or a population PK model; specific numeric values are largely in supplementary material or tables not included. |
+| popPK | VegasRodriguez_2025_PAGE | irrelevant | 2 | 0 | The paper focuses on viral dynamics and immune response parameters for HIV, and while it involves Elvitegravir PK, no specific numeric disposition parameters (CL, V, etc.) for Elvitegravir are reported in the text. |
 | popPK | Wu_2024 | irrelevant | 0 | 0 | The paper studies weight gain and CYP2B6 genotypes in HIV patients, not the pharmacokinetic disposition parameters (CL, V, etc.) of elvitegravir. |
 | popPK | Zhao_2014 | irrelevant | 0 | 0 | The paper is a medicinal chemistry study on the synthesis of new HIV integrase inhibitors, and elvitegravir is only mentioned as a comparator drug without any pharmacokinetic data. |
 

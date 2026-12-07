@@ -142,7 +142,7 @@ _All readers agree on the compared fields of this record._
 | T3_param_coverage |  | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | pass |  | verdict confirmed; agreement 1.0 (10 of 10 compared fields agree); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 1 | a second reader did not contradict the extraction |
 | T1_cmax | reference | skipped | 49.3 | 0.03089 |  | unresolved concentration unit (exp 'µg•mL -1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 49.3 | 0.03089 |  | unresolved concentration unit (exp 'µg•mL -1', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 30.7 | 0.03089 |  | unresolved concentration unit (exp 'µg•mL -1', sim 'kg/m3') |

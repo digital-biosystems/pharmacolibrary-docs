@@ -63,7 +63,7 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:54 | 20:01 | 2/1/0 | 3/0/0 | 0/0/0 | 407,647/47,602 | ollama / qwen3.8:27b-mtp-q8_0 | 11 | 9/2 | 2/9 | 0 |
+| 2026-12-07 02:45 | 0:00 | 2/1/0 | 3/0/0 | 0/0/0 | 1,785/80 | einfracz / qwen3.8-27b | 11 | 9/2 | 2/9 | 0 |
 
 ## Coverage
 
@@ -71,17 +71,6 @@ Lisinopril is an angiotensin-converting enzyme inhibitor prescribed for high blo
 - **screened:** 12  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sandra_2024.pdf` | Sandra L et al., Population pharmacokinetics of lisinopr…, British journal of clinical… (2024) | popPK | 10 | [10.1111/bcp.15936](https://doi.org/10.1111/bcp.15936) | [37864281](https://pubmed.ncbi.nlm.nih.gov/37864281) | The paper reports a population PK model for lisinopril in humans with explicit numeric values for clearance, volume of distribution, and absorption rate constant in the abstract. |
-| `Ajayi_1985.pdf` | Ajayi AA et al., Pharmacodynamics and population pharmac…, International journal of cl… (1985) | popPK | 9 |  | [3005181](https://pubmed.ncbi.nlm.nih.gov/3005181) | The paper describes a population pharmacokinetic study of lisinopril in humans and reports that parameter estimates were obtained, but the specific numeric values are not present in the provided evidence. |
-
-<sub>queue written 2026-10-07 06:36 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +84,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Chadwick_2015 | not_relevant | 1 | 1 | The EC50/IC50 values are in vitro receptor pharmacology (aldosterone/spironolactone on MR in myotubes), not a lisinopril exposure- or dose-response relationship; lisinopril appears only as a fixed-dose combination treatment in mice with no PD parameters. |
 | popPK | Fedorova_2015 | irrelevant | 0 | 0 | The study focuses on the mechanism of action of spironolactone and marinobufagenin on vascular fibrosis, with lisinopril serving only as a background medication for hypertensive patients, and no pharmacokinetic parameters for lisinopril are reported. |
 | PD | Fedorova_2015 | not_relevant | 0 | 0 | Lisinopril appears only as fixed background therapy in resistant hypertension patients; all PD relationships (MBG/canrenone effects on Na/K-ATPase, collagen, nitroprusside EC50) concern marinobufagenin/spironolactone, not lisinopril exposure or dose. |
+| popPK | Fraczkiewicz_2025_PAGE | irrelevant | 1 | 0 | Lisinopril is used only as a secondary probe co-medication in a PBPK study focused on gastric emptying and paracetamol, and no specific quantitative disposition parameter values for lisinopril are reported in the evidence. |
 | popPK | Jiménez-Ferrer_2010 | irrelevant | 0 | 0 | The study evaluates the antihypertensive and ACE-inhibitory effects of Salvia elegans extracts in mice and in vitro, using lisinopril only as a positive control for enzyme inhibition, with no pharmacokinetic parameters reported for lisinopril. |
 | PD | Jiménez-Ferrer_2010 | not_relevant | 0 | 0 | Lisinopril appears only as a positive control in an in vitro ACE inhibition assay (87.18 ± 1.16% inhibition); no dose- or exposure-response relationship or PD parameters for lisinopril itself are reported or derivable. |
 | popPK | Li_1997 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of Ang-(1-7) and bradykinin in canine coronary arteries, using lisinopril only as a positive control ACE inhibitor, with no pharmacokinetic parameters reported. |

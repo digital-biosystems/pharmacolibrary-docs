@@ -51,7 +51,7 @@ Baricitinib is a Janus kinase inhibitor used to treat rheumatoid arthritis, alop
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:49 | 3:26 | 0/4/0 | 3/0/0 | 0/0/0 | 268,085/13,929 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-07 01:55 | 0:00 | 0/4/0 | 3/0/0 | 0/0/0 | 1,986/64 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
@@ -59,16 +59,6 @@ Baricitinib is a Janus kinase inhibitor used to treat rheumatoid arthritis, alop
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Kim_2018.pdf` | Kim H et al., Pharmacokinetics, Pharmacodynamics, and…, Clinical pharmacology and t… (2018) | popPK | 9 | [10.1002/cpt.936](https://doi.org/10.1002/cpt.936) | [29134648](https://pubmed.ncbi.nlm.nih.gov/29134648) | The paper describes a population PK model for baricitinib and reports summary exposure metrics (AUC) and qualitative covariate effects, but specific quantitative parameter estimates (CL, V, Q, ka, t1/2) are not provided in the evidence text. |
-
-<sub>queue written 2026-10-06 23:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -82,6 +72,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Sonomoto_2026 | irrelevant | 0 | 0 | The paper is a clinical efficacy and safety comparison study that does not report any pharmacokinetic parameters for baricitinib. |
 | popPK | Tachet_2025 | irrelevant | 2 | 0 | This is a study protocol that describes the methods for a future pharmacokinetic study; it contains no actual numerical parameter values or model estimates. |
 | popPK | Temiz_2025 | irrelevant | 0 | 0 | The paper is a clinical efficacy and safety study in rheumatoid arthritis and reports no pharmacokinetic parameters (clearance, volume, half-life, etc.). |
+| popPK | Tillil_2025_PAGE_2 | irrelevant | 1 | 0 | Baricitinib is mentioned only as a negative example in a review comparing clearance reductions across multiple drugs, with no original PK parameter values provided for it. |
 | popPK | Vaskeikina_2026 | irrelevant | 0 | 0 | The paper is a model-based meta-analysis of clinical efficacy endpoints (mRSS and FVC) in systemic sclerosis, not a pharmacokinetic study, and contains no PK parameters for baricitinib. |
 | popPK | Zhang_2017 | relevant | 8 | 2 | The study reports a population PK model for baricitinib and estimates a terminal half-life of ~14 hours, but the detailed numeric parameters (CL, V, Q, ka) are explicitly stated to be in Supplementary Table S1 which is not provided in the evidence. |
 

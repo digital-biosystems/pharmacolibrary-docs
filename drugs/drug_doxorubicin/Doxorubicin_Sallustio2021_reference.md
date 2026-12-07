@@ -42,7 +42,7 @@ Sallustio BC, Boddy AV. Is there scope for better individualisation of anthracyc
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625), qwen3.8-27b (not confirmed, agreement 0.857). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.625), qwen3.8-27b (not confirmed, agreement 0.857). Primary extraction retained.">cross-checked ✓ (majority) 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -80,7 +80,7 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on paramete
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |

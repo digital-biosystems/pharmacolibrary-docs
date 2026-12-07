@@ -51,7 +51,7 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.571), gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Marier JF, Dubuc MC, Drouin E, Alvarez F, Ducharme MP, Brazier JL. Pharmacokinet
 
 Extracted — omeprazole: CL/F 0.51 L/h/kg, Vss 0.66 L/kg, kel 0.74 h -1, t1/2z 1.07 h, tlag 0.12 h, R1 13.7 mg/h, V/F 1.1 L/kg, kabs 6 h−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 6.0, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which compound was dosed: this record has omeprazole, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -109,14 +109,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.571 (8/14 fields) | 6 |
 | `gpt-oss-120b` | not confirmed | 0.714 (10/14 fields) | 4 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -124,6 +125,12 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[mof]` | 507.811 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v ss /f].parameter_id` | Q65 | Q76 | mismatch |
 | `gpt-oss-120b` | `parameters[vd/f]` | 1.1 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[k a]` | 6.0 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[mof]` | 507.811 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[v ss /f].parameter_id` | Q65 | Q76 | mismatch |
+| `kimi-k3.1-pro` | `parameters[vd/f]` | 1.1 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `screen.dose_compound` | omeprazole | unknown | mismatch |
+| `kimi-k3.1-pro` | `screen.primary_analyte` | omeprazole | unknown | mismatch |
 
 </details>
 
@@ -165,7 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.714 (10 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.714 | cross-check contradicted by a second reader: verdict disputed; agreement 0.714 (10 of 14 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.571 (18 of 28 compared fields agree, 6 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.571 | cross-check contradicted by a second reader: verdict disputed; agreement 0.571 (18 of 28 compared fields agree, 6 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

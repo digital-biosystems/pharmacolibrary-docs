@@ -24,9 +24,11 @@ Nivolumab is a monoclonal antibody immune checkpoint inhibitor that treats sever
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Zielhuis_2026_PAGE_reference](drugs/drug_nivolumab/Nivolumab_Zielhuis2026_reference.md) | — | 1-compartment (no model) | 1 | Sybrand Zielhuis et al., The relationship between pre-operative…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a review's consolidated values, not a model the…</sub> | [van_2019_reference](drugs/drug_nivolumab/Nivolumab_van2019_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | van Bussel MTJ et al., Intracranial antitumor responses of niv…, BMC cancer (2019) | [10.1186/s12885-019-5741-y](https://doi.org/10.1186/s12885-019-5741-y) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Hu_2024_reference](drugs/drug_nivolumab/Nivolumab_Hu2024_reference.md) | — | 1-compartment (no model) | 4 (+3 cov.) | Hu Z et al., Nivolumab and ipilimumab population pha…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13098](https://doi.org/10.1002/psp4.13098) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Leven_2019_reference](drugs/drug_nivolumab/Nivolumab_Leven2019_reference.md) | — | 2-compartment (no model) | 3 | Leven C et al., Immune Checkpoint Inhibitors in Melanom…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00789-7](https://doi.org/10.1007/s40262-019-00789-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Schmidt_2026_PAGE_2_reference](drugs/drug_nivolumab/Nivolumab_Schmidt2026_reference.md) | — | 1-compartment (no model) | 0 | Keith T. Schmidt et al., Pharmacometric evaluation of extended i…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Shang_2022_reference](drugs/drug_nivolumab/Nivolumab_Shang2022_reference.md) | — | 2-compartment (no model) | 2 | Shang J et al., Population pharmacokinetic models of an…, Frontiers in immunology (2022) | [10.3389/fimmu.2022.871372](https://doi.org/10.3389/fimmu.2022.871372) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [Tohi_2023_reference](drugs/drug_nivolumab/Nivolumab_Tohi2023_reference.md) | — | 2-compartment (no model) | 4 (+4 cov.) | Tohi M et al., Population Pharmacokinetics of Nivoluma…, Therapeutic drug monitoring (2023) | [10.1097/FTD.0000000000000996](https://doi.org/10.1097/FTD.0000000000000996) |
 
@@ -35,6 +37,7 @@ Nivolumab is a monoclonal antibody immune checkpoint inhibitor that treats sever
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [De_2019_eGFP](drugs/drug_nivolumab/pd_De_2019_eGFP.md) | normalized reporter gene expression ← nivolumab · direct sigmoid Emax (Hill) effect | — | De Sousa Linhares A et al., Therapeutic PD-L1 antibodies are more e…, Scientific reports (2019) | [10.1038/s41598-019-47910-1](https://doi.org/10.1038/s41598-019-47910-1) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rose_2025_PAGE_ADA](drugs/drug_nivolumab/pd_Rose_2025_PAGE_ADA.md) | ADA incidence ← ipilimumab · inhibition effect | — | Rachel Rose et al., Applications of an Immunogenicity QSP P…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sanghavi_2021_DMFS](drugs/drug_nivolumab/pd_Sanghavi_2021_DMFS.md) | distant metastasis-free survival ← nivolumab · time-to-event model | — | Sanghavi K et al., Nivolumab exposure-response analysis fo…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12642](https://doi.org/10.1002/psp4.12642) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sanghavi_2021_RFS](drugs/drug_nivolumab/pd_Sanghavi_2021_RFS.md) | recurrence-free survival ← nivolumab · time-to-event model | — | Sanghavi K et al., Nivolumab exposure-response analysis fo…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12642](https://doi.org/10.1002/psp4.12642) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sanghavi_2021_grade_2_IMAEs](drugs/drug_nivolumab/pd_Sanghavi_2021_grade_2_IMAEs.md) | grade 2+ immune-mediated adverse events ← nivolumab · time-to-event model | — | Sanghavi K et al., Nivolumab exposure-response analysis fo…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12642](https://doi.org/10.1002/psp4.12642) |
@@ -54,13 +57,13 @@ Nivolumab is a monoclonal antibody immune checkpoint inhibitor that treats sever
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:56 | 25:32 | 1/4/0 | 7/0/0 | 0/0/0 | 582,348/54,982 | ollama / qwen3.8:27b-mtp-q8_0 | 15 | 2/13 | 15/0 | 0 |
+| 2026-12-07 02:57 | 0:05 | 2/5/0 | 8/0/0 | 0/0/0 | 8,895/625 | einfracz / qwen3.8-27b | 15 | 2/13 | 15/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 66 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 7  ·  extracted 0  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -76,10 +79,12 @@ Nivolumab is a monoclonal antibody immune checkpoint inhibitor that treats sever
 | popPK | Parodi_2024 | irrelevant | 0 | 0 | The study analyzes FDG-PET imaging kinetics in lung cancer patients and does not report pharmacokinetic parameters for nivolumab. |
 | popPK | Peer_2022 | irrelevant | 2 | 0 | The paper is a simulation study using established models but does not report original quantitative PK parameter values (CL, V, etc.) for nivolumab in the provided evidence. |
 | popPK | Peissert_2022 | irrelevant | 0 | 0 | The study focuses on the discovery and structural characterization of a novel anti-PD-1 antibody (D12), using nivolumab only as a comparator for in vitro binding affinity, with no pharmacokinetic data reported. |
+| popPK | Rose_2025_PAGE | irrelevant | 1 | 0 | The paper describes a mechanistic QSP model for immunogenicity and does not report quantitative PK disposition parameters like CL, V, or Q for nivolumab. |
 | popPK | Sanghavi_2021 | irrelevant | 2 | 0 | The paper is an exposure-response analysis that uses predicted exposures from external PK models but does not report original quantitative PK parameter estimates (CL, V, etc.) for nivolumab in the provided text. |
 | popPK | Sangro_2023 | irrelevant | 2 | 0 | The paper is an exposure-response analysis that uses pre-existing population PK models to derive exposure metrics (Cavg1) for efficacy/safety assessment, rather than reporting new quantitative PK parameter estimates (CL, V, etc.) for nivolumab. |
 | popPK | Tran_2023 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics and exposure-response of cabozantinib, with nivolumab serving only as a co-administered agent whose clearance is used as a covariate without reporting its specific PK parameter values. |
 | popPK | Turner_2023 | irrelevant | 0 | 0 | The paper is a model-based meta-analysis of efficacy outcomes (ORR and OS) for nivolumab, not a pharmacokinetic study, and contains no PK parameters. |
+| popPK | Wang_2025_PAGE_6 | irrelevant | 2 | 0 | The paper is a modeling simulation study using a reference PK model, but it does not report the original quantitative parameter values (CL, V, etc.) for nivolumab in the text. |
 | popPK | Wang_2026 | irrelevant | 2 | 1 | The study is a simulation of dosing regimens using an existing model and reports exposure metrics (AUC, Ctrough) rather than original quantitative disposition parameters (CL, V, Q, ka) for nivolumab. |
 | popPK | Zhao_2025 | relevant | 9 | 2 | The paper describes a population PK model for nivolumab with specific parameters (CL, VC, VP, Q, KA, F), but the actual numeric estimates are located in Table S2 and supplementary files which are not provided in the evidence. |
 | popPK | van_2019 | relevant | 4 | 5 | The paper is a systematic review that cites specific population PK parameters (CL 7.9 ml/h, t1/2 25.0 days) for nivolumab, but does not present original data or a full compartmental model. |
@@ -89,4 +94,4 @@ Nivolumab is a monoclonal antibody immune checkpoint inhibitor that treats sever
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D&amp;body=Drug%3A%20nivolumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 17:35 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:35 UTC</sub>

@@ -39,7 +39,7 @@ Ceftriaxone is a third-generation cephalosporin antibiotic used to treat a broad
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Alonso_2021_reference](drugs/drug_ceftriaxone/Ceftriaxone_Alonso2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Alonso R et al., Molecular Epidemiology, Antimicrobial S…, Pharmaceutics (2021) | [10.3390/pharmaceutics13101699](https://doi.org/10.3390/pharmaceutics13101699) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Alonso_2021_reference](drugs/drug_ceftriaxone/Ceftriaxone_Alonso2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Alonso R et al., Molecular Epidemiology, Antimicrobial S…, Pharmaceutics (2021) | [10.3390/pharmaceutics13101699](https://doi.org/10.3390/pharmaceutics13101699) |
 | <span class="pk-rf" hidden data-species="cattle" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (cattle), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">cattle</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Kumar_2010_reference](drugs/drug_ceftriaxone/Ceftriaxone_Kumar2010_reference.md) | ▶ model + simulator | 1-compartment, oral | 6 | Kumar S et al., Plasma pharmacokinetics and milk levels…, Veterinary research communi… (2010) | [10.1007/s11259-010-9421-2](https://doi.org/10.1007/s11259-010-9421-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Meenks_2022_reference](drugs/drug_ceftriaxone/Ceftriaxone_Meenks2022_reference.md) | — | 1-compartment (no model) | 4 | Meenks SD et al., Population pharmacokinetics of unbound…, International journal of cl… (2022) | [10.5414/CP204181](https://doi.org/10.5414/CP204181) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): F</sub> | [Roubaud-Baudron_2025_reference](drugs/drug_ceftriaxone/Ceftriaxone_RoubaudBaudron2025_reference.md) | ▶ model + simulator | 2-compartment, oral | 5 | Roubaud-Baudron C et al., Pharmacokinetics of Subcutaneous and In…, Open forum infectious disea… (2025) | [10.1093/ofid/ofaf313](https://doi.org/10.1093/ofid/ofaf313) |
@@ -63,7 +63,7 @@ Ceftriaxone is a third-generation cephalosporin antibiotic used to treat a broad
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:46 | 2:07 | 4/1/0 | 1/0/0 | 0/0/0 | 168,209/10,671 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-06 23:46 | 0:01 | 4/1/0 | 1/0/0 | 0/0/0 | 5,325/107 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -71,23 +71,6 @@ Ceftriaxone is a third-generation cephalosporin antibiotic used to treat a broad
 - **screened:** 5  ·  **relevant:** 5
 - **records:** 5  ·  extracted 0  ·  needs review 4  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Heffernan_2022.pdf` | Heffernan AJ et al., Multicenter Population Pharmacokinetic…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/aac.02189-21](https://doi.org/10.1128/aac.02189-21) | [35575578](https://pubmed.ncbi.nlm.nih.gov/35575578) | The paper reports a population PK model for ceftriaxone in humans, but specific numeric parameter values (e.g., CL, V values) are not provided in the extracted evidence, likely residing in the results tables or text not included. |
-| `Kumar_2010.pdf` | Kumar S et al., Plasma pharmacokinetics and milk levels…, Veterinary research communi… (2010) | popPK | 10 | [10.1007/s11259-010-9421-2](https://doi.org/10.1007/s11259-010-9421-2) | [20571922](https://pubmed.ncbi.nlm.nih.gov/20571922) | The study reports quantitative pharmacokinetic parameters (Vd, AUC, t1/2, Cl, MRT) for ceftriaxone in cows. |
-| `Kumta_2025.pdf` | Kumta N et al., Ceftriaxone population pharmacokinetics…, International journal of an… (2025) | popPK | 10 | [10.1016/j.ijantimicag.2025.107461](https://doi.org/10.1016/j.ijantimicag.2025.107461) | [39923947](https://pubmed.ncbi.nlm.nih.gov/39923947) | The paper is a population PK study of ceftriaxone in humans reporting qualitative model results and variability, but specific numeric parameters (CL, V, Q) are not explicitly listed in the abstract text, likely residing in the full text or tables not provided. |
-| `Meenks_2022.pdf` | Meenks SD et al., Population pharmacokinetics of unbound…, International journal of cl… (2022) | popPK | 10 | [10.5414/CP204181](https://doi.org/10.5414/CP204181) | [35861497](https://pubmed.ncbi.nlm.nih.gov/35861497) | The abstract provides explicit numeric estimates for hepatic clearance, renal clearance, volume of distribution, and intercompartmental rate constants for unbound ceftriaxone. |
-| `Sangkakul_2026.pdf` | Sangkakul N et al., High-dose ceftriaxone: Pharmacokinetic…, British journal of clinical… (2026) | popPK | 10 | [10.1002/bcp.70480](https://doi.org/10.1002/bcp.70480) | [41664494](https://pubmed.ncbi.nlm.nih.gov/41664494) | The paper describes a population PK study of ceftriaxone in humans with significant covariates identified, but specific numeric parameter estimates (CL, V, Q) are not explicitly listed in the provided abstract text. |
-| `Wang_2020_2.pdf` | Wang YK et al., Optimal Dosing of Ceftriaxone in Infant…, Antimicrobial agents and ch… (2020) | popPK | 9 | [10.1128/AAC.01412-20](https://doi.org/10.1128/AAC.01412-20) | [32816735](https://pubmed.ncbi.nlm.nih.gov/32816735) | The paper is a population PK study of ceftriaxone in infants, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
-| `van_2023.pdf` | van den Broek AK et al., Population pharmacokinetic/pharmacodyna…, British journal of clinical… (2023) | popPK | 9 | [10.1111/bcp.15819](https://doi.org/10.1111/bcp.15819) | [37309251](https://pubmed.ncbi.nlm.nih.gov/37309251) | The study is a population PK/PD analysis of ceftriaxone in humans, but the evidence provided only contains the abstract and conclusion, lacking specific quantitative PK parameter estimates (e.g., CL, Vc) which are typically found in the full results or supplementary tables. |
-| `Perry_2001.pdf` | Perry TR et al., Clinical use of ceftriaxone: a pharmaco…, Clinical pharmacokinetics (2001) | popPK | 5 | [10.2165/00003088-200140090-00004](https://doi.org/10.2165/00003088-200140090-00004) | [11605716](https://pubmed.ncbi.nlm.nih.gov/11605716) | The paper is a review that discusses ceftriaxone PK/PD and mentions specific target AUIC values, but it does not report primary quantitative disposition parameters like clearance (CL), volume (V), or half-life with volume derived from original data. |
-
-<sub>queue written 2026-10-07 10:45 UTC</sub>
 
 ## Screened and excluded
 
@@ -106,6 +89,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Torumkuney_2025 | irrelevant | 0 | 0 | The paper is an antibiotic susceptibility (MIC) surveillance study reporting resistance rates, not a pharmacokinetic study with quantitative disposition parameters for ceftriaxone. |
 | popPK | Wang_2020 | irrelevant | 1 | 0 | Ceftriaxone is only mentioned as a resistance marker (ceftriaxone-resistant) and is not one of the seven antimicrobials subjected to PK modeling in this study. |
 | popPK | Wang_2020_2 | relevant | 9 | 1 | The paper is a population PK study of ceftriaxone in infants, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
+| popPK | Yaliniz_2026_PAGE | irrelevant | 2 | 0 | The study is a poster evaluating external popPK models with a small dataset (21 samples from 17 patients) and reports prediction errors rather than original quantitative PK parameter estimates (CL, V, Q). |
 | popPK | Zelenitsky_2016 | irrelevant | 2 | 0 | This is a PK-PD simulation study using literature-based models, not an original study reporting primary quantitative PK parameters (CL, V, etc.) for ceftriaxone. |
 | popPK | van_2023 | relevant | 9 | 0 | The study is a population PK/PD analysis of ceftriaxone in humans, but the evidence provided only contains the abstract and conclusion, lacking specific quantitative PK parameter estimates (e.g., CL, Vc) which are typically found in the full results or supplementary tables. |
 

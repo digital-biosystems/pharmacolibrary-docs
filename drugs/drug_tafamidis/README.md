@@ -66,7 +66,7 @@ Tafamidis is a medication used to delay the progression of certain forms of tran
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:05 | 0:03 | 1/2/0 | 4/1/0 | 0/0/2 | 194/63 | einfracz / qwen3.8-27b | 27 | 13/14 | 27/0 | 0 |
+| 2026-12-07 03:21 | 0:02 | 1/2/0 | 4/1/0 | 0/0/2 | 5,413/110 | einfracz / qwen3.8-27b | 27 | 13/14 | 27/0 | 0 |
 
 ## Coverage
 
@@ -74,6 +74,16 @@ Tafamidis is a medication used to delay the progression of certain forms of tran
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Polak_2025_PAGE.pdf` | Sebastian Polak et al., Using PBPK-QSP model to move the bounda…, PAGE (2025) | popPK | 5 |  |  | The paper describes a PBPK model for tafamidis but the evidence text does not provide specific numeric PK parameter values (CL, V, ka) or the concentration-time data points, only qualitative outcomes and TTR changes. |
+
+<sub>queue written 2026-12-07 03:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,6 +132,7 @@ Tafamidis is a medication used to delay the progression of certain forms of tran
 | PGx | Madelain_2017 | not_relevant | 0 | 0 | The paper investigates favipiravir pharmacokinetics in non-human primates, not tafamidis pharmacogenomics. |
 | PGx | Merlini_2013 | not_relevant | 5 | 5 | Reports tafamidis PD (TTR stabilization) across various TTR genotypes but does not compare pharmacodynamic effects by genotype/phenotype; no genotype-stratified effect estimates. |
 | popPK | Parkinson_2013 | irrelevant | 0 | 0 | This is a PKPD model of MRK-560 and amyloid-beta in Tg2576 mice; tafamidis is not mentioned at all. |
+| popPK | Polak_2025_PAGE | relevant | 5 | 1 | The paper describes a PBPK model for tafamidis but the evidence text does not provide specific numeric PK parameter values (CL, V, ka) or the concentration-time data points, only qualitative outcomes and TTR changes. |
 | popPK | Santos_2026 | irrelevant | 0 | 0 | This is an in silico ADMET/docking study of clomiphene, not tafamidis; no PK disposition parameters for tafamidis appear. |
 | popPK | Scala_2018 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for gadoterate meglumine (a gadolinium-based MRI contrast agent), not tafamidis. |
 | PGx | Scala_2018 | not_relevant | 0 | 0 | The paper studies the pharmacokinetics of gadoterate meglumine in pediatric patients and contains no data regarding tafamidis or any pharmacogenomic variants. |

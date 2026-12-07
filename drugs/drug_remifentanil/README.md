@@ -49,7 +49,7 @@ Remifentanil is a potent opioid analgesic used primarily to manage pain during s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:31 | 2:33 | 1/2/0 | 2/0/0 | 0/0/0 | 311,867/14,851 | einfracz / qwen3.8-27b | 17 | 2/7 | 9/0 | 0 |
+| 2026-12-07 00:46 | 0:02 | 1/2/0 | 2/0/0 | 0/0/0 | 4,719/113 | einfracz / qwen3.8-27b | 17 | 2/7 | 9/0 | 0 |
 
 ## Coverage
 
@@ -60,14 +60,13 @@ Remifentanil is a potent opioid analgesic used primarily to manage pain during s
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Eleveld_2017.pdf` | Eleveld DJ et al., An Allometric Model of Remifentanil Pha…, Anesthesiology (2017) | popPK | 10 | [10.1097/ALN.0000000000001634](https://doi.org/10.1097/ALN.0000000000001634) | [28509794](https://pubmed.ncbi.nlm.nih.gov/28509794) | The paper reports specific quantitative population PK parameter estimates (V1, V2, V3, CL, Q2, Q3) for remifentanil derived from a compartmental model. |
-| `Egan_1995_2.pdf` | Egan TD, Remifentanil pharmacokinetics and pharm…, Clinical pharmacokinetics (1995) | popPK | 6 | [10.2165/00003088-199529020-00003](https://doi.org/10.2165/00003088-199529020-00003) | [7586903](https://pubmed.ncbi.nlm.nih.gov/7586903) | The abstract provides approximate quantitative PK parameters (clearance ~180 L/h, Vss ~30 L) and context-sensitive half-time for remifentanil in humans, but these are likely from simulation/appraisal rather than a new primary dataset. |
+| `Janssen_2026_PAGE.pdf` | Alexander Janssen et al., Gaussian Process Flows: Accurately char…, PAGE (2026) | popPK | 8 |  |  | The paper describes a PK model for remifentanil (65 subjects, 3 compartments) but does not report specific numeric parameter values for remifentanil; the focus is on methodological comparison using the dataset. |
 
-<sub>queue written 2026-10-07 04:29 UTC</sub>
+<sub>queue written 2026-12-07 00:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,6 +75,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Anderson_2010 | irrelevant | 3 | 2 | This is a review discussing TCI pump limitations, providing an allometric scaling example for remifentanil clearance rather than a study of quantitative PK parameters from original data. |
 | popPK | Braathen_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of propofol, with remifentanil mentioned only as a concomitant analgesic. |
 | popPK | Cascone_2013 | relevant | 9 | 0 | The study develops a three-compartment pharmacokinetic model for remifentanil and refers to optimized parameter values in Table 1, but the actual numeric values are not present in the provided text. |
+| popPK | Janssen_2026_PAGE | relevant | 8 | 0 | The paper describes a PK model for remifentanil (65 subjects, 3 compartments) but does not report specific numeric parameter values for remifentanil; the focus is on methodological comparison using the dataset. |
 | popPK | Jonkman_2018 | irrelevant | 1 | 0 | This is a pharmacodynamic study of esketamine where remifentanil is used as a tool to induce respiratory depression, and no quantitative remifentanil disposition parameters are reported. |
 | popPK | Lemmens_1995 | irrelevant | 1 | 0 | The text is a general review discussing pharmacokinetic concepts and remifentanil's metabolism qualitatively, without reporting any quantitative pharmacokinetic parameter values for remifentanil. |
 | popPK | Li_2024 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of norepinephrine, not remifentanil (which was only a co-administered anesthetic). |

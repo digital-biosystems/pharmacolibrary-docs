@@ -40,7 +40,7 @@ Mannitol is a sugar alcohol classified as an osmotic diuretic that treats condit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 16:25 | 6:25 | 0/1/0 | 0/0/0 | 0/0/0 | 84,508/20,074 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 00:24 | 0:02 | 0/1/0 | 0/0/0 | 0/0/0 | 1,931/79 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -49,22 +49,12 @@ Mannitol is a sugar alcohol classified as an osmotic diuretic that treats condit
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Cloyd_1986.pdf` | Cloyd JC et al., Mannitol pharmacokinetics and serum osm…, The Journal of pharmacology… (1986) | popPK | 10 |  | [3080582](https://pubmed.ncbi.nlm.nih.gov/3080582) | The paper reports quantitative pharmacokinetic parameters (half-lives, volume of distribution, clearance) for mannitol in both humans and dogs, with specific numeric values provided in the text. |
-| `Noorani_2022.pdf` | Noorani B et al., A Semi-Physiological Three-Compartment…, Pharmaceutical research (2022) | popPK | 9 | [10.1007/s11095-022-03175-4](https://doi.org/10.1007/s11095-022-03175-4) | [35146590](https://pubmed.ncbi.nlm.nih.gov/35146590) | The study reports quantitative pharmacokinetic parameters (uptake clearance Kin and efflux clearance) for mannitol in a three-compartment model in mice. |
-
-<sub>queue written 2026-10-04 16:19 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Manta_2023 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of quercetin, with mannitol serving only as an excipient in the formulation. |
+| popPK | Petrov_2026_PAGE | irrelevant | 0 | 0 | The study is a mechanistic PBPK modeling framework for CNS penetration, not a disposition study for mannitol (no CL, V, or half-life reported), and mannitol serves only as a reference compound for permeability classification. |
 | popPK | Wei_2022 | irrelevant | 0 | 0 | The study models the pharmacokinetics of vancomycin, where mannitol is only a covariate affecting clearance, not the subject drug. |
 
 

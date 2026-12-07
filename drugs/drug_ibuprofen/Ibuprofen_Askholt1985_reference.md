@@ -54,7 +54,7 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.65). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -68,7 +68,7 @@ Askholt J, Nielsen-Kudsk F. Ibuprofen, pharmacokinetics and pharmacodynamics in 
 
 A reported unit could not be converted (equation variable), so that value has no SI equivalent. Extracted — ibuprofen: t1/2α 1.23, λ2 0.0488 1/min, t1/2β 14.2 min., kel 1.21 1/min, k12 0.0114 1/min, k21 0.0493 1/min, V1 18.8 ml, V2 4.34 ml, … (+3).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of a* and a': this record has 216.67, the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of a* and a': this record has 216.67, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -127,21 +127,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (12/21 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.65 (13/20 fields) | 7 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[a* and a']` | 216.67 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[b* and b']` |  | 1.97 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k10, min.-1]` | 1.2141 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[moo]` |  | 5073 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1⁄2α]` |  | 0.57 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v4ss]` |  | 23.16 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v4β]` |  | 471.31 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[α, min.-1].parameter_id` | Q59 | Q67 | mismatch |
-| `gpt-oss-120b` | `parameters[β, min.-1].parameter_id` | Q68 | Q47 | mismatch |
 
 </details>
 

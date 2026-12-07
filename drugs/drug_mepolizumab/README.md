@@ -17,6 +17,7 @@ Mepolizumab is a humanized monoclonal antibody prescribed for severe eosinophili
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haguet_2026_PAGE_reference](drugs/drug_mepolizumab/Mepolizumab_Haguet2026_reference.md) | — | 2-compartment (no model) | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Smith_2011_reference](drugs/drug_mepolizumab/Mepolizumab_Smith2011_reference.md) | — | 1-compartment (no model) | 0 | Smith DA et al., Pharmacokinetics and pharmacodynamics o…, Clinical pharmacokinetics (2011) | [10.2165/11584340-000000000-00000](https://doi.org/10.2165/11584340-000000000-00000) |
 
 <details class="legend">
@@ -31,25 +32,24 @@ Mepolizumab is a humanized monoclonal antibody prescribed for severe eosinophili
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:57 | 1:34 | 0/1/0 | 0/0/0 | 0/0/0 | 80,098/5,876 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 00:24 | 0:43 | 1/1/0 | 0/0/0 | 0/0/0 | 13,625/5,893 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 9 matched, 9 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Smith_2011.pdf` | Smith DA et al., Pharmacokinetics and pharmacodynamics o…, Clinical pharmacokinetics (2011) | popPK | 10 | [10.2165/11584340-000000000-00000](https://doi.org/10.2165/11584340-000000000-00000) | [21348536](https://pubmed.ncbi.nlm.nih.gov/21348536) | The abstract explicitly reports quantitative pharmacokinetic parameters including clearance, volume of distribution, half-life, and bioavailability for mepolizumab in humans. |
-| `Ramanathan_2025.pdf` | Ramanathan M et al., Diffusion dimensionality modeling of su…, Journal of pharmacokinetics… (2025) | popPK | 6 | [10.1007/s10928-025-09973-8](https://doi.org/10.1007/s10928-025-09973-8) | [40263185](https://pubmed.ncbi.nlm.nih.gov/40263185) | The study reports a PK model (diffusion dimensionality) that fits mepolizumab absorption data, identifying the 3D equation as the best fit, but specific quantitative parameter values (e.g., Ka, CL) are not listed in the evidence provided. |
+| `Haguet_2026_PAGE.pdf` | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | popPK | 9 |  |  | The paper reports quantitative population PK parameters (CL, V1, Q, V2, ka) for anti-IL-5 mAbs, which includes mepolizumab, derived from a meta-analysis of human clinical studies. |
 
-<sub>queue written 2026-10-07 21:56 UTC</sub>
+<sub>queue written 2026-12-07 00:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,4 +69,4 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmepolizumab%5D&amp;body=Drug%3A%20mepolizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mepolizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 21:56 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:24 UTC</sub>

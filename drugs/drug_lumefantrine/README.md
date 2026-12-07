@@ -61,7 +61,7 @@ Lumefantrine is an antimalarial medication used to treat malaria. It is given or
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:50 | 0:06 | 2/5/0 | 5/0/0 | 0/0/0 | 3,640/173 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 00:24 | 0:00 | 2/5/0 | 5/0/0 | 0/0/0 | 1,650/73 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -83,6 +83,7 @@ Lumefantrine is an antimalarial medication used to treat malaria. It is given or
 | popPK | Ezzet_1998 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of artemether and benflumetol, not lumefantrine. |
 | PGx | Ezzet_1998 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of artemether and benflumetol, not lumefantrine, and does not report any pharmacogenomic effects. |
 | PGx | Ezzet_2000 | not_relevant | 0 | 0 | The study reports PK/PD data and the impact of food intake on lumefantrine, but it does not investigate or report pharmacogenomic effects (gene variants). |
+| popPK | KILELA_2026_PAGE | irrelevant | 2 | 0 | The paper is a simulation study for bioequivalence design optimization that references a previously published PopPK model but does not report the quantitative parameter values (CL, V, etc.) in the provided evidence. |
 | popPK | Kawuma_2021 | irrelevant | 1 | 0 | The study models the pharmacokinetics of dolutegravir, with lumefantrine acting only as a co-administered comparator agent. |
 | PGx | Kawuma_2021 | not_relevant | 0 | 0 | The paper investigates a drug-drug interaction (dolutegravir and antimalarials) and contains no information on genetic variants or genotypes. |
 | popPK | Kyavar_2006 | irrelevant | 0 | 0 | The study is an in vitro pharmacodynamic investigation of artemisinin, chloroquine, and desbutyl-benflumetol in Plasmodium vivax, and contains no data for lumefantrine. |

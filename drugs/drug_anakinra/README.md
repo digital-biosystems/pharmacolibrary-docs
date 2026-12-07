@@ -53,7 +53,7 @@ Anakinra is an interleukin-1 receptor antagonist used to treat rheumatoid arthri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:38 | 1:37 | 2/0/0 | 3/0/0 | 0/0/0 | 184,407/10,427 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-07 01:52 | 0:00 | 2/0/0 | 3/0/0 | 0/0/0 | 1,612/85 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -61,16 +61,6 @@ Anakinra is an interleukin-1 receptor antagonist used to treat rheumatoid arthri
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Liu_2011.pdf` | Liu D et al., Population pharmacokinetic-pharmacodyna…, Journal of pharmacokinetics… (2011) | popPK | 9 | [10.1007/s10928-011-9219-z](https://doi.org/10.1007/s10928-011-9219-z) | [22002845](https://pubmed.ncbi.nlm.nih.gov/22002845) | The paper describes a population PK model for anakinra in rats with a specific structure (2-comp, sequential absorption), and the abstract provides one quantitative PD parameter (Imax), implying PK parameter estimation is central, although the specific CL/Vd values are not explicitly listed in the provided abstract text. |
-
-<sub>queue written 2026-10-06 23:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -89,6 +79,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Liu_2011 | relevant | 9 | 4 | The paper describes a population PK model for anakinra in rats with a specific structure (2-comp, sequential absorption), and the abstract provides one quantitative PD parameter (Imax), implying PK parameter estimation is central, although the specific CL/Vd values are not explicitly listed in the provided abstract text. |
 | popPK | Ngo_2020 | relevant | 8 | 2 | The study develops a population PK model for anakinra and reports parameters in Table S2 (supplementary material) which is not provided, although half-life is mentioned in the text. |
 | popPK | Slim_2024 | irrelevant | 0 | 0 | The study investigates the effect of anakinra on immune biomarkers in a clinical trial context and does not report pharmacokinetic parameters such as clearance or volume of distribution. |
+| popPK | Song_2025_PAGE_2 | irrelevant | 2 | 0 | The paper is a methodological comparison of modeling approaches where anakinra serves only as a case example ("Drug A") for validation, and no specific quantitative PK parameter values (CL, V, etc.) for anakinra are reported in the provided text. |
 | popPK | Spiekstra_2009 | irrelevant | 0 | 0 | The study focuses on in vitro skin irritation potency using surfactants and chemicals, not the pharmacokinetics of anakinra. |
 | popPK | Takahashi_2026 | irrelevant | 1 | 0 | The paper is a general methodological study on sampling windows for NCA using various drug case studies and does not provide specific quantitative disposition parameters for anakinra in the provided text. |
 | popPK | Todd_1996 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of cytokine-induced prostaglandin production in human myometrial cells and does not report pharmacokinetic parameters for anakinra. |

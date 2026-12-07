@@ -57,6 +57,7 @@ Osimertinib is a third-generation tyrosine kinase inhibitor used to treat non-sm
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brown_2017_rash](drugs/drug_osimertinib/pd_Brown_2017_rash.md) | rash ← osimertinib · direct linear effect | — | Brown K et al., Population pharmacokinetics and exposur…, British journal of clinical… (2017) | [10.1111/bcp.13223](https://doi.org/10.1111/bcp.13223) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Hu_2026_EGFR](drugs/drug_osimertinib/pd_Hu_2026_EGFR.md) | pEGFR/EGFR ← osimertinib (OSI) · direct sigmoid Emax (Hill) effect | — | Hu K et al., A Mechanistic Pharmacokinetic/Pharmacod…, Pharmaceutics (2026) | [10.3390/pharmaceutics18040408](https://doi.org/10.3390/pharmaceutics18040408) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Boosman_2022_PFS](drugs/drug_osimertinib/pd_Boosman_2022_PFS.md) | progression free survival ← osimertinib · time-to-event model | — | Boosman RJ et al., Exposure-Response Analysis of Osimertin…, Pharmaceutical research (2022) | [10.1007/s11095-022-03355-2](https://doi.org/10.1007/s11095-022-03355-2) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Darre_2025_PAGE_progression_free_survival](drugs/drug_osimertinib/pd_Darre_2025_PAGE_progression_free_survival.md) | progression-free survival ← osimertinib · time-to-event model | — | Hippolyte Darre et al., A Physiologically Based Pharmacokinetic…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Johnson_2024_ILD](drugs/drug_osimertinib/pd_Johnson_2024_ILD.md) | ILD ← osimertinib · categorical (graded) response model | — | Johnson M et al., Exposure-response modelling of osimerti…, British journal of clinical… (2024) | [10.1111/bcp.16199](https://doi.org/10.1111/bcp.16199) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Johnson_2024_LVEF](drugs/drug_osimertinib/pd_Johnson_2024_LVEF.md) | LVEF ← osimertinib · categorical (graded) response model | — | Johnson M et al., Exposure-response modelling of osimerti…, British journal of clinical… (2024) | [10.1111/bcp.16199](https://doi.org/10.1111/bcp.16199) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rodier_2022_OS](drugs/drug_osimertinib/pd_Rodier_2022_OS.md) | Overall survival ← osimertinib · time-to-event model | — | Rodier T et al., Exposure-Response Analysis of Osimertin…, Pharmaceutics (2022) | [10.3390/pharmaceutics14091844](https://doi.org/10.3390/pharmaceutics14091844) |
@@ -80,7 +81,7 @@ Osimertinib is a third-generation tyrosine kinase inhibitor used to treat non-sm
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:26 | 0:15 | 3/3/0 | 10/5/0 | 0/0/0 | 5,985/1,501 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 03:00 | 0:10 | 3/3/0 | 11/5/0 | 0/0/0 | 7,794/1,041 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -95,9 +96,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Yong_2025.pdf` | Yong L et al., Modeling exposure-driven adverse events…, Acta pharmacologica Sinica (2025) | popPK | 9 | [10.1038/s41401-025-01573-z](https://doi.org/10.1038/s41401-025-01573-z) | [40481213](https://pubmed.ncbi.nlm.nih.gov/40481213) | The study constructs population PK models for osimertinib, but the specific numeric parameter values are not present in the provided evidence text, which only contains the abstract. |
+| `Darre_2025_PAGE.pdf` | Hippolyte Darre et al., A Physiologically Based Pharmacokinetic…, PAGE (2025) | popPK | 6 |  |  | The paper describes a PBPK model for osimertinib, but it is an abstract/poster summary that does not contain any specific numeric parameter values (CL, V, etc.), only qualitative results like "&lt;12% deviation". |
 
-<sub>queue written 2026-11-24 04:26 UTC</sub>
+<sub>queue written 2026-12-07 03:00 UTC</sub>
 
 ## Screened and excluded
 
@@ -107,6 +108,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Boosman_2022 | not_relevant | 0 | 0 | The paper reports an exposure-response relationship but does not evaluate how a gene variant affects PK or PD parameters. |
 | popPK | Brown_2017 | relevant | 10 | 2 | The paper develops a population PK model for osimertinib, but specific numeric parameter values (CL, V, etc.) are not included in the provided evidence (abstract only). |
 | PGx | Brown_2017 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics and exposure-response but does not investigate or report any pharmacogenomic (genetic variant) effects on PK or PD parameters. |
+| popPK | Darre_2025_PAGE | relevant | 6 | 0 | The paper describes a PBPK model for osimertinib, but it is an abstract/poster summary that does not contain any specific numeric parameter values (CL, V, etc.), only qualitative results like "&lt;12% deviation". |
+| popPK | Duruisseaux_2025_PAGE | irrelevant | 0 | 0 | This is a computational disease modeling study for efficacy prediction, not a pharmacokinetic study reporting disposition parameters for osimertinib. |
 | popPK | Grande_2019 | relevant | 7 | 3 | The study reports relative exposure metrics (Cmax, AUC percentages) and mentions a population PK analysis, but specific absolute quantitative disposition parameters (CL, V, Q, ka) are not explicitly listed in the provided text, likely residing in the full tables or supplementary material. |
 | PGx | Grande_2019 | not_relevant | 0 | 10 | The study investigates the impact of hepatic impairment (clinical condition) on PK, not a genetic variant, genotype, or phenotype. |
 | popPK | Hu_2026 | relevant | 9 | 2 | The study fits osimertinib PK in animals, but its numeric PK parameter values are referred to in supplementary tables/figures not provided. |
@@ -116,6 +119,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Johnson_2025 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics of osimertinib based on demographic and clinical covariates (weight, albumin, race) but does not investigate the impact of genetic variants or genotypes on PK parameters. |
 | popPK | Jones_2023 | relevant | 6 | 3 | The paper reports mouse PK parameters for osimertinib (clearance 0.5-1.3 L/h/kg, bioavailability 43-100%), but the full model parameter table is in Supplementary Table S3 which is not provided, and the data are from mice (preclinical) rather than humans. |
 | PGx | Jones_2023 | not_relevant | 0 | 0 | The study evaluates pharmacokinetic/pharmacodynamic interactions of osimertinib with savolitinib in mouse models, but does not investigate how specific gene variants, genotypes, or phenotypes (pharmacogenomics) alter osimertinib's PK or PD parameters. |
+| popPK | Jordens_2025_PAGE | relevant | 8 | 2 | The paper presents a PBPK model for osimertinib with specific correction factors and predicted steady-state concentrations, but lacks standard compartmental PK parameters (CL, Vd) in the provided text. |
+| popPK | Nativel_2025_PAGE | irrelevant | 0 | 0 | The study develops a PBPK model for cisplatin, not osimertinib; osimertinib is only a co-administered comparator in the trial design. |
+| popPK | Savoca_2025_PAGE | irrelevant | 1 | 0 | The study focuses on a mechanistic PD model for EGFR Exon20Ins inhibitors using in vitro and preclinical mouse data, and only cites published clinical PK data for osimertinib without reporting original quantitative PK parameters in the text. |
 | popPK | Savoca_2026 | irrelevant | 1 | 0 | The study focuses on pharmacodynamic modeling of EGFR target engagement rather than osimertinib's pharmacokinetic disposition parameters (CL, V, etc.), and no PK numeric values are provided. |
 | PGx | Savoca_2026 | not_relevant | 2 | 0 | The paper describes a pharmacodynamic model for EGFR Exon20Ins inhibitors and mentions osimertinib's limited target engagement, but it does not report a pharmacogenomic effect (gene variant) altering a PK or PD parameter. |
 | popPK | Shao_2026 | irrelevant | 0 | 0 | This is a systematic review and meta-analysis focusing on exposure-response relationships (efficacy and safety) rather than reporting original quantitative population-pharmacokinetic parameters (CL, V, Q, ka) for osimertinib. |

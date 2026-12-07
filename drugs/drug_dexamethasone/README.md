@@ -21,7 +21,7 @@ Dexamethasone is a fluorinated glucocorticoid used to treat inflammation, cancer
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| dexamethasone | parent | 392.461 | C22H29FO5 | DrugBank | [5743](https://pubchem.ncbi.nlm.nih.gov/compound/5743) | Calderin_2025, Calderin_2025_2, Świerczek_2023 |
+| dexamethasone | parent | 392.461 | C22H29FO5 | DrugBank | [5743](https://pubchem.ncbi.nlm.nih.gov/compound/5743) | Calderin_2025, Calderin_2025_2, Dumasdelage_2026_PAGE, Świerczek_2023 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Dexamethasone is a fluorinated glucocorticoid used to treat inflammation, cancer
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Świerczek_2023 · CL/F ·/kg</text><circle cx="275.4" cy="30.0" r="4" fill="#ef6c00"><title>Świerczek_2023 · CL/F ·/kg: 5.39 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Calderin_2025 · CL/F</text><circle cx="437.0" cy="46.0" r="4" fill="#ef6c00"><title>Calderin_2025 · CL/F: 131 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Calderin_2025_2 · CL/F</text><circle cx="437.0" cy="62.0" r="4" fill="#ef6c00"><title>Calderin_2025_2 · CL/F: 131 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Calderin_2025 · V/F</text><circle cx="338.7" cy="30.0" r="4" fill="#ef6c00"><title>Calderin_2025 · V/F: 26.6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Calderin_2025_2 · V/F</text><circle cx="338.7" cy="46.0" r="4" fill="#ef6c00"><title>Calderin_2025_2 · V/F: 26.6 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="112" viewBox="0 0 560 112" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="90" stroke="#ddd"/><text x="190.0" y="104" font-size="10" text-anchor="middle">1</text><line x1="306.7" y1="18" x2="306.7" y2="90" stroke="#ddd"/><text x="306.7" y="104" font-size="10" text-anchor="middle">10</text><line x1="423.3" y1="18" x2="423.3" y2="90" stroke="#ddd"/><text x="423.3" y="104" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="90" stroke="#ddd"/><text x="540.0" y="104" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dumasdelage_2026_PAGE · CL ·/kg</text><circle cx="305.6" cy="30.0" r="4" fill="#78909c"><title>Dumasdelage_2026_PAGE · CL ·/kg: 9.8 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Świerczek_2023 · CL/F ·/kg</text><circle cx="275.4" cy="46.0" r="4" fill="#ef6c00"><title>Świerczek_2023 · CL/F ·/kg: 5.39 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Calderin_2025 · CL/F</text><circle cx="437.0" cy="62.0" r="4" fill="#ef6c00"><title>Calderin_2025 · CL/F: 131 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Calderin_2025_2 · CL/F</text><circle cx="437.0" cy="78.0" r="4" fill="#ef6c00"><title>Calderin_2025_2 · CL/F: 131 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Dumasdelage_2026_PAGE · V ·/kg</text><circle cx="384.6" cy="30.0" r="4" fill="#78909c"><title>Dumasdelage_2026_PAGE · V ·/kg: 129.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Calderin_2025 · V/F</text><circle cx="264.4" cy="46.0" r="4" fill="#ef6c00"><title>Calderin_2025 · V/F: 26.6 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Calderin_2025_2 · V/F</text><circle cx="264.4" cy="62.0" r="4" fill="#ef6c00"><title>Calderin_2025_2 · V/F: 26.6 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Dexamethasone is a fluorinated glucocorticoid used to treat inflammation, cancer
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dumasdelage_2026_PAGE_reference](drugs/drug_dexamethasone/Dexamethasone_Dumasdelage2026_reference.md) | — | 1-compartment (no model) | 4 | Salomé Dumasdelage et al., Systemic bioavailability and cortisol s…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub> | [Calderin_2025_reference](drugs/drug_dexamethasone/Dexamethasone_Calderin2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Calderin JM et al., Pharmacokinetics of Dexamethasone in Tu…, Clinical infectious disease… (2026) | [10.1093/cid/ciaf642](https://doi.org/10.1093/cid/ciaf642) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T1_cmax</sub> | [Calderin_2025_2_reference](drugs/drug_dexamethasone/Dexamethasone_Calderin2025v2_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Calderin JM et al., Pharmacokinetics of dexamethasone in tu…, medRxiv : the preprint serv… (2025) | [10.1101/2025.07.14.25331510](https://doi.org/10.1101/2025.07.14.25331510) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Świerczek_2023_reference](drugs/drug_dexamethasone/Dexamethasone_wierczek2023_reference.md) | — | 1-compartment (no model) | 3 | Świerczek A et al., Anti-inflammatory effects of dexamethas…, Clinical and translational… (2023) | [10.1111/cts.13577](https://doi.org/10.1111/cts.13577) |
@@ -48,6 +49,7 @@ Dexamethasone is a fluorinated glucocorticoid used to treat inflammation, cancer
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dumasdelage_2026_PAGE_cortisol](drugs/drug_dexamethasone/pd_Dumasdelage_2026_PAGE_cortisol.md) | endogenous cortisol ← dexamethasone · indirect response — drug inhibits the production of endogenous cortisol | — | Salomé Dumasdelage et al., Systemic bioavailability and cortisol s…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Snaterse_2023_luciferase_activity](drugs/drug_dexamethasone/pd_Snaterse_2023_luciferase_activity.md) | luciferase activity ← dexamethasone · direct Emax (saturable) effect | — | Snaterse G et al., Androgen receptor mutations modulate ac…, Prostate cancer and prostat… (2023) | [10.1038/s41391-022-00491-z](https://doi.org/10.1038/s41391-022-00491-z) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span> | [Yu_2026_GLU](drugs/drug_dexamethasone/pd_Yu_2026_GLU.md) | glucose ← dexamethasone · indirect response — drug stimulates the production of glucose | model (no simulator) | Yu R et al., Meta-Analysis and Physiologically-Based…, Pharmaceutical research (2026) | [10.1007/s11095-026-04120-5](https://doi.org/10.1007/s11095-026-04120-5) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zufferey_2024_duration_of_analgesia](drugs/drug_dexamethasone/pd_Zufferey_2024_duration_of_analgesia.md) | duration of analgesia ← dexamethasone · direct Emax (saturable) effect | — | Zufferey PJ et al., Dose-response relationships of intraven…, British journal of anaesthe… (2024) | [10.1016/j.bja.2023.12.021](https://doi.org/10.1016/j.bja.2023.12.021) |
@@ -67,23 +69,22 @@ Dexamethasone is a fluorinated glucocorticoid used to treat inflammation, cancer
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 00:36 | 22:57 | 3/1/0 | 6/0/0 | 0/0/0 | 436,280/67,482 | ollama / qwen3.8:27b-mtp-q8_0 | 28 | 11/18 | 27/1 | 0 |
+| 2026-12-06 23:54 | 0:38 | 4/1/0 | 7/0/0 | 0/0/0 | 22,129/7,170 | einfracz / qwen3.8-27b | 28 | 11/18 | 27/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1173 matched, 85 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 1  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Song_2021.pdf` | Song D et al., Across-species meta-analysis of dexamet…, Biopharmaceutics & drug dis… (2021) | popPK | 10 | [10.1002/bdd.2266](https://doi.org/10.1002/bdd.2266) | [33638217](https://pubmed.ncbi.nlm.nih.gov/33638217) | The paper reports a cross-species PK model for dexamethasone with specific aggregate statistics (mean CL, CV, partition coefficient), but the specific numeric parameter values for individual species are not listed in the provided text. |
-| `Wen_2024.pdf` | Wen J et al., Pharmacokinetics of Dexamethasone in Ch…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.6108](https://doi.org/10.1002/jcph.6108) | [39120865](https://pubmed.ncbi.nlm.nih.gov/39120865) | The paper describes a population pharmacokinetic model for dexamethasone, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `Dumasdelage_2026_PAGE.pdf` | Salomé Dumasdelage et al., Systemic bioavailability and cortisol s…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population PK model for dexamethasone with explicit numeric values for bioavailability, absorption rate, and literature-based priors for clearance and volume. |
 | `Derendorf_1993.pdf` | Derendorf H et al., Receptor-based pharmacokinetic-pharmaco…, Journal of clinical pharmac… (1993) | pd | 5 | [10.1002/j.1552-4604.1993.tb03930.x](https://doi.org/10.1002/j.1552-4604.1993.tb03930.x) | [8440759](https://www.ncbi.nlm.nih.gov/pubmed/8440759) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Krzyzanski_2024.pdf` | Krzyzanski W et al., Pharmacodynamic Age Structured Populati…, Journal of pharmaceutical s… (2024) | pd | 5 | [10.1016/j.xphs.2023.10.040](https://doi.org/10.1016/j.xphs.2023.10.040) | [37926235](https://www.ncbi.nlm.nih.gov/pubmed/37926235) | metadata signals extractable PD data (Emax) |
 | `Puisset_2004.pdf` | Puisset F et al., Dexamethasone as a probe for docetaxel…, Cancer chemotherapy and pha… (2004) | pgx | 8 | [10.1007/s00280-004-0823-0](https://doi.org/10.1007/s00280-004-0823-0) | [15133628](https://www.ncbi.nlm.nih.gov/pubmed/15133628) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
@@ -94,7 +95,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Van_2018.pdf` | Van Veggel M et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2018) | pgx | 7 | [10.1007/s40262-017-0565-x](https://doi.org/10.1007/s40262-017-0565-x) | [28667459](https://www.ncbi.nlm.nih.gov/pubmed/28667459) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Hibino_2022.pdf` | Hibino H et al., Evaluation of hepatic CYP3A enzyme acti…, European journal of clinica… (2022) | pgx | 5 | [10.1007/s00228-022-03275-5](https://doi.org/10.1007/s00228-022-03275-5) | [35039908](https://www.ncbi.nlm.nih.gov/pubmed/35039908) | metadata signals extractable PGX data (CYP3A) |
 
-<sub>queue written 2026-10-04 00:15 UTC</sub>
+<sub>queue written 2026-12-06 23:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -187,4 +188,4 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D&amp;body=Drug%3A%20dexamethasone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexamethasone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 00:16 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-06 23:54 UTC</sub>

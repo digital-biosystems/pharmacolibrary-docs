@@ -49,7 +49,7 @@ Wingender W, Graefe KH, Gau W, Förster D, Beermann D, Schacht P. Pharmacokineti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.579). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.688). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Wingender W, Graefe KH, Gau W, Förster D, Beermann D, Schacht P. Pharmacokineti
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — ciprofloxacin: C0 9.65, V 0.16 L/kg, CL 9.62 mL/min/kg, CLNR 4.42 mL/min/kg, t1/2z 3.65 h, Vss 1.98 L/kg, AUC∞ 1.81, kabs 2.25 1/h, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auco-o. d].parameter_id`: this record has Q17, the second reading Q189; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auco-o. d].parameter_id`: this record has Q17, the second reading Q189; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -123,20 +123,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.579 (11/19 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.688 (11/16 fields) | 5 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[auco-o. d].parameter_id` | Q17 | Q189 | mismatch |
-| `gpt-oss-120b` | `parameters[auctlag-=]` |  | 1.013 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clnon.ren c]` |  | 5.21 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clren].parameter_id` | Q79 | Q26 | mismatch |
-| `gpt-oss-120b` | `parameters[cma x]` |  | 0.94 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tl/2]` |  | 4.71 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tlag]` |  | 0.28 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tma x]` |  | 0.81 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
 
 </details>
 

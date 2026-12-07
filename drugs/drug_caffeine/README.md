@@ -68,7 +68,7 @@ Caffeine is a methylxanthine stimulant used to promote wakefulness and enhance p
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:51 | 3:17 | 2/1/0 | 6/0/0 | 0/0/0 | 238,770/15,415 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 02:04 | 0:01 | 2/1/0 | 6/0/0 | 0/0/0 | 4,659/98 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -79,18 +79,13 @@ Caffeine is a methylxanthine stimulant used to promote wakefulness and enhance p
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Guo_2020.pdf` | Guo A et al., Population pharmacokinetic study of caf…, Journal of clinical pharmac… (2020) | popPK | 10 | [10.1111/jcpt.13240](https://doi.org/10.1111/jcpt.13240) | [32737938](https://pubmed.ncbi.nlm.nih.gov/32737938) | The study reports a population pharmacokinetic model for caffeine in premature infants, with explicit numeric values for clearance (0.268 L/h) and volume of distribution (109 L) provided in the text. |
-| `Thompson_2024.pdf` | Thompson EJ et al., Population Pharmacokinetics of Caffeine…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.2382](https://doi.org/10.1002/jcph.2382) | [37933788](https://pubmed.ncbi.nlm.nih.gov/37933788) | The study is a population PK model for caffeine in neonates, but the abstract describes the model structure without providing any specific numeric parameter values (CL, V, etc.). |
-| `Thompson_2025.pdf` | Thompson EJ et al., Population Pharmacokinetics of Caffeine…, Journal of clinical pharmac… (2025) | popPK | 10 | [10.1002/jcph.70004](https://doi.org/10.1002/jcph.70004) | [39936359](https://pubmed.ncbi.nlm.nih.gov/39936359) | The evidence explicitly reports quantitative population PK parameters (CL, V) for caffeine in infants with HIE. |
-| `Csajka_2005.pdf` | Csajka C et al., Mechanistic pharmacokinetic modelling o…, British journal of clinical… (2005) | popPK | 9 | [10.1111/j.1365-2125.2005.02254.x](https://doi.org/10.1111/j.1365-2125.2005.02254.x) | [15752380](https://pubmed.ncbi.nlm.nih.gov/15752380) | The study reports quantitative population PK parameters (CL, V, ka) for caffeine in healthy human subjects using NONMEM, with values clearly stated in the text. |
-| `Darakjian_2019.pdf` | Darakjian LI et al., Physiologically Based Pharmacokinetic/P…, Molecular pharmaceutics (2019) | popPK | 9 | [10.1021/acs.molpharmaceut.8b01276](https://doi.org/10.1021/acs.molpharmaceut.8b01276) | [30689395](https://pubmed.ncbi.nlm.nih.gov/30689395) | The paper describes a PBPK model for caffeine in humans, which is relevant, but the evidence provided is only the abstract and lacks the specific quantitative PK parameter values (CL, V, etc.) required for extraction. |
-| `Shi_1993.pdf` | Shi J et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1993) | popPK | 9 | [10.1038/clpt.1993.3](https://doi.org/10.1038/clpt.1993.3) | [8422743](https://pubmed.ncbi.nlm.nih.gov/8422743) | The paper reports a pharmacokinetic-pharmacodynamic model for caffeine in humans, but specific disposition parameters (CL, V) are not explicitly listed in the abstract; only time constants (half-lives of equilibration/tolerance) are provided, suggesting full PK parameters are in the body or figures. |
+| `Chin_2025_PAGE.pdf` | Sheng Yuan Chin et al., Use of physiologically-based pharmacoki…, PAGE (2025) | popPK | 8 |  |  | The paper presents a PBPK model for caffeine in humans and reports relative changes in clearance (CL) and AUC between healthy and cancer subjects, but specific absolute PK parameter values (e.g., CL in L/h, V in L) are not explicitly stated in the provided text, only fold differences and cytokine levels. |
 
-<sub>queue written 2026-10-07 07:49 UTC</sub>
+<sub>queue written 2026-12-07 02:04 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,12 +94,17 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Brito_2017 | irrelevant | 0 | 0 | The study investigates the vasodilator properties of 2-nitro-1-phenyl-1-propanol, and caffeine is used only as a contractile agent in an in vitro mechanism study, not as the subject drug for PK analysis. |
 | popPK | Cadena-Carrera_2023 | irrelevant | 0 | 0 | The study analyzes the chemical composition of guayusa leaves (caffeine content) but does not involve pharmacokinetic modeling or disposition parameters. |
 | popPK | Caldas_2023 | irrelevant | 0 | 0 | This is an environmental toxicology study measuring EC50 and reproduction effects in a crustacean, not a pharmacokinetic study reporting disposition parameters like clearance or volume of distribution. |
+| popPK | Chin_2025_PAGE | relevant | 8 | 3 | The paper presents a PBPK model for caffeine in humans and reports relative changes in clearance (CL) and AUC between healthy and cancer subjects, but specific absolute PK parameter values (e.g., CL in L/h, V in L) are not explicitly stated in the provided text, only fold differences and cytokine levels. |
 | popPK | Darakjian_2019 | relevant | 9 | 1 | The paper describes a PBPK model for caffeine in humans, which is relevant, but the evidence provided is only the abstract and lacks the specific quantitative PK parameter values (CL, V, etc.) required for extraction. |
 | popPK | Granados-Soto_1999 | irrelevant | 0 | 0 | The paper is a review of pharmacodynamic mechanisms and does not report original quantitative pharmacokinetic parameters (CL, V, etc.) for caffeine. |
 | popPK | He_2025 | irrelevant | 2 | 0 | This is a review article summarizing population pharmacokinetics in preterm infants, and the provided evidence does not contain specific numeric parameter values, only qualitative descriptions of model types and covariates. |
 | popPK | Kahathuduwa_2020 | irrelevant | 0 | 0 | The study is a pharmacodynamic/neuroimaging trial focused on cognitive effects, not a pharmacokinetic study reporting disposition parameters for caffeine. |
+| popPK | Macente_2025_PAGE | irrelevant | 0 | 0 | Caffeine is one of five drugs used to validate a lactation PBPK model for drug transfer into human milk, not the subject of a caffeine PK parameter determination. |
+| popPK | Marin_2026_PAGE | irrelevant | 0 | 0 | The paper is a methodological study on machine learning algorithms for PK, where caffeine is used only as one of 20 benchmark compounds to evaluate model performance (log-RMSE) rather than to report its intrinsic pharmacokinetic parameters (CL, V, etc.). |
 | popPK | Nonomura_2026 | irrelevant | 0 | 0 | The study uses caffeine as a chemical trigger for protein dissociation systems (CODS) and does not report quantitative pharmacokinetic disposition parameters (CL, V, ka) for caffeine itself, though it briefly mentions general plasma levels/half-life for context. |
 | popPK | Papadakis_2025 | irrelevant | 0 | 0 | The study is an ergogenic performance trial measuring jump height and does not report any pharmacokinetic parameters (CL, V, ka) for caffeine. |
+| popPK | Park_2026_PAGE | relevant | 6 | 2 | Reports a mechanistic toxicokinetic model for caffeine in zebrafish providing a metabolic rate constant, but lacks standard PK parameters (CL, V) required for high-relevance PK extraction. |
+| PGx | Park_2026_PAGE | not_relevant | 0 | 0 | The paper quantifies metabolic rates in a single organism (zebrafish) to map enzyme function but does not investigate pharmacogenomic differences or gene variant effects on PK/PD. |
 | popPK | Rodrigues_2025 | irrelevant | 0 | 0 | The paper is an ecotoxicological study on Daphnia magna assessing toxicity endpoints (LC50, EC50, biomarkers) rather than pharmacokinetic parameters like clearance or volume of distribution. |
 | popPK | Shi_1993 | relevant | 9 | 4 | The paper reports a pharmacokinetic-pharmacodynamic model for caffeine in humans, but specific disposition parameters (CL, V) are not explicitly listed in the abstract; only time constants (half-lives of equilibration/tolerance) are provided, suggesting full PK parameters are in the body or figures. |
 | popPK | Soy_2004 | irrelevant | 3 | 0 | The paper is a methodological simulation study that uses caffeine data only as a secondary validation example, and no specific numeric PK parameters for caffeine are provided in the evidence. |
@@ -117,5 +117,5 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcaffeine%5D&body=Drug%3A%20caffeine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_caffeine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcaffeine%5D&amp;body=Drug%3A%20caffeine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_caffeine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 07:49 UTC</sub>

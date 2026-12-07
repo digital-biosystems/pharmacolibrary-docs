@@ -63,7 +63,7 @@ Mycophenolic acid is a selective immunosuppressant used to prevent organ rejecti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:37 | 1:42 | 3/0/0 | 2/0/0 | 0/0/0 | 165,869/9,467 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 02:57 | 0:01 | 3/0/0 | 2/0/0 | 0/0/0 | 2,499/80 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -74,15 +74,13 @@ Mycophenolic acid is a selective immunosuppressant used to prevent organ rejecti
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Deng_2025.pdf` | Deng K et al., Population Pharmacokinetics and Limited…, Clinical transplantation (2025) | popPK | 10 | [10.1111/ctr.70275](https://doi.org/10.1111/ctr.70275) | [40802254](https://pubmed.ncbi.nlm.nih.gov/40802254) | The study is a population PK analysis of mycophenolic acid, but the specific quantitative parameter values (CL, V, etc.) are not explicitly listed in the provided abstract evidence. |
-| `Han_2025.pdf` | Han LY et al., Applying exposure-response analysis to…, European journal of pharmac… (2025) | popPK | 9 | [10.1016/j.ejps.2025.107146](https://doi.org/10.1016/j.ejps.2025.107146) | [40447059](https://pubmed.ncbi.nlm.nih.gov/40447059) | The paper describes a population PK model for mycophenolic acid in humans, but specific parameter estimates (CL, V, etc.) are not present in the provided abstract/evidence. |
-| `Tang_2017.pdf` | Tang JT et al., The pharmacokinetics and pharmacodynami…, British journal of clinical… (2017) | popPK | 9 | [10.1111/bcp.13154](https://doi.org/10.1111/bcp.13154) | [27753146](https://pubmed.ncbi.nlm.nih.gov/27753146) | The study reports the pharmacokinetics of mycophenolic acid, but the provided evidence contains only qualitative statements and summary metrics (AUC differences) without specific numeric parameter values like clearance or half-life. |
+| `Tsyplakova_2025_PAGE.pdf` | Anastasia Tsyplakova et al., Optimizing Mycophenolate Therapy in Ren…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population pharmacokinetic study of mycophenolic acid in humans, but the abstract lacks specific numeric parameter values (CL, V, etc.), which are likely in the main body or figures not provided. |
 
-<sub>queue written 2026-10-07 00:36 UTC</sub>
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,12 +95,14 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Golubovic_2016 | irrelevant | 1 | 0 | The paper is explicitly described as a review of available models and does not present original quantitative parameter values for mycophenolic acid. |
 | popPK | Hale_1998 | irrelevant | 4 | 0 | The study reports pharmacokinetic-pharmacodynamic (PK-PD) relationships and AUC targets for mycophenolic acid but does not report specific population pharmacokinetic parameters (CL, V, Q, ka) or a compartmental PK model. |
 | popPK | Han_2025 | relevant | 9 | 1 | The paper describes a population PK model for mycophenolic acid in humans, but specific parameter estimates (CL, V, etc.) are not present in the provided abstract/evidence. |
+| popPK | Heida_2026_PAGE | relevant | 8 | 0 | The paper evaluates population PK models for mycophenolic acid and reports predictive performance metrics (MPE, NRMSE) rather than the specific numeric parameter values (CL, V, etc.) for the drug. |
 | popPK | Kiang_2018 | irrelevant | 2 | 0 | The text is a review summarizing trends in population PK modeling without providing original quantitative parameter values. |
 | popPK | Rong_2020 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of UGT enzymes metabolizing p-cresol, where mycophenolic acid serves only as a probe substrate for UGT1A9 activity rather than the subject drug for pharmacokinetic parameter estimation. |
 | popPK | Rong_2021 | irrelevant | 2 | 0 | The paper is a narrative review summarizing 11 separate studies and does not report original quantitative population PK parameter values for mycophenolic acid. |
 | popPK | Shaw_2001 | irrelevant | 3 | 0 | The text is a review discussing the rationale for therapeutic drug monitoring and cites qualitative findings (e.g., "10-fold variation") but does not provide specific quantitative PK parameter values (CL, V, ka, etc.) for extraction. |
 | popPK | Tang_2017 | relevant | 9 | 2 | The study reports the pharmacokinetics of mycophenolic acid, but the provided evidence contains only qualitative statements and summary metrics (AUC differences) without specific numeric parameter values like clearance or half-life. |
 | popPK | Thi_2015 | irrelevant | 2 | 0 | The study is primarily pharmacodynamic (IMPDH inhibition) and reports no quantitative compartmental PK parameters (CL, V, Q, ka) for mycophenolic acid, with any numeric values likely residing in unprovided figures or tables. |
+| popPK | Tsyplakova_2025_PAGE | relevant | 10 | 0 | The paper describes a population pharmacokinetic study of mycophenolic acid in humans, but the abstract lacks specific numeric parameter values (CL, V, etc.), which are likely in the main body or figures not provided. |
 | popPK | Xu_2017 | irrelevant | 0 | 0 | The paper is a natural product isolation and structure elucidation study (NMR/ECD) with no pharmacokinetic data for mycophenolic acid. |
 
 

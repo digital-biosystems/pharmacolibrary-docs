@@ -21,7 +21,7 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| temozolomide | parent | 194.151 | C6H6N6O2 | DrugBank | [5394](https://pubchem.ncbi.nlm.nih.gov/compound/5394) | Büsker_2022, Ostermann_2004, Panetta_2003 |
+| temozolomide | parent | 194.151 | C6H6N6O2 | DrugBank | [5394](https://pubchem.ncbi.nlm.nih.gov/compound/5394) | Büsker_2022, Crowley_2026_PAGE, Ostermann_2004, Panetta_2003 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Büsker_2022 · CL</text><circle cx="371.0" cy="30.0" r="4" fill="#ef6c00"><title>Büsker_2022 · CL: 3.29 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Panetta_2003 · CL/F</text><circle cx="446.3" cy="46.0" r="4" fill="#ef6c00"><title>Panetta_2003 · CL/F: 5.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Büsker_2022 · V</text><circle cx="197.4" cy="30.0" r="4" fill="#ef6c00"><title>Büsker_2022 · V: 10.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Panetta_2003 · V/F</text><circle cx="241.1" cy="46.0" r="4" fill="#ef6c00"><title>Panetta_2003 · V/F: 14 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Büsker_2022 · CL</text><circle cx="280.5" cy="30.0" r="4" fill="#ef6c00"><title>Büsker_2022 · CL: 3.29 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Crowley_2026_PAGE · CL</text><circle cx="376.9" cy="46.0" r="4" fill="#78909c"><title>Crowley_2026_PAGE · CL: 11.7 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Panetta_2003 · CL/F</text><circle cx="318.2" cy="62.0" r="4" fill="#ef6c00"><title>Panetta_2003 · CL/F: 5.4 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Büsker_2022 · V</text><circle cx="197.4" cy="30.0" r="4" fill="#ef6c00"><title>Büsker_2022 · V: 10.5 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Crowley_2026_PAGE · V</text><circle cx="367.3" cy="46.0" r="4" fill="#78909c"><title>Crowley_2026_PAGE · V: 32.1 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Panetta_2003 · V/F</text><circle cx="241.1" cy="62.0" r="4" fill="#ef6c00"><title>Panetta_2003 · V/F: 14 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Crowley_2026_PAGE_reference](drugs/drug_temozolomide/Temozolomide_Crowley2026_reference.md) | — | 1-compartment (no model) | 3 | Darren Crowley et al., THE EFFECT OF COVARIATES ON TEMOZOLOMID…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Büsker_2022_reference](drugs/drug_temozolomide/Temozolomide_Bsker2022_reference.md) | held back | 2-compartment, oral | 5 | Büsker S et al., Pharmacokinetics of metronomic temozolo…, Cancer chemotherapy and pha… (2022) | [10.1007/s00280-022-04424-4](https://doi.org/10.1007/s00280-022-04424-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: unreported model parameter default(s): ka</sub> | [Panetta_2003_reference](drugs/drug_temozolomide/Temozolomide_Panetta2003_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Panetta JC et al., Population pharmacokinetics of temozolo…, Cancer chemotherapy and pha… (2003) | [10.1007/s00280-003-0670-4](https://doi.org/10.1007/s00280-003-0670-4) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Jen_2000_reference](drugs/drug_temozolomide/Temozolomide_Jen2000_reference.md) | — | 1-compartment (no model) | 0 | Jen JF et al., Population pharmacokinetics of temozolo…, Pharmaceutical research (2000) | [10.1023/a:1026403805756](https://doi.org/10.1023/a:1026403805756) |
@@ -75,31 +76,28 @@ It is usually taken as an oral capsule, but an intravenous injection is also ava
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:31 | 8:58 | 2/2/0 | 0/0/0 | 0/0/7 | 305,197/47,175 | einfracz / qwen3.8-27b | 17 | 4/13 | 15/2 | 0 |
+| 2026-12-07 00:57 | 0:20 | 3/2/0 | 0/0/0 | 0/0/7 | 11,270/3,779 | einfracz / qwen3.8-27b | 17 | 4/13 | 15/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 192 matched, 60 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jen_2000.pdf` | Jen JF et al., Population pharmacokinetics of temozolo…, Pharmaceutical research (2000) | popPK | 10 | [10.1023/a:1026403805756](https://doi.org/10.1023/a:1026403805756) | [11145236](https://pubmed.ncbi.nlm.nih.gov/11145236) | The abstract explicitly reports population pharmacokinetic parameters including clearance values (11.2 and 8.8 L/hr) and variability for temozolomide in human patients. |
-| `Ostermann_2004.pdf` | Ostermann S et al., Plasma and cerebrospinal fluid populati…, Clinical cancer research :… (2004) | popPK | 10 | [10.1158/1078-0432.CCR-03-0807](https://doi.org/10.1158/1078-0432.CCR-03-0807) | [15173079](https://pubmed.ncbi.nlm.nih.gov/15173079) | The abstract explicitly reports quantitative population PK parameters (CL, VD, Ka, half-life) for temozolomide in humans. |
-| `Panetta_2003.pdf` | Panetta JC et al., Population pharmacokinetics of temozolo…, Cancer chemotherapy and pha… (2003) | popPK | 10 | [10.1007/s00280-003-0670-4](https://doi.org/10.1007/s00280-003-0670-4) | [13680158](https://pubmed.ncbi.nlm.nih.gov/13680158) | The paper is a population PK study of temozolomide in children that explicitly reports quantitative values for CL/F, Vc/F, Cmax, and MTIC AUC in the abstract/results text. |
-| `League-Pascual_2017.pdf` | League-Pascual JC et al., Plasma and cerebrospinal fluid pharmaco…, Journal of neuro-oncology (2017) | popPK | 8 | [10.1007/s11060-017-2388-x](https://doi.org/10.1007/s11060-017-2388-x) | [28290002](https://pubmed.ncbi.nlm.nih.gov/28290002) | Study reports non-compartmental PK parameters (CSF:plasma AUC ratio) for temozolomide in rhesus macaques, but specific numeric values for CL, V, or half-life are not explicitly provided in the text evidence. |
+| `Crowley_2026_PAGE.pdf` | Darren Crowley et al., THE EFFECT OF COVARIATES ON TEMOZOLOMID…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population PK analysis for temozolomide with explicit numeric values for Ka, Vd, and Cl. |
 | `Singh_2019.pdf` | Singh R et al., Population pharmacokinetics and exposur…, Cancer chemotherapy and pha… (2019) | pd | 5 | [10.1007/s00280-018-3731-4](https://doi.org/10.1007/s00280-018-3731-4) | [30456480](https://www.ncbi.nlm.nih.gov/pubmed/30456480) | metadata signals extractable PD data (exposure-response) |
 | `Reardon_2008.pdf` | Reardon DA et al., Safety and pharmacokinetics of dose-int…, Neuro-oncology (2008) | pgx | 7 | [10.1215/15228517-2008-003](https://doi.org/10.1215/15228517-2008-003) | [18359865](https://www.ncbi.nlm.nih.gov/pubmed/18359865) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Song_2022.pdf` | Song YK et al., Role of the efflux transporters Abcb1 a…, European journal of pharmac… (2022) | pgx | 7 | [10.1016/j.ejps.2022.106177](https://doi.org/10.1016/j.ejps.2022.106177) | [35341895](https://www.ncbi.nlm.nih.gov/pubmed/35341895) | metadata signals extractable PGX data (Abcb1, PK/PD-context) |
 | `Malmström_2020.pdf` | Malmström A et al., ABCB1 single-nucleotide variants and su…, The pharmacogenomics journal (2020) | pgx | 5 | [10.1038/s41397-019-0107-z](https://doi.org/10.1038/s41397-019-0107-z) | [31624332](https://www.ncbi.nlm.nih.gov/pubmed/31624332) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-10-07 16:23 UTC</sub>
+<sub>queue written 2026-12-07 00:56 UTC</sub>
 
 ## Screened and excluded
 
@@ -159,4 +157,4 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btemozolomide%5D&amp;body=Drug%3A%20temozolomide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_temozolomide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 16:29 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:56 UTC</sub>

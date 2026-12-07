@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t3_topology_template (+1 more).
+> F use library defaults, not estimates from this paper; t3_topology_template (+2 more).
 
 <div class="pk-model-meta" hidden drug="fluorouracil" model-id="Fluorouracil_Deyme2019_poujol_27" status="needs_review" stale="false" population="patients with digestive cancers" measured-compound="fluorouracil" parameterization="mechanistic" topology="2C"></div>
 
@@ -53,7 +53,7 @@ Deyme L, Barbolosi D, Gattacceca F. Population pharmacokinetics of FOLFIRINOX: a
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.706). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,11 +63,11 @@ Deyme L, Barbolosi D, Gattacceca F. Population pharmacokinetics of FOLFIRINOX: a
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t3_topology_template (+1 more).**
+**F use library defaults, not estimates from this paper; t3_topology_template (+2 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — fluorouracil: CL 31.7 L/h, V1 12.3 L, V2 102 L, V3 153 L, Vss 267 L, Q 8.59 L/h, Q2 193 L/h, k12 0.698 h-1, … (+3).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading fluorouracil → 5fuh2 (metabolism); fluorouracil → 5fdhu (metabolism); irinotecan → sn38 (metabolism) …; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluorouracil, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -123,33 +123,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.125 (3/24 fields) | 21 |
+| `gpt-oss-120b` | not confirmed | 0.706 (12/17 fields) | 5 |
 
-<details><summary>21 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['fluorouracil', '5fuh2', 'metabolism'], ['fluorouracil', '5fdhu', 'metabolism'], ['irinotecan', 'sn38', 'metabolism'], ['sn38', 'sn38g', 'metabolism'], ['sn38', 'apc', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl]` | 31.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` |  | 31.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k12]` | 0.698 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k12]` |  | 0.698 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k13]` | 15.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k13]` |  | 15.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k21]` | 0.0842 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k21]` |  | 0.0842 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q1]` | 8.59 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q1]` |  | 8.59 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q2]` | 193 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q2]` |  | 193 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` | 12.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` |  | 12.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` | 102 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` |  | 102 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v3]` | 153 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v3]` |  | 153 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vss]` | 267.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vss]` |  | 267.3 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k sn38 10]` |  | 2.52 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k sn38 12]` |  | 9.8 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | fluorouracil | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | fluorouracil | unknown | mismatch |
 
 </details>
 
@@ -186,16 +170,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_output_variable |  | pass | C_central (measured=fluorouracil) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage |  | pass | 8 scholar param(s) emitted or defaulted | 8 covered | all structural parameters accounted for |
-| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_cmax | reference | skipped |  | 0.0001377 | the transcribed record carries no number for this value |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable |  | pass | C_central (measured=fluorouracil) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 8 scholar param(s) emitted or defaulted | 8 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | fail | 2C → PK_2C* | PK_3C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.706 (12 of 17 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.706 | cross-check contradicted by a second reader: verdict disputed; agreement 0.706 (12 of 17 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_cmax | reference | skipped |  | 0.0001377 |  | the transcribed record carries no number for this value |
 
 <details class="legend">
 <summary>Validation definitions</summary>

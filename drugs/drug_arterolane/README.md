@@ -43,7 +43,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 18:22 | 0:03 | 0/0/0 | 0/0/0 | 0/0/1 | 4,557/176 | einfracz / qwen3.8-27b | 7 | 5/1 | 7/0 | 0 |
+| 2026-12-07 01:53 | 0:00 | 0/0/0 | 0/0/0 | 0/0/1 | 1,851/70 | einfracz / qwen3.8-27b | 7 | 5/1 | 7/0 | 0 |
 
 ## Coverage
 
@@ -51,6 +51,16 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jiracheep_2025_PAGE.pdf` | Nicharee Jiracheep et al., Population Pharmacokinetics and Dose Op…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for arterolane in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text. |
+
+<sub>queue written 2026-12-07 01:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -60,6 +70,7 @@ _not available_
 | popPK | Anantpadma_2019 | irrelevant | 0 | 0 | This is an in vitro Ebola antiviral screening study; arterolane is only a tested compound (IC50 4.53 μM), with no PK parameters reported. |
 | popPK | Gautam_2011 | relevant | 8 | 0 | The study reports PK/PD analysis for arterolane, but the specific quantitative disposition parameter values (like CL or V) are not present in the provided text, only summary AUC ratios and PD metrics. |
 | PGx | Gautam_2011 | not_relevant | 0 | 0 | The paper reports PK/PD relationships for arterolane in malaria patients but contains no analysis of gene variants, genotypes, or pharmacogenomic effects. |
+| popPK | Jiracheep_2025_PAGE | relevant | 10 | 0 | The study reports a population PK model for arterolane in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract/text. |
 | popPK | Lanteri_2014 | irrelevant | 0 | 0 | The study measures ex vivo antimalarial activity (IC50) of endoperoxides, not pharmacokinetic parameters like clearance or volume. |
 | PGx | Lanteri_2014 | not_relevant | 0 | 0 | The paper reports ex vivo susceptibility of malaria parasites to endoperoxides based on parasite genotypes (e.g., pfmdr1), which is a measure of drug efficacy/resistance, not a pharmacogenomic effect on human pharmacokinetic or pharmacodynamic parameters. |
 | popPK | McCarthy_2016 | irrelevant | 0 | 0 | The paper reports PK parameters for artefenomel (OZ439), not arterolane; arterolane is only mentioned as a comparator with a cited half-life, and no arterolane parameter values are present. |
@@ -70,5 +81,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Barterolane%5D&body=Drug%3A%20arterolane%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_arterolane/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Barterolane%5D&amp;body=Drug%3A%20arterolane%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_arterolane%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

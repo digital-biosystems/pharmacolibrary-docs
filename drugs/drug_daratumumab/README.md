@@ -46,7 +46,7 @@ Daratumumab is a monoclonal antibody used to treat multiple myeloma. It is given
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:20 | 24:25 | 1/7/0 | 3/0/0 | 0/0/0 | 846,808/115,994 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 02:12 | 0:01 | 1/7/0 | 3/0/0 | 0/0/0 | 3,782/32 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 

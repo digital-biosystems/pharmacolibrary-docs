@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.34); f use library defaults, not estimates from this paper (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.34); f use library defaults, not estimates from this paper (+3 more).
 
 <div class="pk-model-meta" hidden drug="ibuprofen" model-id="Ibuprofen_Morse2022_estimate" status="needs_review" stale="false" population="healthy adults" measured-compound="ibuprofen" parameterization="mechanistic" topology="2C"></div>
 
@@ -56,7 +56,7 @@ Morse JD, Stanescu I, Atkinson HC, Anderson BJ. Population Pharmacokinetic Model
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.412). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.722). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,11 +66,11 @@ Morse JD, Stanescu I, Atkinson HC, Anderson BJ. Population Pharmacokinetic Model
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.34); f use library defaults, not estimates from this paper (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 0.192, model 2.34); f use library defaults, not estimates from this paper (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. A reported unit could not be converted (fe, equation variable and FG), so that value has no SI equivalent. Extracted — ibuprofen: CL 24 L/h/70 kg, Q 43.5 L/h/70 kg, V1 43.7 L/70 kg, V2 29.7 L/70 kg, t1/2ka 11.5 min, tlag 5.3 min, fe 0.394 Suspension, FG 2.93 Suspension, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].value`: this record has 24.0, the second reading 3.79; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading acetaminophen and ibuprofen; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -146,22 +146,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.412 (7/17 fields) | 10 |
+| `gpt-oss-120b` | not confirmed | 0.722 (13/18 fields) | 5 |
 
-<details><summary>10 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].value` | 24.0 | 3.79 | mismatch |
-| `gpt-oss-120b` | `parameters[f_fast_tabs]` | 0.394 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f_fast_tabs].parameter_id` | Q44 | Q87 | mismatch |
 | `gpt-oss-120b` | `parameters[f_fed_lag]` | 2.93 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[f_fed_tabs]` | 2.52 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ffatcl]` |  | 0.863 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q2].value` | 43.5 | 10.5 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2 abs].value` | 11.5 | 26.7 | mismatch |
-| `gpt-oss-120b` | `parameters[tlag].value` | 5.30 | 6.66 | mismatch |
-| `gpt-oss-120b` | `parameters[v1].value` | 43.7 | 6.05 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].value` | 29.7 | 4.37 | mismatch |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | acetaminophen and ibuprofen | mismatch |
 
 </details>
 
@@ -202,7 +197,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.722 (13 of 18 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.722 | cross-check contradicted by a second reader: verdict disputed; agreement 0.722 (13 of 18 compared fields agree, 3 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_terminal | reference | fail | 0.1917 | 2.339 | 12.2 | reported 11.5 min→SI vs simulated h |
 | T1_t_half_terminal | reference | fail | 0.445 | 2.339 | 5.255 | reported 26.7 min→SI vs simulated h |
 

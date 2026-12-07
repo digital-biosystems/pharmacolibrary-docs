@@ -67,7 +67,7 @@ Escitalopram is a selective serotonin reuptake inhibitor used to treat major dep
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:57 | 0:26 | 4/0/0 | 6/0/0 | 0/0/0 | 5,714/1,598 | einfracz / qwen3.8-27b | 18 | 13/5 | 8/0 | 0 |
+| 2026-12-07 02:20 | 0:01 | 4/0/0 | 6/0/0 | 0/0/0 | 1,872/88 | einfracz / qwen3.8-27b | 18 | 13/5 | 8/0 | 0 |
 
 ## Coverage
 
@@ -82,9 +82,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Wang_2025.pdf` | Wang TY et al., PK/PD modeling of the effect of Escital…, Journal of pharmaceutical s… (2025) | popPK | 8 | [10.1016/j.xphs.2025.103994](https://doi.org/10.1016/j.xphs.2025.103994) | [40967486](https://pubmed.ncbi.nlm.nih.gov/40967486) | The study establishes a PK/PD model for escitalopram in mice, but specific quantitative PK parameters (CL, V, ka) are not explicitly listed in the provided abstract/text, likely residing in model tables or supplementary materials. |
+| `Préta_2025_PAGE.pdf` | Laure-Hélène Préta et al., Prediction of maternal and fetal exposu…, PAGE (2025) | popPK | 6 |  |  | The paper describes a PBPK model for escitalopram that implicitly defines PK parameters (clearance, volume) to predict exposure, but the specific numeric values for these disposition parameters are not listed in the text, only exposure changes (AUC ratios) and model inputs. |
 
-<sub>queue written 2026-11-23 21:56 UTC</sub>
+<sub>queue written 2026-12-07 02:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +128,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Mégarbane_2008 | not_relevant | 0 | 0 | The paper reviews PK/PD modeling of cardiac toxicity in acute overdoses and does not report any pharmacogenomic effects on escitalopram. |
 | popPK | Poolsup_2000 | irrelevant | 0 | 0 | This is a review article on pharmacogenetics and ethnic variations in drug metabolism that does not report original population pharmacokinetic parameters for escitalopram. |
 | PGx | Poolsup_2000 | not_relevant | 0 | 0 | The paper is a general review of pharmacogenetics in psychiatry and mentions citalopram, but does not contain specific data or results for escitalopram. |
+| popPK | Préta_2025_PAGE | relevant | 6 | 2 | The paper describes a PBPK model for escitalopram that implicitly defines PK parameters (clearance, volume) to predict exposure, but the specific numeric values for these disposition parameters are not listed in the text, only exposure changes (AUC ratios) and model inputs. |
 | PGx | Rao_2007 | not_relevant | 3 | 2 | The text mentions CYP2C19 and CYP2D6 phenotypes affecting metabolite ratios but explicitly states no consistent PK differences were observed for CYP2D6, and the CYP2C19 data is described qualitatively without fitted effect sizes or direct PK parameter changes in the primary text. |
 | popPK | Telang_2018 | irrelevant | 0 | 0 | The paper is a meta-analysis of headache risk (side effects) in antidepressant trials, not a pharmacokinetic study, and contains no PK parameters for escitalopram. |
 | PGx | Telang_2018 | not_relevant | 0 | 0 | The paper is a meta-analysis of headache side effects and does not report any pharmacogenomic effects on pharmacokinetic or pharmacodynamic parameters. |

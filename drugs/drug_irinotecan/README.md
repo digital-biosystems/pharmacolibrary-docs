@@ -51,7 +51,7 @@ Irinotecan is a topoisomerase I inhibitor used to treat various cancers, includi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:20 | 4:58 | 0/4/0 | 1/1/0 | 0/0/0 | 364,541/28,312 | einfracz / qwen3.8-27b | 16 | 10/6 | 7/1 | 0 |
+| 2026-12-07 00:17 | 0:00 | 0/4/0 | 1/1/0 | 0/0/0 | 1,836/98 | einfracz / qwen3.8-27b | 16 | 10/6 | 7/1 | 0 |
 
 ## Coverage
 
@@ -59,16 +59,6 @@ Irinotecan is a topoisomerase I inhibitor used to treat various cancers, includi
 - **screened:** 16  ·  **relevant:** 4
 - **records:** 4  ·  extracted 0  ·  needs review 0  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chabot_1998.pdf` | Chabot GG et al., [Irinotecan pharmacokinetics], Bulletin du cancer Spec No:… (1998) | popPK | 10 |  | [9932079](https://pubmed.ncbi.nlm.nih.gov/9932079) | The abstract provides clear quantitative PK parameters (CL, Vss, t1/2) for irinotecan in humans, though specific model estimates (e.g., Q, ka) are not detailed in the provided text. |
-
-<sub>queue written 2026-10-07 18:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +68,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Chabot_1997_2 | relevant | 4 | 5 | The paper is a review that summarizes quantitative pharmacokinetic parameters (CL, Vss, t1/2) for irinotecan and SN-38 from clinical trials, rather than presenting original population-PK modeling data. |
 | popPK | Cohn_2017 | irrelevant | 0 | 0 | The study analyzes the exposure-response relationship of ramucirumab, using irinotecan only as part of the background FOLFIRI chemotherapy regimen without reporting irinotecan PK parameters. |
 | popPK | Cui_2024 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for envafolimab, a PD-L1 antibody, not for irinotecan. |
+| popPK | Ferrara_2026_PAGE | irrelevant | 2 | 0 | This is a methods paper on LLM-guided model discovery; while it uses irinotecan data as a test case, it does not report primary quantitative PK parameters for irinotecan as the subject of a disposition study, and no specific numeric values (CL, V, etc.) are listed in the evidence. |
 | popPK | Friberg_2002_2 | irrelevant | 0 | 0 | The study models pharmacodynamics (myelosuppression) rather than pharmacokinetics, and provides no quantitative PK parameter values for irinotecan. |
 | popPK | Gehle_2025 | irrelevant | 0 | 0 | This is an in vitro/in vivo sensitivity study measuring drug efficacy (EC50/tumor response), not a pharmacokinetic study reporting disposition parameters like clearance or volume of distribution for irinotecan. |
 | popPK | Goey_2016 | irrelevant | 0 | 0 | The paper is a review focused on belinostat pharmacokinetics and UGT1A1 polymorphisms, with irinotecan mentioned only as a comparator example without original quantitative data. |
@@ -85,6 +76,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Hahn_2019 | irrelevant | 2 | 1 | The paper is a narrative review discussing pharmacokinetic models and pharmacogenetics of irinotecan, but the evidence provided consists only of the abstract and metadata, which does not contain original numeric parameter values (CL, V, Q, etc.). |
 | popPK | Lévi_2000 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of oxaliplatin, and irinotecan is only mentioned as a co-administered drug with no specific PK parameters reported for it. |
 | popPK | Modest_2025 | irrelevant | 0 | 0 | The paper reports patient-reported outcomes (quality of life) in a clinical trial for sotorasib plus panitumumab, with no pharmacokinetic data for irinotecan. |
+| popPK | Rietveld_2026_PAGE | relevant | 9 | 2 | The paper reports a quantitative PBPK model for irinotecan, but specific disposition parameters (CL, V, Q) are not explicitly listed as numeric values in the text, only derived exposure metrics (AUC). |
 | popPK | Schwarcz_2024 | irrelevant | 0 | 0 | The study is an in-vitro cytotoxicity assay (IC50/Hill coefficient) in 4T1 breast cancer cells, not a pharmacokinetic study reporting disposition parameters like clearance or volume for irinotecan. |
 | popPK | Wu_2020 | irrelevant | 2 | 0 | The study uses irinotecan in a mouse model to test combination chemotherapy efficacy and focuses on in vitro Hill coefficients and survival outcomes rather than reporting quantitative PK parameters (CL, V, etc.) for irinotecan. |
 | popPK | Yanaihara_2007 | irrelevant | 4 | 0 | The study mentions that amrubicin did not affect irinotecan pharmacokinetics but provides no quantitative PK parameters (CL, V, etc.) in the text. |

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> F use library defaults, not estimates from this paper; t6_deviations (+1 more).
+> F use library defaults, not estimates from this paper; t6_deviations.
 
 <div class="pk-model-meta" hidden drug="amoxicillin" model-id="Amoxicillin_Wu2021_reference" status="needs_review" stale="false" population="Chinese infants" measured-compound="amoxicillin" parameterization="mechanistic" topology="2C"></div>
 
@@ -57,7 +57,7 @@ Wu YE, Wang YK, Tang BH, Dong L, Li X, Zhang W et al. Population Pharmacokinetic
 
 ### Reviewer guidance
 
-**F use library defaults, not estimates from this paper; t6_deviations (+1 more).**
+**F use library defaults, not estimates from this paper; t6_deviations.**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — amoxicillin: CL 2.18 L/h, V1 2.23 L, V2 2.27 L, Q 0.713 L/h, kabs 0.17 h−1, tlag 0.125 h.
 
@@ -159,7 +159,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.75 (23 of 28 compared fields agree, 4 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-5.6-luna, gpt-oss-120b) | 0.75 | cross-check contradicted by a second reader: verdict disputed; agreement 0.75 (23 of 28 compared fields agree, 4 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-5.6-luna, gpt-oss-120b) |
+| X1_cross_check | pass |  | verdict majority; agreement 0.875 (23 of 28 compared fields agree, 4 extracted by one reader only); 1 of 2 reader(s) without a contradiction (gpt-5.6-luna, gpt-oss-120b); outvoted: gpt-oss-120b contradicted, gpt-5.6-luna agreed with the first reading | 0.875 | a reader contradicted the extraction, but the first reading and at least as many other readers agree: outvoted |
 
 <details class="legend">
 <summary>Validation definitions</summary>

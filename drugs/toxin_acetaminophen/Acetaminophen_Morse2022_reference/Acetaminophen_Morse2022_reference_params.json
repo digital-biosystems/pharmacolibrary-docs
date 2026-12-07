@@ -1,0 +1,40 @@
+{
+ "dose_source": "paper",
+ "model_id": "Acetaminophen_Morse2022_reference",
+ "molar_masses": {
+  "central.C": 0.151165
+ },
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "central.C"
+ ],
+ "paper_doses_kind": "discrete",
+ "paper_doses_mg": [
+  300.0,
+  1000.0
+ ],
+ "parameters": {
+  "Cl": 1.0527777777777777e-06,
+  "F": 0.9,
+  "MM": 0.151165,
+  "Tlag": 399.6,
+  "VdPerKg": 8.642857142857143e-05,
+  "VdpPerKg": 6.242857142857143e-05,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0003,
+  "k12": 2.916666666666667e-06,
+  "k21": 2.916666666666667e-06,
+  "ka": 0.00043267614267162625,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "central.C": 4079.865577991046
+ },
+ "reference_peaks": {
+  "central.C": 0.01685173807681658
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

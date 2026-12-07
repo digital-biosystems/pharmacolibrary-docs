@@ -21,7 +21,7 @@ Dexmedetomidine is a sedative that acts as an adrenergic alpha-2 receptor agonis
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| dexmedetomidine | parent | 200.28 | C13H16N2 | DrugBank | [5311068](https://pubchem.ncbi.nlm.nih.gov/compound/5311068) | Ashraf_2020, Ber_2020, Greenberg_2017, Huang_2025, James_2022, Li_2018, Li_2022, Välitalo_2013, Weerink_2017 |
+| dexmedetomidine | parent | 200.28 | C13H16N2 | DrugBank | [5311068](https://pubchem.ncbi.nlm.nih.gov/compound/5311068) | Ashraf_2020, Ber_2020, Greenberg_2017, Huang_2025, James_2022, Li_2018, Li_2022, Välitalo_2013, Weerink_2017, Xu_2025_PAGE_2 |
 
 ## Start here
 
@@ -50,6 +50,7 @@ Dexmedetomidine is a sedative that acts as an adrenergic alpha-2 receptor agonis
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ashraf_2020_reference](drugs/drug_dexmedetomidine/Dexmedetomidine_Ashraf2020_reference.md) | — | 2-compartment (no model) | 8 | Ashraf MW et al., Population Modelling of Dexmedetomidine…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00900-3](https://doi.org/10.1007/s40262-020-00900-3) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Cortínez_2015_reference](drugs/drug_dexmedetomidine/Dexmedetomidine_Cortnez2015_reference.md) | — | 1-compartment (no model) | 0 | Cortínez LI et al., Dexmedetomidine pharmacokinetics in the…, European journal of clinica… (2015) | [10.1007/s00228-015-1948-2](https://doi.org/10.1007/s00228-015-1948-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Weerink_2017_reference](drugs/drug_dexmedetomidine/Dexmedetomidine_Weerink2017_reference.md) | — | 1-compartment (no model) | 0 | Weerink MAS et al., Clinical Pharmacokinetics and Pharmacod…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0507-7](https://doi.org/10.1007/s40262-017-0507-7) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Xu_2025_PAGE_2_reference](drugs/drug_dexmedetomidine/Dexmedetomidine_Xu2025_reference.md) | — | 2-compartment (no model) | 7 | Sheng Xu et al., Population Pharmacokinetic modeling of…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -67,6 +68,7 @@ Dexmedetomidine is a sedative that acts as an adrenergic alpha-2 receptor agonis
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Weerink_2019_Tolerance_of_shaking_the_patient_while_shouting_the_name_shake_and_shout](drugs/drug_dexmedetomidine/pd_Weerink_2019_Tolerance_of_shaking_the_patient_while_shouting.md) | Tolerance of shaking the patient while shouting the name ("shake and shout") ← dexmedetomidine · direct sigmoid Emax (Hill) effect | — | Weerink MAS et al., Pharmacodynamic Interaction of Remifent…, Anesthesiology (2019) | [10.1097/ALN.0000000000002882](https://doi.org/10.1097/ALN.0000000000002882) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Ashraf_2020_NE](drugs/drug_dexmedetomidine/pd_Ashraf_2020_NE.md) | Plasma norepinephrine concentration ← dexmedetomidine · indirect response — drug inhibits the production of Plasma norepinephrine concentration | model (no simulator) | Ashraf MW et al., Population Modelling of Dexmedetomidine…, Clinical pharmacokinetics (2020) | [10.1007/s40262-020-00900-3](https://doi.org/10.1007/s40262-020-00900-3) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vandemoortele_2022_MOAA_S](drugs/drug_dexmedetomidine/pd_Vandemoortele_2022_MOAA_S.md) | Modified observers assessment of alertness and sedation score ← dexmedetomidine · categorical (graded) response model | — | Vandemoortele O et al., General Purpose Pharmacokinetic-Pharmac…, Journal of clinical medicine (2022) | [10.3390/jcm11092487](https://doi.org/10.3390/jcm11092487) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Xu_2025_PAGE_2_Ramsay_scale](drugs/drug_dexmedetomidine/pd_Xu_2025_PAGE_2_Ramsay_scale.md) | Ramsay scale=3 ← dexmedetomidine · categorical (graded) response model | — | Sheng Xu et al., Population Pharmacokinetic modeling of…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yocca_2025_GTP_S_2A](drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2A.md) | [35S]GTPγS binding stimulation at human α2A-AR ← dexmedetomidine · direct Emax (saturable) effect | ▶ model + simulator | Yocca FD et al., Dexmedetomidine potently and reversibly…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1589075](https://doi.org/10.3389/fphar.2025.1589075) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yocca_2025_GTP_S_2B](drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2B.md) | [35S]GTPγS binding stimulation at human α2B-AR ← dexmedetomidine · direct Emax (saturable) effect | ▶ model + simulator | Yocca FD et al., Dexmedetomidine potently and reversibly…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1589075](https://doi.org/10.3389/fphar.2025.1589075) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Yocca_2025_GTP_S_2C](drugs/drug_dexmedetomidine/pd_Yocca_2025_GTP_S_2C.md) | [35S]GTPγS binding stimulation at human α2C-AR ← dexmedetomidine · direct Emax (saturable) effect | ▶ model + simulator | Yocca FD et al., Dexmedetomidine potently and reversibly…, Frontiers in pharmacology (2025) | [10.3389/fphar.2025.1589075](https://doi.org/10.3389/fphar.2025.1589075) |
@@ -88,13 +90,13 @@ Dexmedetomidine is a sedative that acts as an adrenergic alpha-2 receptor agonis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:57 | 0:08 | 8/3/0 | 18/2/0 | 0/0/0 | 4,185/162 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+| 2026-12-07 02:14 | 0:50 | 8/4/0 | 19/2/0 | 0/0/0 | 20,280/7,211 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 196 matched, 20 returned
-- **screened:** 11  ·  **relevant:** 10
-- **records:** 11  ·  extracted 3  ·  needs review 5  ·  rejected 3  ·  stale 0
+- **screened:** 12  ·  **relevant:** 11
+- **records:** 12  ·  extracted 3  ·  needs review 5  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -103,9 +105,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Santangelo_2019.pdf` | Santangelo B et al., Intranasal dexmedetomidine in healthy b…, Veterinary journal (London,… (2019) | popPK | 5 | [10.1016/j.tvjl.2019.105346](https://doi.org/10.1016/j.tvjl.2019.105346) | [31492384](https://pubmed.ncbi.nlm.nih.gov/31492384) | The study reports plasma concentration time-course data but does not provide quantitative compartmental PK parameters (CL, V, ka) in the provided text or abstract. |
+| `Xu_2025_PAGE_2.pdf` | Sheng Xu et al., Population Pharmacokinetic modeling of…, PAGE (2025) | popPK | 10 |  |  | The paper is a population pharmacokinetic study of dexmedetomidine that explicitly reports quantitative parameters (CL, Q, V2, KA, ALAG) in the text. |
 
-<sub>queue written 2026-11-23 20:57 UTC</sub>
+<sub>queue written 2026-12-07 02:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,4 +137,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexmedetomidine%5D&amp;body=Drug%3A%20dexmedetomidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexmedetomidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 20:57 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:13 UTC</sub>

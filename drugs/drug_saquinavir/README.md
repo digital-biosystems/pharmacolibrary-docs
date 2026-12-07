@@ -56,7 +56,7 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:42 | 0:06 | 2/2/0 | 2/0/0 | 0/0/0 | 3,222/156 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-12-07 03:18 | 0:01 | 2/2/0 | 2/0/0 | 0/0/0 | 2,979/95 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
@@ -64,16 +64,6 @@ Saquinavir is a protease inhibitor antiretroviral medication used to treat HIV i
 - **screened:** 7  ·  **relevant:** 4
 - **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `von_2009.pdf` | von Hentig N et al., Cytochrome P450 3A inhibition by atazan…, Antimicrobial agents and ch… (2009) | popPK | 10 | [10.1128/AAC.00025-09](https://doi.org/10.1128/AAC.00025-09) | [19528289](https://pubmed.ncbi.nlm.nih.gov/19528289) | The paper reports a population pharmacokinetic model for saquinavir in humans, but the specific numeric parameter values are not present in the provided evidence. |
-
-<sub>queue written 2026-11-24 04:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -247,6 +237,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Peatey_2010 | not_relevant | 0 | 0 | The study focuses on the antimalarial activity of HIV protease inhibitors and does not involve pharmacogenomics, gene variants, or patient-specific PK/PD parameters. |
 | popPK | Penzak_2002 | irrelevant | 0 | 0 | The paper is a clinical review of hyperlipidemia management and does not report any pharmacokinetic parameters for saquinavir. |
 | PGx | Penzak_2002 | not_relevant | 0 | 0 | The paper discusses the management of hyperlipidemia as a side effect of protease inhibitors but does not report any gene variants or pharmacogenomic effects on saquinavir's PK or PD parameters. |
+| popPK | Pereira_2025_PAGE | irrelevant | 4 | 0 | This is a simulation study using a pre-existing PBPK model (Lukacova 2011) that only reports derived simulated Cmax/AUC values for virtual patients, without providing the underlying quantitative PK parameters (CL, V, ka, etc.) for saquinavir in the evidence. |
 | popPK | Pfister_2002 | irrelevant | 1 | 0 | The study analyzes the pharmacokinetics of amprenavir (the subject drug) in the presence of saquinavir (a co-administered agent), not saquinavir itself. |
 | PGx | Pfister_2002 | not_relevant | 0 | 0 | The paper analyzes drug-drug interactions (co-administration of protease inhibitors) affecting amprenavir PK, not the effect of genetic variants on saquinavir PK/PD. |
 | popPK | Pfister_2003 | irrelevant | 2 | 0 | The paper focuses on the pharmacokinetics of efavirenz, nelfinavir, and indinavir, and while saquinavir was a co-administered agent, no quantitative pharmacokinetic parameters (CL, V, etc.) for saquinavir are reported in the evidence. |

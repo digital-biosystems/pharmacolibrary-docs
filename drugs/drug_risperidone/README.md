@@ -71,7 +71,7 @@ Risperidone is an atypical antipsychotic used to treat conditions such as schizo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:22 | 0:06 | 1/8/0 | 8/1/0 | 0/0/0 | 4,305/172 | einfracz / qwen3.8-27b | 21 | 1/9 | 10/0 | 0 |
+| 2026-12-07 00:47 | 0:00 | 1/8/0 | 8/1/0 | 0/0/0 | 1,502/72 | einfracz / qwen3.8-27b | 21 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -79,6 +79,16 @@ Risperidone is an atypical antipsychotic used to treat conditions such as schizo
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 9  ·  extracted 0  ·  needs review 1  ·  rejected 8  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Mcnally_2026_PAGE.pdf` | Kevin Mcnally et al., Sensitivity analysis and calibration fo…, PAGE (2026) | popPK | 5 |  |  | The paper describes a methodology for sensitivity analysis of a PBPK model but does not report specific quantitative PK parameter values (CL, V, etc.) for risperidone in the provided text. |
+
+<sub>queue written 2026-12-07 00:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +107,7 @@ Risperidone is an atypical antipsychotic used to treat conditions such as schizo
 | PGx | Lee_1999 | not_relevant | 0 | 0 | The study investigates the standard pharmacokinetic-pharmacodynamic relationship of risperidone on EEG in a small sample of healthy males and does not report any data on genetic variants or pharmacogenomic effects. |
 | popPK | Magyar_2002 | irrelevant | 0 | 0 | The study investigates electrophysiological effects (cardiac channel blockade) in animal tissues, not pharmacokinetic disposition parameters (CL, V, ka). |
 | PGx | Magyar_2002 | not_relevant | 0 | 0 | The study investigates electrophysiological effects in animal tissues and does not report any human pharmacogenomic variants or genotype-phenotype associations for risperidone's PK/PD parameters. |
+| popPK | Mcnally_2026_PAGE | irrelevant | 5 | 0 | The paper describes a methodology for sensitivity analysis of a PBPK model but does not report specific quantitative PK parameter values (CL, V, etc.) for risperidone in the provided text. |
 | popPK | Megens_1994 | irrelevant | 0 | 0 | The paper is a review focused on pharmacodynamics (receptor binding, potency) and explicitly mentions "optimal pharmacokinetic properties" but provides no quantitative PK parameters (CL, V, ka, t1/2) in the text. |
 | PGx | Megens_1994 | not_relevant | 0 | 0 | The paper is a review of the general pharmacodynamic profile of risperidone and does not report on the effect of gene variants or genotypes on its PK/PD parameters. |
 | popPK | Németh_2017 | irrelevant | 0 | 0 | The paper is a clinical efficacy trial comparing cariprazine and risperidone for schizophrenia and contains no pharmacokinetic parameter estimates (CL, V, etc.) for risperidone. |

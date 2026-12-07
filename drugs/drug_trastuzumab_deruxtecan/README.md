@@ -42,7 +42,7 @@ Trastuzumab deruxtecan is an antibody-drug conjugate used to treat breast cancer
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:41 | 7:24 | 1/2/0 | 0/0/0 | 0/0/0 | 196,363/12,166 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 01:00 | 0:00 | 1/2/0 | 0/0/0 | 0/0/0 | 2,080/74 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -51,17 +51,6 @@ Trastuzumab deruxtecan is an antibody-drug conjugate used to treat breast cancer
 - **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yoshihara_2023.pdf` | Yoshihara K et al., Trastuzumab Deruxtecan Dosing in Human…, Journal of clinical pharmac… (2023) | popPK | 10 | [10.1002/jcph.2295](https://doi.org/10.1002/jcph.2295) | [37393579](https://pubmed.ncbi.nlm.nih.gov/37393579) | The paper describes a population pharmacokinetic model for trastuzumab deruxtecan, but the specific numeric parameter values (e.g., clearance, volume) are not present in the provided abstract text. |
-| `Lu_2023.pdf` | Lu Z et al., Use of Real-World Evidence in a Virtual…, Journal of clinical pharmac… (2023) | popPK | 8 | [10.1002/jcph.2297](https://doi.org/10.1002/jcph.2297) | [37377133](https://pubmed.ncbi.nlm.nih.gov/37377133) | The paper describes a population PK model for trastuzumab deruxtecan but only reports exposure ratios and clinical outcomes, lacking specific numeric PK parameter values (CL, V, etc.) in the provided text. |
-
-<sub>queue written 2026-10-07 21:35 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -69,6 +58,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Cherifi_2024 | irrelevant | 2 | 0 | The paper is a qualitative literature review describing general PK/PD profiles without reporting specific quantitative parameter values (CL, V, etc.) for trastuzumab deruxtecan. |
 | popPK | Dai_2025 | irrelevant | 0 | 0 | The paper is a diagnostic imaging study predicting HER2-low status using ultrasound and does not report any pharmacokinetic parameters for trastuzumab deruxtecan. |
 | popPK | Lu_2023 | relevant | 8 | 2 | The paper describes a population PK model for trastuzumab deruxtecan but only reports exposure ratios and clinical outcomes, lacking specific numeric PK parameter values (CL, V, etc.) in the provided text. |
+| popPK | Tan_2026_PAGE | irrelevant | 1 | 1 | The paper uses population PK models from external sources for cost-optimization simulations and does not report original quantitative PK parameter values (CL, V, etc.) for trastuzumab deruxtecan. |
 | popPK | Ter_2023 | irrelevant | 2 | 0 | The paper is a modeling and simulation study for cost-saving dosing regimens that uses existing population PK models but does not report original quantitative PK parameter values (CL, V, etc.) for trastuzumab deruxtecan in the text. |
 | popPK | Yin_2021_2 | irrelevant | 2 | 0 | The paper is an exposure-response analysis that uses PK parameters from a separate population PK study (reference 12) and does not report original quantitative PK parameter values (CL, V, etc.) in the text. |
 | popPK | Yoshihara_2023 | relevant | 10 | 2 | The paper describes a population pharmacokinetic model for trastuzumab deruxtecan, but the specific numeric parameter values (e.g., clearance, volume) are not present in the provided abstract text. |
@@ -77,5 +67,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrastuzumab_deruxtecan%5D&body=Drug%3A%20trastuzumab_deruxtecan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trastuzumab_deruxtecan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrastuzumab_deruxtecan%5D&amp;body=Drug%3A%20trastuzumab_deruxtecan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trastuzumab_deruxtecan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 21:35 UTC</sub>

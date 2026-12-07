@@ -72,7 +72,7 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 22:12 | 0:07 | 1/5/0 | 2/0/0 | 0/0/1 | 3,673/155 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
+| 2026-12-07 02:21 | 0:01 | 1/5/0 | 2/0/0 | 0/0/1 | 2,979/83 | einfracz / qwen3.8-27b | 47 | 9/33 | 46/1 | 0 |
 
 ## Coverage
 
@@ -80,6 +80,16 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 - **screened:** 10  ·  **relevant:** 8
 - **records:** 6  ·  extracted 1  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Pereira_2025_PAGE.pdf` | Mariana Pereira et al., PBPK Modeling of Repurposed HIV Drugs i…, PAGE (2025) | popPK | 5 |  |  | The paper reports PBPK simulation results (Cmax) for etravirine, but it is a modeling study based on literature/software parameters rather than an original population-PK analysis with fitted quantitative parameters (CL, V) for the subject drug. |
+
+<sub>queue written 2026-12-07 02:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -205,6 +215,7 @@ Etravirine is a non-nucleoside reverse transcriptase inhibitor used to treat HIV
 | PGx | Nsanzabana_2011 | not_relevant | 0 | 0 | The paper investigates the in vitro antimalarial activity of antiretroviral drugs (including etravirine) and contains no pharmacogenomic data or human PK/PD parameters. |
 | popPK | Parasrampuria_2025 | irrelevant | 0 | 0 | The paper reports population PK parameters for temsavir (the active moiety of fostemsavir), not etravirine. |
 | PGx | Parasrampuria_2025 | not_relevant | 0 | 0 | The paper does not report a pharmacogenomic effect on etravirine PK/PD; etravirine is only mentioned as a CYP3A inducer covariate affecting temsavir PK. |
+| popPK | Pereira_2025_PAGE | relevant | 5 | 2 | The paper reports PBPK simulation results (Cmax) for etravirine, but it is a modeling study based on literature/software parameters rather than an original population-PK analysis with fitted quantitative parameters (CL, V) for the subject drug. |
 | popPK | Prener_2023 | irrelevant | 1 | 0 | Etravirine is only a comparator, and its numeric clearance values are not shown (they are referred to in Table 1). |
 | popPK | Puoti_2013 | irrelevant | 0 | 0 | The paper is a review of HIV/HCV coinfection treatment strategies and does not report pharmacokinetic parameters for etravirine. |
 | PGx | Puoti_2013 | not_relevant | 0 | 0 | The paper discusses HCV/HIV coinfection and drug-drug interactions but does not mention etravirine or any pharmacogenomic effects on its PK/PD parameters. |

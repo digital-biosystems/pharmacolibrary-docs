@@ -52,7 +52,7 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Alihodzic_2022) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — ciprofloxacin: kel 0.0135 1/h, kabs 6.91 1/h, tlag 0.00667 h, t1/2ka 0.0966 h, t1/2z 51.9 h, tmax 0.878 h, Cmax 0.455 lg/mL, V 117 L.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has unknown, the second reading ciprofloxacin; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -108,14 +108,23 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (11/11 fields) | none |
+| `gpt-oss-120b` | not confirmed | 0.692 (9/13 fields) | 4 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>4 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[auc 0fi1]` |  | 34.47 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution]` | 117.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | unknown | ciprofloxacin | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | unknown | ciprofloxacin | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

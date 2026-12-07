@@ -48,7 +48,7 @@ Belimumab is a monoclonal antibody that works as an immunosuppressant, treating 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:31 | 2:05 | 2/3/0 | 2/0/0 | 0/0/0 | 204,064/8,605 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 01:56 | 0:01 | 2/3/0 | 2/0/0 | 0/0/0 | 2,824/36 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -85,5 +85,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbelimumab%5D&body=Drug%3A%20belimumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_belimumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D&amp;body=Drug%3A%20belimumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 23:30 UTC</sub>

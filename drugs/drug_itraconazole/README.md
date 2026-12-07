@@ -57,7 +57,7 @@ Itraconazole is a triazole antifungal medication used to treat various fungal in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:36 | 5:21 | 1/1/0 | 1/0/0 | 0/0/0 | 236,771/18,379 | einfracz / qwen3.8-27b | 10 | 2/8 | 10/0 | 0 |
+| 2026-12-07 02:35 | 0:01 | 1/1/0 | 1/0/0 | 0/0/0 | 1,988/69 | einfracz / qwen3.8-27b | 10 | 2/8 | 10/0 | 0 |
 
 ## Coverage
 
@@ -70,12 +70,16 @@ Itraconazole is a triazole antifungal medication used to treat various fungal in
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Castillo_2025_PAGE | irrelevant | 2 | 0 | This is a PBPK simulation study comparing dosing strategies (BWT vs BSA) and reports only AUC comparability percentages, not quantitative PK parameters like clearance or volume. |
+| popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 1 | 0 | The study is a PBPK DDI simulation where itraconazole is a victim co-administered drug, not a PK study reporting intrinsic disposition parameters for itraconazole. |
 | popPK | Fuhr_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of felodipine (a CYP3A4 substrate), where itraconazole is used only as a perpetrator drug for drug-drug interaction modeling, not as the subject drug. |
 | popPK | Hagihara_2011 | irrelevant | 2 | 0 | The study reports pharmacokinetic descriptors (AUC, Cmax, Cmin) rather than standard disposition parameters like clearance, volume of distribution, or half-life, and the specific numeric values for these descriptors are not provided in the evidence text. |
 | popPK | Iga_2017 | irrelevant | 1 | 0 | The paper is a review of DDI prediction methods where itraconazole is mentioned as a perpetrator/inhibitor (comparator) for other drugs like midazolam, not as the subject drug for which PK parameters are being reported. |
 | popPK | Jaminion_2020 | irrelevant | 1 | 0 | Itraconazole is used only as a co-administered inhibitor for a DDI study on basmisanil, with no report of itraconazole's own quantitative disposition parameters. |
 | popPK | Jansen_2023 | relevant | 10 | 2 | The paper describes a population PK model for itraconazole, but the specific numeric parameter estimates are in Table 2 which is not included in the provided evidence. |
 | popPK | Junkert_2024 | irrelevant | 0 | 0 | The study is a scoping review of ciprofloxacin pharmacokinetics, and itraconazole is only mentioned as a co-administered drug interaction. |
+| popPK | Kilford_2025_PAGE | irrelevant | 0 | 0 | Itraconazole is included only as a modulator/probe inhibitor in a general network-based PBPK model development study, not as the subject of a dedicated pharmacokinetic analysis reporting its specific disposition parameters. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling for drug-drug interactions and does not report any pharmacogenomic effects (gene variants) on itraconazole PK or PD parameters. |
 | popPK | Varghese_2022 | irrelevant | 0 | 0 | The study is an in-vitro virology investigation of posaconazole's antiviral mechanism; itraconazole is only a comparative agent, and no pharmacokinetic parameters are reported. |
 
 

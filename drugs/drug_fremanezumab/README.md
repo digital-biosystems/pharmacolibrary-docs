@@ -36,6 +36,12 @@ Fremanezumab is a monoclonal antibody that acts as a calcitonin gene-related pep
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Iannone_2026_adults](drugs/drug_fremanezumab/Fremanezumab_Iannone2026_adults.md) | — | 1-compartment (no model) | 0 | Iannone LF et al., Pharmacokinetics and Pharmacodynamics,…, European journal of drug me… (2026) | [10.1007/s13318-026-00990-7](https://doi.org/10.1007/s13318-026-00990-7) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ children_adolescents_6_17_years](drugs/drug_fremanezumab/Fremanezumab_Iannone2026_children_adolescents_6_17_years.md) | — | 1-compartment (no model) | 0 |  |  |
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dang_2026_PAGE_MMD50](drugs/drug_fremanezumab/pd_Dang_2026_PAGE_MMD50.md) | 50% responder rate ← dose · direct Emax (saturable) effect | — | Huong Tra Dang et al., Model-based meta-analysis of CGRP antag…, PAGE (2026) | — |
+
 ## Pharmacogenomics (PGx)
 
 | status | gene | affects | mechanism | detail | citation | doi |
@@ -64,7 +70,7 @@ Fremanezumab is a monoclonal antibody that acts as a calcitonin gene-related pep
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 15:38 | 3:26 | 3/2/0 | 0/0/0 | 0/0/4 | 140,129/6,122 | einfracz / qwen3.8-27b | 10 | 0/10 | 8/2 | 0 |
+| 2026-12-07 00:06 | 0:05 | 3/2/0 | 1/0/0 | 0/0/4 | 5,909/787 | einfracz / qwen3.8-27b | 10 | 0/10 | 8/2 | 0 |
 
 ## Coverage
 

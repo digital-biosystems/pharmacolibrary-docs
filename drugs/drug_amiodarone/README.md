@@ -42,7 +42,7 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Gaete_1995_reference](drugs/drug_amiodarone/Amiodarone_Gaete1995_reference.md) | ▶ model + simulator | 1-compartment, IV | 6 | Gaete LE et al., [Amiodarone absorption and elimination…, Revista medica de Chile (1995) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: F, Vd, Tlag left at base-class defaults</sub> | [Hirai_2022_reference](drugs/drug_amiodarone/Amiodarone_Hirai2022_reference.md) | held back | 1-compartment, oral | 7 | Hirai T et al., Population Pharmacokinetic Model of Ami…, Biological & pharmaceutical… (2022) | [10.1248/bpb.b21-00940](https://doi.org/10.1248/bpb.b21-00940) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Lesko_1989_reference](drugs/drug_amiodarone/Amiodarone_Lesko1989_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Lesko LJ, Pharmacokinetic drug interactions with…, Clinical pharmacokinetics (1989) | [10.2165/00003088-198917020-00005](https://doi.org/10.2165/00003088-198917020-00005) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Lesko_1989_reference](drugs/drug_amiodarone/Amiodarone_Lesko1989_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Lesko LJ, Pharmacokinetic drug interactions with…, Clinical pharmacokinetics (1989) | [10.2165/00003088-198917020-00005](https://doi.org/10.2165/00003088-198917020-00005) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Pollak_2000_amitarone_typical_value](drugs/drug_amiodarone/Amiodarone_Pollak2000_amitarone_typical_value.md) | held back | 2-compartment, oral | 4 | Pollak PT et al., Population pharmacokinetics of long-ter…, Clinical pharmacology and t… (2000) | [10.1067/mcp.2000.107047](https://doi.org/10.1067/mcp.2000.107047) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: T3_output_variable</sub><br><sub>blocking: T3_topology_template</sub> | [↳ desethylamiodarone_typical_value](drugs/drug_amiodarone/Amiodarone_Pollak2000_desethylamiodarone_typical_value.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="rat" data-age="unknown" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Sermsappasuk_2006_cv_mean_s_d](drugs/drug_amiodarone/Amiodarone_Sermsappasuk2006_cv_mean_s_d.md) | — | 1-compartment (no model) | 4 | Sermsappasuk P et al., Kinetic analysis of myocardial uptake a…, European journal of pharmac… (2006) | [10.1016/j.ejps.2006.02.007](https://doi.org/10.1016/j.ejps.2006.02.007) |
@@ -91,7 +91,7 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:50 | 18:26 | 9/7/0 | 2/0/0 | 0/0/3 | 620,221/69,282 | einfracz / qwen3.8-27b | 45 | 33/11 | 15/30 | 0 |
+| 2026-12-07 01:50 | 0:02 | 9/7/0 | 2/0/0 | 0/0/3 | 5,685/114 | einfracz / qwen3.8-27b | 45 | 33/11 | 15/30 | 0 |
 
 ## Coverage
 
@@ -99,18 +99,6 @@ Amiodarone is a class III antiarrhythmic used to treat serious irregular heartbe
 - **screened:** 45  ·  **relevant:** 7
 - **records:** 16  ·  extracted 1  ·  needs review 8  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Anastasiou-Nana_1982.pdf` | Anastasiou-Nana M et al., Pharmacokinetics of amiodarone after in…, International journal of cl… (1982) | popPK | 10 |  | [7174155](https://pubmed.ncbi.nlm.nih.gov/7174155) | The abstract explicitly reports quantitative pharmacokinetic parameters including clearance, volume of distribution, half-life, and bioavailability for amiodarone. |
-| `Gaete_1995.pdf` | Gaete LE et al., [Amiodarone absorption and elimination…, Revista medica de Chile (1995) | popPK | 10 |  | [8525224](https://pubmed.ncbi.nlm.nih.gov/8525224) | The text explicitly reports quantitative pharmacokinetic parameters including total body clearance, distribution volume, half-life, and bioavailability for amiodarone in humans. |
-| `Lehnert_2022.pdf` | Lehnert A et al., Amiodarone/N-desethylamiodarone populat…, British journal of clinical… (2022) | popPK | 10 | [10.1111/bcp.15458](https://doi.org/10.1111/bcp.15458) | [35816412](https://pubmed.ncbi.nlm.nih.gov/35816412) | The paper is a population pharmacokinetic study of amiodarone that explicitly provides quantitative parameter estimates for clearance, volume, and half-life in the text. |
-
-<sub>queue written 2026-10-22 10:33 UTC</sub>
 
 ## Screened and excluded
 
@@ -135,6 +123,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Hinkovska-Galcheva_2021 | not_relevant | 0 | 0 |  |
 | popPK | Holmes_2000 | irrelevant | 0 | 0 | The study investigates the mechanistic effects of amiodarone on cardiac ion channels in vitro (patch clamp) and does not report pharmacokinetic disposition parameters such as clearance or volume of distribution. |
 | PGx | Hrudikova_2017 | not_relevant | 5 | 1 | The text mentions CYP2C8 polymorphisms (specifically P404A) affecting amiodarone metabolism in a general discussion, but does not report specific results, data, or fitted effect sizes from a study in this paper. |
+| popPK | Karamitsou_2025_PAGE | irrelevant | 0 | 0 | This is a PBPK/QSP modeling study for drug-induced liver injury in dogs where amiodarone is one of three probe drugs to test the model's ability to reproduce steatosis, but no specific PK parameter values for amiodarone are reported. |
 | PGx | Klotz_2007 | not_relevant | 2 | 1 | The paper is a review of pharmacokinetic changes in liver disease (phenotypic impairment) and does not report pharmacogenomic effects of gene variants on amiodarone. |
 | popPK | Kolowrat_2025 | irrelevant | 0 | 0 | The study describes the pharmacokinetics of apixaban with amiodarone as a covariate/inhibitor, rather than reporting PK parameters for amiodarone itself. |
 | PD | Kowey_1997 | not_relevant | 2 | 0 | The paper is a review that qualitatively mentions a dose-response relation but does not provide specific numeric PD parameters or extractable concentration-effect data. |

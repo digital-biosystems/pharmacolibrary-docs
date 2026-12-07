@@ -52,7 +52,7 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.643). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@ Guo L, Xie Z, Lin X, Wu X, Qiu B, Zhang Y et al. Pharmacokinetics of ciprofloxac
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Alihodzic_2022) cannot stand in for this paper's evidence. A reported unit could not be converted (Cmax), so that value has no SI equivalent. Extracted — ciprofloxacin: kel 0.0448 1/h, kabs 30.4 1/h, tlag 0.429 h, t1/2ka 0.0228 h, t1/2z 15.5 h, tmax 0.215 h, Cmax 0.117 μg/mL, V 117 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc 0fi1: this record has none, the second reading 2.648; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has unknown, the second reading ciprofloxacin; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -111,14 +111,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.846 (11/13 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.643 (9/14 fields) | 5 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[auc 0fi1]` |  | 2.648 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1=2ke].parameter_id` | Q57 | Q60 | mismatch |
+| `gpt-oss-120b` | `parameters[total volume of distribution]` | 117.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | unknown | ciprofloxacin | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | unknown | ciprofloxacin | mismatch |
 
 </details>
 

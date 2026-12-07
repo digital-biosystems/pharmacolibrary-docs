@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;A01A&quot;,&quot;href&quot;:&quot;atc/A01A.md&quot;},{&quot;label&quot;:&quot;amphotericin B&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AmphotericinB_Stott2022_reference&quot;,&quot;label&quot;:&quot;Stott_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;AmphotericinB_Chu2022_reference&quot;,&quot;label&quot;:&quot;Chu_2022_WCoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;AmphotericinB_Stott2022_reference&quot;,&quot;label&quot;:&quot;Stott_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 # amphotericin B
 
@@ -21,17 +21,17 @@ Amphotericin B is an antifungal polyene medication used to treat serious fungal 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| amphotericin_b (liposomal amphotericin B) | metabolite | 924.079 | C47H73NO17 | DrugBank | [5280965](https://pubchem.ncbi.nlm.nih.gov/compound/5280965) | Stott_2018, Stott_2022 |
+| amphotericin_b (liposomal amphotericin B) | metabolite | 924.079 | C47H73NO17 | DrugBank | [5280965](https://pubchem.ncbi.nlm.nih.gov/compound/5280965) | Chu_2022_WCoP, Stott_2018, Stott_2022 |
 
 ## Start here
 
-> **Stott_2022_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> adults with HIV-associated cryptococcal meningoencephalitis. [Run it in the simulator](drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md?tab=Simulation) · [record](drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md)
+> **Chu_2022_WCoP_reference** — <span class="pk-badge pk-badge--orange">Needs review</span> post kala-azar dermal leishmaniasis patients. [Run it in the simulator](drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md?tab=Simulation) · [record](drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md)
 
 <sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stott_2022 · CL</text><circle cx="298.3" cy="30.0" r="4" fill="#ef6c00"><title>Stott_2022 · CL: 0.416 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Atkinson_1978 · CL</text><circle cx="409.7" cy="46.0" r="4" fill="#ef6c00"><title>Atkinson_1978 · CL: 1.8 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chu_2022_WCoP · CL</text><circle cx="293.4" cy="30.0" r="4" fill="#ef6c00"><title>Chu_2022_WCoP · CL: 0.39 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stott_2022 · CL</text><circle cx="298.3" cy="46.0" r="4" fill="#ef6c00"><title>Stott_2022 · CL: 0.416 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Atkinson_1978 · CL</text><circle cx="409.7" cy="62.0" r="4" fill="#ef6c00"><title>Atkinson_1978 · CL: 1.8 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chu_2022_WCoP · V</text><circle cx="415.2" cy="30.0" r="4" fill="#ef6c00"><title>Chu_2022_WCoP · V: 4.4 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stott_2022 · V</text><circle cx="420.8" cy="46.0" r="4" fill="#ef6c00"><title>Stott_2022 · V: 4.566 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -40,6 +40,7 @@ Amphotericin B is an antifungal polyene medication used to treat serious fungal 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q61 — no SI value to build from</sub> | [Atkinson_1978_reference](drugs/drug_amphotericin_b/AmphotericinB_Atkinson1978_reference.md) | — | 1-compartment (no model) | 3 | Atkinson AJ et al., Amphotericin B pharmacokinetics in huma…, Antimicrobial agents and ch… (1978) | [10.1128/AAC.13.2.271](https://doi.org/10.1128/AAC.13.2.271) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Chu_2022_WCoP_reference](drugs/drug_amphotericin_b/AmphotericinB_Chu2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Wan- Yu Chu et al., Semi- mechanistic pharmacokinetic model…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_param_coverage</sub> | [Stott_2022_reference](drugs/drug_amphotericin_b/AmphotericinB_Stott2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 3 | Stott KE et al., Population pharmacokinetics of liposoma…, The Journal of antimicrobia… (2022) | [10.1093/jac/dkac389](https://doi.org/10.1093/jac/dkac389) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Stott_2018_reference](drugs/drug_amphotericin_b/AmphotericinB_Stott2018_reference.md) | — | 1-compartment (no model) | 3 | Stott KE et al., Population Pharmacokinetic Model and Me…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.02526-17](https://doi.org/10.1128/AAC.02526-17) |
 
@@ -55,28 +56,24 @@ Amphotericin B is an antifungal polyene medication used to treat serious fungal 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-03 23:39 | 3:01 | 2/1/0 | 0/0/0 | 0/0/0 | 40,071/8,287 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-06 16:48 | 0:00 | 3/1/0 | 0/0/0 | 0/0/0 | 1,259/90 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 151 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Han_2026.pdf` | Han S et al., Pharmacokinetic Equivalence of Amphosom, Clinical therapeutics (2026) | popPK | 10 | [10.1016/j.clinthera.2025.12.009](https://doi.org/10.1016/j.clinthera.2025.12.009) | [41513548](https://pubmed.ncbi.nlm.nih.gov/41513548) | The study reports a population PK model for amphotericin B, but specific numeric parameter values (CL, V, Q) are not present in the provided abstract text. |
-| `Lestner_2016.pdf` | Lestner JM et al., Population Pharmacokinetics of Liposoma…, Antimicrobial agents and ch… (2016) | popPK | 10 | [10.1128/AAC.01427-16](https://doi.org/10.1128/AAC.01427-16) | [27697762](https://pubmed.ncbi.nlm.nih.gov/27697762) | The paper describes a population PK model for liposomal amphotericin B in children, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided abstract text. |
-| `Smith_2024.pdf` | Smith JS et al., Pharmacokinetics of intraarticular lipo…, Journal of veterinary pharm… (2024) | popPK | 10 | [10.1111/jvp.13442](https://doi.org/10.1111/jvp.13442) | [38557931](https://pubmed.ncbi.nlm.nih.gov/38557931) | The study reports quantitative non-compartmental PK parameters (Cmax, tmax, t1/2, MRT, Vd, AUC) for amphotericin B in goats. |
-| `Stott_2018.pdf` | Stott KE et al., Population Pharmacokinetic Model and Me…, Antimicrobial agents and ch… (2018) | popPK | 10 | [10.1128/AAC.02526-17](https://doi.org/10.1128/AAC.02526-17) | [29735567](https://pubmed.ncbi.nlm.nih.gov/29735567) | The paper reports a population PK model for amphotericin B deoxycholate with explicit numeric values for clearance, volume, and intercompartmental rate constants in the abstract. |
-| `Stott_2022.pdf` | Stott KE et al., Population pharmacokinetics of liposoma…, The Journal of antimicrobia… (2022) | popPK | 10 | [10.1093/jac/dkac389](https://doi.org/10.1093/jac/dkac389) | [36411251](https://pubmed.ncbi.nlm.nih.gov/36411251) | The paper reports a population PK model for liposomal amphotericin B with explicit numeric values for clearance, volume of distribution, and intercompartmental clearances in the abstract. |
+| `Santos_2022_WCoP.pdf` | Valdeene Vieira Santos et al., Evaluation of amphotericin b pharmacoki…, CPT: Pharmacometrics & Syst… (2022) | popPK | 10 |  |  | The study describes a population PK model for amphotericin B in rats, but the abstract only reports qualitative conclusions and specific metrics (recovery, tissue penetration) rather than the numeric PK parameters (CL, V) which are likely in the full text or tables not provided. |
 
-<sub>queue written 2026-10-03 23:37 UTC</sub>
+<sub>queue written 2026-12-06 16:48 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,11 +84,12 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Heidari-Kharaji_2024 | irrelevant | 0 | 0 | The study evaluates the anti-leishmanial efficacy of amphotericin B nanoparticles in vitro and in mice, reporting IC50/EC50 and immune markers, but does not report any pharmacokinetic parameters (CL, V, t1/2, etc.). |
 | popPK | Leroux_2021 | irrelevant | 2 | 0 | This is a review article summarizing existing studies and does not report original quantitative pharmacokinetic parameter values for amphotericin B. |
 | popPK | Lestner_2016 | relevant | 10 | 2 | The paper describes a population PK model for liposomal amphotericin B in children, but the specific numeric parameter estimates (CL, V, etc.) are not present in the provided abstract text. |
+| popPK | Santos_2022_WCoP | relevant | 10 | 0 | The study describes a population PK model for amphotericin B in rats, but the abstract only reports qualitative conclusions and specific metrics (recovery, tissue penetration) rather than the numeric PK parameters (CL, V) which are likely in the full text or tables not provided. |
 | popPK | Scott_2020 | irrelevant | 2 | 0 | This is a review article summarizing pharmacokinetic data for antifungal agents in neonates, but it does not provide original quantitative disposition parameters or specific numeric values for amphotericin B in the provided evidence. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bamphotericin_b%5D&body=Drug%3A%20amphotericin_b%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_amphotericin_b/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-03 23:37 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamphotericin_b%5D&amp;body=Drug%3A%20amphotericin_b%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amphotericin_b%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-06 16:46 UTC</sub>

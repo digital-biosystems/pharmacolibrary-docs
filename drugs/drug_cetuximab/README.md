@@ -210,7 +210,7 @@ Cetuximab is a chimeric monoclonal antibody that inhibits the epidermal growth f
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:55 | 2:55 | 8/4/0 | 0/0/0 | 0/0/0 | 65,737/5,145 | einfracz / qwen3.8-27b | 61 | 10/51 | 58/3 | 0 |
+| 2026-12-06 23:46 | 0:03 | 8/4/0 | 0/0/0 | 0/0/0 | 4,554/184 | einfracz / qwen3.8-27b | 61 | 10/51 | 58/3 | 0 |
 
 ## Coverage
 
@@ -292,6 +292,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Sibieude_2021 | irrelevant | 2 | 0 | Cetuximab is only used for covariate screening, and no numeric cetuximab disposition parameters are present in the evidence. |
 | popPK | Tabernero_2010 | irrelevant | 2 | 0 | The human study mentions trough levels but provides no numeric cetuximab disposition parameters in the evidence. |
 | popPK | Ternant_2025 | irrelevant | 0 | 0 | The quantitative population-PK model is for rituximab, not cetuximab. |
+| PGx | Tosca_2026_PAGE | not_relevant | 3 | 0 | The paper describes a PK/PD tool (CliP) for predicting ORR in solid tumors including cetuximab. It states that genetic characterization was considered when available, and while mutation status was found to be relevant for encorafenib and imlunestrant, there is no specific mention or quantitative data about a pharmacogenomic effect (e.g., KRAS status) on a PK or PD parameter of cetuximab. The data provided for cetuximab (CET-CC) focuses on ORR prediction accuracy, not on specific pharmacogenomic parameter estimation. |
 | popPK | Wang_2024 | relevant | 9 | 0 | A cetuximab tumor-disposition model is described, but no numeric parameter values are provided in the evidence. |
 | popPK | Wishart_2026 | irrelevant | 0 | 0 | This is a human hearing-outcomes analysis and reports no cetuximab pharmacokinetic parameters. |
 | popPK | Wu_2006 | irrelevant | 1 | 0 | Rat biodistribution of a cetuximab conjugate is reported at one timepoint, but no quantitative PK disposition parameters are provided. |

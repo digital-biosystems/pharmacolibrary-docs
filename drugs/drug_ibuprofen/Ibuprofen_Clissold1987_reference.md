@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span>
 
-> paper_subject_is_other_drug; t0_analyte_identity.
+> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
 
 <div class="pk-model-meta" hidden drug="ibuprofen" model-id="Ibuprofen_Clissold1987_reference" status="rejected" stale="false" population="patients with rheumatic diseases and pain states" measured-compound="ibuprofen" parameterization="mechanistic" topology="1C"></div>
 
@@ -44,7 +44,7 @@ Clissold SP, Beresford R. Proquazone. A review of its pharmacodynamic and pharma
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.538). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,11 +54,11 @@ Clissold SP, Beresford R. Proquazone. A review of its pharmacodynamic and pharma
 
 ### Reviewer guidance
 
-**paper_subject_is_other_drug; t0_analyte_identity.**
+**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
 
 Extracted — ibuprofen: CL 40 L/h, V/F 10.8 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q174: this record has none, the second reading 0.051; it also differs on 5 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 40, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -82,22 +82,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.538 (7/13 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q174]` |  | 0.051 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q189]` |  | 8.43 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 1.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q22]` | 40 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q32]` | 1.5 | 0.051 | mismatch |
 | `gpt-oss-120b` | `values[Q56]` |  | 1.5 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q60]` |  | 10.6 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q60]` |  | 13.4 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 40 |  | only_one_extracted |
 
 </details>
@@ -124,15 +123,15 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | fail | ibuprofen (or metabolite) | paper about another drug | paper subject is not ibuprofen: the screen says the paper does not model this drug |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=ibuprofen) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | fail | ibuprofen (or metabolite) | paper about another drug |  | paper subject is not ibuprofen: the screen says the paper does not model this drug |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=ibuprofen) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

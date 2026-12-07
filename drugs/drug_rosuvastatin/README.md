@@ -71,7 +71,7 @@ Rosuvastatin is a statin medication prescribed for heart disease, atherosclerosi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:31 | 17:58 | 10/0/0 | 4/0/0 | 0/0/0 | 391,082/59,686 | einfracz / qwen3.8-27b | 22 | 12/10 | 13/0 | 0 |
+| 2026-12-07 03:15 | 0:02 | 10/0/0 | 4/0/0 | 0/0/0 | 3,192/138 | einfracz / qwen3.8-27b | 22 | 12/10 | 13/0 | 0 |
 
 ## Coverage
 
@@ -79,16 +79,6 @@ Rosuvastatin is a statin medication prescribed for heart disease, atherosclerosi
 - **screened:** 14  ·  **relevant:** 5
 - **records:** 10  ·  extracted 0  ·  needs review 10  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Tzeng_2008.pdf` | Tzeng TB et al., Population pharmacokinetics of rosuvast…, Current medical research an… (2008) | popPK | 10 | [10.1185/03007990802312807](https://doi.org/10.1185/03007990802312807) | [18674408](https://pubmed.ncbi.nlm.nih.gov/18674408) | The study is a population PK analysis of rosuvastatin reporting specific CL/F values and covariate impacts, but other parameters like Vd, Q, and ka are not numerically listed in the evidence provided. |
-
-<sub>queue written 2026-10-22 10:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,6 +93,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Courlet_2021 | relevant | 9 | 2 | The paper reports a population PK model for rosuvastatin with some parameters (ka, D1, Q) visible in the text, but the primary parameter estimates (Cl, Vc, Vp) are stated to be in the Electronic Supplementary Material (ESM) which is not provided. |
 | popPK | Friedrich_2014 | irrelevant | 0 | 0 | The study reports population PK parameters for evacetrapib, while rosuvastatin is only used as a co-administered statin comparator with no reported PK values. |
 | PD | Friedrich_2014 | not_relevant | 2 | 0 | The paper reports a population PK/PD model for evacetrapib (a CETP inhibitor), not rosuvastatin; while rosuvastatin was a co-administered statin, no specific PD parameters or exposure-response relationship for rosuvastatin itself are reported. |
+| popPK | Kilford_2025_PAGE | irrelevant | 1 | 0 | Rosuvastatin is only one of many drugs in a network of DDI probe/modulator models, and no specific quantitative PK parameters (CL, V, ka) for rosuvastatin are reported in the text. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling for drug-drug interactions (DDI) and does not investigate gene variants or pharmacogenomic effects on rosuvastatin. |
 | popPK | Liao_2022_2 | irrelevant | 0 | 0 | The paper is a review of rucaparib pharmacokinetics, and rosuvastatin is mentioned only as a co-administered drug in drug-drug interaction studies, with no PK parameters for rosuvastatin reported. |
 | popPK | Liu_2020 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of transporter (OATP1B1) regulation in HepG2 cells, not a pharmacokinetic study reporting disposition parameters (CL, V, etc.) for rosuvastatin. |
 | popPK | Nikolić_2026 | irrelevant | 0 | 0 | This is a clinical outcome study of rosuvastatin in deep vein thrombosis and contains no pharmacokinetic or disposition parameters. |

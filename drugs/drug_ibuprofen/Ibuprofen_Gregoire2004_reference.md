@@ -46,7 +46,7 @@ Gregoire N, Gualano V, Geneteau A, Millerioux L, Brault M, Mignot A et al. Popul
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25), gpt-5.6-luna (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3), gpt-5.6-luna (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Gregoire N, Gualano V, Geneteau A, Millerioux L, Brault M, Mignot A et al. Popul
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. None of the extracted parameters is ibuprofen's own; they describe R-ibuprofen. Extracted — R-ibuprofen: CL 5 mL/h, V 62 mL/kg, kabs 23.7 h -1, tlag 0.1 hours.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen racemate, the second reading ibuprofen; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has R-ibuprofen, the second reading R-ibuprofen and S-ibuprofen; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -103,10 +103,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
 | `gpt-5.6-luna` | not confirmed | 0.333 (3/9 fields) | 6 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>13 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -118,9 +118,10 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-5.6-luna` | `screen.primary_analyte` | R-ibuprofen, S-ibuprofen | R-ibuprofen and S-ibuprofen | mismatch |
 | `gpt-oss-120b` | `parameters[cl s]` | 5.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl s]` |  | 5.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd]` | 62 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd]` |  | 62 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen racemate | ibuprofen | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | R-ibuprofen | R-ibuprofen and S-ibuprofen | mismatch |
 
 </details>

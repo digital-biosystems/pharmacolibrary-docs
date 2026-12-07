@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+1 more).
+> The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+2 more).
 
 <div class="pk-model-meta" hidden drug="remdesivir" model-id="Remdesivir_Abouellil2023_gs_704277" status="needs_review" stale="false" population="healthy subjects" measured-compound="remdesivir" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -55,7 +55,7 @@ Abouellil A, Bilal M, Taubert M, Fuhr U. A population pharmacokinetic model of r
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+1 more).**
+**The model does not reproduce the paper's time of the peak (tmax); the model does not reproduce the paper's terminal half-life (paper 29.4, model 2.21) (+2 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — remdesivir: V1 96.4 L, V2 8.64 L, Q 0.12 L/h, CL 36.9 L/h; GS-704277: CLfm 16.9 L/h.
 
@@ -148,7 +148,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | fail | 4 scholar param(s) emitted or defaulted | 2 covered |  | neither emitted nor in defaulted[]: ['V1', 'V2'] |
 | T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.444 | cross-check contradicted by a second reader: verdict disputed; agreement 0.444 (4 of 9 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_cmax | reference | skipped | 13.7 | 3.015e-05 |  | unresolved concentration unit (exp 'µM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 807 | 3.015e-05 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |
 | T1_cmax | reference | skipped | 726 | 3.015e-05 |  | unresolved concentration unit (exp 'nM', sim 'kg/m3') |

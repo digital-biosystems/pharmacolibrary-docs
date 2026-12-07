@@ -70,7 +70,7 @@ Ticagrelor is a platelet aggregation inhibitor used to treat acute coronary synd
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 16:41 | 18:40 | 2/2/0 | 8/0/0 | 0/0/0 | 307,335/57,651 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 1/6 | 7/0 | 0 |
+| 2026-12-07 03:25 | 0:01 | 2/2/0 | 8/0/0 | 0/0/0 | 1,510/87 | einfracz / qwen3.8-27b | 13 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
@@ -81,18 +81,13 @@ Ticagrelor is a platelet aggregation inhibitor used to treat acute coronary synd
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Amilon_2019.pdf` | Amilon C et al., Population Pharmacokinetics/Pharmacodyn…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-019-00758-0](https://doi.org/10.1007/s40262-019-00758-0) | [30972696](https://pubmed.ncbi.nlm.nih.gov/30972696) | The paper reports a population PK model for ticagrelor and its active metabolite in pediatric patients, with specific numeric values for clearance and volume of distribution provided in the abstract. |
-| `Li_2016.pdf` | Li J et al., Population pharmacokinetics of ticagrel…, International journal of cl… (2016) | popPK | 10 | [10.5414/CP202549](https://doi.org/10.5414/CP202549) | [27191766](https://pubmed.ncbi.nlm.nih.gov/27191766) | The paper reports a population PK model for ticagrelor with explicit numeric values for clearance, volume, and absorption rate in the abstract. |
-| `Liu_2018.pdf` | Liu S et al., Population pharmacokinetics and pharmac…, European journal of clinica… (2018) | popPK | 10 | [10.1007/s00228-018-2427-3](https://doi.org/10.1007/s00228-018-2427-3) | [29442148](https://pubmed.ncbi.nlm.nih.gov/29442148) | The paper describes a population PK model for ticagrelor, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Liu_2023.pdf` | Liu Z et al., Integrated Pharmacokinetics/Pharmacodyn…, Clinical pharmacokinetics (2023) | popPK | 10 | [10.1007/s40262-022-01208-0](https://doi.org/10.1007/s40262-022-01208-0) | [36735213](https://pubmed.ncbi.nlm.nih.gov/36735213) | The paper describes a population PK model for ticagrelor, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, only PD outcomes and model structure. |
-| `Liu_2024.pdf` | Liu M et al., Population pharmacokinetic study and ap…, International journal of cl… (2024) | popPK | 10 | [10.5414/CP204550](https://doi.org/10.5414/CP204550) | [39037109](https://pubmed.ncbi.nlm.nih.gov/39037109) | The study is a population PK analysis of ticagrelor in humans, but the evidence only provides the absorption rate constant (0.67/h) and qualitative descriptions of clearance changes, lacking specific numeric values for CL, V, or Q. |
-| `Liu_2023_2.pdf` | Liu Y et al., Model-Informed Dosing Regimen of Ticagr…, Clinical pharmacology and t… (2023) | popPK | 9 | [10.1002/cpt.3048](https://doi.org/10.1002/cpt.3048) | [37702259](https://pubmed.ncbi.nlm.nih.gov/37702259) | The paper describes a population pharmacokinetic model for ticagrelor, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract or evidence text. |
+| `Wnuk_2025_PAGE.pdf` | Kacper Wnuk et al., Pharmacokinetic Modeling of Ticagrelor…, PAGE (2025) | popPK | 10 |  |  | The study develops a population PK model for ticagrelor and reports a specific numeric value for the absorption rate constant (ka) in the results, but other core parameters (CL, V) are described qualitatively without providing the full numeric table or typical values. |
 
-<sub>queue written 2026-10-05 16:24 UTC</sub>
+<sub>queue written 2026-12-07 03:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -117,6 +112,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Teng_2015_2 | irrelevant | 4 | 2 | This is a review article that summarizes pharmacokinetic parameters (tmax, t1/2, bioavailability) but does not report original quantitative disposition parameters like clearance (CL), volume of distribution (V), or intercompartmental clearance (Q) derived from a compartmental or population PK model. |
 | PD | Teng_2015_2 | not_relevant | 4 | 2 | The paper is a review that references a sigmoid Emax model and includes a scatter plot of concentration vs. effect, but it does not provide the specific numeric PD parameters (Emax, EC50) or a detailed data table from which they can be derived. |
 | popPK | Valgimigli_2024 | irrelevant | 0 | 0 | This is a clinical outcome meta-analysis regarding antiplatelet therapy efficacy and safety, not a pharmacokinetic study reporting disposition parameters. |
+| popPK | Wnuk_2025_PAGE | relevant | 10 | 4 | The study develops a population PK model for ticagrelor and reports a specific numeric value for the absorption rate constant (ka) in the results, but other core parameters (CL, V) are described qualitatively without providing the full numeric table or typical values. |
 | popPK | Zhou_2025 | irrelevant | 0 | 0 | This is a clinical trial evaluating antiplatelet efficacy and safety outcomes, not a pharmacokinetic study reporting disposition parameters. |
 
 

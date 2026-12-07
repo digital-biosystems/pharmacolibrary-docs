@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Cobalt-60&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cobalt60_CORBUS1957_reference&quot;,&quot;label&quot;:&quot;CORBUS_1957_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 
 # Cobalt-60
 
@@ -35,11 +36,17 @@ Chronic Radiation: 1 mSv/yr
 |---|---|---|---|---|---|---|
 | Cobalt-60 (cobalt_60) | parent | 58.933 | Co | PubChem | [61492](https://pubchem.ncbi.nlm.nih.gov/compound/61492) | CORBUS_1957 |
 
+## Start here
+
+> **CORBUS_1957_reference** — <span class="pk-badge pk-badge--neutral">Not simulated</span> Normal subjects and patients with chronic myelogenous leukemia. [Run it in the simulator](drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md?tab=Simulation) · [record](drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md)
+
+<sub>Chosen automatically: the best-status record that runs in the browser, preferring a healthy, human population and values taken from the paper.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [CORBUS_1957_reference](drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md) | — | retention function (no model) | 1 | CORBUS HF et al., The plasma disappearance, excretion, an…, The Journal of clinical inv… (1957) | [10.1172/JCI103404](https://doi.org/10.1172/JCI103404) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="yes"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [CORBUS_1957_reference](drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | CORBUS HF et al., The plasma disappearance, excretion, an…, The Journal of clinical inv… (1957) | [10.1172/JCI103404](https://doi.org/10.1172/JCI103404) |
 
 ## Pharmacodynamics (PD)
 
@@ -65,7 +72,7 @@ Chronic Radiation: 1 mSv/yr
 
 - **PubMed hits:** 96 matched, 61 returned
 - **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Screened and excluded
@@ -103,5 +110,5 @@ Chronic Radiation: 1 mSv/yr
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcobalt_60%5D&body=Drug%3A%20cobalt_60%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cobalt_60/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcobalt_60%5D&amp;body=Drug%3A%20cobalt_60%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cobalt_60%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-19 21:26 UTC</sub>

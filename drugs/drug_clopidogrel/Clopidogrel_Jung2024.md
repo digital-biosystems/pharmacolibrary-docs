@@ -54,7 +54,7 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.281). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Curated (human-checked)</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.92), gpt-oss-120b (not confirmed, agreement 0.281). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Jung YS, Jin BH, Park MS, Kim CO, Chae D. Population pharmacokinetic-pharmacodyn
 
 ### Reviewer guidance
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has clopidogrel → clopidogrel h4 (metabolism); clopidogrel → clopidogrel carboxylic acid (metabolism), the second reading none; it also differs on 22 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[fm1].covariate_forms`: this record has ['power', 'power', 'power', 'power'], the second reading ['power', 'power', 'power']; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 _No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
 
@@ -113,14 +113,15 @@ _No reviewer record yet — the status is the scholar's closed-form checks; simu
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.92 (23/25 fields) | 2 |
 | `gpt-oss-120b` | not confirmed | 0.281 (9/32 fields) | 23 |
 
-<details><summary>23 field discrepancies</summary>
+<details><summary>25 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -147,6 +148,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[v m2]` | 17.34 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v p2]` |  | 51.89 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v p2]` | 51.89 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[fm1].covariate_forms` | ['power', 'power', 'power', 'power'] | ['power', 'power', 'power'] | mismatch |
+| `kimi-k3.1-pro` | `parameters[fm2].covariate_forms` | ['power', 'power', 'power', 'power'] | ['power', 'power', 'power'] | mismatch |
 
 </details>
 

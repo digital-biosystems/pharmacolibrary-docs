@@ -75,7 +75,7 @@ Citalopram is a selective serotonin reuptake inhibitor prescribed for conditions
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:41 | 0:06 | 1/4/0 | 2/0/0 | 0/0/2 | 4,703/219 | einfracz / qwen3.8-27b | 7 | 4/3 | 6/1 | 0 |
+| 2026-12-07 02:07 | 0:01 | 1/4/0 | 2/0/0 | 0/0/2 | 2,022/97 | einfracz / qwen3.8-27b | 7 | 4/3 | 6/1 | 0 |
 
 ## Coverage
 
@@ -83,16 +83,6 @@ Citalopram is a selective serotonin reuptake inhibitor prescribed for conditions
 - **screened:** 5  ·  **relevant:** 3
 - **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yin_2006.pdf` | Yin OQ et al., Phenotype-genotype relationship and cli…, Journal of clinical psychop… (2006) | popPK | 9 | [10.1097/01.jcp.0000227355.54074.14](https://doi.org/10.1097/01.jcp.0000227355.54074.14) | [16855453](https://pubmed.ncbi.nlm.nih.gov/16855453) | Study reports population PK analysis and clearance differences for citalopram in humans, but specific numeric parameter values (mean CL, V, etc.) are not present in the provided abstract, only relative percentage changes. |
-
-<sub>queue written 2026-11-23 20:41 UTC</sub>
 
 ## Screened and excluded
 
@@ -113,6 +103,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Blumenthal_2014 | irrelevant | 0 | 0 | This is a clinical outcomes study on weight gain associated with antidepressant use, not a pharmacokinetic study. |
 | PGx | Blumenthal_2014 | not_relevant | 0 | 0 | The paper is an observational study of weight gain (side effect) following antidepressant use and does not report pharmacokinetic or pharmacodynamic parameters influenced by genetic variants. |
 | popPK | Bosch_2026 | irrelevant | 2 | 1 | TDM serum-concentration and metabolite-ratio comparison by sex/menopause; no clearance, volume, half-life, or population-PK model parameters are reported, only concentration estimates. |
+| popPK | Cuquerella_2025_PAGE | irrelevant | 3 | 2 | The paper describes a methodological application of Global Sensitivity Analysis to a PBPK model for citalopram but does not report specific quantitative population-PK parameter values (like mean CL or Vd) for the drug in a study population, nor are the model's default parameter values explicitly listed in the provided text. |
 | popPK | Friberg_2005 | relevant | 10 | 1 | The study is a population PK analysis of citalopram, but the specific numeric parameter values are not explicitly listed in the provided abstract text, only qualitative effects (e.g., 72% increase in clearance) are described. |
 | PGx | Friberg_2005 | not_relevant | 0 | 0 | The paper reports population pharmacokinetics and the effect of activated charcoal on citalopram overdose, but it does not investigate any gene variants, genotypes, or pharmacogenomic effects. |
 | PGx | Friberg_2006 | not_relevant | 0 | 0 | The paper focuses on PK-PD modeling of citalopram overdose and covariates (age, sex), but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
@@ -124,6 +115,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kilpinen_2023 | irrelevant | 0 | 0 | Environmental wastewater monitoring study; citalopram is only a measured micropollutant, no PK parameters reported. |
 | popPK | Mégarbane_2008 | irrelevant | 1 | 0 | The paper is a review article discussing the utility of PK/PD models without providing original quantitative PK parameter values for citalopram. |
 | PGx | Mégarbane_2008 | not_relevant | 1 | 0 | The paper is a general review of PK/PD modeling for cardiac toxicity and does not investigate genetic variants affecting PK or PD parameters. |
+| popPK | Righetti_2025_PAGE | irrelevant | 0 | 0 | The paper is an in vitro mechanistic modeling study of brain homogenates and does not report pharmacokinetic disposition parameters (CL, V, t1/2) for citalopram. |
 | popPK | Velez_2015 | relevant | 10 | 0 | The paper provides a detailed population pharmacokinetic model structure and ODEs for citalopram, but the actual numeric parameter estimates (Theta values) are not present in the provided evidence. |
 | PGx | Velez_2015 | not_relevant | 1 | 2 | The text describes a pharmacokinetic model in rats with strain-dependent parameters (Sprague-Dawley vs. Wistar) but does not report human pharmacogenomic effects. |
 | popPK | Wu_2020 | relevant | 10 | 2 | The paper describes a PBPK model for citalopram and reports the *accuracy* of predictions (percentage errors) against observed data, but does not provide the specific quantitative disposition parameters (CL, V, etc.) in the provided abstract text. |

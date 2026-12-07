@@ -20,19 +20,21 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tenofovir alafenamide | parent | 476.474 | C21H29N6O5P | DrugBank | [9574768](https://pubchem.ncbi.nlm.nih.gov/compound/9574768) | Beliveau_2026, Kawuma_2023 |
-| tenofovir | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Beliveau_2026, Kawuma_2023 |
+| tenofovir alafenamide (tenofovir_alafenamide) | parent | 476.474 | C21H29N6O5P | DrugBank | [9574768](https://pubchem.ncbi.nlm.nih.gov/compound/9574768) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023 |
+| tenofovir | metabolite | 287.216 | C9H14N5O4P | PubChem | [464205](https://pubchem.ncbi.nlm.nih.gov/compound/464205) | Beliveau_2026, Kawakatsu_2025_PAGE, Kawakatsu_2026_PAGE, Kawuma_2023 |
 | tenofovir diphosphate | metabolite | 447.174 | C9H16N5O10P3 | PubChem | [5481180](https://pubchem.ncbi.nlm.nih.gov/compound/5481180) | Beliveau_2026 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kawakatsu_2026_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2026_reference.md) | — | parent + metabolite (no model) | 6 | Sonoko Kawakatsu et al., Population pharmacokinetic (popPK) anal…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q76 — no SI value to build from</sub> | [Beliveau_2026_group_2_ctwo_taf_implants](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_2_ctwo_taf_implants.md) | — | general linear (no model) | 1 | Beliveau M et al., Population pharmacokinetics of tenofovi…, Scientific reports (2026) | [10.1038/s41598-026-48746-2](https://doi.org/10.1038/s41598-026-48746-2) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q76 — no SI value to build from</sub> | [↳ overall](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_overall.md) | — | general linear (no model) | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [↳ estimate](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_estimate.md) | — | general linear (no model) | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_1one_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_1one_taf_implant.md) | — | general linear (no model) | 0 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [↳ group_2_aone_taf_implant](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Beliveau2026_group_2_aone_taf_implant.md) | — | general linear (no model) | 0 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Kawakatsu_2025_PAGE_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawakatsu2025_reference.md) | — | parent + metabolite (no model) | 5 | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Kawuma_2023_reference](drugs/drug_tenofovir_alafenamide/TenofovirAlafenamide_Kawuma2023_reference.md) | — | general linear (no model) | 1 | Kawuma AN et al., Population pharmacokinetics of tenofovi…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12955](https://doi.org/10.1002/psp4.12955) |
 
 ## Pharmacodynamics (PD)
@@ -54,14 +56,24 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:18 | 0:04 | 2/4/0 | 2/0/0 | 0/0/0 | 4,061/165 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 03:25 | 0:53 | 3/5/0 | 2/0/0 | 0/0/0 | 18,829/9,497 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 54 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Kawakatsu_2025_PAGE.pdf` | Sonoko Kawakatsu et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | popPK | 10 |  |  | The abstract explicitly provides numeric estimates for TAF clearance (30.8 L/h), volume (28.0 L), and TFV clearance/volumes from a population PK model in humans. |
+
+<sub>queue written 2026-12-07 03:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -100,6 +112,7 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 | PGx | Serrano-Villar_2026 | not_relevant | 0 | 0 | The study reports clinical and metabolic outcomes of switching ART regimens but does not report pharmacogenomic effects on the pharmacokinetics or pharmacodynamics of tenofovir alafenamide. |
 | popPK | Sun_2026 | irrelevant | 0 | 0 | The study focuses on the population pharmacokinetics of bictegravir, not tenofovir alafenamide, which is only mentioned as a component of the fixed-dose combination. |
 | PGx | Sun_2026 | not_relevant | 0 | 0 | The study focuses on the pharmacokinetics of bictegravir, not tenofovir alafenamide, and does not investigate pharmacogenomic factors. |
+| popPK | VegasRodriguez_2025_PAGE | irrelevant | 3 | 0 | The study is a population PKPD model of HIV viral dynamics involving multiple drugs, but the evidence provided lacks specific quantitative PK parameters (CL, V, etc.) for Tenofovir Alafenamide and focuses on viral dynamics and EC50s rather than standard disposition metrics. |
 | popPK | Vegas_2025 | relevant | 6 | 2 | A population PKPD model includes tenofovir alafenamide PK among five ARVs, but the PK parameter values are only described in supplementary material 1 and no TAF-specific numeric PK parameters appear in the provided evidence. |
 
 
@@ -107,4 +120,4 @@ The medication is taken by mouth in tablet form and is well absorbed orally. It 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btenofovir_alafenamide%5D&amp;body=Drug%3A%20tenofovir_alafenamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tenofovir_alafenamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 17:36 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:24 UTC</sub>

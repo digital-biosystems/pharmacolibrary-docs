@@ -42,6 +42,9 @@ Sacituzumab govitecan is an antibody-drug conjugate used to treat metastatic tri
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bending_2025_PAGE_ORR](drugs/drug_sacituzumab_govitecan/pd_Bending_2025_PAGE_ORR.md) | overall response rate ← sacituzumab govitecan · categorical (graded) response model | — | Daniel Bending et al., Integrating Clinical Utility Index in E…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bending_2025_PAGE_anaemia](drugs/drug_sacituzumab_govitecan/pd_Bending_2025_PAGE_anaemia.md) | anaemia ← sacituzumab govitecan · categorical (graded) response model | — | Daniel Bending et al., Integrating Clinical Utility Index in E…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Bending_2025_PAGE_neutropenia](drugs/drug_sacituzumab_govitecan/pd_Bending_2025_PAGE_neutropenia.md) | neutropenia ← sacituzumab govitecan · categorical (graded) response model | — | Daniel Bending et al., Integrating Clinical Utility Index in E…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sathe_2025_2_CR](drugs/drug_sacituzumab_govitecan/pd_Sathe_2025_2_CR.md) | complete response ← sacituzumab govitecan · categorical (graded) response model | — | Sathe AG et al., Exposure-Response Analyses of Sacituzum…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3495](https://doi.org/10.1002/cpt.3495) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sathe_2025_2_ORR](drugs/drug_sacituzumab_govitecan/pd_Sathe_2025_2_ORR.md) | objective response rate ← sacituzumab govitecan · categorical (graded) response model | — | Sathe AG et al., Exposure-Response Analyses of Sacituzum…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3495](https://doi.org/10.1002/cpt.3495) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Sathe_2025_2_diarrhea](drugs/drug_sacituzumab_govitecan/pd_Sathe_2025_2_diarrhea.md) | diarrhea ← sacituzumab govitecan · categorical (graded) response model | — | Sathe AG et al., Exposure-Response Analyses of Sacituzum…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3495](https://doi.org/10.1002/cpt.3495) |
@@ -63,7 +66,7 @@ Sacituzumab govitecan is an antibody-drug conjugate used to treat metastatic tri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 20:03 | 6:42 | 1/3/0 | 8/0/0 | 0/0/0 | 160,561/12,615 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 03:18 | 0:13 | 1/3/0 | 11/0/0 | 0/0/0 | 6,002/1,971 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -79,6 +82,7 @@ Sacituzumab govitecan is an antibody-drug conjugate used to treat metastatic tri
 | popPK | Altman_2026 | irrelevant | 0 | 0 | The paper is a mechanistic study on carboplatin resistance in TNBC using PDX models and does not report pharmacokinetic parameters for sacituzumab govitecan. |
 | popPK | Cherifi_2024 | irrelevant | 2 | 0 | This is a narrative review that describes general PK/PD characteristics qualitatively but does not provide specific quantitative parameter values (CL, V, etc.) for sacituzumab-govitecan. |
 | popPK | Papacharisi_2025 | irrelevant | 0 | 0 | The study focuses on novel amanitin-based ADCs (ATACs) and uses sacituzumab govitecan (Trodelvy) only as a comparator agent, not as the subject of the pharmacokinetic analysis. |
+| popPK | Prakash_2026_PAGE | irrelevant | 0 | 0 | The paper is an in-silico simulation study using a QSP model calibrated to clinical outcomes, not a pharmacokinetic study reporting quantitative disposition parameters for sacituzumab govitecan. |
 | popPK | Sathe_2025_2 | irrelevant | 2 | 0 | The paper is an exposure-response analysis that uses population PK model predictions but does not report the underlying quantitative PK parameter estimates (CL, V, etc.) for sacituzumab govitecan. |
 
 

@@ -64,7 +64,7 @@ Doripenem is a carbapenem antibiotic used to treat complex abdominal infections,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:43 | 4:45 | 5/1/0 | 1/0/0 | 0/0/0 | 203,996/15,881 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:15 | 0:00 | 5/1/0 | 1/0/0 | 0/0/0 | 2,049/76 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -73,22 +73,11 @@ Doripenem is a carbapenem antibiotic used to treat complex abdominal infections,
 - **records:** 6  ·  extracted 2  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chung_2017.pdf` | Chung EK et al., Population Pharmacokinetics and Pharmac…, The Annals of pharmacothera… (2017) | popPK | 10 | [10.1177/1060028016676831](https://doi.org/10.1177/1060028016676831) | [28168884](https://pubmed.ncbi.nlm.nih.gov/28168884) | The paper reports a population PK model for doripenem, but specific numeric parameter values (CL, V, Q, half-life) are described qualitatively or by association, and the actual values are likely in the results tables or supplementary material not included in the evidence. |
-| `Ikawa_2009.pdf` | Ikawa K et al., Pharmacokinetic-pharmacodynamic target…, International journal of an… (2009) | popPK | 10 | [10.1016/j.ijantimicag.2008.08.031](https://doi.org/10.1016/j.ijantimicag.2008.08.031) | [19095418](https://pubmed.ncbi.nlm.nih.gov/19095418) | The study reports a quantitative two-compartment population PK model for doripenem with explicit numeric values for clearance, volume, and intercompartmental clearance in the abstract. |
-| `Harada_2013.pdf` | Harada M et al., Pharmacokinetic analysis of doripenem i…, International journal of an… (2013) | popPK | 8 | [10.1016/j.ijantimicag.2013.03.012](https://doi.org/10.1016/j.ijantimicag.2013.03.012) | [23684002](https://pubmed.ncbi.nlm.nih.gov/23684002) | The paper reports non-compartmental PK metrics (Cmax, AUC, t1/2) and identifies covariates, but specific compartmental parameter values (CL, V, Q) are not listed in the provided text. |
-
-<sub>queue written 2026-10-07 10:40 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Annane_2025_PAGE | irrelevant | 2 | 1 | This is a review poster that aggregates data from 22 studies but does not provide specific quantitative PK parameters for doripenem in the provided evidence text, only reporting overall ranges for all beta-lactams. |
 | popPK | Chung_2017 | relevant | 10 | 2 | The paper reports a population PK model for doripenem, but specific numeric parameter values (CL, V, Q, half-life) are described qualitatively or by association, and the actual values are likely in the results tables or supplementary material not included in the evidence. |
 | popPK | DeLouise_2023 | irrelevant | 0 | 0 | The paper is a radioprotection study using doripenem as a candidate drug in mice, and it does not report any quantitative pharmacokinetic parameters (CL, V, etc.) for doripenem. |
 | popPK | Harada_2013 | relevant | 8 | 2 | The paper reports non-compartmental PK metrics (Cmax, AUC, t1/2) and identifies covariates, but specific compartmental parameter values (CL, V, Q) are not listed in the provided text. |

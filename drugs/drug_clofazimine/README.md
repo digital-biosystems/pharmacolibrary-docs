@@ -43,6 +43,7 @@ Clofazimine is an antimycobacterial medication used primarily to treat leprosy. 
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.00).">human + animal</span> | [Zhang_2022_oocyst_count_AUC24_192_2](drugs/drug_clofazimine/pd_Zhang_2022_oocyst_count_AUC24_192_2.md) | oocyst count AUC24-192 ← clofazimine · direct linear effect | — | Zhang CX et al., Pharmacokinetics and Pharmacodynamics o…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01560-21](https://doi.org/10.1128/AAC.01560-21) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.00).">human + animal</span> | [Zhang_2022_urine_vol_AUC24_192](drugs/drug_clofazimine/pd_Zhang_2022_urine_vol_AUC24_192.md) | urine vol AUC24-192 ← clofazimine · direct linear effect | — | Zhang CX et al., Pharmacokinetics and Pharmacodynamics o…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01560-21](https://doi.org/10.1128/AAC.01560-21) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 0.00).">human + animal</span> | [Zhang_2022_urine_vol_AUC24_192_2](drugs/drug_clofazimine/pd_Zhang_2022_urine_vol_AUC24_192_2.md) | urine vol AUC24-192 ← clofazimine · direct linear effect | — | Zhang CX et al., Pharmacokinetics and Pharmacodynamics o…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01560-21](https://doi.org/10.1128/AAC.01560-21) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zou_2025_PAGE_QTcF](drugs/drug_clofazimine/pd_Zou_2025_PAGE_QTcF.md) | Fridericia-corrected QT ← clofazimine · direct Emax (saturable) effect | — | Yuanxi Zou et al., QT interval prolongation in children re…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Al-Shaer_2019_culture_conversion](drugs/drug_clofazimine/pd_Al_Shaer_2019_culture_conversion.md) | culture conversion ← clofazimine · time-to-event model | — | Al-Shaer MH et al., Fluoroquinolones in Drug-Resistant Tube…, Antimicrobial agents and ch… (2019) | [10.1128/AAC.00279-19](https://doi.org/10.1128/AAC.00279-19) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Heysell_2023_favorable_treatment_outcome](drugs/drug_clofazimine/pd_Heysell_2023_favorable_treatment_outcome.md) | favorable treatment outcome ← clofazimine · categorical (graded) response model | — | Heysell SK et al., Pharmacokinetic-Pharmacodynamic Determi…, Clinical infectious disease… (2023) | [10.1093/cid/ciac511](https://doi.org/10.1093/cid/ciac511) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Heysell_2023_time_to_sputum_culture_conversion](drugs/drug_clofazimine/pd_Heysell_2023_time_to_sputum_culture_conversion.md) | time to sputum culture conversion ← clofazimine · time-to-event model | — | Heysell SK et al., Pharmacokinetic-Pharmacodynamic Determi…, Clinical infectious disease… (2023) | [10.1093/cid/ciac511](https://doi.org/10.1093/cid/ciac511) |
@@ -61,7 +62,7 @@ Clofazimine is an antimycobacterial medication used primarily to treat leprosy. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:51 | 15:17 | 0/3/0 | 22/0/0 | 0/0/0 | 580,950/38,648 | einfracz / qwen3.8-27b | 12 | 0/12 | 12/0 | 0 |
+| 2026-12-07 02:07 | 0:15 | 0/3/0 | 23/0/0 | 0/0/0 | 10,167/1,891 | einfracz / qwen3.8-27b | 12 | 0/12 | 12/0 | 0 |
 
 ## Coverage
 
@@ -70,22 +71,13 @@ Clofazimine is an antimycobacterial medication used primarily to treat leprosy. 
 - **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Cao_2025.pdf` | Cao J et al., Population pharmacokinetics and dose ev…, The international journal o… (2025) | popPK | 10 | [10.5588/ijtld.24.0481](https://doi.org/10.5588/ijtld.24.0481) | [40155790](https://pubmed.ncbi.nlm.nih.gov/40155790) | The paper reports population PK for clofazimine but specific numeric parameter values are not present in the provided abstract/evidence. |
-
-<sub>queue written 2026-10-07 12:37 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abdelwahab_2026 | irrelevant | 5 | 0 | The study is a pharmacodynamic (PK/PD) modeling study focusing on QT prolongation, and while it uses clofazimine exposure data, it does not report quantitative pharmacokinetic disposition parameters (CL, V, ka, t1/2 with volume) for clofazimine in the provided evidence; specific PK parameters are referenced as coming from previous publications. |
 | popPK | Al-Shaer_2019 | irrelevant | 0 | 0 | The paper reports pharmacokinetic parameters for levofloxacin and moxifloxacin, not clofazimine (which is only mentioned as a concurrent covariate). |
+| popPK | Boaretti_2026_PAGE | irrelevant | 2 | 0 | This is a rabbit PBPK study of 16 anti-TB drugs where clofazimine is one of many comparators, and specific numeric PK parameters for clofazimine are not reported in the provided text. |
 | popPK | Cao_2025 | relevant | 10 | 0 | The paper reports population PK for clofazimine but specific numeric parameter values are not present in the provided abstract/evidence. |
 | popPK | Diacon_2015 | irrelevant | 0 | 0 | The study is a 14-day bactericidal activity trial for tuberculosis treatment shortening and does not report pharmacokinetic disposition parameters (CL, V, etc.) for clofazimine. |
 | popPK | El-Saber_2020 | irrelevant | 0 | 0 | The study is an in vitro/in vivo antiparasitic efficacy study where clofazimine is used as a comparator/reference drug, not as the subject of a pharmacokinetic analysis. |
@@ -94,7 +86,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Maartens_2018 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of bedaquiline and its metabolite M2, with clofazimine serving only as a co-administered inhibitor/comparator, and no PK parameters for clofazimine itself are reported. |
 | popPK | Radtke_2022 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of moxifloxacin in children, with clofazimine only mentioned as a covariate affecting QTcF prolongation rather than the subject drug for PK modeling. |
 | popPK | Srivastava_2018 | irrelevant | 1 | 0 | The study is a mechanistic antimicrobial effect study in an in vitro hollow-fiber model, not a pharmacokinetic study of the drug itself, and it lacks population-PK parameters. |
+| popPK | VanDyk_2026_PAGE | irrelevant | 2 | 1 | The study is a simulation-based dosing guideline using the WHO pediatric dosing tool, reporting only simulated AUC exposures and dose recommendations rather than quantitative PK parameters (CL, V, etc.) from original data. |
 | popPK | Wu_2021 | irrelevant | 0 | 0 | This is an antiviral efficacy and mechanism of action study in mice and in vitro, not a pharmacokinetic study, and reports no disposition parameters for clofazimine. |
+| popPK | Zou_2025_PAGE | irrelevant | 2 | 0 | This is a pharmacodynamic (QT prolongation) study that uses PK models for exposure-response analysis rather than reporting primary quantitative disposition parameters (CL, V, etc.) for clofazimine, and no such PK values are present in the text. |
 
 
 </details>

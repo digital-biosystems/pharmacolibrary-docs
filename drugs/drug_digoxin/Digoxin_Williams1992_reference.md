@@ -40,7 +40,7 @@ Williams PJ, Lane J, Murray W, Mergener MA, Kamigaki M. Pharmacokinetics of the 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.273). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Williams PJ, Lane J, Murray W, Mergener MA, Kamigaki M. Pharmacokinetics of the 
 
 The paper reports no distribution volume and no clearance or elimination rate; it is an exposure/outcome paper. Only the abstract was available, so reported summary statistics stand in for a fitted model.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has digoxin, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 0.1, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,25 +93,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.273 (3/11 fields) | 8 |
+| `gpt-oss-120b` | partly confirmed | 0.727 (8/11 fields) | 3 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clpop]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clpop]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` | 0.82 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  | 0.82 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vdpop]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vdpop]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | digoxin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | digoxin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` |  | 0.47 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[quin]` |  | 0.567 | only_one_extracted |
 
 </details>
 

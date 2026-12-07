@@ -46,7 +46,7 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:23 | 0:04 | 1/0/0 | 0/1/0 | 0/0/0 | 3,933/171 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 03:13 | 0:00 | 1/0/0 | 0/1/0 | 0/0/0 | 2,191/78 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -54,6 +54,16 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Sawe_2025_PAGE.pdf` | Sharon Sawe et al., Population pharmacokinetic modelling as…, PAGE (2025) | popPK | 8 |  |  | The paper reports on a population PK study for ritonavir (as a booster) but does not provide the specific numeric parameter values (CL, V, etc.) in the text, referring instead to a previously developed model. |
+
+<sub>queue written 2026-12-07 03:13 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +91,7 @@ It is given by mouth in forms such as tablets and capsules. It is a widely used 
 | popPK | Qazi_2002 | irrelevant | 0 | 0 | The text is a narrative introduction to a study on lopinavir/ritonavir that discusses pharmacokinetic concepts but provides no quantitative PK parameters for ritonavir itself. |
 | PGx | Qazi_2002 | not_relevant | 1 | 0 | The text describes the general pharmacokinetic boosting effect of ritonavir on lopinavir (CYP3A4 inhibition) and clinical utility, but contains no specific data or discussion on how genetic variants influence these parameters. |
 | popPK | Salinger_2019 | irrelevant | 0 | 0 | This is a population-PK model of pretomanid; ritonavir appears only as part of co-administered lopinavir/ritonavir affecting pretomanid exposure, with no ritonavir PK parameters reported. |
+| popPK | Sawe_2025_PAGE | relevant | 8 | 0 | The paper reports on a population PK study for ritonavir (as a booster) but does not provide the specific numeric parameter values (CL, V, etc.) in the text, referring instead to a previously developed model. |
 | popPK | Shinha_2020 | irrelevant | 0 | 0 | Ritonavir is only a CYP3A4 inhibitor co-administered in an in vitro organ-on-a-chip study of CPT-11/SN-38; no ritonavir PK parameters are reported. |
 | popPK | Tikiso_2022 | irrelevant | 0 | 0 | This is a population PK study of ethambutol in children; ritonavir (with lopinavir) is only a co-administered covariate affecting ethambutol bioavailability, with no ritonavir PK parameters reported. |
 | popPK | Vargas_2020 | irrelevant | 0 | 0 | This is a systematic review of antiviral efficacy and clinical outcomes for lopinavir/ritonavir, not a pharmacokinetic study reporting quantitative disposition parameters. |

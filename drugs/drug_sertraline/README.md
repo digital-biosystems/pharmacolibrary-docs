@@ -89,7 +89,7 @@ Sertraline is a selective serotonin reuptake inhibitor used to treat depression,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 04:57 | 0:06 | 7/2/0 | 10/0/0 | 0/0/1 | 4,185/176 | einfracz / qwen3.8-27b | 15 | 3/4 | 7/0 | 0 |
+| 2026-12-07 03:20 | 0:01 | 7/2/0 | 10/0/0 | 0/0/1 | 1,864/79 | einfracz / qwen3.8-27b | 15 | 3/4 | 7/0 | 0 |
 
 ## Coverage
 
@@ -97,6 +97,16 @@ Sertraline is a selective serotonin reuptake inhibitor used to treat depression,
 - **screened:** 7  ·  **relevant:** 7
 - **records:** 9  ·  extracted 0  ·  needs review 7  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Préta_2025_PAGE.pdf` | Laure-Hélène Préta et al., Prediction of maternal and fetal exposu…, PAGE (2025) | popPK | 5 |  |  | The study uses PBPK modeling for pregnancy exposure and reports predicted AUC ratios and concentration decreases, but it does not report specific quantitative disposition parameters (CL, V, Q, ka) for sertraline in the provided evidence. |
+
+<sub>queue written 2026-12-07 03:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,6 +132,7 @@ Sertraline is a selective serotonin reuptake inhibitor used to treat depression,
 | PGx | Minguez_2014 | not_relevant | 0 | 0 | The paper studies ecotoxicology and acute toxicity of antidepressants in Daphnia magna, not pharmacogenomics or human PK/PD parameters. |
 | popPK | Minguez_2014_2 | irrelevant | 0 | 0 | The study is an ecotoxicological assessment of sertraline's effects on aquatic organisms, not a pharmacokinetic study of sertraline disposition. |
 | PGx | Minguez_2014_2 | not_relevant | 0 | 0 | The paper assesses ecotoxicity of sertraline in aquatic organisms, not pharmacogenomics in humans or animal pharmacokinetics/pharmacodynamics. |
+| popPK | Préta_2025_PAGE | irrelevant | 5 | 0 | The study uses PBPK modeling for pregnancy exposure and reports predicted AUC ratios and concentration decreases, but it does not report specific quantitative disposition parameters (CL, V, Q, ka) for sertraline in the provided evidence. |
 | popPK | Romanelli_2019 | irrelevant | 1 | 1 | This is an efficacy/drug-delivery study of liposomal sertraline against Leishmania in mice; no PK disposition parameters (CL, V, ka, half-life, or population-PK model) for sertraline are reported. |
 | popPK | Stoiljkovic_2023 | relevant | 10 | 2 | The paper describes a population PK model for sertraline in humans, but the specific numeric parameter estimates (clearance, volume, etc.) are not provided in the evidence text. |
 | PGx | Stoiljkovic_2023 | not_relevant | 0 | 0 | The paper investigates demographic and clinical covariates (metabolite levels, renal function) but does not report any pharmacogenomic effects of gene variants on sertraline PK. |

@@ -53,7 +53,7 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.13). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.174). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,7 +67,7 @@ Blesch KS, Gieschke R, Tsukamoto Y, Reigner BG, Burger HU, Steimer JL. Clinical 
 
 A reported unit could not be converted (kabs), so that value has no SI equivalent. Extracted — fluorouracil: kabs 1.09 l/h, tlag 0.000552 h, V 17.8 L, CLm/F 1.19e+03 L/h; 5-H-DFUR: V 90.6 L, CL 75.8 L/h; 5-FBAL: V1 73.6 L, CL 27.5 L/h, Km 0.812, CLR 0.615, V2/F 0.394.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading capecitabine; it also differs on 19 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading 5-FU; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -126,14 +126,13 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.13 (3/23 fields) | 20 |
+| `gpt-oss-120b` | not confirmed | 0.174 (4/23 fields) | 19 |
 
-<details><summary>20 field discrepancies</summary>
+<details><summary>19 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-dfcr", 'metabolism'], ["5'-dfcr", '5-h-dfur', 'metabolism'], ['5-h-dfur', '5-fluorouracil', 'metabolism'], ['5-fluorouracil', '5-fbal', 'metabolism']] | [['capecitabine', "5'-deoxy-5-fluorocytidine", 'metabolism'], ["5'-deoxy-5-fluorocytidine", "5'-deoxy-5-fluorouridine", 'metabolism'], ["5'-deoxy-5-fluorouridine", '5-fu', 'metabolism'], ['5-fu', 'fbal', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
+| `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-dfcr", 'metabolism'], ["5'-dfcr", '5-h-dfur', 'metabolism'], ['5-h-dfur', '5-fluorouracil', 'metabolism'], ['5-fluorouracil', '5-fbal', 'metabolism']] | [['capecitabine', "5'-dfcr", 'metabolism'], ["5'-dfcr", "5'-dfur", 'metabolism'], ["5'-dfur", '5-fu', 'metabolism'], ['5-fu', 'fbal', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[bsav3]` | 0.812 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[bsav3]` |  | 0.812 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl1]` |  | 75.8 | only_one_extracted |
@@ -151,7 +150,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[v2]` | 17.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v3]` | 73.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v3]` |  | 73.6 | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | capecitabine | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | 5-FU | mismatch |
 
 </details>
 

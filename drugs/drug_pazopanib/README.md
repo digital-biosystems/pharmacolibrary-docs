@@ -100,7 +100,7 @@ Pazopanib is a protein kinase inhibitor used to treat renal cell carcinoma and s
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:33 | 2:25 | 6/3/0 | 13/1/0 | 3/0/2 | 3,618/176 | einfracz / qwen3.8-27b | 48 | 5/42 | 46/2 | 0 |
+| 2026-12-07 03:02 | 0:01 | 6/3/0 | 13/1/0 | 3/0/2 | 2,028/99 | einfracz / qwen3.8-27b | 48 | 5/42 | 46/2 | 0 |
 
 ## Coverage
 
@@ -194,6 +194,7 @@ Pazopanib is a protein kinase inhibitor used to treat renal cell carcinoma and s
 | popPK | LaPlant_2010 | irrelevant | 1 | 0 | This is a literature review that summarizes general clinical data and safety but does not report specific quantitative pharmacokinetic parameters like clearance or volume of distribution. |
 | PGx | LaPlant_2010 | not_relevant | 0 | 0 | The paper is a general clinical review of pazopanib for renal cell carcinoma and does not report specific pharmacogenomic data linking genetic variants to PK/PD parameters. |
 | popPK | Lacy_2018 | irrelevant | 0 | 0 | The quantitative PK and exposure–response parameters are for cabozantinib, not pazopanib. |
+| popPK | LeLouedec_2025_PAGE | irrelevant | 2 | 0 | This is a validation study of Model-Informed Precision Dosing (MIPD) for oral kinase inhibitors that does not report the underlying quantitative population pharmacokinetic parameter estimates (CL, V, ka, Q, theta, omega, sigma) for pazopanib, instead reporting prediction performance metrics (RMSE, MPE). |
 | popPK | Le_2021 | relevant | 7 | 0 | A published pazopanib PK model is evaluated, but its parameter values are not reported; only a model-derived trough concentration is given. |
 | popPK | Le_2021_2 | irrelevant | 0 | 0 | This is a human ibrutinib study; pazopanib is mentioned only as an example, with no pazopanib parameters reported. |
 | popPK | Lee_2022 | irrelevant | 0 | 0 | The paper is an in vitro mechanistic study on the enzymatic production of metabolites for identification purposes, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) for pazopanib. |

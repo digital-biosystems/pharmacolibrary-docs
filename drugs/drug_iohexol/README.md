@@ -59,7 +59,7 @@ Iohexol is an iodinated contrast agent used to improve visualisation during X-ra
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:06 | 0:04 | 7/0/0 | 0/0/0 | 0/0/0 | 4,271/163 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 02:34 | 0:01 | 7/0/0 | 0/0/0 | 0/0/0 | 2,118/89 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
@@ -74,6 +74,7 @@ Iohexol is an iodinated contrast agent used to improve visualisation during X-ra
 |---|---|---|---|---|---|
 | popPK | Bååth_1992 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study on isolated rabbit coronary arteries examining vasoconstrictor effects, not a pharmacokinetic study of iohexol. |
 | PGx | Bååth_1992 | not_relevant | 0 | 0 | The study investigates the effect of iohexol on vascular contraction in an animal model and contains no data on genetic variants or pharmacogenomics. |
+| popPK | Chen_2025_PAGE_4 | irrelevant | 2 | 0 | Iohexol is used as a reference marker for GFR in a joint model study primarily focused on creatinine pharmacokinetics and tubular secretion, with no specific quantitative iohexol PK parameters (e.g., clearance values, volumes) reported in the provided text. |
 | popPK | Destere_2022 | relevant | 7 | 4 | A population PK model of iohexol (2-compartment, CL, V1, k12/k21) is used, but the actual population parameter values live in the prior publication [16] and only performance metrics (MPE%, RMSE%, shrinkage) are given here. |
 | popPK | Destere_2023 | irrelevant | 2 | 1 | This is an isavuconazole PK study; iohexol is only mentioned as a prior methodological example, with no iohexol parameter values reported here. |
 | popPK | Dorshow_2024 | irrelevant | 0 | 0 | The study focuses on validating relmapirazin as the subject drug, using iohexol only as a comparator agent without reporting iohexol's specific disposition parameters. |

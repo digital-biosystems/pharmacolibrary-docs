@@ -73,7 +73,7 @@ Piperaquine is an antimalarial medication taken in combination with other drugs 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:01 | 0:28 | 7/2/0 | 9/2/0 | 0/0/0 | 6,323/3,154 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
+| 2026-12-07 03:07 | 0:01 | 7/2/0 | 9/2/0 | 0/0/0 | 1,851/74 | einfracz / qwen3.8-27b | 13 | 0/13 | 13/0 | 0 |
 
 ## Coverage
 
@@ -88,9 +88,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Vanachayangkul_2017.pdf` | Vanachayangkul P et al., Piperaquine Population Pharmacokinetics…, Antimicrobial agents and ch… (2017) | popPK | 10 | [10.1128/AAC.02000-16](https://doi.org/10.1128/AAC.02000-16) | [28193647](https://pubmed.ncbi.nlm.nih.gov/28193647) | The paper describes a population PK model for piperaquine, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided abstract text. |
+| `Jiracheep_2025_PAGE.pdf` | Nicharee Jiracheep et al., Population Pharmacokinetics and Dose Op…, PAGE (2025) | popPK | 5 |  |  | The study characterizes the population pharmacokinetics of piperaquine in a three-compartment model, but no specific numeric parameter values (CL, V, etc.) are provided in the text or tables. |
 
-<sub>queue written 2026-11-24 03:01 UTC</sub>
+<sub>queue written 2026-12-07 03:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,6 +103,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gendrot_2020 | irrelevant | 1 | 2 | In vitro SARS-CoV-2 study; piperaquine only has an EC50 (33.4 μM) and a literature Cmax (596 ng/ml), no PK disposition parameters (CL, V, half-life, model). |
 | popPK | Hughes_2022 | relevant | 5 | 0 | The study reports piperaquine concentration-QTc relationships but the actual PK parameters (CL, V, etc.) from the nonlinear mixed-effects model are not explicitly listed in the provided abstract text. |
 | PGx | Hughes_2022 | not_relevant | 0 | 0 | The study characterizes the concentration-QTc relationship and temporal trends but does not report any pharmacogenomic effects or gene variants. |
+| popPK | Jiracheep_2025_PAGE | relevant | 5 | 1 | The study characterizes the population pharmacokinetics of piperaquine in a three-compartment model, but no specific numeric parameter values (CL, V, etc.) are provided in the text or tables. |
 | popPK | Millat-Martínez_2022 | irrelevant | 5 | 0 | The abstract describes a population PK/PD model for piperaquine but provides no quantitative disposition parameter values (CL, V, etc.) or specific concentration data. |
 | PGx | Millat-Martínez_2022 | not_relevant | 0 | 0 | The paper describes a population PK/PD study in healthy volunteers and does not report any gene variant, genotype, or phenotype data. |
 | popPK | Moore_2015 | relevant | 5 | 3 | The study uses a population approach to model plasma and milk concentrations of piperaquine, but the evidence only provides specific ratios, doses, and milk:plasma ratios rather than explicit PK parameter values like clearance (CL) or volume (V). |

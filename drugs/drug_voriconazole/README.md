@@ -68,7 +68,7 @@ Voriconazole is a triazole antifungal used to treat fungal infections such as as
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:08 | 5:56 | 3/1/0 | 7/0/0 | 0/0/0 | 217,393/28,780 | einfracz / qwen3.8-27b | 22 | 5/6 | 10/1 | 0 |
+| 2026-12-07 03:28 | 0:02 | 3/1/0 | 7/0/0 | 0/0/0 | 3,183/133 | einfracz / qwen3.8-27b | 22 | 5/6 | 10/1 | 0 |
 
 ## Coverage
 
@@ -77,18 +77,6 @@ Voriconazole is a triazole antifungal used to treat fungal infections such as as
 - **records:** 4  ·  extracted 1  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Theuretzbacher_2006_2.pdf` | Theuretzbacher U et al., Pharmacokinetic/pharmacodynamic profile…, Clinical pharmacokinetics (2006) | popPK | 10 | [10.2165/00003088-200645070-00002](https://doi.org/10.2165/00003088-200645070-00002) | [16802848](https://pubmed.ncbi.nlm.nih.gov/16802848) | The text explicitly reports quantitative pharmacokinetic parameters for voriconazole, including volume of distribution (2-4.6 L/kg) and elimination half-life (~6 hours), as well as bioavailability and clearance mechanisms. |
-| `Wang_2024.pdf` | Wang J et al., Population Pharmacokinetics of Voricona…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.2357](https://doi.org/10.1002/jcph.2357) | [37766506](https://pubmed.ncbi.nlm.nih.gov/37766506) | The abstract explicitly reports the typical numeric values for clearance (3.22 L/h) and volume of distribution (194 L) for voriconazole in a population PK study. |
-| `van_2023.pdf` | van den Born DA et al., Voriconazole exposure is influenced by…, International journal of an… (2023) | popPK | 10 | [10.1016/j.ijantimicag.2023.106750](https://doi.org/10.1016/j.ijantimicag.2023.106750) | [36758777](https://pubmed.ncbi.nlm.nih.gov/36758777) | The paper reports a population pharmacokinetic model for voriconazole with explicit numeric values for volume, Vmax, Michaelis-Menten constant, and bioavailability in the abstract. |
-
-<sub>queue written 2026-10-07 13:03 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -96,8 +84,11 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Chen_2023 | irrelevant | 0 | 0 | The paper is a review of population pharmacokinetic models for isavuconazole, not voriconazole. |
 | popPK | Dolton_2012 | irrelevant | 0 | 0 | The paper is a review of posaconazole pharmacokinetics and pharmacodynamics, not voriconazole. |
 | popPK | Dolton_2014_3 | irrelevant | 3 | 0 | This is a narrative review summarizing exposure-response relationships without presenting original quantitative population pharmacokinetic parameter estimates. |
+| popPK | Gamba_2026_PAGE | irrelevant | 2 | 0 | The study describes a mechanistic PBPK model for bioavailability rather than reporting estimated population pharmacokinetic parameters (CL, V, etc.), and no specific numeric PK parameter values are provided in the evidence. |
 | popPK | Hirai_2024 | relevant | 9 | 0 | The paper describes a compartmental pharmacokinetic model for voriconazole, but the evidence provided only lists symbol definitions and model structures without any numeric parameter values. |
 | popPK | Hope_2012 | relevant | 10 | 4 | The paper describes a population pharmacokinetic model for voriconazole in humans, but the primary table of parameter estimates (Table 1) is not included in the provided text, leaving only sparse numeric values like Km in the discussion. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Voriconazole is treated only as a CYP3A4 inhibitor/modulator in a DDI network model, with no quantitative disposition parameters reported for voriconazole as the subject drug. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of drug-drug interactions and does not report pharmacogenomic effects on PK/PD parameters for voriconazole. |
 | popPK | Liu_2014 | irrelevant | 2 | 0 | The study focuses on exposure-response relationships for efficacy and safety using observed exposure metrics (AUC, Cmin) rather than reporting original quantitative disposition parameters (CL, V, Q, ka) or a detailed compartmental PK model structure. |
 | popPK | Maertens_2023 | irrelevant | 3 | 0 | The study reports only plasma trough concentrations (Ctrough) for exposure-response analysis and lacks quantitative disposition parameters such as clearance, volume of distribution, or compartmental model parameters for voriconazole. |
 | popPK | Sato_2019 | irrelevant | 1 | 0 | The paper focuses on TDM of vancomycin and teicoplanin; voriconazole is only briefly mentioned in the abstract without reporting any quantitative PK parameters or models. |
@@ -108,5 +99,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvoriconazole%5D&body=Drug%3A%20voriconazole%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_voriconazole/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D&amp;body=Drug%3A%20voriconazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 13:06 UTC</sub>

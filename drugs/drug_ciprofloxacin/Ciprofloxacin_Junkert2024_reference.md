@@ -42,7 +42,7 @@ Junkert AM, Lazo REL, Deffert F, Carneiro J, Borba HHL, de Campos ML et al. Phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.273). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Junkert AM, Lazo REL, Deffert F, Carneiro J, Borba HHL, de Campos ML et al. Phar
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Alihodzic_2022, Papich_2012) cannot stand in for this paper's evidence. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — ciprofloxacin: CL 21.8 L h À1, V 117 L, kabs 2.25 1/h, tlag 0.33 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ciprofloxacin, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has ciprofloxacin, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -94,24 +94,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.182 (2/11 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.273 (3/11 fields) | 8 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[750 mg group 1 4/2. (h) l/xh)h)]` | 0.79 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl]` |  | 78.08 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka = 1.90 (0.68) h-1 [21] a]` | 1.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 2.8 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` |  | 2.80 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[maximum clearance]` | 21.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc = 38 l]` | 38.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd]` |  | 532.0 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ciprofloxacin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution]` | 117.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` |  | 532.00 | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | ciprofloxacin | unknown | mismatch |
 
 </details>

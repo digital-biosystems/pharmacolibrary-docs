@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 12:44 | 0:03 | 0/0/0 | 0/2/0 | 0/0/0 | 3,087/136 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
+| 2026-12-06 23:59 | 0:01 | 0/0/0 | 0/2/0 | 0/0/0 | 4,089/118 | einfracz / qwen3.8-27b | 2 | 1/1 | 1/1 | 0 |
 
 ## Coverage
 
@@ -52,11 +52,12 @@ _not available_
 | popPK | Miyake_2026 | irrelevant | 0 | 0 | The evidence contains only a patient recruitment flow diagram and no pharmacokinetic parameter values or model descriptions for enfortumab vedotin. |
 | PGx | Miyake_2026 | not_relevant | 0 | 0 | The text provides only a flow diagram of patient inclusion for late-line EV therapy without any mention of gene variants or genotypes. |
 | popPK | Op_2025 | relevant | 8 | 3 | The study simulates enfortumab vedotin with a two-compartment population-PK model and reports numeric AUC and trough values, but not model parameter estimates. |
+| popPK | Prakash_2026_PAGE | irrelevant | 1 | 0 | This is an in-silico/QSP modeling study focusing on efficacy and toxicity outcomes (ORR, PFS, neutropenia) rather than reporting quantitative population pharmacokinetic parameter estimates (CL, V, Q) for enfortumab vedotin. |
 | popPK | Zuo_2024 | relevant | 10 | 0 | Human population-PK modeling is described, but numeric disposition parameter values are not present in the provided evidence. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Benfortumab_vedotin%5D&body=Drug%3A%20enfortumab_vedotin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_enfortumab_vedotin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benfortumab_vedotin%5D&amp;body=Drug%3A%20enfortumab_vedotin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enfortumab_vedotin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

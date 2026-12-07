@@ -49,7 +49,7 @@ Kubo K, Ohara M, Tachikawa M, Cavallari LH, Lee MTM, Wen MS et al. Population di
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.615). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.786). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Kubo K, Ohara M, Tachikawa M, Cavallari LH, Lee MTM, Wen MS et al. Population di
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. None of the extracted parameters is warfarin's own; they describe S-warfarin. Extracted — S-warfarin: CL 286 ml h -1, V 18 l, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has S-warfarin, the second reading warfarin; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has S-warfarin, the second reading warfarin; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -117,17 +117,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.615 (8/13 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.786 (11/14 fields) | 3 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[pk estimates: cp(s) cl(s) (ml h -1 ) c].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_sex]` | 0.897 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q31_sex]` |  | 0.897 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | S-warfarin | warfarin | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | S-warfarin | warfarin | mismatch |
 
 </details>
 

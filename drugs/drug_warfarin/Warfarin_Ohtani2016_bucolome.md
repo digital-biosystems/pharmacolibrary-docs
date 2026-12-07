@@ -46,7 +46,7 @@ Ohtani H, Hakoda R, Imaoka A, Akiyoshi T. In silico evaluation of warfarin-bucol
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Ohtani H, Hakoda R, Imaoka A, Akiyoshi T. In silico evaluation of warfarin-bucol
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — warfarin: MW 266 g/mol, Vss 3 L/kg, CL/F 19 L/hr, CLint 0.0099; (S)-warfarin: kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has (S)-warfarin, the second reading warfarin; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has (S)-warfarin, the second reading warfarin; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -113,16 +113,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.167 (2/12 fields) | 10 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
 | `gpt-oss-120b` | `parameters[cl int].value` | 0.0099 | 0.0253 | mismatch |
+| `gpt-oss-120b` | `parameters[f umic]` |  | 0.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[in vivo clearance cl po]` | 19 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[logpo:w type pka b/p f u binding protein a)]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mw].value` | 266.34 | 308.3 | mismatch |
 | `gpt-oss-120b` | `parameters[v d]` |  | 3.0 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vss].value` | 3 | 0.114 | mismatch |

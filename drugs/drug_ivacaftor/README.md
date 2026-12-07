@@ -54,7 +54,7 @@ Ivacaftor is a respiratory drug that acts as a CFTR potentiator to treat cystic 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:02 | 2:35 | 1/7/0 | 0/0/0 | 0/0/0 | 242,174/11,109 | einfracz / qwen3.8-27b | 13 | 4/3 | 7/0 | 0 |
+| 2026-12-07 00:19 | 0:00 | 1/7/0 | 0/0/0 | 0/0/0 | 1,886/74 | einfracz / qwen3.8-27b | 13 | 4/3 | 7/0 | 0 |
 
 ## Coverage
 
@@ -65,17 +65,13 @@ Ivacaftor is a respiratory drug that acts as a CFTR potentiator to treat cystic 
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bouazza_2024.pdf` | Bouazza N et al., Lumacaftor/Ivacaftor Population Pharmac…, Clinical pharmacokinetics (2024) | popPK | 9 | [10.1007/s40262-023-01342-3](https://doi.org/10.1007/s40262-023-01342-3) | [38310629](https://pubmed.ncbi.nlm.nih.gov/38310629) | The study describes population PK for ivacaftor, but no specific numeric parameter values are present in the provided evidence. |
-| `Guimbellot_2025.pdf` | Guimbellot JS et al., Elexacaftor-tezacaftor-ivacaftor pharma…, Journal of cystic fibrosis… (2025) | popPK | 9 | [10.1016/j.jcf.2025.03.010](https://doi.org/10.1016/j.jcf.2025.03.010) | [40121139](https://pubmed.ncbi.nlm.nih.gov/40121139) | The study reports quantitative pharmacokinetic parameters (clearance, AUC) for ivacaftor, but the specific numeric values are not provided in the evidence, likely residing in tables or supplementary material. |
-| `Sanders_2026_2.pdf` | Sanders M et al., Evaluation of the drug interaction betw…, Journal of cystic fibrosis… (2026) | popPK | 9 | [10.1016/j.jcf.2025.09.002](https://doi.org/10.1016/j.jcf.2025.09.002) | [40957819](https://pubmed.ncbi.nlm.nih.gov/40957819) | The study reports non-compartmental PK parameters (Cmax, AUC) for ivacaftor in humans with specific numeric values for GMRs, although full disposition parameters like CL or V are not explicitly listed. |
-| `Magnas_2025.pdf` | Magnas P et al., Population Pharmacokinetics of Elexacaf…, Clinical pharmacokinetics (2025) | popPK | 7 | [10.1007/s40262-025-01516-1](https://doi.org/10.1007/s40262-025-01516-1) | [40405059](https://pubmed.ncbi.nlm.nih.gov/40405059) | The paper is a human population PK study of a combination therapy containing ivacaftor, but the specific numeric PK parameters (CL, V, ka) for ivacaftor are not explicitly listed in the provided text, only AUC ranges. |
-| `Magnas_2026.pdf` | Magnas P et al., Pregnancy-related effect on elexacaftor…, British journal of clinical… (2026) | popPK | 7 | [10.1002/bcp.70620](https://doi.org/10.1002/bcp.70620) | [42185741](https://pubmed.ncbi.nlm.nih.gov/42185741) | The study reports quantitative changes in apparent clearance for ivacaftor (9.64 to 11.36 L/h) in a human population PK context. |
+| `Magnas_2026_PAGE.pdf` | Paulette Magnas et al., PHYSIOLOGICALLY BASED PHARMACOKINETIC M…, PAGE (2026) | popPK | 7 |  |  | Reports a PBPK model for ivacaftor in pregnancy with specific exposure change percentages and cord-to-maternal AUC ratios, but specific disposition parameters (CL, V) are not explicitly listed. |
 
-<sub>queue written 2026-10-07 18:00 UTC</sub>
+<sub>queue written 2026-12-07 00:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -88,6 +84,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Hong_2023 | irrelevant | 3 | 0 | The study is a clinical case series with PBPK modeling for dose reduction, not a PK parameter estimation study; no quantitative disposition parameters (CL, V, Q, ka, t1/2) for ivacaftor are reported in the evidence. |
 | popPK | Hong_2024 | irrelevant | 4 | 0 | The paper describes a case series and PBPK simulation for elexacaftor/tezacaftor/ivacaftor (ETI) and rifabutin, reporting clinical outcomes (efficacy) rather than quantitative ivacaftor disposition parameters (CL, V, etc.) for ivacaftor monotherapy in the evidence provided. |
 | popPK | Magnas_2025 | relevant | 7 | 2 | The paper is a human population PK study of a combination therapy containing ivacaftor, but the specific numeric PK parameters (CL, V, ka) for ivacaftor are not explicitly listed in the provided text, only AUC ranges. |
+| popPK | Magnas_2026_PAGE | relevant | 7 | 4 | Reports a PBPK model for ivacaftor in pregnancy with specific exposure change percentages and cord-to-maternal AUC ratios, but specific disposition parameters (CL, V) are not explicitly listed. |
 | popPK | Phuan_2015 | irrelevant | 0 | 0 | The paper is an in-vitro mechanistic study on new CFTR potentiators and does not report pharmacokinetic parameters for ivacaftor. |
 | popPK | Sagel_2026 | irrelevant | 0 | 0 | The study investigates inflammatory markers (e.g., NE, IL-8, CRP) and clinical outcomes in CF patients treated with ETI, but reports no pharmacokinetic parameters (CL, V, etc.) for ivacaftor. |
 | popPK | Sanders_2026 | irrelevant | 1 | 0 | This is a PBPK modeling study focused on drug-drug interaction ratios and exposure changes, not a primary study reporting base quantitative disposition parameters (CL, V, ka) for ivacaftor. |

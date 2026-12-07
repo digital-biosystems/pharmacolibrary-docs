@@ -30,29 +30,31 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:58 | 2:33 | 0/0/0 | 0/0/0 | 0/0/0 | 11,493/206 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
+| 2026-12-07 03:28 | 0:06 | 0/0/0 | 0/0/0 | 0/0/0 | 10,685/1,159 | einfracz / qwen3.8-27b | 3 | 3/0 | 3/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 6 matched, 6 returned
-- **screened:** 0  ·  **relevant:** 0
+- **screened:** 1  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Carrara_2025_PAGE.pdf` | Letizia Carrara et al., Characterization of the Drug–Drug Inter…, PAGE (2025) | popPK | 7 |  |  | The paper describes a PBPK model for vorasidenib in humans with clinical PK data, but specific numeric disposition parameters (CL, V, etc.) are not explicitly listed in the text, only model performance metrics and DDI ratios. |
 | `DiNardo_2023.pdf` | DiNardo CD et al., Safety, efficacy, and PK/PD of voraside…, American journal of hematol… (2023) | pd | 5 | [10.1002/ajh.27005](https://doi.org/10.1002/ajh.27005) | [37354069](https://www.ncbi.nlm.nih.gov/pubmed/37354069) | metadata signals extractable PD data (PK/PD) |
 
-<sub>queue written 2026-10-06 21:58 UTC</sub>
+<sub>queue written 2026-12-07 03:28 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Carrara_2025_PAGE | relevant | 7 | 2 | The paper describes a PBPK model for vorasidenib in humans with clinical PK data, but specific numeric disposition parameters (CL, V, etc.) are not explicitly listed in the text, only model performance metrics and DDI ratios. |
 | popPK | DiNardo_2023 | irrelevant | 0 | 0 | no_text gate: only 128 chars of text extracted (&lt; 400) |
 | PGx | Jiang_2026 | not_relevant | 2 | 0 | The paper is a review of glioma mitochondrial metabolism and only mentions vorasidenib as a clinical example of genotype-directed therapy, without reporting specific pharmacokinetic or pharmacodynamic data affected by genetic variants. |
 | PGx | Prakash_2026 | not_relevant | 0 | 0 | The paper is a computational drug repurposing study that mentions vorasidenib only as a reference drug for comparison; it does not report any pharmacogenomic effects on the PK or PD parameters of vorasidenib. |
@@ -62,5 +64,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvorasidenib%5D&body=Drug%3A%20vorasidenib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vorasidenib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvorasidenib%5D&amp;body=Drug%3A%20vorasidenib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vorasidenib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

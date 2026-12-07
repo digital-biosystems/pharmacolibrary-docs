@@ -176,7 +176,7 @@ Fentanyl is a potent synthetic opioid used to treat severe pain, including cance
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 06:19 | 1:58:37 | 19/27/0 | 11/0/0 | 0/0/47 | 2,454,225/416,924 | einfracz / qwen3.8-27b | 109 | 72/27 | 38/65 | 1 |
+| 2026-12-07 02:21 | 0:10 | 19/27/0 | 11/0/0 | 0/0/47 | 5,636/104 | einfracz / qwen3.8-27b | 109 | 72/27 | 38/65 | 1 |
 
 ## Coverage
 
@@ -187,20 +187,13 @@ Fentanyl is a potent synthetic opioid used to treat severe pain, including cance
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Cattai_2023.pdf` | Cattai A et al., Development and optimization of a fenta…, Veterinary anaesthesia and… (2023) | popPK | 10 | [10.1016/j.vaa.2021.08.049](https://doi.org/10.1016/j.vaa.2021.08.049) | [35550343](https://pubmed.ncbi.nlm.nih.gov/35550343) | The paper develops a population PK model for fentanyl in dogs, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract/text. |
-| `Koehntop_1986.pdf` | Koehntop DE et al., Pharmacokinetics of fentanyl in neonates, Anesthesia and analgesia (1986) | popPK | 10 |  | [3954090](https://pubmed.ncbi.nlm.nih.gov/3954090) | The paper reports quantitative two-compartment pharmacokinetic parameters (Vc, Vss, CL, t1/2) for fentanyl in neonates. |
-| `Okada_2024.pdf` | Okada CR et al., Population Pharmacokinetics of Single B…, Anesthesia and analgesia (2024) | popPK | 10 | [10.1213/ANE.0000000000006554](https://doi.org/10.1213/ANE.0000000000006554) | [37801572](https://pubmed.ncbi.nlm.nih.gov/37801572) | This is a population PK study of fentanyl in humans, but the abstract only reports concentration differences and qualitative covariate findings without specific numeric values for CL, V, or Q. |
-| `Williams_2022.pdf` | Williams ML et al., Effect of CYP3A5 and CYP3A4 Genetic Var…, Clinical pharmacology and t… (2022) | popPK | 10 | [10.1002/cpt.2506](https://doi.org/10.1002/cpt.2506) | [34877660](https://pubmed.ncbi.nlm.nih.gov/34877660) | The paper reports a population PK model for fentanyl with specific numeric clearance values (8.9 and 6.8 L/hour) and covariate effects clearly stated in the abstract. |
-| `Craft_1983.pdf` | Craft JB et al., Placental passage and uterine effects o…, Anesthesia and analgesia (1983) | popPK | 9 |  | [6614522](https://pubmed.ncbi.nlm.nih.gov/6614522) | The abstract reports quantitative PK parameters (biexponential fit, half-life, elimination constant) for fentanyl in sheep. |
-| `Timcenko_1995.pdf` | Timcenko A et al., Estimation of pharmacokinetic model par…, Proceedings. Symposium on C… (1995) | popPK | 8 |  | [8563327](https://pubmed.ncbi.nlm.nih.gov/8563327) | The study reports the estimation of parameters for a two-compartment pharmacokinetic model for fentanyl, but the specific numeric values are not present in the provided evidence. |
-| `Morales_2025.pdf` | Morales Castro D et al., Propofol and Fentanyl Pharmacokinetics…, Annals of the American Thor… (2025) | popPK | 5 | [10.1513/AnnalsATS.202407-795OC](https://doi.org/10.1513/AnnalsATS.202407-795OC) | [39383576](https://pubmed.ncbi.nlm.nih.gov/39383576) | The study describes a PK/PD model for fentanyl in humans but the abstract does not provide any specific numeric parameter values (CL, V, ka, etc.), only qualitative trends and P-values. |
-| `Scott_1987.pdf` | Scott JC et al., Decreased fentanyl and alfentanil dose…, The Journal of pharmacology… (1987) | popPK | 5 |  | [3100765](https://pubmed.ncbi.nlm.nih.gov/3100765) | The study reports that no age-related changes in pharmacokinetic parameters were found but does not provide the actual numeric values for clearance, volume, or half-life in the evidence. |
+| `DiDeo_2025_PAGE.pdf` | Alessandro Di Deo et al., Pharmacokinetics and dose optimisation…, PAGE (2025) | popPK | 8 |  |  | The study reports a population PK model for fentanyl in neonates but provides only qualitative descriptions (e.g., "threefold lower Vd") without specific numeric parameter values in the provided text. |
 
-<sub>queue written 2026-11-20 04:27 UTC</sub>
+<sub>queue written 2026-12-07 02:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -236,6 +229,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Davis_1986 | irrelevant | 1 | 0 | The paper is a review focusing on fentanyl analogues (alfentanil, sufentanil) and other agents, with fentanyl serving only as a comparator; no original fentanyl PK parameters are reported in the text. |
 | PGx | Davis_2026 | not_relevant | 1 | 1 | The paper is a high-level guideline review that mentions pharmacogenetics as a broader consideration but does not report specific gene variants or their effects on fentanyl pharmacokinetics or pharmacodynamics. |
 | PGx | DePriest_2015 | not_relevant | 1 | 1 | The paper is a general review of opioid metabolism and mentions fentanyl as a CYP450 substrate, but it does not report specific gene variant effects on fentanyl PK/PD parameters. |
+| popPK | DiDeo_2025_PAGE | relevant | 8 | 2 | The study reports a population PK model for fentanyl in neonates but provides only qualitative descriptions (e.g., "threefold lower Vd") without specific numeric parameter values in the provided text. |
 | popPK | Dodeja_2026 | irrelevant | 0 | 0 | This is a review article discussing general study designs and metrics for drug secretion in human milk, with no specific quantitative pharmacokinetic data reported for fentanyl. |
 | popPK | Dragne_2002 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rocuronium, with fentanyl used only as a co-administered analgesic agent. |
 | PGx | Dzierba_2023 | not_relevant | 2 | 0 | The text is a conceptual review of precision medicine in critical care and does not contain any specific data reporting a pharmacogenomic effect on the pharmacokinetics or pharmacodynamics of fentanyl. |
@@ -303,6 +297,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Obeng_2025 | irrelevant | 0 | 0 | The study characterizes the pharmacodynamic potency (ED50) and binding affinity of fentanyl analogs, but does not report pharmacokinetic parameters such as clearance, volume, or half-life. |
 | PGx | Oertel_2008 | not_relevant | 1 | 0 | The paper is a review of genetic variants affecting pain perception, mentioning fentanyl only in the context of ABCB1 variants affecting respiratory depression, without providing pharmacokinetic or quantitative pharmacodynamic data for fentanyl. |
 | popPK | Okada_2024 | relevant | 10 | 2 | This is a population PK study of fentanyl in humans, but the abstract only reports concentration differences and qualitative covariate findings without specific numeric values for CL, V, or Q. |
+| popPK | Olama_2026_PAGE | relevant | 5 | 0 | The paper describes a PBPK model for fentanyl analogs but does not list the specific numeric PK parameter values (CL, V, etc.) for fentanyl in the provided text, referencing literature values instead. |
 | PGx | Olthoff_1990 | not_relevant | 0 | 0 | The paper reports general pharmacokinetics of fentanyl in a surgical population and does not mention any genetic variants, genotypes, or pharmacogenomic effects. |
 | popPK | Ono_2025 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of mu-opioid receptor signaling in HEK293 cells and does not report pharmacokinetic disposition parameters (CL, V, t1/2) for fentanyl or its analogs. |
 | popPK | Osborne_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of lidocaine, not fentanyl. |

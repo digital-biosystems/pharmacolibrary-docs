@@ -94,7 +94,7 @@ Levothyroxine is a synthetic thyroid hormone prescribed for hypothyroidism, goit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 02:03 | 57:12 | 4/11/0 | 1/0/0 | 0/0/9 | 1,732,295/154,563 | einfracz / qwen3.8-27b | 87 | 46/35 | 56/31 | 0 |
+| 2026-12-07 00:22 | 0:02 | 4/11/0 | 1/0/0 | 0/0/9 | 4,519/108 | einfracz / qwen3.8-27b | 87 | 46/35 | 56/31 | 0 |
 
 ## Coverage
 
@@ -105,12 +105,10 @@ Levothyroxine is a synthetic thyroid hormone prescribed for hypothyroidism, goit
 
 ## Full-text requests
 
-_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Versloot_1994.pdf` | Versloot PM et al., Thyroxine and 3,5,3'-triiodothyronine p…, The American journal of phy… (1994) | popPK | 10 | [10.1152/ajpendo.1994.267.6.E860](https://doi.org/10.1152/ajpendo.1994.267.6.E860) | [7810627](https://pubmed.ncbi.nlm.nih.gov/7810627) | The paper reports the pharmacokinetic parameters (clearance, volume, compartmental model) for thyroxine (levothyroxine) in rats, but the specific numeric values are not provided in the extracted evidence. |
-| `Nachreiner_1993.pdf` | Nachreiner RF et al., Pharmacokinetics of L-thyroxine after i…, American journal of veterin… (1993) | popPK | 8 |  | [8116944](https://pubmed.ncbi.nlm.nih.gov/8116944) | The study is a relevant pharmacokinetic study in dogs reporting qualitative trends in clearance, half-life, and steady-state concentrations, but no specific numeric parameter values are present in the provided evidence. |
 | `Cheng_2015.pdf` | Cheng Y et al., Relative developmental toxicities of pe…, Ecotoxicology and environme… (2015) | pd | 5 | [10.1016/j.ecoenv.2014.10.004](https://doi.org/10.1016/j.ecoenv.2014.10.004) | [25463847](https://www.ncbi.nlm.nih.gov/pubmed/25463847) | metadata signals extractable PD data (EC50) |
 | `Leonard_2016.pdf` | Leonard JA et al., Estimating Margin of Exposure to Thyroi…, Toxicological sciences : an… (2016) | pd | 5 | [10.1093/toxsci/kfw022](https://doi.org/10.1093/toxsci/kfw022) | [26865668](https://www.ncbi.nlm.nih.gov/pubmed/26865668) | metadata signals extractable PD data (PharmacodynamicModel) |
 | `Pennock_1992.pdf` | Pennock GD et al., Cardiac effects of 3,5-diiodothyropropi…, The Journal of pharmacology… (1992) | pd | 4 |  | [1403782](https://www.ncbi.nlm.nih.gov/pubmed/1403782) | metadata signals extractable PD data (EC50) |
@@ -122,7 +120,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Liang_2019.pdf` | Liang L et al., [Analysis of genes related to hypothyro…, Zhonghua yi xue za zhi (2019) | pgx | 5 | [10.3760/cma.j.issn.0376-2491.2019.42.015](https://doi.org/10.3760/cma.j.issn.0376-2491.2019.42.015) | [31715674](https://www.ncbi.nlm.nih.gov/pubmed/31715674) | metadata signals extractable PGX data (UGT1A1) |
 | `Yoder_2007.pdf` | Yoder Graber AL et al., UGT1A1*28 genotype affects the in-vitro…, Pharmacogenetics and genomi… (2007) | pgx | 5 | [10.1097/FPC.0b013e3280121fe9](https://doi.org/10.1097/FPC.0b013e3280121fe9) | [17622938](https://www.ncbi.nlm.nih.gov/pubmed/17622938) | metadata signals extractable PGX data (UGT1A1) |
 
-<sub>queue written 2026-11-20 01:13 UTC</sub>
+<sub>queue written 2026-12-07 00:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -289,12 +287,14 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Reddy_1999 | not_relevant | 0 | 0 | The paper studies the effect of L-thyroxine-induced hyperthyroidism on calcium channel activity in rat portal veins, not the pharmacodynamic exposure-response relationship of the drug itself. |
 | popPK | Reist_2002 | irrelevant | 0 | 0 | The study focuses on energy balance in dairy cows and mentions thyroxine (T4) only as a biomarker for metabolic status, not as a subject of pharmacokinetic modeling for levothyroxine. |
 | popPK | Roemmich_2001 | irrelevant | 0 | 0 | The study focuses on body composition changes during growth hormone therapy and does not report any pharmacokinetic parameters for levothyroxine. |
+| popPK | Rohleff_2026_PAGE | relevant | 4 | 0 | The paper applies a VAE method to levothyroxine PK data in congenital hypothyroidism, but the actual parameter estimates (CL, V, etc.) are not listed in the provided text. |
 | PD | Rossi_2025 | not_relevant | 1 | 0 | The paper is a mini-review discussing general challenges and controversies in levothyroxine therapy without reporting specific numeric PD parameters or exposure-response data. |
 | PD | SIMKIN_1965 | not_relevant | 0 | 0 | The paper studies the effect of thyroxine on the gonadotrophin dose-response in chick testicular tissue, not the pharmacodynamics of Levothyroxine itself. |
 | popPK | Safran_1993 | irrelevant | 0 | 0 | The paper is an in-vitro mechanistic study on enzyme internalization and does not report pharmacokinetic parameters for levothyroxine. |
 | popPK | Sanguinetti_2022 | irrelevant | 0 | 0 | The paper is a review of transthyretin (TTR) synthesis and structure, not a pharmacokinetic study of levothyroxine. |
 | PD | Schneider_2003 | not_relevant | 1 | 0 | The paper is a systematic review that qualitatively summarizes conflicting results and explicitly states that a significant dose-response was not found, providing no numeric PD parameters or extractable concentration-effect curves. |
 | PD | Schrijver_2024 | not_relevant | 0 | 0 | The paper investigates the dose-response relationship for Lithium, not Levothyroxine. |
+| popPK | Schropp_2026_PAGE | relevant | 9 | 2 | The paper reports a population PK model for levothyroxine in infants with some quantitative statistics (LL, RSE) but lacks the specific numeric point estimates for parameters like clearance or volume. |
 | popPK | Schröder-van_1997 | irrelevant | 1 | 0 | The study models the pharmacokinetics of thyroid hormones (T4/T3) to test the effect of phenytoin on thyroid metabolism, not the pharmacokinetics of levothyroxine as a dosed drug subject; specific levothyroxine PK parameters are not reported. |
 | popPK | Schussler_2000 | irrelevant | 0 | 0 | The paper describes thyroxine (T4) binding proteins and is not a pharmacokinetic study of levothyroxine with quantitative parameters. |
 | popPK | Sefkow_1996 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of thyroid hormones (T4 and T3) in rainbow trout, not the drug levothyroxine. |

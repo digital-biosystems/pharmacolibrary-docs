@@ -21,7 +21,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| etoposide | parent | 588.557 | C29H32O13 | DrugBank | [36462](https://pubchem.ncbi.nlm.nih.gov/compound/36462) | Evans_1982, Nguyen_1998, Toffoli_2001, Urien_2011 |
+| etoposide | parent | 588.557 | C29H32O13 | DrugBank | [36462](https://pubchem.ncbi.nlm.nih.gov/compound/36462) | Evans_1982, Nguyen_1998, Toffoli_2001, Urien_2011, Wu_2026_PAGE |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="462.4" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="464.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6.1 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · CL</text><circle cx="209.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · CL: 1.14 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wu_2026_PAGE · CL</text><circle cx="326.2" cy="62.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · CL: 2.45 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="462.4" cy="30.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Toffoli_2001 · V</text><circle cx="464.9" cy="46.0" r="4" fill="#ef6c00"><title>Toffoli_2001 · V: 6.1 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wu_2026_PAGE · V1</text><circle cx="500.7" cy="62.0" r="4" fill="#78909c"><title>Wu_2026_PAGE · V1: 7.72 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Wu_2026_PAGE_reference](drugs/drug_etoposide/Etoposide_Wu2026_reference.md) | — | 2-compartment (no model) | 5 | Jen-Hao (Eric) Wu et al., Population pharmacokinetic analysis of…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Toffoli_2001_mean](drugs/drug_etoposide/Etoposide_Toffoli2001_mean.md) | ▶ model + simulator | 1-compartment, IV | 5 | Toffoli G et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2001) | [10.1046/j.0306-5251.2001.01468.x](https://doi.org/10.1046/j.0306-5251.2001.01468.x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [↳ mean_with_covariables](drugs/drug_etoposide/Etoposide_Toffoli2001_mean_with_covariables.md) | ▶ model + simulator | 1-compartment, IV | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ciccolini_2002_reference](drugs/drug_etoposide/Etoposide_Ciccolini2002_reference.md) | — | 1-compartment (no model) | 0 | Ciccolini J et al., Population pharmacokinetics of etoposid…, Therapeutic drug monitoring (2002) | [10.1097/00007691-200212000-00005](https://doi.org/10.1097/00007691-200212000-00005) |
@@ -82,37 +83,24 @@ Etoposide is a plant-based chemotherapy agent that inhibits topoisomerase to tre
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:15 | 17:58 | 2/5/0 | 2/0/0 | 1/0/3 | 304,547/20,573 | einfracz / qwen3.8-27b | 29 | 6/17 | 27/2 | 0 |
+| 2026-12-07 00:04 | 2:26 | 3/5/0 | 2/0/0 | 1/0/3 | 26,996/39,111 | einfracz / qwen3.8-27b | 29 | 6/17 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1398 matched, 175 returned
-- **screened:** 12  ·  **relevant:** 12
-- **records:** 7  ·  extracted 0  ·  needs review 2  ·  rejected 5  ·  stale 0
+- **screened:** 13  ·  **relevant:** 13
+- **records:** 8  ·  extracted 1  ·  needs review 2  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chabot_1996.pdf` | Chabot GG et al., Etoposide bioavailability after oral ad…, Journal of clinical oncolog… (1996) | popPK | 10 | [10.1200/JCO.1996.14.7.2020](https://doi.org/10.1200/JCO.1996.14.7.2020) | [8683232](https://pubmed.ncbi.nlm.nih.gov/8683232) | The paper provides detailed quantitative pharmacokinetic parameters for etoposide in humans, including absorption rate constant, half-life, area under the curve, and total-body clearance. |
-| `Freyer_2000.pdf` | Freyer G et al., Population pharmacokinetics of doxorubi…, British journal of clinical… (2000) | popPK | 10 | [10.1046/j.1365-2125.2000.00269.x](https://doi.org/10.1046/j.1365-2125.2000.00269.x) | [11012554](https://pubmed.ncbi.nlm.nih.gov/11012554) | The study reports quantitative population PK parameters for etoposide, specifically clearance (3.34 - 0.0083*creatinine l/h) and volume of distribution (6.38 l), directly in the text. |
-| `Millward_1995.pdf` | Millward MJ et al., Pharmacokinetics and pharmacodynamics o…, Cancer chemotherapy and pha… (1995) | popPK | 10 | [10.1007/BF00685644](https://doi.org/10.1007/BF00685644) | [7497587](https://pubmed.ncbi.nlm.nih.gov/7497587) | The paper reports quantitative pharmacokinetic parameters for etoposide, including AUC, apparent oral clearance, peak plasma concentration, and half-life, directly in the abstract text. |
-| `Nguyen_1998.pdf` | Nguyen L et al., Population pharmacokinetics of total an…, Cancer chemotherapy and pha… (1998) | popPK | 10 | [10.1007/s002800050718](https://doi.org/10.1007/s002800050718) | [9443625](https://pubmed.ncbi.nlm.nih.gov/9443625) | The paper reports a population PK study of etoposide with quantitative values for clearance, volumes, bioavailability, and regression models directly in the text. |
-| `Pigatto_2017.pdf` | Pigatto MC et al., Pharmacokinetic/pharmacodynamic modelin…, European journal of pharmac… (2017) | popPK | 10 | [10.1016/j.ejps.2016.10.038](https://doi.org/10.1016/j.ejps.2016.10.038) | [27816627](https://pubmed.ncbi.nlm.nih.gov/27816627) | The study reports a four-compartment population pharmacokinetic model for etoposide in rats, but the specific numeric PK parameter values (CL, V, Q) are not explicitly listed in the provided evidence, only PD parameters. |
-| `Schwinghammer_1993.pdf` | Schwinghammer TL et al., Disposition of total and unbound etopos…, Cancer chemotherapy and pha… (1993) | popPK | 10 | [10.1007/BF00686172](https://doi.org/10.1007/BF00686172) | [8324869](https://pubmed.ncbi.nlm.nih.gov/8324869) | The paper reports quantitative pharmacokinetic parameters (CL, Vss, t1/2 beta) for etoposide in human patients. |
-| `Ciccolini_2002.pdf` | Ciccolini J et al., Population pharmacokinetics of etoposid…, Therapeutic drug monitoring (2002) | popPK | 9 | [10.1097/00007691-200212000-00005](https://doi.org/10.1097/00007691-200212000-00005) | [12451286](https://pubmed.ncbi.nlm.nih.gov/12451286) | The abstract explicitly reports quantitative population PK parameters (CL and t1/2) for etoposide in human patients. |
-| `Evans_1982.pdf` | Evans WE et al., Pharmacokinetics of Teniposide (VM26) a…, Cancer chemotherapy and pha… (1982) | popPK | 9 | [10.1007/BF00254537](https://doi.org/10.1007/BF00254537) | [7083455](https://pubmed.ncbi.nlm.nih.gov/7083455) | The paper reports a pharmacokinetic study for etoposide in children with quantitative clearance values (17.8 +/- 11.2 ml/min/m2) present in the abstract, but detailed volume of distribution parameters are not explicitly quantified in the provided text snippet. |
-| `Pigatto_2016.pdf` | Pigatto MC et al., Population Pharmacokinetic Modeling of…, Pharmaceutical research (2016) | popPK | 9 | [10.1007/s11095-016-1906-4](https://doi.org/10.1007/s11095-016-1906-4) | [27068281](https://pubmed.ncbi.nlm.nih.gov/27068281) | The study reports a population PK model for etoposide in rats, but the specific numeric parameter values (CL, V, Q) are not included in the provided text. |
-| `Tian_2007.pdf` | Tian LL et al., [Preparation and in vitro and in vivo e…, Yao xue xue bao = Acta phar… (2007) | popPK | 9 |  | [17944242](https://pubmed.ncbi.nlm.nih.gov/17944242) | The study reports in vivo PK in rats with a two-compartment model, but specific parameters like CL and V are not explicitly listed in the evidence, only AUC and MRT. |
-| `Al-Ali_2020.pdf` | Al-Ali AAA et al., High-dose etoposide formulations do not…, International journal of ph… (2020) | popPK | 8 | [10.1016/j.ijpharm.2020.119399](https://doi.org/10.1016/j.ijpharm.2020.119399) | [32376439](https://pubmed.ncbi.nlm.nih.gov/32376439) | The study is a pharmacokinetic study in rats reporting quantitative parameters like AUC and Cmax, but specific disposition parameters like CL, V, or ka are not explicitly listed in the provided text. |
-| `Ando_1999.pdf` | Ando M et al., Pharmacological analysis of etoposide i…, Clinical cancer research :… (1999) | popPK | 8 |  | [10430070](https://pubmed.ncbi.nlm.nih.gov/10430070) | The abstract explicitly reports quantitative pharmacokinetic parameters (apparent oral clearance and AUC) for etoposide in elderly patients compared to younger controls. |
-| `Lum_2000.pdf` | Lum BL et al., Effect of high-dose cyclosporine on eto…, Cancer chemotherapy and pha… (2000) | popPK | 8 | [10.1007/s002800050045](https://doi.org/10.1007/s002800050045) | [10755319](https://pubmed.ncbi.nlm.nih.gov/10755319) | The paper studies etoposide pharmacokinetics in humans and reports qualitative PK changes (AUC increase), but specific numeric disposition parameters (CL, V, etc.) are not explicitly listed in the provided text. |
-| `Reif_2002_2.pdf` | Reif S et al., Effect of grapefruit juice intake on et…, European journal of clinica… (2002) | popPK | 8 | [10.1007/s00228-002-0495-9](https://doi.org/10.1007/s00228-002-0495-9) | [12389073](https://pubmed.ncbi.nlm.nih.gov/12389073) | The study reports etoposide PK parameters (bioavailability, variability) in a human study using a two-compartment model, but specific numeric values for clearance, volume, or rate constants are not listed in the provided text. |
+| `Wu_2026_PAGE.pdf` | Jen-Hao (Eric) Wu et al., Population pharmacokinetic analysis of…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for etoposide with all key quantitative parameters (CL, Vc, Q, V2) explicitly stated in the results section. |
 
-<sub>queue written 2026-10-07 18:12 UTC</sub>
+<sub>queue written 2026-12-07 00:01 UTC</sub>
 
 ## Screened and excluded
 
@@ -232,5 +220,5 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Betoposide%5D&body=Drug%3A%20etoposide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_etoposide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 18:12 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Betoposide%5D&amp;body=Drug%3A%20etoposide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_etoposide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:03 UTC</sub>

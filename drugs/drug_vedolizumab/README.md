@@ -13,10 +13,17 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q7918002](https://www.wikidata.org/wiki/Q7918002), [Wikipedia](https://en.wikipedia.org/wiki/Vedolizumab?oldid=1374490685) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Parameters across studies
+
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.001</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">0.01</text><text x="184" y="34.0" font-size="11" text-anchor="end">Duvnjak_2025_PAGE · CL</text><circle cx="475.5" cy="30.0" r="4" fill="#78909c"><title>Duvnjak_2025_PAGE · CL: 0.006542 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Rosario_2017 · CL</text><circle cx="512.3" cy="46.0" r="4" fill="#ef6c00"><title>Rosario_2017 · CL: 0.008333 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10</text><text x="184" y="34.0" font-size="11" text-anchor="end">Rosario_2017 · V</text><circle cx="402.6" cy="30.0" r="4" fill="#ef6c00"><title>Rosario_2017 · V: 4.05 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Duvnjak_2025_PAGE · V</text><circle cx="416.2" cy="46.0" r="4" fill="#78909c"><title>Duvnjak_2025_PAGE · V: 4.43 L</title></circle></svg></div>
+
+<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
+
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duvnjak_2025_PAGE_reference](drugs/drug_vedolizumab/Vedolizumab_Duvnjak2025_reference.md) | — | 1-compartment (no model) | 2 | Zrinka Duvnjak et al., Dosing regimen optimisation of vedolizu…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C1_half_life_beta failed (ratio 0.5504)</sub> | [Rosario_2017_reference](drugs/drug_vedolizumab/Vedolizumab_Rosario2017_reference.md) | — | 1-compartment (no model) | 8 | Rosario M et al., A Review of the Clinical Pharmacokineti…, Clinical pharmacokinetics (2017) | [10.1007/s40262-017-0546-0](https://doi.org/10.1007/s40262-017-0546-0) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Hanzel_2022_reference](drugs/drug_vedolizumab/Vedolizumab_Hanzel2022_reference.md) | — | nonlinear / manual (no model) | 0 | Hanzel J et al., Pharmacokinetic-Pharmacodynamic Model o…, Inflammatory bowel diseases (2022) | [10.1093/ibd/izab143](https://doi.org/10.1093/ibd/izab143) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Okamoto_2021_reference](drugs/drug_vedolizumab/Vedolizumab_Okamoto2021_reference.md) | — | 2-compartment (no model) | 6 (+7 cov.) | Okamoto H et al., Population pharmacokinetics of vedolizu…, Intestinal research (2021) | [10.5217/ir.2019.09167](https://doi.org/10.5217/ir.2019.09167) |
@@ -42,26 +49,24 @@ Vedolizumab is a monoclonal antibody used to treat ulcerative colitis and Crohn'
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 01:06 | 1:50 | 1/4/0 | 2/0/0 | 0/0/0 | 207,129/8,804 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 1 |
+| 2026-12-07 03:28 | 0:41 | 2/4/0 | 2/0/0 | 0/0/0 | 26,805/6,586 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 1 |
 
 ## Coverage
 
 - **PubMed hits:** 29 matched, 16 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 1  ·  rejected 4  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 1  ·  needs review 1  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Colman_2023.pdf` | Colman RJ et al., Real world population pharmacokinetic s…, Alimentary pharmacology & t… (2023) | popPK | 10 | [10.1111/apt.17277](https://doi.org/10.1111/apt.17277) | [36314265](https://pubmed.ncbi.nlm.nih.gov/36314265) | The paper describes a population pharmacokinetic study for vedolizumab in children and identifies a two-compartment model, but specific numeric parameter values (CL, V, Q, etc.) are not provided in the extracted evidence. |
-| `Kimura_2026.pdf` | Kimura K et al., Pharmacokinetic and pharmacodynamic mod…, The Journal of pharmacy and… (2026) | popPK | 9 | [10.1093/jpp/rgaf123](https://doi.org/10.1093/jpp/rgaf123) | [41400216](https://pubmed.ncbi.nlm.nih.gov/41400216) | This is a population PK/PD modeling study for vedolizumab, but the specific numeric parameter values (CL, V, etc.) are likely in the full text/tables which are not provided in the evidence block, only the modeling methods and statistical quality metrics. |
-| `DHaens_2024.pdf` | D'Haens G et al., Exposure-efficacy relationship of vedol…, Expert review of clinical p… (2024) | popPK | 6 | [10.1080/17512433.2024.2318465](https://doi.org/10.1080/17512433.2024.2318465) | [38441048](https://pubmed.ncbi.nlm.nih.gov/38441048) | The paper discusses a population PK model for vedolizumab and reports exposure metrics (Cav,ss, Ctrough,ss), but specific numeric parameter values (CL, V) are not explicitly stated in the provided evidence, likely residing in the referenced prior model or figures. |
+| `Duvnjak_2025_PAGE.pdf` | Zrinka Duvnjak et al., Dosing regimen optimisation of vedolizu…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population PK model for vedolizumab in humans with explicit numeric values for clearance (0.157 L/day) and volume of distribution (4.43 L). |
 
-<sub>queue written 2026-10-07 01:05 UTC</sub>
+<sub>queue written 2026-12-07 03:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,17 +74,20 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Colman_2023 | relevant | 10 | 2 | The paper describes a population pharmacokinetic study for vedolizumab in children and identifies a two-compartment model, but specific numeric parameter values (CL, V, Q, etc.) are not provided in the extracted evidence. |
 | popPK | DHaens_2024 | relevant | 6 | 2 | The paper discusses a population PK model for vedolizumab and reports exposure metrics (Cav,ss, Ctrough,ss), but specific numeric parameter values (CL, V) are not explicitly stated in the provided evidence, likely residing in the referenced prior model or figures. |
+| popPK | Falkenhagen_2025_PAGE | irrelevant | 0 | 0 | The paper describes a methodological tool for automated model development and only uses vedolizumab data as an external benchmark for validation, without reporting original PK parameter estimates for the drug. |
 | popPK | Hanzel_2022_2 | irrelevant | 0 | 0 | The paper is a corrigendum correcting a reference citation and contains no original pharmacokinetic data or numeric parameters. |
 | popPK | Kimura_2026 | relevant | 9 | 4 | This is a population PK/PD modeling study for vedolizumab, but the specific numeric parameter values (CL, V, etc.) are likely in the full text/tables which are not provided in the evidence block, only the modeling methods and statistical quality metrics. |
 | popPK | Roblin_2024 | irrelevant | 0 | 0 | The paper is a review of therapeutic drug monitoring strategies for various biologics in IBD and does not report quantitative pharmacokinetic parameter values (CL, V, etc.) for vedolizumab. |
 | popPK | Soler_2009 | irrelevant | 0 | 0 | The paper describes in vitro binding specificity and adhesion assays (EC50/IC50) rather than in vivo pharmacokinetic disposition parameters. |
 | popPK | Steenholdt_2025 | irrelevant | 0 | 0 | The study is a retrospective cohort analyzing clinical outcomes and TDM failure mechanisms, not a pharmacokinetic study reporting quantitative disposition parameters like clearance or volume for vedolizumab. |
 | popPK | Vande_2022 | irrelevant | 0 | 0 | The provided text is software metadata and does not contain any pharmacokinetic data for vedolizumab. |
+| popPK | Vavilov_2026_PAGE | irrelevant | 1 | 0 | The study is a pharmacodynamic/efficacy QSP model that uses a previously published PK model (reference 6) without reporting original quantitative disposition parameters (CL, V, etc.) in the provided text. |
+| popPK | Widigson_2026_PAGE | irrelevant | 2 | 0 | The paper describes a dosing framework and references existing PK models (Rosario et al.) but does not present original quantitative PK parameter values (CL, V, etc.) for vedolizumab in the evidence provided. |
 | popPK | unknown_2015 | irrelevant | 2 | 0 | This is a corrigendum for a relevant paper but contains no quantitative PK parameter values (CL, V, etc.) to extract. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvedolizumab%5D&body=Drug%3A%20vedolizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_vedolizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 01:05 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvedolizumab%5D&amp;body=Drug%3A%20vedolizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vedolizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:27 UTC</sub>

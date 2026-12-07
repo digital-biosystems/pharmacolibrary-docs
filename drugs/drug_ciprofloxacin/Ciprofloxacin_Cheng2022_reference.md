@@ -46,7 +46,7 @@ Cheng V, Abdul-Aziz MH, Burrows F, Buscher H, Corley A, Diehl A et al. Populatio
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.778). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.583). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Cheng V, Abdul-Aziz MH, Burrows F, Buscher H, Corley A, Diehl A et al. Populatio
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — ciprofloxacin: CL 11.1 L/h, V1 77.3 L, V2 90.7 L, Q 38.8 L/h, kabs 2.25 1/h, tlag 0.33 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0-24/mic ≥: this record has none, the second reading 125; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of auc0-24/mic ≥ 125: this record has none, the second reading 125; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -102,14 +102,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.778 (7/9 fields) | 2 |
+| `gpt-oss-120b` | partly confirmed | 0.583 (7/12 fields) | 5 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[auc0-24/mic ≥]` |  | 125 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[crcl]` |  | 30 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[auc0-24/mic ≥ 125]` |  | 125 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dose]` |  | 400 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q]` | 38.8 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
 
 </details>
 
@@ -140,15 +143,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=ciprofloxacin) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=ciprofloxacin) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 6 scholar param(s) emitted or defaulted | 6 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | pass |  | verdict partial; agreement 0.583 (7 of 12 compared fields agree, 5 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.583 | a second reader did not contradict the extraction |
 
 <details class="legend">
 <summary>Validation definitions</summary>

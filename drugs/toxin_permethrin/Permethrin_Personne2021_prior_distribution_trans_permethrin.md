@@ -1,0 +1,174 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Permethrin&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/&quot;},{&quot;label&quot;:&quot;Personne_2021 \u00b7 prior_distribution_trans_permethrin&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Permethrin_Personne2021_gd15_aucest&quot;,&quot;label&quot;:&quot;Personne_2021_gd15_aucest&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd15_aucest.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_gd1_aucobs&quot;,&quot;label&quot;:&quot;Personne_2021_gd1_aucobs&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_gd1_aucobs.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Permethrin_Personne2021_reference&quot;,&quot;label&quot;:&quot;Personne_2021_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_permethrin/Permethrin_Personne2021_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
+
+<div class="pk-tab-mark" data-tab="Information"></div>
+
+# Permethrin — `Permethrin_Personne2021_prior_distribution_trans_permethrin`
+
+> ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+
+> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+
+<div class="pk-model-meta" hidden drug="Permethrin" model-id="Permethrin_Personne2021_prior_distribution_trans_permethrin" status="rejected" stale="false" population="Pregnant Sprague-Dawley rats" measured-compound="cis-" parameterization="mechanistic" topology="1C"></div>
+
+## Citation
+Personne S, Brochot C, Marcelo P, Corona A, Desmots S, Robidel F et al. Evaluation of Placental Transfer and Tissue Distribution of cis- and Trans-Permethrin in Pregnant Rats and Fetuses Using a Physiological-Based Pharmacokinetic Model. Frontiers in pediatrics 9:730383 (2021).
+  ·  DOI: [10.3389/fped.2021.730383](https://doi.org/10.3389/fped.2021.730383)
+
+## Population and dosing
+
+**Population:** Pregnant Sprague-Dawley rats · condition experimental exposure · age group adult.
+
+**Dosing:** 3500 mg, oral, multiple, every 24 h.
+
+**Dosed compound ≠ measured compound:** dosed Permethrin, measured cis-.
+
+> **Species: rat.** This record comes from an animal study (rat), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
+
+## Model
+
+**Structure:** 1-compartment; no model was built for this record.  
+**Parameterization:** mechanistic.  
+**Parameters:** 2 extracted.  
+**Availability:** No model was generated from this record.
+
+## Parameters
+> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
+<div class="pk-prov-rows" hidden data-keys="fe_cis clr_cis"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| Fecal excretion (KFec) | fe | 0.85 | KFec |
+| Liver metabolism (CLLiv) | CLR | 24.30 | mL/min |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_permethrin/Permethrin_Personne2021_prior_distribution_trans_permethrin/Permethrin_Personne2021_prior_distribution_trans_permethrin_provenance.json" list="off"></dbs-provenance></details>
+
+<details class="pk-evidence"><summary>Evidence &amp; review</summary>
+
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.188). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+### Reviewer guidance
+
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has cis-, the second reading Permethrin; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
+
+_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Fecal excretion (KFec) | `Q44` · fe | 0.85 | KFec |  |  | kfec | llm_confirmed (0.6) | T2:row36:col2 |
+| Liver metabolism (CLLiv) | `Q26` · CLR | 24.30 | mL/min | 4.05e-07 | m3/s | L/h | llm (0.6) | T2:row41:col2 |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+## Departures & gaps
+
+**Interpretation flags:**
+- dropped unlinked row (NIL): 'Fat: blood (PCFat)' — extend the ontology if this is a real PK parameter (source ['T2:row7:col2'])
+- dropped unlinked row (NIL): 'Mammary gland: blood (PCMam)' — extend the ontology if this is a real PK parameter (source ['T2:row9:col2'])
+- dropped unlinked row (NIL): 'Stomach–intestine transfer (Ksi)' — extend the ontology if this is a real PK parameter (source ['T2:row33:col2'])
+- unit_dimension_unknown: 'KFec' (fe)
+- unit_dimension_unknown: 'CLLiv' (CLR)
+- dropped value-less row: 'Table 2. Distribution of the chemical specific parameters of the model for permethrin isomers in pregnant rats and fetuses.'
+- implicit units: 'Liver metabolism (CLLiv)' → mL/min (from the popPK convention: 'The parameter is a liver clearance (CLLiv). In rat physiologically based pharmacokinetic (PBPK) models, clearances are t')
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=cis-
+- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- toxin: 2 screen link(s) set aside — no transfer parameter and no metabolite row; one substance's kinetics
+- structure disagreement: deterministic 1C vs LLM 2C — review compartment count
+- status held at "Needs review" — not promoted
+- population split: 'prior distribution / trans-permethrin' subgroup of Personne_2021 (paper reports 10 populations: gd1 / aucest, gd1 / aucobs, gd15 / aucest, gd15 / aucobs, gd20 / aucest, gd20 / aucobs, posterior distribution / cis-permethrin, posterior distribution / trans-permethrin, prior distribution / cis-permethrin, prior distribution / trans-permethrin)
+- molar mass: none found for 'cis-' — its concentrations stay mass-only
+- review gap-fill skipped: this record measures 'cis-', not permethrin — the review values are the parent's
+
+**Extraction notes:**
+- table T2: missing_label
+- table T2: unbound_uncertainty
+- table T2: unparsed_numeric_cell
+- table Personne_2021_table_4: units_need_context
+- transposed table Personne_2021_table_4: logical view retains original source coordinates
+- companion parameter table 4 transcribed (48 record(s))
+- table Personne_2021_table_5: units_need_context
+- companion parameter table 5 transcribed (39 record(s))
+- table Personne_2021_table_6: units_need_context
+- table Personne_2021_table_6: unparsed_numeric_cell
+- companion parameter table 6 transcribed (20 record(s))
+- LLM selected parameter table(s) 3, 4, 5, 6
+
+## Validation
+
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+
+| second reader | verdict | agreement | disagreements |
+|---|---|---|---|
+| `gpt-oss-120b` | not confirmed | 0.188 (3/16 fields) | 13 |
+
+<details><summary>13 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[brain]` |  | 0.03 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cis-permethrin / gd1 / t1/2]` |  | 6.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cis-permethrin / gd1 / tmax]` |  | 24 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[dam to fetus]` |  | 1.91 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fecal excretion].parameter_id` | Q44 | Q50 | mismatch |
+| `gpt-oss-120b` | `parameters[fecal excretion].value` | 0.85 | 0.09 | mismatch |
+| `gpt-oss-120b` | `parameters[liver metabolism].parameter_id` | Q26 | Q25 | mismatch |
+| `gpt-oss-120b` | `parameters[liver metabolism].value` | 24.30 | 19.4 | mismatch |
+| `gpt-oss-120b` | `parameters[liver: blood]` |  | 2.33 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[liver]` |  | 0.95 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[rest of the body]` |  | 0.05 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[stomach-intestine transfer]` |  | 0.058 | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | cis- | Permethrin | mismatch |
+
+</details>
+
+<details class="legend">
+<summary>Cross-check definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
+</details>
+
+
+**Scholar closed-form checks:**
+
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 2 |  |
+| C0b_disposition_core | fail |  |  |  |
+| C5_dimension_Q26 | pass | [length] ** 3 / [time] |  | ['T2:row41:col2'] |
+| C8_topology | pass |  |  |  |
+
+<details class="legend">
+<summary>Validation definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+
+</details>
+
+<div class="pk-tab-mark" data-tab="Models"></div>
+
+## Models
+
+<p>Downloads unavailable: the record is <b>rejected</b>. Previously generated model archives are removed.</p>
+
+<div class="pk-tab-mark" data-tab="Simulation"></div>
+
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+
+<div class="pk-tab-end"></div>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpermethrin%5D%20Permethrin_Personne2021_prior_distribution_trans_permethrin&amp;body=Drug%3A%20permethrin%0ARecord%3A%20Permethrin_Personne2021_prior_distribution_trans_permethrin%0APaper%3A%20Personne_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_permethrin%2FPermethrin_Personne2021_prior_distribution_trans_permethrin%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-06 17:20 UTC</sub>

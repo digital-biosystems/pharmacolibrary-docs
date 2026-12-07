@@ -59,7 +59,7 @@ Triazolam is a benzodiazepine derivative used primarily to treat severe insomnia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:36 | 0:07 | 4/1/0 | 9/0/0 | 0/0/0 | 4,129/164 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
+| 2026-12-07 03:26 | 0:03 | 4/1/0 | 9/0/0 | 0/0/0 | 3,183/145 | einfracz / qwen3.8-27b | 21 | 1/20 | 20/1 | 0 |
 
 ## Coverage
 
@@ -151,6 +151,8 @@ Triazolam is a benzodiazepine derivative used primarily to treat severe insomnia
 | PGx | Karl_1997 | not_relevant | 0 | 0 | The study examines the pharmacokinetics of triazolam in children but does not investigate the influence of gene variants or genotypes on PK parameters. |
 | popPK | Kenworthy_1999 | irrelevant | 0 | 0 | This is an in vitro mechanistic study of CYP3A4 inhibition using triazolam as a probe substrate, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Kenworthy_1999 | not_relevant | 0 | 0 | The paper focuses on in vitro CYP3A4 drug-drug interactions using probe substrates and does not investigate genetic variants or pharmacogenomic effects on triazolam PK/PD. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Triazolam is used solely as a probe substrate for CYP3A4 in a network modeling context, and no quantitative PK parameter values are provided in the evidence. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper discusses the development of PBPK models for triazolam as a probe substrate to predict drug-drug interactions, but does not report any pharmacogenomic effects (gene variants/genotypes) on its PK/PD parameters. |
 | popPK | Kim_2008 | irrelevant | 2 | 0 | The paper focuses on the induction of CYP3A11 by rifampicin in humanized mice, and triazolam is used only as a probe substrate to measure enzyme activity/exposure, with no specific PK parameter values (CL, V, etc.) for triazolam provided in the evidence. |
 | PGx | Kim_2008 | not_relevant | 0 | 0 | The study investigates enzyme induction (drug-drug interaction) using a xenograft model, not the effect of a specific human gene variant/genotype on triazolam PK. |
 | popPK | Kobayashi_1998 | irrelevant | 0 | 0 | Triazolam is used only as a diagnostic probe substrate for CYP3A4 in an in vitro study, and no pharmacokinetic parameters for triazolam are reported. |

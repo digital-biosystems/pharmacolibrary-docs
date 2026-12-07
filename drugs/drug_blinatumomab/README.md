@@ -56,7 +56,7 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:14 | 0:03 | 2/2/0 | 4/0/0 | 0/0/0 | 4,029/158 | einfracz / qwen3.8-27b | 5 | 1/4 | 4/1 | 0 |
+| 2026-12-07 01:57 | 0:02 | 2/2/0 | 4/0/0 | 0/0/0 | 3,234/307 | einfracz / qwen3.8-27b | 5 | 1/4 | 4/1 | 0 |
 
 ## Coverage
 
@@ -69,6 +69,7 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Debir_2026_PAGE | irrelevant | 3 | 0 | The paper describes a mechanistic QSP/PBPK model focused on cytokine dynamics and B-cell depletion, referencing literature PK parameters rather than reporting original quantitative PK parameter values (CL, V, Q) in the text. |
 | popPK | Flowers_2023 | irrelevant | 2 | 0 | The paper describes an in vitro mathematical model for trimer formation and dose prediction, not a study reporting quantitative pharmacokinetic disposition parameters (CL, V, half-life) for blinatumomab. |
 | PGx | Flowers_2023 | not_relevant | 0 | 0 | The paper discusses mathematical modeling of T-cell engager mechanisms and dose prediction but does not report any gene variants or pharmacogenomic effects on PK/PD parameters. |
 | popPK | Jiang_2020 | relevant | 8 | 2 | The paper describes a PBPK/PD model for blinatumomab PK in humans, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract evidence. |
@@ -76,6 +77,7 @@ Blinatumomab is a bi-specific T-cell engager antibody used to treat relapsed or 
 | popPK | Kuchimanchi_2019 | relevant | 4 | 4 | The study is an exposure-response analysis (not a primary PK modeling study) but cites specific mean PK parameters (CL 3.11 L/h, V 4.35 L, t1/2 2.10 h) in the introduction. |
 | PGx | Kuchimanchi_2019 | not_relevant | 0 | 0 | The paper performs a general population exposure-response analysis for blinatumomab, correlating steady-state concentrations with efficacy and safety, but does not investigate the impact of any gene variants or genotypes on these parameters. |
 | popPK | Roskopf_2014 | irrelevant | 0 | 0 | Blinatumomab is only a comparator; the half-life mentioned is background information about triplebodies, not blinatumomab PK. |
+| popPK | Schiavone_2026_PAGE | irrelevant | 2 | 0 | This is a model development/verification study for a PBPK framework that uses blinatumomab in chimpanzees as one of three validation case studies; while it claims to capture plasma PK, no specific quantitative PK parameter values (CL, V, t1/2, etc.) for blinatumomab are reported in the provided evidence. |
 | popPK | Zhu_2016 | relevant | 10 | 0 | The paper describes a population PK model for blinatumomab, but the specific numeric parameter estimates are stated to be in Table 1, which is not included in the provided evidence. |
 | PGx | Zhu_2016 | not_relevant | 0 | 0 | The paper analyzes population PK parameters (CL, V) and demographic/clinical covariates (e.g., CrCL, age) but does not investigate gene variants or genotypes. |
 | popPK | Zhu_2018 | irrelevant | 3 | 1 | The study assesses pharmacokinetics noncompartmentally and focuses on exposure-response relationships (Css) rather than reporting quantitative disposition parameters like clearance or volume of distribution. |

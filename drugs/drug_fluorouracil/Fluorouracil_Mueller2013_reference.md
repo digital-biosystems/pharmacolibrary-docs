@@ -43,7 +43,7 @@ Mueller F, Büchel B, Köberle D, Schürch S, Pfister B, Krähenbühl S et al. G
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Mueller F, Büchel B, Köberle D, Schürch S, Pfister B, Krähenbühl S et al. G
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — fluorouracil: CL 12.7, V 4.3, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has 5-fluorouracil → 5-fluorodihydrouracil (metabolism), the second reading none; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl 5fu].value`: this record has 12.7, the second reading 12.5; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -102,18 +102,24 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.714 (5/7 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.333 (4/12 fields) | 8 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['5-fluorouracil', '5-fluorodihydrouracil', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[ka, absorption rate constant]` | 0.757 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl 5fu].value` | 12.7 | 12.5 | mismatch |
+| `gpt-oss-120b` | `parameters[cl 5fuh2]` |  | 126 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[rv 5fu]` |  | 25.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[rv 5fuh2 %]` |  | 33.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v 5fu].parameter_id` | Q61 | Q63 | mismatch |
+| `gpt-oss-120b` | `parameters[v 5fu].value` | 4.3 | 54.9 | mismatch |
+| `gpt-oss-120b` | `parameters[v5 fuh2]` |  | 120 | only_one_extracted |
 
 </details>
 

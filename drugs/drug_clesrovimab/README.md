@@ -31,7 +31,7 @@ Clesrovimab is an antiviral monoclonal antibody used to treat respiratory syncyt
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:15 | 0:55 | 0/1/0 | 0/0/0 | 0/0/0 | 45,189/2,697 | ollama / glm-5.3-flash | 2 | 0/1 | 2/0 | 0 |
+| 2026-12-06 23:49 | 0:00 | 0/1/0 | 0/0/0 | 0/0/0 | 1,575/97 | einfracz / qwen3.8-27b | 2 | 0/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -39,6 +39,22 @@ Clesrovimab is an antiviral monoclonal antibody used to treat respiratory syncyt
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Hellmann_2026_PAGE.pdf` | Farina Hellmann et al., Population Pharmacokinetics of Clesrovi…, PAGE (2026) | popPK | 10 |  |  | The text reports the half-life (44.0 days) and identifies the model structure (2-compartment, IM absorption), but specific numeric values for Clearance, Volumes, and Q are described qualitatively (e.g., "low IIV", "estimated") without being explicitly listed in the provided evidence. |
+
+<sub>queue written 2026-12-06 23:49 UTC</sub>
+
+## Screened and excluded
+
+| domain | paper | verdict | relevance | extractability | reason |
+|---|---|---|---|---|---|
+| popPK | Hellmann_2026_PAGE | relevant | 10 | 2 | The text reports the half-life (44.0 days) and identifies the model structure (2-compartment, IM absorption), but specific numeric values for Clearance, Volumes, and Q are described qualitatively (e.g., "low IIV", "estimated") without being explicitly listed in the provided evidence. |
 
 
 </details>

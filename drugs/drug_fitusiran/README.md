@@ -41,7 +41,7 @@ Fitusiran is a synthetic double-stranded siRNA that inhibits the liver productio
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 19:45 | 20:20 | 0/4/0 | 2/0/0 | 0/0/0 | 374,208/57,898 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:22 | 0:01 | 0/4/0 | 2/0/0 | 0/0/0 | 5,025/102 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -56,9 +56,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ayyar_2021.pdf` | Ayyar VS et al., Minimal Physiologically Based Pharmacok…, The Journal of pharmacology… (2021) | popPK | 8 | [10.1124/jpet.121.000805](https://doi.org/10.1124/jpet.121.000805) | [34413198](https://pubmed.ncbi.nlm.nih.gov/34413198) | The paper describes a PBPK model for fitusiran and mentions allometric scaling exponents, but specific quantitative PK parameters (CL, V, etc.) are not explicitly listed in the provided text. |
+| `Mohan_2025_PAGE.pdf` | Mohan Aparna et al., A Quantitative Systems Pharmacology mod…, PAGE (2025) | popPK | 8 |  |  | The paper describes a QSP model for fitusiran PK/PD, but the evidence contains no specific numeric parameter values (CL, V, etc.), only qualitative descriptions of model performance. |
 
-<sub>queue written 2026-10-05 19:26 UTC</sub>
+<sub>queue written 2026-12-07 02:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +74,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Lillicrap_2020 | irrelevant | 0 | 0 | The paper is a review of hemophilia management focusing on emicizumab and FVIII, and does not contain pharmacokinetic data for fitusiran. |
 | popPK | Mancuso_2022 | irrelevant | 0 | 0 | The paper is a clinical management review discussing surgical protocols and does not report any quantitative pharmacokinetic parameters for fitusiran. |
 | popPK | Mancuso_2024 | irrelevant | 0 | 0 | The paper is a narrative review discussing clinical outcomes and safety of non-factor therapies, containing no quantitative pharmacokinetic parameters for fitusiran. |
+| popPK | Mohan_2025_PAGE | relevant | 8 | 1 | The paper describes a QSP model for fitusiran PK/PD, but the evidence contains no specific numeric parameter values (CL, V, etc.), only qualitative descriptions of model performance. |
 | PGx | Niazi_2026 | not_relevant | 0 | 0 | The paper is a general review of therapeutic alternatives and mentions fitusiran's clinical efficacy (bleeding reduction) but does not report any pharmacogenomic effects on its PK or PD parameters. |
 | popPK | Okaygoun_2021 | irrelevant | 2 | 1 | The paper is a review that mentions fitusiran's half-life (2.6–5.3 h) but does not report a compartmental or population-PK model with quantitative parameters like clearance or volume. |
 | popPK | Pelland-Marcotte_2019 | irrelevant | 0 | 0 | The paper is a general review of hemophilia treatment landscapes and does not report any quantitative pharmacokinetic parameters for fitusiran. |
@@ -89,5 +90,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfitusiran%5D&body=Drug%3A%20fitusiran%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_fitusiran/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfitusiran%5D&amp;body=Drug%3A%20fitusiran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fitusiran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 19:26 UTC</sub>

@@ -43,7 +43,7 @@ Mosunetuzumab is a monoclonal antibody used to treat follicular lymphoma. The dr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:19 | 9:44 | 3/1/0 | 4/0/0 | 0/0/0 | 171,023/24,435 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 02:56 | 0:00 | 3/1/0 | 4/0/0 | 0/0/0 | 2,015/88 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -58,6 +58,9 @@ Mosunetuzumab is a monoclonal antibody used to treat follicular lymphoma. The dr
 |---|---|---|---|---|---|
 | popPK | Jamois_2025 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for tocilizumab (the CRS management agent), not for mosunetuzumab (the subject drug). |
 | popPK | Li_2025_2 | relevant | 8 | 2 | The paper describes a population PK model for mosunetuzumab and reports a terminal half-life, but the specific numeric values for clearance, volume, and other parameters are explicitly stated to be in Tables S3 and S5, which are not included in the evidence. |
+| popPK | Mohan_2026_PAGE | irrelevant | 4 | 0 | The paper describes a QSP model for MABEL estimation calibrated with preclinical data, but no specific quantitative PK parameter values (CL, V, etc.) for mosunetuzumab are reported in the text. |
+| popPK | Penney_2025_PAGE | irrelevant | 2 | 0 | The paper presents a general modeling framework for T-Cell Engagers and mentions mosunetuzumab only as an example of poor prediction, without providing specific quantitative PK parameters (CL, V, t1/2) for mosunetuzumab. |
+| popPK | VanBrantegem_2026_PAGE | irrelevant | 1 | 0 | The paper is a Global Sensitivity Analysis of a PK/PD model and does not report specific numeric disposition parameter values (CL, V, ka) for mosunetuzumab; the underlying PK data is from a Phase 1 trial cited as a source but not presented in this abstract. |
 
 
 </details>

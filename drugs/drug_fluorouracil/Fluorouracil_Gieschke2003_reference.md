@@ -133,7 +133,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-deoxy-5-fluorouridine", 'metabolism'], ["5'-deoxy-5-fluorouridine", '5-fluorouracil', 'metabolism'], ['5-fluorouracil', 'alpha-fluorobeta-alanine', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[5¢-dfur auc]` |  | 0.662 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[5-fu auc]` |  | 0.025 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[5¢-dfur c max]` |  | 0.127 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl1]` |  | 24 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl1]` | 24 |  | only_one_extracted |

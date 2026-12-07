@@ -38,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:07 | 0:31 | 0/0/0 | 3/0/0 | 0/0/0 | 23,764/2,496 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 03:00 | 0:00 | 0/0/0 | 3/0/0 | 0/0/0 | 1,978/78 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -53,11 +53,12 @@ _not available_
 |---|---|---|---|---|---|
 | popPK | Biendl_2022 | irrelevant | 0 | 0 | The paper reports antischistosomal efficacy in a mouse model, not pharmacokinetic parameters for ozanimod. |
 | popPK | Briggs_2021 | irrelevant | 2 | 2 | The paper reports a concentration-QTc (pharmacodynamic) safety model rather than a population PK model, and while qualitative PK metrics like half-life are mentioned, no quantitative disposition parameters (CL, V, Q) are provided in the text. |
+| popPK | Tillil_2025_PAGE_2 | irrelevant | 0 | 0 | The paper is a systematic review/comparator analysis of multiple drugs, and ozanimod is only mentioned as a data point (5.6% CL/F difference) rather than being the subject of a dedicated PK parameterization. |
 | popPK | Ye_2026 | irrelevant | 1 | 0 | The study focuses on the synthesis and evaluation of a new S1PR1 agonist (TYY-31), with ozanimod used only as an efficacy comparator in a mouse disease model, reporting no PK parameters for ozanimod. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bozanimod%5D&body=Drug%3A%20ozanimod%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ozanimod/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bozanimod%5D&amp;body=Drug%3A%20ozanimod%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ozanimod%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

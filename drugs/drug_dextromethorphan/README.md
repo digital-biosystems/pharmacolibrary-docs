@@ -93,7 +93,7 @@ Dextromethorphan is a morphinan antitussive used to treat cough. It is given ora
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:01 | 0:06 | 2/2/0 | 12/4/0 | 0/0/4 | 3,385/175 | einfracz / qwen3.8-27b | 17 | 5/10 | 16/1 | 0 |
+| 2026-12-06 23:55 | 0:03 | 2/2/0 | 12/4/0 | 0/0/4 | 3,290/167 | einfracz / qwen3.8-27b | 17 | 5/10 | 16/1 | 0 |
 
 ## Coverage
 
@@ -147,7 +147,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Wadelius_1997.pdf` | Wadelius M et al., Induction of CYP2D6 in pregnancy, Clinical pharmacology and t… (1997) | pgx | 5 | [10.1016/S0009-9236(97)90118-1](https://doi.org/10.1016/S0009-9236(97)90118-1) | [9357391](https://www.ncbi.nlm.nih.gov/pubmed/9357391) | metadata signals extractable PGX data (CYP2D6) |
 | `Zhao_2024.pdf` | Zhao Y et al., Effect of isotretinoin on CYP2D6 and CY…, British journal of clinical… (2024) | pgx | 5 | [10.1111/bcp.15938](https://doi.org/10.1111/bcp.15938) | [37864393](https://www.ncbi.nlm.nih.gov/pubmed/37864393) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-11-23 20:01 UTC</sub>
+<sub>queue written 2026-12-06 23:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -211,6 +211,7 @@ _38 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Giron_1991 | irrelevant | 0 | 0 | The study investigates the clinical effect of dextromethorphan on exercise performance and dyspnea in COPD patients, but does not report any pharmacokinetic parameters such as clearance, volume, or half-life. |
 | PD | Giron_1991 | not_relevant | 1 | 0 | The study reports a lack of effect for a single fixed dose (60 mg) compared to placebo without measuring plasma concentrations or fitting a dose-response curve, providing no extractable PD parameters. |
 | PGx | Giron_1991 | not_relevant | 0 | 0 | The paper reports a clinical trial of dextromethorphan in COPD patients but does not investigate gene variants or pharmacogenomic effects on PK/PD parameters. |
+| popPK | Goh_2026_PAGE | irrelevant | 2 | 2 | The study reports a population PK model adapted from another source for dextromethorphan to simulate the impact of CYP2D6 variants, but does not report original quantitative disposition parameters (CL, V, ka) derived from direct dextromethorphan plasma data in this paper. |
 | popPK | Gundeti_2024 | irrelevant | 4 | 0 | The paper describes a PBPK modeling case study evaluating gender effects on bioequivalence, but no numeric PK parameter values are provided in the evidence. |
 | PGx | Gundeti_2024 | not_relevant | 0 | 0 | The paper investigates gender-based differences in dextromethorphan PK using PBPK modeling, but it does not report pharmacogenomic effects (gene variants/genotypes). |
 | popPK | Henthorn_1989 | irrelevant | 0 | 0 | Dextromethorphan is used only as a phenotyping probe (metabolic ratio) to study alfentanil clearance, not as the subject drug for PK parameter estimation. |

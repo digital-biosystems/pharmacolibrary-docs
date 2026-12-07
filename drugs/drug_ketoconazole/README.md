@@ -40,7 +40,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:57 | 34:25 | 0/0/0 | 5/0/0 | 0/0/0 | 943,341/15,675 | ollama / qwen3.8:27b-mtp-q8_0 | 48 | 5/38 | 46/2 | 0 |
+| 2026-12-07 02:36 | 0:03 | 0/0/0 | 5/0/0 | 0/0/0 | 3,183/134 | einfracz / qwen3.8-27b | 48 | 5/38 | 46/2 | 0 |
 
 ## Coverage
 
@@ -48,16 +48,6 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ma_2003.pdf` | Ma YM et al., Hepatotoxicity and toxicokinetics of ke…, Acta pharmacologica Sinica (2003) | popPK | 9 |  | [12904277](https://pubmed.ncbi.nlm.nih.gov/12904277) | The study reports toxicokinetic parameters (CL, AUC, Cmax) for ketoconazole in rabbits using a two-compartment model, but specific numeric values are not present in the provided text. |
-
-<sub>queue written 2026-10-07 13:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -131,6 +121,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kerbusch_2001 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of ifosfamide and its metabolites, using ketoconazole only as a CYP3A4 inhibitor/co-administered agent, not as the subject drug. |
 | PGx | Kerbusch_2001 | not_relevant | 0 | 0 | The study investigates drug-drug interactions (ketoconazole/rifampin) on ifosfamide pharmacokinetics, not the pharmacogenomics of ketoconazole itself. |
 | PGx | Kerbusch_2003 | not_relevant | 0 | 0 | The paper reports the pharmacokinetics of darifenacin, not ketoconazole; ketoconazole is only mentioned as a CYP3A4 inhibitor used to probe metabolism. |
+| popPK | Kilford_2025_PAGE | irrelevant | 1 | 0 | Ketoconazole is used only as a modulator in a drug-drug interaction network, and no quantitative disposition parameters for ketoconazole are provided in the evidence. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on the development of PBPK models for drug-drug interaction prediction; it does not report pharmacogenomic effects of genetic variants on ketoconazole PK or PD. |
 | popPK | Kim_1995 | irrelevant | 0 | 0 | The study focuses on the gene expression and induction of microsomal epoxide hydrolase by ketoconazole, not on the pharmacokinetic disposition parameters (CL, V, ka) of the drug itself. |
 | popPK | Kotegawa_2002 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of midazolam (the subject drug) and ketoconazole acts as a perpetrator/inhibitor, with no quantitative PK parameters reported for ketoconazole itself. |
 | popPK | Kourentas_2016 | irrelevant | 1 | 0 | The study is an in vitro methodology development for gastrointestinal transfer using ketoconazole as a model drug, not a pharmacokinetic study reporting systemic disposition parameters (CL, V, ka) for the drug. |
@@ -193,6 +185,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Tian_2018 | not_relevant | 0 | 0 | The paper discusses nilotinib pharmacokinetics and mentions ketoconazole only as a CYP3A4 inhibitor affecting nilotinib exposure, not as the primary drug of interest for a pharmacogenomic study. |
 | popPK | Tingle_1990 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of dapsone metabolism where ketoconazole is used only as a CYP inhibitor/comparator, with no PK parameters reported for ketoconazole. |
 | PGx | Tjia_1996 | not_relevant | 0 | 0 | The paper studies theophylline metabolism and does not report pharmacogenomic effects on ketoconazole PK/PD parameters. |
+| popPK | Toulitsis_2025_PAGE | irrelevant | 4 | 4 | The study analyzes absorption characteristics (ka, input rates) for ketoconazole using a top-down PBFTPK model, but lacks standard disposition parameters (CL, V, t1/2) required for population-PK extraction. |
 | PGx | Towles_2016 | not_relevant | 0 | 0 | The paper investigates the metabolic bioactivation of lapatinib by CYP3A4/3A5, not the pharmacokinetics or pharmacodynamics of ketoconazole. |
 | PGx | Treuheit_2016 | not_relevant | 0 | 0 | The paper investigates the structural dynamics and stability of CYP3A4 in lipid nanodiscs using biophysical methods, not the effect of genetic variants on ketoconazole pharmacokinetics or pharmacodynamics. |
 | popPK | Tsume_2017 | irrelevant | 2 | 0 | The study focuses on in vitro dissolution and supersaturation mechanisms using a GIS system and mouse intestinal infusion, rather than reporting quantitative population pharmacokinetic parameters (CL, V, ka) for ketoconazole. |
@@ -229,5 +222,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bketoconazole%5D&body=Drug%3A%20ketoconazole%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_ketoconazole/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bketoconazole%5D&amp;body=Drug%3A%20ketoconazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ketoconazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

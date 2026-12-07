@@ -85,7 +85,7 @@ Levetiracetam is an antiepileptic medication used to treat epilepsy and various 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:06 | 2:42 | 6/4/0 | 2/0/0 | 0/0/4 | 235,658/22,207 | einfracz / qwen3.8-27b | 22 | 9/14 | 19/3 | 1 |
+| 2026-12-07 02:38 | 0:01 | 6/4/0 | 2/0/0 | 0/0/4 | 3,218/97 | einfracz / qwen3.8-27b | 22 | 9/14 | 19/3 | 1 |
 
 ## Coverage
 
@@ -96,22 +96,17 @@ Levetiracetam is an antiepileptic medication used to treat epilepsy and various 
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Karatza_2020.pdf` | Karatza E et al., Pharmacokinetic and pharmacodynamic mod…, Xenobiotica; the fate of fo… (2020) | popPK | 10 | [10.1080/00498254.2020.1746981](https://doi.org/10.1080/00498254.2020.1746981) | [32208795](https://pubmed.ncbi.nlm.nih.gov/32208795) | The evidence explicitly provides quantitative population PK parameters (V/F, ka, CL/F) and covariate effects for levetiracetam in adult humans. |
-| `Lima-Rogel_2018.pdf` | Lima-Rogel V et al., Population pharmacokinetics of levetira…, Journal of clinical pharmac… (2018) | popPK | 10 | [10.1111/jcpt.12658](https://doi.org/10.1111/jcpt.12658) | [29265480](https://pubmed.ncbi.nlm.nih.gov/29265480) | The paper reports a population PK model for levetiracetam in humans with specific quantitative parameter equations and variability values. |
-| `Pigeolet_2007.pdf` | Pigeolet E et al., Population pharmacokinetics of levetira…, Clinical pharmacokinetics (2007) | popPK | 10 | [10.2165/00003088-200746060-00004](https://doi.org/10.2165/00003088-200746060-00004) | [17518509](https://pubmed.ncbi.nlm.nih.gov/17518509) | The paper reports a population PK model for levetiracetam, but the abstract provides relative changes (percentages) rather than the specific central estimate values for clearance, volume, and absorption rate parameters. |
-| `Sharpe_2024.pdf` | Sharpe C et al., Pharmacokinetic and pharmacodynamic dat…, Archives of disease in chil… (2024) | popPK | 10 | [10.1136/archdischild-2022-324952](https://doi.org/10.1136/archdischild-2022-324952) | [38902005](https://pubmed.ncbi.nlm.nih.gov/38902005) | The paper reports a population PK model for levetiracetam in neonates with explicit numeric values for Clearance (0.0538 L/h) and Volume of Distribution (0.832 L) along with covariate relationships. |
-| `Zimmerman_2023.pdf` | Zimmerman KO et al., Pharmacokinetics and Proposed Dosing of…, The journal of pediatric ph… (2023) | popPK | 10 | [10.5863/1551-6776-28.8.693](https://doi.org/10.5863/1551-6776-28.8.693) | [38094673](https://pubmed.ncbi.nlm.nih.gov/38094673) | The paper reports a population PK model for levetiracetam in children with quantitative clearance values (4.77 and 3.71 L/h/70 kg) provided in the abstract, though specific model parameter estimates for volume and Q are not explicitly listed in the extracted text. |
 | `Falcão_2012.pdf` | Falcão A et al., Pharmacokinetics, drug interactions and…, CNS drugs (2012) | pd | 5 | [10.2165/11596290-000000000-00000](https://doi.org/10.2165/11596290-000000000-00000) | [22171585](https://www.ncbi.nlm.nih.gov/pubmed/22171585) | metadata signals extractable PD data (exposure-response) |
 | `Schoemaker_2016.pdf` | Schoemaker R et al., Brivaracetam Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | pd | 5 | [10.1002/jcph.761](https://doi.org/10.1002/jcph.761) | [27146213](https://www.ncbi.nlm.nih.gov/pubmed/27146213) | metadata signals extractable PD data (Exposure-Response) |
 | `Kakuda_2011.pdf` | Kakuda TN et al., Pharmacokinetic interactions between et…, Clinical pharmacokinetics (2011) | pgx | 7 | [10.2165/11534740-000000000-00000](https://doi.org/10.2165/11534740-000000000-00000) | [21142266](https://www.ncbi.nlm.nih.gov/pubmed/21142266) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Stöllberger_2016.pdf` | Stöllberger C et al., Interactions between non-vitamin K oral…, Epilepsy research (2016) | pgx | 7 | [10.1016/j.eplepsyres.2016.06.003](https://doi.org/10.1016/j.eplepsyres.2016.06.003) | [27450623](https://www.ncbi.nlm.nih.gov/pubmed/27450623) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Turnheim_2004.pdf` | Turnheim K, [Drug interactions with antiepileptic a…, Wiener klinische Wochenschr… (2004) | pgx | 7 | [10.1007/BF03040747](https://doi.org/10.1007/BF03040747) | [15038401](https://www.ncbi.nlm.nih.gov/pubmed/15038401) | metadata signals extractable PGX data (CYP2C19, PK/PD-context) |
 
-<sub>queue written 2026-10-07 07:04 UTC</sub>
+<sub>queue written 2026-12-07 02:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -138,6 +133,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Li_2021 | irrelevant | 0 | 0 | no_text gate: only 336 chars of text extracted (&lt; 400) |
 | PGx | Li_2025 | not_relevant | 0 | 0 | The paper focuses on high-dose methotrexate and its toxicities; levetiracetam is only mentioned as a co-medication associated with toxicity risk, not the subject of pharmacogenomic analysis. |
 | PGx | Lin_2019 | not_relevant | 0 | 0 | The study examines oxcarbazepine (and its active metabolite), not levetiracetam. |
+| popPK | Macente_2025_PAGE | irrelevant | 3 | 1 | The study focuses on lactation PBPK modeling for drug transfer into milk, and while levetiracetam is one of five drugs studied, no specific quantitative disposition parameters (CL, V, etc.) for levetiracetam are reported in the provided text, only general model validation statements and a scaling factor. |
 | PGx | Majid_2016 | not_relevant | 0 | 0 | The paper investigates the effect of perampanel on the pharmacokinetics of levetiracetam, not the effect of genetic variants on levetiracetam. |
 | popPK | Methaneethorn_2022 | irrelevant | 1 | 1 | This is a systematic review that summarizes findings from other studies but does not report original quantitative PK parameters (e.g., specific CL, V, or Q values) for levetiracetam in the provided text. |
 | PGx | Moog_2022 | not_relevant | 0 | 0 | The study tests the efficacy of levetiracetam in a zebrafish model but does not report any gene-specific (pharmacogenomic) effects on its pharmacokinetic or pharmacodynamic parameters. |
@@ -167,5 +163,5 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blevetiracetam%5D&body=Drug%3A%20levetiracetam%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_levetiracetam/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevetiracetam%5D&amp;body=Drug%3A%20levetiracetam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levetiracetam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 07:04 UTC</sub>

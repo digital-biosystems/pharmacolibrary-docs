@@ -55,7 +55,7 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.882). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.833). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,7 +69,7 @@ Papich MG. Ciprofloxacin pharmacokinetics and oral absorption of generic ciprofl
 
 Without a unit the value cannot be converted, so the model cannot use it. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — ciprofloxacin: A1 4.61 μg/mL, λ1 0.77 1/h, t1/2α 0.9 h, AUC 16.7 h•μg/mL, A2 0.82 μg/mL, kel 0.19 1/h, t1/2β 3.72 h, CL 588 mL/h/kg, … (+5).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[a].parameter_id`: this record has Q415, the second reading Q86; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[a].parameter_id`: this record has Q415, the second reading Q86; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -123,14 +123,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.882 (15/17 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.833 (15/18 fields) | 3 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[a].parameter_id` | Q415 | Q86 | mismatch |
 | `gpt-oss-120b` | `parameters[b]` | 0.82 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution]` | 117.2 |  | only_one_extracted |
 
 </details>
 

@@ -53,7 +53,7 @@ Erlotinib is a targeted inhibitor that blocks specific enzymes, indicated for pa
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:03 | 0:05 | 1/2/0 | 6/0/0 | 0/0/0 | 3,932/157 | einfracz / qwen3.8-27b | 9 | 1/8 | 9/0 | 0 |
+| 2026-12-07 02:20 | 0:02 | 1/2/0 | 6/0/0 | 0/0/0 | 5,317/163 | einfracz / qwen3.8-27b | 9 | 1/8 | 9/0 | 0 |
 
 ## Coverage
 
@@ -68,9 +68,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Thomas_2009.pdf` | Thomas F et al., Population pharmacokinetics of erlotini…, European journal of cancer… (2009) | popPK | 10 | [10.1016/j.ejca.2009.05.007](https://doi.org/10.1016/j.ejca.2009.05.007) | [19523815](https://pubmed.ncbi.nlm.nih.gov/19523815) | The study is a population PK analysis of erlotinib, but the specific numeric parameter values are not present in the provided abstract text. |
+| `Koh_2025_PAGE.pdf` | Kenneth Koh et al., Physiologically-based pharmacokinetic (…, PAGE (2025) | popPK | 8 |  |  | The paper constructs a PBPK model for erlotinib, which is a quantitative PK model, but the specific numeric parameter values (e.g., clearance, volume) are not explicitly listed in the text, only mentioned as being within 1.2-fold of observed clinical data. |
 
-<sub>queue written 2026-11-23 21:03 UTC</sub>
+<sub>queue written 2026-12-07 02:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +86,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Janssen_2022 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic modeling of ctDNA biomarkers, not the pharmacokinetic disposition parameters of erlotinib. |
 | PGx | Janssen_2022 | not_relevant | 0 | 0 | The paper reports on the longitudinal dynamics of circulating tumor DNA (ctDNA) as a biomarker for disease progression, not on the effect of pharmacogenomic variants on the pharmacokinetics or pharmacodynamics of erlotinib. |
 | popPK | Kim_2025 | relevant | 9 | 0 | This is a human erlotinib population-PK model, but no numeric parameter values are present in the evidence. |
+| popPK | Koh_2025_PAGE | relevant | 8 | 3 | The paper constructs a PBPK model for erlotinib, which is a quantitative PK model, but the specific numeric parameter values (e.g., clearance, volume) are not explicitly listed in the text, only mentioned as being within 1.2-fold of observed clinical data. |
+| PGx | Koh_2025_PAGE | not_relevant | 0 | 0 | The paper investigates the impact of disease state (elevated IL-6 levels in cancer) on the PK of erlotinib, which is a disease-drug interaction, not a pharmacogenomic effect based on genetic variants. |
 | popPK | Li_2013 | relevant | 5 | 0 | The paper reports preclinical PK/PD modeling for erlotinib in xenografts, which is relevant, but no quantitative parameter values (CL, V, etc.) are provided in the extracted evidence. |
 | PGx | Li_2013 | not_relevant | 0 | 0 | The paper investigates pharmacological interactions and dosing schedules in preclinical models without analyzing any genetic variants or pharmacogenomic factors. |
 | popPK | Li_2016 | irrelevant | 0 | 0 | The paper is a review of the pharmacokinetics and clinical uses of ketamine, not erlotinib, and contains no data for the subject drug. |

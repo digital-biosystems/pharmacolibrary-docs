@@ -92,7 +92,7 @@ Pemetrexed is an antineoplastic antimetabolite used to treat mesothelioma and no
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:17 | 5:59 | 4/2/0 | 1/0/0 | 3/0/13 | 310,551/50,079 | einfracz / qwen3.8-27b | 19 | 6/13 | 18/1 | 0 |
+| 2026-12-07 03:02 | 0:01 | 4/2/0 | 1/0/0 | 3/0/13 | 4,121/107 | einfracz / qwen3.8-27b | 19 | 6/13 | 18/1 | 0 |
 
 ## Coverage
 
@@ -103,19 +103,14 @@ Pemetrexed is an antineoplastic antimetabolite used to treat mesothelioma and no
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Latz_2006.pdf` | Latz JE et al., Population pharmacokinetic analysis of…, Cancer chemotherapy and pha… (2006) | popPK | 10 | [10.1007/s00280-005-0036-1](https://doi.org/10.1007/s00280-005-0036-1) | [16322991](https://pubmed.ncbi.nlm.nih.gov/16322991) | The paper is a population pharmacokinetic study of pemetrexed in humans with clear numeric values for clearance, volumes, and half-life provided in the abstract. |
-| `Ouellet_2000.pdf` | Ouellet D et al., Population pharmacokinetics of pemetrex…, Cancer chemotherapy and pha… (2000) | popPK | 10 | [10.1007/s002800000144](https://doi.org/10.1007/s002800000144) | [11021740](https://pubmed.ncbi.nlm.nih.gov/11021740) | The paper reports quantitative population PK parameters for pemetrexed in humans, including CL, Vc, Q, Vp, and half-lives with specific numeric values in the abstract. |
-| `Srinivasan_2019.pdf` | Srinivasan M et al., Population Pharmacokinetics of Pemetrex…, Journal of clinical pharmac… (2019) | popPK | 10 | [10.1002/jcph.1417](https://doi.org/10.1002/jcph.1417) | [30973978](https://pubmed.ncbi.nlm.nih.gov/30973978) | The paper reports a population pharmacokinetic model for pemetrexed with specific numeric values for clearance, volumes of distribution, and intercompartmental clearance clearly stated in the evidence. |
-| `Sun_2011.pdf` | Sun JM et al., Safety and pharmacokinetics of intrathe…, Cancer chemotherapy and pha… (2011) | popPK | 10 | [10.1007/s00280-010-1522-7](https://doi.org/10.1007/s00280-010-1522-7) | [21107572](https://pubmed.ncbi.nlm.nih.gov/21107572) | The study reports quantitative PK parameters (half-lives, Vss, AUC) for pemetrexed in rats, with values explicitly stated in the abstract. |
-| `Latz_2009.pdf` | Latz JE et al., Population pharmacokinetic/pharmacodyna…, Clinical cancer research :… (2009) | popPK | 9 | [10.1158/1078-0432.CCR-08-0791](https://doi.org/10.1158/1078-0432.CCR-08-0791) | [19118064](https://pubmed.ncbi.nlm.nih.gov/19118064) | The paper describes a population PK/PD model of pemetrexed but the specific numeric PK parameters (CL, V) are not listed in the provided abstract text. |
-| `Latz_2006_2.pdf` | Latz JE et al., A semimechanistic-physiologic populatio…, Cancer chemotherapy and pha… (2006) | popPK | 7 | [10.1007/s00280-005-0077-5](https://doi.org/10.1007/s00280-005-0077-5) | [16322990](https://pubmed.ncbi.nlm.nih.gov/16322990) | The paper presents a population PK/PD model for pemetrexed, but the specific quantitative PK parameter values (CL, V, etc.) are not explicitly listed in the provided text, appearing likely in tables or figures not included. |
+| `Nativel_2025_PAGE_2.pdf` | Arnaud Nativel et al., A Physiologically Based Pharmacokinetic…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for pemetrexed in humans and reports observed Cmax and AUC, but specific PK parameters (CL, V, Q) are not explicitly listed in the evidence. |
 | `Gupta_2016.pdf` | Gupta A et al., Population pharmacokinetics and exposur…, Cancer chemotherapy and pha… (2016) | pd | 5 | [10.1007/s00280-016-2984-z](https://doi.org/10.1007/s00280-016-2984-z) | [26898299](https://www.ncbi.nlm.nih.gov/pubmed/26898299) | metadata signals extractable PD data (exposure-response) |
 
-<sub>queue written 2026-10-07 17:11 UTC</sub>
+<sub>queue written 2026-12-07 03:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -128,6 +123,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Chen_2021 | not_relevant | 3 | 2 | The study investigates drug resistance via gene expression levels (ABCC5 overexpression/knockout), not a specific germline gene variant or genotype. |
 | PGx | Cioce_2024 | not_relevant | 0 | 0 | The paper investigates microenvironmental factors (fibroblasts/IL-6) affecting drug response, not genetic variants or pharmacogenomic mechanisms. |
 | PGx | Corrigan_2014 | not_relevant | 5 | 8 | The paper reports associations between genetic variants and clinical outcomes (toxicity, survival, disease progression), which are clinical pharmacodynamic endpoints, but it does not report direct effects on pharmacokinetic parameters (like AUC, clearance) or quantitative pharmacodynamic parameters (like receptor binding or enzyme activity levels). |
+| popPK | Duruisseaux_2025_PAGE | irrelevant | 0 | 0 | The paper focuses on disease modeling and efficacy prediction; while pemetrexed is mentioned as part of a PBPK model, no specific quantitative PK parameter values (CL, V, ka) for pemetrexed are reported in the evidence. |
 | PGx | Dy_2014 | not_relevant | 6 | 7 | The paper reports a pharmacodynamic effect (disease-free survival) of a SLC19A1 polymorphism on pemetrexed chemotherapy, but the association is not statistically significant (p = 0.0821) and lacks a fitted quantitative effect size. |
 | PGx | Franchina_2014 | not_relevant | 2 | 5 | The study links miRNA expression to clinical response (progressive disease) but does not measure pharmacokinetic parameters (e.g., AUC, Cmax) or specific pharmacodynamic PK/PD endpoints directly. |
 | popPK | Gangjee_2004 | irrelevant | 0 | 0 | The paper reports the synthesis and in vitro biological activity (EC50) of new antifolate analogues, not pharmacokinetic parameters for pemetrexed. |
@@ -150,6 +146,8 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Li_2017 | not_relevant | 2 | 0 | The paper reports clinical efficacy (PFS) differences based on EGFR genotype, but does not measure or report specific pharmacokinetic (e.g., AUC, Cmax) or pharmacodynamic (e.g., plasma concentration, biomarker inhibition levels) parameters of pemetrexed. |
 | PGx | Mitarai_2023 | not_relevant | 4 | 3 | The paper reports a pharmacodynamic safety outcome (renal function decline) rather than a direct PK parameter, and the association between FPGS SNPs and renal impairment was weak or non-significant in the overall population. |
 | PGx | Morotti_2012 | not_relevant | 0 | 0 | The paper is a clinical review of efficacy in ovarian cancer and does not report any pharmacogenomic data or gene-specific effects on PK/PD parameters. |
+| popPK | Nativel_2025_PAGE | irrelevant | 0 | 0 | The study models cisplatin pharmacokinetics; pemetrexed is only mentioned as a co-administered comparator/chemotherapy partner and no PK parameters for pemetrexed are reported. |
+| popPK | Nativel_2025_PAGE_2 | relevant | 8 | 2 | The paper describes a PBPK model for pemetrexed in humans and reports observed Cmax and AUC, but specific PK parameters (CL, V, Q) are not explicitly listed in the evidence. |
 | PGx | Powrózek_2014 | not_relevant | 2 | 1 | The study reports a gene variant (TS 1494del6) affecting clinical outcome (PFS), but the paper does not report changes in pharmacokinetic parameters (AUC, Cmax) or direct pharmacodynamic biomarkers (enzyme activity) as the endpoint. |
 | PGx | Qin_2017 | not_relevant | 1 | 0 | The paper investigates cellular resistance mechanisms (CARP expression) in cell lines, not the effect of human genetic variants on pemetrexed pharmacokinetics or pharmacodynamics. |
 | PGx | Ricciuti_2020 | not_relevant | 2 | 10 | The paper reports clinical outcomes (PFS, OS, ORR) based on KRAS mutation status, which is a pharmacodynamic/clinical endpoint, not a direct pharmacokinetic (PK) or primary pharmacodynamic (PD) parameter (like AUC or Cmax) of pemetrexed. |
@@ -168,5 +166,5 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpemetrexed%5D&body=Drug%3A%20pemetrexed%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pemetrexed/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpemetrexed%5D&amp;body=Drug%3A%20pemetrexed%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pemetrexed%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 17:14 UTC</sub>

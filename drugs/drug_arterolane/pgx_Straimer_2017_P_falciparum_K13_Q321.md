@@ -1,7 +1,7 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;P01B&quot;,&quot;href&quot;:&quot;atc/P01B.md&quot;},{&quot;label&quot;:&quot;Arterolane&quot;,&quot;href&quot;:&quot;drugs/drug_arterolane/&quot;},{&quot;label&quot;:&quot;Straimer_2017 \u00b7 PGx P. falciparum K13&quot;}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
-# P. falciparum K13 — PGx  <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--neutral" title="glm-5.3-flash, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">other organism</span>
+# P. falciparum K13 — PGx  <span class="pk-badge pk-badge--neutral" title="Gene–drug association without a quantitative parameter effect.">qualitative</span> <span class="pk-badge pk-badge--neutral" title="kimi-k3.1-pro, glm-5.3-flash, gpt-oss-120b re-read this paper but extracted nothing for this record — no evidence for or against it. Primary extraction retained.">cross-check: no answer</span> <span class="pk-badge pk-badge--species" title="Data from bacteria, fungi or plants, not measured in people (from an LLM reading of the title and abstract by glm-5.3-flash, p(non-human) 1.00).">other organism</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -37,6 +37,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | no answer | – | – (extracted nothing for this PGx record) |
 | `glm-5.3-flash` | no answer | – | – (extracted nothing for this PGx record) |
 | `gpt-oss-120b` | no answer | – | – (extracted nothing for this PGx record) |
 
@@ -71,5 +72,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Barterolane%5D%20pgx_Straimer_2017_P_falciparum_K13_Q321&body=Drug%3A%20arterolane%0ARecord%3A%20pgx_Straimer_2017_P_falciparum_K13_Q321%0APaper%3A%20Straimer_2017%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_arterolane/pgx_Straimer_2017_P_falciparum_K13_Q321%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Barterolane%5D%20pgx_Straimer_2017_P_falciparum_K13_Q321&amp;body=Drug%3A%20arterolane%0ARecord%3A%20pgx_Straimer_2017_P_falciparum_K13_Q321%0APaper%3A%20Straimer_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_arterolane%2Fpgx_Straimer_2017_P_falciparum_K13_Q321%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Arterolane](drugs/drug_arterolane/)</sub>

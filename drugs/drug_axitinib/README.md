@@ -57,7 +57,7 @@ Axitinib is a small molecule tyrosine kinase inhibitor that treats renal cell ca
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
-<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated (param-derived)</span></td><td>A model built from values the paper reported (a non-compartmental analysis, a review's typical values), not one it fitted: it runs and no check contradicts it, but it is not the paper's model. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
 <p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
 </details>
 
@@ -67,7 +67,7 @@ Axitinib is a small molecule tyrosine kinase inhibitor that treats renal cell ca
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:08 | 0:54 | 6/0/0 | 4/0/0 | 0/0/0 | 12,518/4,047 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
+| 2026-12-06 23:36 | 0:01 | 6/0/0 | 4/0/0 | 0/0/0 | 4,868/96 | einfracz / qwen3.8-27b | 6 | 2/4 | 6/0 | 0 |
 
 ## Coverage
 
@@ -75,16 +75,6 @@ Axitinib is a small molecule tyrosine kinase inhibitor that treats renal cell ca
 - **screened:** 5  ·  **relevant:** 5
 - **records:** 6  ·  extracted 2  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Tortorici_2014.pdf` | Tortorici MA et al., Pharmacokinetics of single-agent axitin…, Cancer chemotherapy and pha… (2014) | popPK | 10 | [10.1007/s00280-014-2606-6](https://doi.org/10.1007/s00280-014-2606-6) | [25336084](https://pubmed.ncbi.nlm.nih.gov/25336084) | The study reports a population PK model for axitinib in humans with explicit numeric values for clearance, volume, absorption rate, and bioavailability. |
-
-<sub>queue written 2026-11-23 19:08 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +89,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Chen_2016 | not_relevant | 0 | 0 | The paper evaluates the impact of renal impairment (a clinical parameter) on axitinib PK, not pharmacogenomic variants. |
 | popPK | Cohen_2014 | relevant | 9 | 1 | Human population-PK analysis is reported, but numeric clearance/AUC parameter values are not shown and appear to be confined to figures or supplementary material. |
 | PGx | Garrett_2014 | not_relevant | 2 | 2 | The study evaluated UGT1A1*28 and CYP2C19 genotypes as covariates but found no significant effect on axitinib clearance; the final model did not retain any genetic covariates. |
+| popPK | Haas_2026_PAGE | irrelevant | 1 | 0 | The study focuses on pharmacodynamic modeling of adverse events (symptoms) rather than reporting specific numeric pharmacokinetic parameter values for axitinib. |
 | popPK | Locati_2014 | irrelevant | 7 | 0 | The study reports pharmacokinetic parameters in the abstract but does not provide specific numeric values (CL, V, etc.) in the evidence provided. |
 | PGx | Locati_2014 | not_relevant | 0 | 0 | The paper reports a phase 2 clinical trial of axitinib in thyroid cancer without any analysis of genetic variants or pharmacogenomic effects on PK/PD parameters. |
 | PGx | Ma_2019 | not_relevant | 0 | 0 | The paper studies the interaction of axitinib and dopamine in a xenograft model but does not report any genetic or pharmacogenomic effects. |

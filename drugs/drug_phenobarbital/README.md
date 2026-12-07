@@ -20,12 +20,13 @@ Phenobarbital is a barbiturate antiepileptic drug used primarily to treat variou
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| phenobarbital | parent | 232.235 | C12H12N2O3 | DrugBank | [4763](https://pubchem.ncbi.nlm.nih.gov/compound/4763) | Teixeira-da-Silva_2020 |
+| phenobarbital | parent | 232.235 | C12H12N2O3 | DrugBank | [4763](https://pubchem.ncbi.nlm.nih.gov/compound/4763) | Liu_2025_PAGE_3, Teixeira-da-Silva_2020 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q88 — no SI value to build from</sub> | [Liu_2025_PAGE_3_reference](drugs/drug_phenobarbital/Phenobarbital_Liu2025_reference.md) | — | 1-compartment (no model) | 4 | Chenyao Liu et al., Impact of a mobile messaging service on…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Methaneethorn_2021_reference](drugs/drug_phenobarbital/Phenobarbital_Methaneethorn2021_reference.md) | — | 1-compartment (no model) | 0 | Methaneethorn J et al., Pharmacokinetic variability of phenobar…, European journal of clinica… (2021) | [10.1007/s00228-020-03011-x](https://doi.org/10.1007/s00228-020-03011-x) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Stoschus_2025_reference](drugs/drug_phenobarbital/Phenobarbital_Stoschus2025_reference.md) | — | 1-compartment (no model) | 0 | Stoschus M et al., Optimizing phenobarbital dosing in crit…, Epilepsia (2025) | [10.1111/epi.18517](https://doi.org/10.1111/epi.18517) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Teixeira-da-Silva_2020_reference](drugs/drug_phenobarbital/Phenobarbital_TeixeiradaSilva2020_reference.md) | — | 1-compartment (no model) | 0 | Teixeira-da-Silva P et al., Population pharmacokinetics of phenobar…, European journal of pharmac… (2020) | [10.1016/j.ejps.2020.105484](https://doi.org/10.1016/j.ejps.2020.105484) |
@@ -66,25 +67,22 @@ Phenobarbital is a barbiturate antiepileptic drug used primarily to treat variou
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:30 | 12:34 | 0/3/0 | 1/0/0 | 2/0/4 | 181,213/42,668 | einfracz / qwen3.8-27b | 23 | 4/18 | 21/2 | 0 |
+| 2026-12-07 03:03 | 0:26 | 1/3/0 | 1/0/0 | 2/0/4 | 14,095/4,501 | einfracz / qwen3.8-27b | 23 | 4/18 | 21/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 1038 matched, 88 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 0  ·  rejected 3  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Moffett_2018.pdf` | Moffett BS et al., Phenobarbital population pharmacokineti…, Epilepsia (2018) | popPK | 10 | [10.1111/epi.14447](https://doi.org/10.1111/epi.14447) | [29897629](https://pubmed.ncbi.nlm.nih.gov/29897629) | The study is a population PK analysis of phenobarbital in pediatric patients, but specific numeric values for clearance, volume, or half-life are not listed in the provided abstract text. |
-| `Teixeira-da-Silva_2020.pdf` | Teixeira-da-Silva P et al., Population pharmacokinetics of phenobar…, European journal of pharmac… (2020) | popPK | 10 | [10.1016/j.ejps.2020.105484](https://doi.org/10.1016/j.ejps.2020.105484) | [32707172](https://pubmed.ncbi.nlm.nih.gov/32707172) | The study explicitly provides the quantitative equations and coefficients for the apparent clearance (CL/F) of phenobarbital in a population pharmacokinetic model. |
-| `Dingemanse_1989.pdf` | Dingemanse J et al., Pharmacokinetic modeling of the anticon…, The Journal of pharmacology… (1989) | popPK | 9 |  | [2724142](https://pubmed.ncbi.nlm.nih.gov/2724142) | The study reports the elimination half-life of phenobarbital (11 +/- 2 hr) but lacks complete quantitative disposition parameters like clearance (CL) or volume of distribution (V) required for a full PK model. |
-| `Methaneethorn_2021.pdf` | Methaneethorn J et al., Pharmacokinetic variability of phenobar…, European journal of clinica… (2021) | popPK | 8 | [10.1007/s00228-020-03011-x](https://doi.org/10.1007/s00228-020-03011-x) | [33078242](https://pubmed.ncbi.nlm.nih.gov/33078242) | The paper is a systematic review summarizing quantitative population pharmacokinetic parameters (clearance and volume ranges) for phenobarbital in humans from 18 included studies. |
+| `Liu_2025_PAGE_3.pdf` | Chenyao Liu et al., Impact of a mobile messaging service on…, PAGE (2025) | popPK | 9 |  |  | The paper reports specific population PK parameters (CL, Vd) and IIV for phenobarbital based on a Bayesian analysis of clinical data. |
 | `Falcão_2012.pdf` | Falcão A et al., Pharmacokinetics, drug interactions and…, CNS drugs (2012) | pd | 5 | [10.2165/11596290-000000000-00000](https://doi.org/10.2165/11596290-000000000-00000) | [22171585](https://www.ncbi.nlm.nih.gov/pubmed/22171585) | metadata signals extractable PD data (exposure-response) |
 | `Schoemaker_2016.pdf` | Schoemaker R et al., Brivaracetam Population Pharmacokinetic…, Journal of clinical pharmac… (2016) | pd | 5 | [10.1002/jcph.761](https://doi.org/10.1002/jcph.761) | [27146213](https://www.ncbi.nlm.nih.gov/pubmed/27146213) | metadata signals extractable PD data (Exposure-Response) |
 | `Yang_2024.pdf` | Yang J et al., A pharmacokinetic-pharmacodynamic model…, Biotechnology & genetic eng… (2024) | pd | 5 | [10.1080/02648725.2023.2199232](https://doi.org/10.1080/02648725.2023.2199232) | [37018446](https://www.ncbi.nlm.nih.gov/pubmed/37018446) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -102,7 +100,7 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Wiemann_2023.pdf` | Wiemann C et al., Boscalid shows increased thyroxin-glucu…, Journal of applied toxicolo… (2023) | pgx | 7 | [10.1002/jat.4427](https://doi.org/10.1002/jat.4427) | [36549901](https://www.ncbi.nlm.nih.gov/pubmed/36549901) | metadata signals extractable PGX data (CYP1A, PK/PD-context) |
 | `Chiddarwar_2017.pdf` | Chiddarwar AS et al., Genetic Variations in Bilirubin Metabol…, Annals of human genetics (2017) | pgx | 5 | [10.1111/ahg.12179](https://doi.org/10.1111/ahg.12179) | [27943244](https://www.ncbi.nlm.nih.gov/pubmed/27943244) | metadata signals extractable PGX data (UGT1A1) |
 
-<sub>queue written 2026-10-07 07:19 UTC</sub>
+<sub>queue written 2026-12-07 03:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -193,4 +191,4 @@ _20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bphenobarbital%5D&amp;body=Drug%3A%20phenobarbital%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_phenobarbital%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 07:27 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:03 UTC</sub>

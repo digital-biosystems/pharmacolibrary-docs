@@ -66,6 +66,8 @@ Sunitinib is a small-molecule protein kinase inhibitor used to treat renal cell 
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2026_OS](drugs/drug_sunitinib/pd_Liu_2026_OS.md) | Overall survival ← sunitinib and SU12662 · time-to-event model | — | Liu H et al., Time-Dependent Bias and Prognostic Conf…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70447](https://doi.org/10.1002/cpt.70447) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2026_TTP](drugs/drug_sunitinib/pd_Liu_2026_TTP.md) | Time to progression ← sunitinib and SU12662 · time-to-event model | — | Liu H et al., Time-Dependent Bias and Prognostic Conf…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70447](https://doi.org/10.1002/cpt.70447) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2026_resp](drugs/drug_sunitinib/pd_Liu_2026_resp.md) | Time to first dose reduction ← sunitinib and SU12662 · time-to-event model | — | Liu H et al., Time-Dependent Bias and Prognostic Conf…, Clinical pharmacology and t… (2026) | [10.1002/cpt.70447](https://doi.org/10.1002/cpt.70447) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2026_PAGE_3_GP5](drugs/drug_sunitinib/pd_Liu_2026_PAGE_3_GP5.md) | FACT-G GP5 (bother from side effects) ← sunitinib + SU12662 · categorical (graded) response model | — | Han Liu et al., Sex differences in sunitinib tolerabili…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Liu_2026_PAGE_3_clinician_driven_treatment_modifications](drugs/drug_sunitinib/pd_Liu_2026_PAGE_3_clinician_driven_treatment_modifications.md) | clinician-driven treatment modifications ← sunitinib + SU12662 · categorical (graded) response model | — | Han Liu et al., Sex differences in sunitinib tolerabili…, PAGE (2026) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -94,7 +96,7 @@ Sunitinib is a small-molecule protein kinase inhibitor used to treat renal cell 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:27 | 0:07 | 6/2/0 | 13/0/0 | 1/0/2 | 4,397/185 | einfracz / qwen3.8-27b | 31 | 4/27 | 30/1 | 0 |
+| 2026-12-07 03:20 | 0:01 | 6/2/0 | 15/0/0 | 1/0/2 | 2,036/81 | einfracz / qwen3.8-27b | 31 | 4/27 | 30/1 | 0 |
 
 ## Coverage
 
@@ -117,7 +119,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Ding_2013.pdf` | Ding JF et al., [Clinical pharmacokinetics of small mol…, Yao xue xue bao = Acta phar… (2013) | pgx | 7 |  | [24133973](https://www.ncbi.nlm.nih.gov/pubmed/24133973) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Jiang_2020.pdf` | Jiang L et al., The pharmacokinetic interaction between…, Cancer chemotherapy and pha… (2020) | pgx | 7 | [10.1007/s00280-019-03985-1](https://doi.org/10.1007/s00280-019-03985-1) | [31691077](https://www.ncbi.nlm.nih.gov/pubmed/31691077) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 
-<sub>queue written 2026-11-24 05:27 UTC</sub>
+<sub>queue written 2026-12-07 03:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -187,10 +189,13 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Kuburas_2022 | irrelevant | 0 | 0 | This is an in-vitro and ex-vivo mechanistic study on cardiotoxicity and AMPK signaling, not a pharmacokinetic study; no PK parameters are reported. |
 | PGx | Kuburas_2022 | not_relevant | 0 | 0 | The paper investigates the interaction between metformin and sunitinib on cardiotoxicity, not the influence of genetic variants on sunitinib PK or PD. |
 | popPK | Lagache_2026 | irrelevant | 0 | 0 | This is a breast-cancer proteomics and tumoroid drug-testing study with no quantitative sunitinib disposition parameters. |
+| popPK | LeLouedec_2025_PAGE | irrelevant | 3 | 2 | The paper reports a validation study for Model-Informed Precision Dosing (MIPD) using Bayesian estimation, but does not present the original population PK parameter estimates (CL, V, Q, ka) for sunitinib itself. |
 | popPK | Li_2012 | irrelevant | 0 | 0 | The study is a clinical efficacy and safety trial for gastrointestinal stromal tumors and does not report any quantitative pharmacokinetic parameters or population-PK models for sunitinib. |
 | popPK | Lindauer_2010 | irrelevant | 2 | 0 | The study reports PK/PD model predictions for biomarkers (BP, VEGF) but does not provide numeric quantitative disposition parameters (CL, V, ka, t1/2) for sunitinib in the evidence provided. |
 | PGx | Lindauer_2010 | not_relevant | 0 | 0 | The study describes standard PK/PD modeling in healthy volunteers and does not investigate the impact of genetic variants or genotypes on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Liu_2020 | not_relevant | 0 | 0 | The paper reports a mechanistic PK/PD model in rats but does not report any gene variant, genotype, or phenotype effects on pharmacokinetic or pharmacodynamic parameters. |
+| popPK | Liu_2025_PAGE | relevant | 8 | 3 | The paper reports a refined population PK model for sunitinib and its metabolite with specific covariate effects (e.g., 6.3% lower CL in females), but absolute base parameter values (CL, V, Q, ka) are not explicitly listed in the text. |
+| popPK | Liu_2026_PAGE_3 | relevant | 8 | 1 | The study describes a population PK model and reports exposure metrics (AUC), but specific disposition parameters (CL, V, ka, t1/2) are not present in the text. |
 | popPK | Loulergue_2017 | irrelevant | 1 | 0 | Sunitinib is only a co-administered agent in a small safety study; no quantitative PK parameter values (CL, V, t1/2) are reported for sunitinib. |
 | PGx | Loulergue_2017 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions (raltegravir and multi-kinase inhibitors) and safety, not pharmacogenomic effects on sunitinib PK/PD. |
 | popPK | Mashkani_2016 | irrelevant | 0 | 0 | no_text gate: only 88 chars of text extracted (&lt; 400) |

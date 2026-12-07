@@ -38,6 +38,12 @@ Colistin is a polymyxin antibiotic used to treat serious, multidrug-resistant Gr
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Boonyasiri_2025_reference](drugs/drug_colistin/Colistin_Boonyasiri2025_reference.md) | — | 1-compartment (no model) | 0 | Boonyasiri A et al., Disposition of colistin in critically-i…, Clinical microbiology and i… (2025) | [10.1016/j.cmi.2025.05.021](https://doi.org/10.1016/j.cmi.2025.05.021) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Xie_2022_reference](drugs/drug_colistin/Colistin_Xie2022_reference.md) | — | 2-compartment (no model) | 3 | Xie YL et al., Population pharmacokinetics of intraven…, Frontiers in pharmacology (2022) | [10.3389/fphar.2022.967412](https://doi.org/10.3389/fphar.2022.967412) |
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span> | [Arun_2026_PAGE_bacterial_growth](drugs/drug_colistin/pd_Arun_2026_PAGE_bacterial_growth.md) | bacterial growth ← colistin · disease-progression model | — | Bhavatharini Arun et al., Model-based approach to optimizing anti…, PAGE (2026) | — |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -50,7 +56,7 @@ Colistin is a polymyxin antibiotic used to treat serious, multidrug-resistant Gr
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 17:51 | 7:21 | 2/2/0 | 0/0/0 | 0/0/0 | 98,042/26,013 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 02:10 | 0:00 | 2/2/0 | 1/0/0 | 0/0/0 | 2,897/30 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -61,23 +67,22 @@ Colistin is a polymyxin antibiotic used to treat serious, multidrug-resistant Gr
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Boonyasiri_2025.pdf` | Boonyasiri A et al., Disposition of colistin in critically-i…, Clinical microbiology and i… (2025) | popPK | 10 | [10.1016/j.cmi.2025.05.021](https://doi.org/10.1016/j.cmi.2025.05.021) | [40449589](https://pubmed.ncbi.nlm.nih.gov/40449589) | The study reports quantitative population pharmacokinetic parameters (clearance, volume of distribution) for colistin in humans, with all numeric values explicitly stated in the abstract. |
-| `Lee_2013.pdf` | Lee J et al., Population pharmacokinetic analysis of…, Antimicrobial agents and ch… (2013) | popPK | 10 | [10.1128/AAC.00271-13](https://doi.org/10.1128/AAC.00271-13) | [23439640](https://pubmed.ncbi.nlm.nih.gov/23439640) | The study is a population PK analysis of colistin in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided text, only the half-life is mentioned. |
-| `Ma_2026.pdf` | Ma Y et al., Optimizing Colistin Sulfate Dosing in S…, Drug design, development an… (2026) | popPK | 10 | [10.2147/DDDT.S600942](https://doi.org/10.2147/DDDT.S600942) | [42325914](https://pubmed.ncbi.nlm.nih.gov/42325914) | The study reports a population pharmacokinetic model for colistin sulfate in humans with explicit numeric values for clearance (1.66 L/h) and volume of distribution (10.10 L) in the abstract. |
-| `Sun_2025.pdf` | Sun Q et al., Population pharmacokinetics of colistin…, Scientific reports (2025) | popPK | 10 | [10.1038/s41598-025-03503-9](https://doi.org/10.1038/s41598-025-03503-9) | [40419663](https://pubmed.ncbi.nlm.nih.gov/40419663) | The paper describes a population PK model for colistin sulfate in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `PillayfuentesLorente_2026_PAGE.pdf` | Veshni Pillay-fuentes Lorente et al., OPTIMISING SAMPLING DESIGN TO ENHANCE P…, PAGE (2026) | popPK | 8 |  |  | The paper describes a simulation study using a population PK model for colistin in neonates but does not report the specific numeric parameter values (clearance, volume) for the colistin model, only relative bias and RSE of sampling strategies. |
 
-<sub>queue written 2026-10-04 17:45 UTC</sub>
+<sub>queue written 2026-12-06 23:49 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Arun_2026_PAGE | irrelevant | 2 | 1 | The study is a mechanistic PBPK modeling exercise using in vitro permeability data and literature values, not a population-PK study reporting original quantitative disposition parameters (CL, V) for colistin in a defined cohort. |
 | popPK | Gontijo_2021 | irrelevant | 2 | 0 | The paper describes an optimal control method for dosage selection using a PK model but does not report specific quantitative PK parameter values (CL, V, etc.) for colistin in the provided evidence. |
 | popPK | Lee_2013 | relevant | 10 | 2 | The study is a population PK analysis of colistin in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided text, only the half-life is mentioned. |
+| popPK | PillayfuentesLorente_2026_PAGE | relevant | 8 | 2 | The paper describes a simulation study using a population PK model for colistin in neonates but does not report the specific numeric parameter values (clearance, volume) for the colistin model, only relative bias and RSE of sampling strategies. |
 | popPK | Sun_2025 | relevant | 10 | 0 | The paper describes a population PK model for colistin sulfate in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | popPK | Zabidi_2021 | irrelevant | 2 | 0 | This is a systematic review that discusses discrepancies in PK parameters but does not provide original quantitative values or a specific population PK model in the provided evidence. |
 | popPK | Zamri_2025 | irrelevant | 2 | 3 | This is a systematic review summarizing ranges from other studies rather than reporting original quantitative PK parameters or a specific population PK model for colistin. |
@@ -86,5 +91,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcolistin%5D&body=Drug%3A%20colistin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_colistin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcolistin%5D&amp;body=Drug%3A%20colistin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_colistin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 17:45 UTC</sub>

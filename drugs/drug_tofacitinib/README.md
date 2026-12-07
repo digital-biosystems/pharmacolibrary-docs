@@ -81,7 +81,7 @@ Tofacitinib is a JAK inhibitor used to treat rheumatoid arthritis, ulcerative co
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:58 | 4:20 | 8/1/0 | 15/0/0 | 0/0/0 | 440,128/44,562 | einfracz / qwen3.8-27b | 16 | 0/16 | 16/0 | 0 |
+| 2026-12-07 03:26 | 0:01 | 8/1/0 | 15/0/0 | 0/0/0 | 1,986/81 | einfracz / qwen3.8-27b | 16 | 0/16 | 16/0 | 0 |
 
 ## Coverage
 
@@ -89,16 +89,6 @@ Tofacitinib is a JAK inhibitor used to treat rheumatoid arthritis, ulcerative co
 - **screened:** 8  ·  **relevant:** 8
 - **records:** 9  ·  extracted 0  ·  needs review 8  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Lee_2024.pdf` | Lee JH et al., Pharmacokinetics and bioequivalence of…, International journal of cl… (2024) | popPK | 5 | [10.5414/CP204480](https://doi.org/10.5414/CP204480) | [38174885](https://pubmed.ncbi.nlm.nih.gov/38174885) | The study reports bioequivalence metrics (CIs for Cmax/AUC ratios) but lacks the specific quantitative disposition parameters (CL, V, ka, t1/2) or population PK model values for tofacitinib itself. |
-
-<sub>queue written 2026-10-07 00:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -112,6 +102,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Qtaishat_2026 | irrelevant | 0 | 0 | This is a systematic review and network meta-analysis focusing on the clinical efficacy and safety of JAK inhibitors for Crohn's disease, containing no pharmacokinetic disposition parameters for tofacitinib. |
 | popPK | Sonomoto_2026 | irrelevant | 0 | 0 | The paper is a real-world observational study of clinical effectiveness and safety, not a pharmacokinetic study, and contains no PK parameters. |
 | popPK | Suzuki_2020 | irrelevant | 0 | 0 | The study focuses on pharmacodynamic dose-response modeling (Emax/ED50 for ACR responses) rather than pharmacokinetic disposition parameters (CL, V, ka). |
+| popPK | Tillil_2025_PAGE_2 | irrelevant | 3 | 1 | This is a review/analysis of multiple drugs where tofacitinib is one of 8 drugs discussed in comparison, and specific quantitative PK parameters (CL, V, etc.) are not provided, only a percentage difference in CL/F. |
 | popPK | Vaskeikina_2026 | irrelevant | 0 | 0 | The paper is a pharmacodynamic meta-analysis of clinical efficacy endpoints (mRSS and FVC) in systemic sclerosis, not a pharmacokinetic study reporting disposition parameters for tofacitinib. |
 | popPK | Wang_2023 | irrelevant | 0 | 0 | The study investigates the antiviral mechanism and efficacy of tofacitinib against coronaviruses in vitro, reporting pharmacodynamic metrics like EC50 and selectivity index, but contains no pharmacokinetic parameters (e.g., clearance, volume, half-life) for the drug. |
 | popPK | Wong_2019 | irrelevant | 2 | 0 | The study is a preclinical PK-PD analysis in rats where tofacitinib is one of multiple drugs tested, and no quantitative disposition parameters (CL, V, ka) or specific numeric PK values for tofacitinib are provided in the evidence. |

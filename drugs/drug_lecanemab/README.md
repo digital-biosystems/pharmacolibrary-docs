@@ -38,6 +38,7 @@ Lecanemab is a monoclonal antibody used to treat mild Alzheimer's disease. It is
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hayato_2022_A_42_40_ratio](drugs/drug_lecanemab/pd_Hayato_2022_A_42_40_ratio.md) | Plasma Aβ42/40 ratio ← lecanemab · indirect response — drug stimulates the production of Plasma Aβ42/40 ratio | — | Hayato S et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12862](https://doi.org/10.1002/psp4.12862) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Hayato_2022_SUVr](drugs/drug_lecanemab/pd_Hayato_2022_SUVr.md) | Amyloid PET standard uptake ratio ← lecanemab · indirect response — drug stimulates the loss of Amyloid PET standard uptake ratio | ▶ model + simulator | Hayato S et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12862](https://doi.org/10.1002/psp4.12862) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Hayato_2022_p_tau181](drugs/drug_lecanemab/pd_Hayato_2022_p_tau181.md) | Plasma p-tau181 ← lecanemab · indirect response — drug stimulates the production of Plasma p-tau181 | — | Hayato S et al., Population pharmacokinetic-pharmacodyna…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12862](https://doi.org/10.1002/psp4.12862) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanMaanen_2025_PAGE_amyloid_plaque](drugs/drug_lecanemab/pd_VanMaanen_2025_PAGE_amyloid_plaque.md) | amyloid plaque ← lecanemab · indirect response — drug stimulates the production of amyloid plaque | — | Eline Van Maanen et al., Joint Exposure-Response Analysis of PET…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Majid_2024_ARIA_E](drugs/drug_lecanemab/pd_Majid_2024_ARIA_E.md) | ARIA-E ← lecanemab · categorical (graded) response model | — | Majid O et al., Population pharmacokinetics and exposur…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13224](https://doi.org/10.1002/psp4.13224) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [van_2025_amyloid_PET_plaque](drugs/drug_lecanemab/pd_van_2025_amyloid_PET_plaque.md) | amyloid plaque burden ← lecanemab · indirect response — drug stimulates the loss of amyloid plaque burden | ▶ model + simulator | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
 
@@ -53,7 +54,7 @@ Lecanemab is a monoclonal antibody used to treat mild Alzheimer's disease. It is
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:47 | 4:34 | 1/2/0 | 8/0/0 | 0/0/0 | 111,090/31,327 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
+| 2026-12-07 02:37 | 0:10 | 1/2/0 | 9/0/0 | 0/0/0 | 7,051/1,544 | einfracz / qwen3.8-27b | 11 | 1/10 | 11/0 | 0 |
 
 ## Coverage
 

@@ -65,7 +65,7 @@ This antiviral agent belongs to the non-nucleoside reverse transcriptase inhibit
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:36 | 0:05 | 4/0/0 | 4/0/0 | 0/0/0 | 4,576/160 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 02:57 | 0:01 | 4/0/0 | 4/0/0 | 0/0/0 | 3,473/80 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -73,6 +73,16 @@ This antiviral agent belongs to the non-nucleoside reverse transcriptase inhibit
 - **screened:** 4  ·  **relevant:** 3
 - **records:** 4  ·  extracted 0  ·  needs review 4  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Lee_2025_PAGE.pdf` | Hyunjung Lee et al., PBPK Modeling Through Drug-Induced Live…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for nevirapine in rats with specific doses, but the quantitative PK parameter values (CL, V, etc.) are not present in the text, only implied or in missing figures/tables. |
+
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,8 +102,11 @@ This antiviral agent belongs to the non-nucleoside reverse transcriptase inhibit
 | PGx | Gao_2023 | not_relevant | 0 | 0 | The paper reports on the design of new HIV inhibitors, not a pharmacogenomic study of nevirapine. |
 | popPK | Hecht_2015 | irrelevant | 1 | 2 | In-vitro cytotoxicity (EC50) study of NNRTIs in cancer cell lines with patient blood levels reported, but no PK disposition parameters (CL, V, ka, half-life, or PK model) for nevirapine. |
 | popPK | Hoglund_2015 | irrelevant | 2 | 3 | Nevirapine is only a co-administered interaction covariate; the population PK model and parameters (CL/F, Vc, Q, Vp) describe artemether/lumefantrine and metabolites, with only nevirapine's effect on their clearance/bioavailability quantified, not nevirapine's own disposition. |
+| popPK | Lee_2025_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for nevirapine in rats with specific doses, but the quantitative PK parameter values (CL, V, etc.) are not present in the text, only implied or in missing figures/tables. |
+| popPK | Liu_2025_PAGE_4 | relevant | 9 | 2 | The paper presents a PBPK model for nevirapine with quantitative dosing recommendations, but specific numeric parameter values (CL, V, etc.) are not listed in the provided evidence, only described qualitatively. |
 | popPK | Liyanage_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for maraviroc, with nevirapine only mentioned as a concomitant therapy. |
 | PGx | Liyanage_2022 | not_relevant | 0 | 0 | The paper describes population PK of maraviroc in neonates and does not report any gene variant/genotype effects on its PK/PD. |
+| popPK | Macente_2025_PAGE | irrelevant | 6 | 0 | The study models nevirapine's transfer into milk using literature data but does not report quantitative disposition parameters (CL, V) in the text, which appears to be an abstract lacking specific numeric values. |
 | popPK | Mirochnick_1999 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of zidovudine, not nevirapine, with nevirapine mentioned only as a potential cofactor with no impact on zidovudine elimination. |
 | PGx | Mirochnick_1999 | not_relevant | 0 | 0 | The paper focuses on the developmental pharmacokinetics of zidovudine, and explicitly states that nevirapine exposure had no impact on its elimination, containing no information on pharmacogenomic effects. |
 | popPK | Mora-Peris_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of rilpivirine, with nevirapine serving only as the prior therapy/comparator without reporting its disposition parameters. |

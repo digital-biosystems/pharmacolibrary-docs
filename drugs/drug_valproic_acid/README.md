@@ -64,7 +64,7 @@ Valproic acid is an antiepileptic fatty acid derivative used to treat epilepsy a
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:00 | 6:24 | 2/3/0 | 2/0/0 | 0/0/0 | 252,939/47,967 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 03:27 | 0:02 | 2/3/0 | 2/0/0 | 0/0/0 | 2,869/90 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -72,20 +72,6 @@ Valproic acid is an antiepileptic fatty acid derivative used to treat epilepsy a
 - **screened:** 6  ·  **relevant:** 6
 - **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Serrano_1999.pdf` | Serrano BB et al., Valproate population pharmacokinetics i…, Journal of clinical pharmac… (1999) | popPK | 10 | [10.1046/j.1365-2710.1999.00202.x](https://doi.org/10.1046/j.1365-2710.1999.00202.x) | [10319910](https://pubmed.ncbi.nlm.nih.gov/10319910) | The abstract provides the specific quantitative population PK model equation for valproic acid clearance (CL) including coefficient values and covariate powers. |
-| `Sitaruno_2024.pdf` | Sitaruno S et al., Population Pharmacokinetics and Loading…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.6102](https://doi.org/10.1002/jcph.6102) | [39073986](https://pubmed.ncbi.nlm.nih.gov/39073986) | The study reports a population PK model for valproic acid with specific numeric values for clearance (0.77 L/h) and volume of distribution (14.56 L) directly in the text. |
-| `Zang_2022.pdf` | Zang YN et al., Population pharmacokinetics of valproic…, European journal of clinica… (2022) | popPK | 10 | [10.1007/s00228-021-03246-2](https://doi.org/10.1007/s00228-021-03246-2) | [34854947](https://pubmed.ncbi.nlm.nih.gov/34854947) | The paper reports a population pharmacokinetic model for valproic acid with specific quantitative parameters (Ka, CL/F, V/F) provided in the abstract and results text. |
-| `Chen_2025.pdf` | Chen J et al., Dosing prediction of valproic acid in p…, European journal of clinica… (2025) | popPK | 8 | [10.1007/s00228-025-03874-y](https://doi.org/10.1007/s00228-025-03874-y) | [40617982](https://pubmed.ncbi.nlm.nih.gov/40617982) | The paper describes a population pharmacokinetic study for valproic acid in humans, but the specific numeric parameter estimates (CL, V, etc.) are not explicitly listed in the provided abstract text, only model performance metrics like F30. |
-| `Methaneethorn_2018.pdf` | Methaneethorn J, A systematic review of population pharm…, British journal of clinical… (2018) | popPK | 5 | [10.1111/bcp.13510](https://doi.org/10.1111/bcp.13510) | [29328514](https://pubmed.ncbi.nlm.nih.gov/29328514) | This is a systematic review of population pharmacokinetic studies for valproic acid that reports aggregated numeric ranges for clearance and volume of distribution rather than original primary data. |
-
-<sub>queue written 2026-10-07 07:54 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,6 +89,8 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Mawasi_2016 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of sec-Butylpropylacetamide (SPD), a derivative of valproic acid, not valproic acid itself. |
 | popPK | Pasquereau_2021 | irrelevant | 0 | 0 | The study is an in vitro antiviral screening where valproic acid is a comparator drug, and no pharmacokinetic parameters (CL, V, etc.) are reported for it. |
 | popPK | Pigeolet_2007 | irrelevant | 0 | 0 | The study focuses on the population pharmacokinetics of levetiracetam, not valproic acid. |
+| popPK | Rahim_2025_PAGE | irrelevant | 2 | 0 | The study focuses on lamotrigine pharmacokinetics and a valproic acid PBPK model used solely as a co-administered inhibitor; no quantitative PK parameters (CL, V, ka, etc.) for valproic acid are reported, only validation fold-error ranges. |
+| popPK | Schiavo_2022_WCoP | irrelevant | 3 | 0 | This is a conference abstract describing a methodology for Model-Based Bioequivalence; while it mentions a PopPK model, no specific numeric PK parameter values (CL, V, Q, ka) are provided in the text. |
 | popPK | Tompson_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of retigabine and its interactions, not the disposition parameters of valproic acid itself. |
 | popPK | Wong_2007 | irrelevant | 4 | 8 | The study focuses on mechanistic enzyme kinetics (autoactivation/Vmax/Ks) rather than standard population-PK parameters (CL, V, Q) for valproic acid, although PK data in sheep is present. |
 

@@ -62,7 +62,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:03 | 10:04 | 0/0/0 | 3/2/0 | 7/0/3 | 260,302/18,536 | ollama / qwen3.8:27b-mtp-q8_0 | 31 | 12/17 | 30/1 | 0 |
+| 2026-12-07 00:23 | 0:03 | 0/0/0 | 3/2/0 | 7/0/3 | 2,913/165 | einfracz / qwen3.8-27b | 31 | 12/17 | 30/1 | 0 |
 
 ## Coverage
 
@@ -73,17 +73,11 @@ _not available_
 
 ## Full-text requests
 
-_61 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_55 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Christ_1994.pdf` | Christ DD et al., The pharmacokinetics and pharmacodynami…, The Journal of pharmacology… (1994) | popPK | 10 |  | [8138932](https://pubmed.ncbi.nlm.nih.gov/8138932) | The abstract provides explicit quantitative pharmacokinetic parameters for losartan in dogs, including clearance (22.2 ml/min/kg), volume of distribution (0.30 L/kg), and half-life (41-153 min). |
-| `Karatza_2020.pdf` | Karatza E et al., Modelling gastric emptying: A pharmacok…, Basic & clinical pharmacolo… (2020) | popPK | 10 | [10.1111/bcpt.13321](https://doi.org/10.1111/bcpt.13321) | [31514255](https://pubmed.ncbi.nlm.nih.gov/31514255) | The paper describes a population PK model for losartan and its metabolite, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Lankford_1997.pdf` | Lankford SM et al., Pharmacokinetic-pharmacodynamic relatio…, Journal of cardiovascular p… (1997) | popPK | 10 | [10.1097/00005344-199711000-00008](https://doi.org/10.1097/00005344-199711000-00008) | [9388040](https://pubmed.ncbi.nlm.nih.gov/9388040) | The study reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-life) for losartan and its active metabolite in pigs. |
-| `Baek_2013.pdf` | Baek IH et al., Pharmacokinetics of angiotensin II rece…, Drug research (2013) | popPK | 9 | [10.1055/s-0033-1341424](https://doi.org/10.1055/s-0033-1341424) | [23539423](https://pubmed.ncbi.nlm.nih.gov/23539423) | The study reports quantitative PK parameters for losartan in dogs, but the specific numeric values are not present in the provided evidence text. |
-| `Karatza_2021.pdf` | Karatza E et al., Investigating the Impact of Gastric Emp…, European journal of drug me… (2021) | popPK | 9 | [10.1007/s13318-021-00683-3](https://doi.org/10.1007/s13318-021-00683-3) | [33768449](https://pubmed.ncbi.nlm.nih.gov/33768449) | The paper describes a population PK model for losartan, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided evidence. |
-| `Shimizu_2012.pdf` | Shimizu R et al., The pharmacokinetic-pharmacodynamic ass…, Drug metabolism and pharmac… (2012) | popPK | 9 | [10.2133/dmpk.dmpk-11-rg-060](https://doi.org/10.2133/dmpk.dmpk-11-rg-060) | [22076447](https://pubmed.ncbi.nlm.nih.gov/22076447) | The study reports a population PK analysis for losartan in rats, but no specific numeric parameter values (CL, V, etc.) are present in the provided evidence. |
-| `Khandave_2012.pdf` | Khandave SS et al., Bioequivalence study of two losartan ta…, International journal of cl… (2012) | popPK | 8 | [10.5414/cp201521](https://doi.org/10.5414/cp201521) | [22541840](https://pubmed.ncbi.nlm.nih.gov/22541840) | The study reports pharmacokinetic parameters for losartan in humans, but the specific numeric values are not present in the provided evidence text. |
+| `Alberg_2026_PAGE.pdf` | Veronika Alberg et al., PHYSIOLOGICALLY BASED PHARMACOKINETIC M…, PAGE (2026) | popPK | 9 |  |  | This is a PBPK modeling study of losartan (relevant), but it is a conference abstract that only reports model performance metrics (e.g., 48/58 within two-fold) without listing the specific quantitative PK parameter values (CL, V, etc.). |
 | `Reid_1993.pdf` | Reid JL, Inhibitors of the renin-angiotensin sys…, Arzneimittel-Forschung (1993) | pd | 5 |  | [8498975](https://www.ncbi.nlm.nih.gov/pubmed/8498975) | metadata signals extractable PD data (concentration-effect) |
 | `Reque_2021.pdf` | Reque R et al., Ecotoxicity of losartan potassium in aq…, Environmental toxicology an… (2021) | pd | 5 | [10.1016/j.etap.2021.103727](https://doi.org/10.1016/j.etap.2021.103727) | [34454063](https://www.ncbi.nlm.nih.gov/pubmed/34454063) | metadata signals extractable PD data (EC50) |
 | `Baan_1998.pdf` | Baan J et al., Effects of angiotensin II and losartan…, Journal of hypertension (1998) | pd | 4 | [10.1097/00004872-199816090-00011](https://doi.org/10.1097/00004872-199816090-00011) | [9746117](https://www.ncbi.nlm.nih.gov/pubmed/9746117) | metadata signals extractable PD data (Emax) |
@@ -139,7 +133,7 @@ _61 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Lajer_2007.pdf` | Lajer M et al., CYP2C9 variant modifies blood pressure-…, Diabetic medicine : a journ… (2007) | pgx | 5 | [10.1111/j.1464-5491.2007.02086.x](https://doi.org/10.1111/j.1464-5491.2007.02086.x) | [17305793](https://www.ncbi.nlm.nih.gov/pubmed/17305793) | metadata signals extractable PGX data (CYP2C9) |
 | `Thu_2016.pdf` | Thu OK et al., Effect of commercial Rhodiola rosea on…, European journal of clinica… (2016) | pgx | 5 | [10.1007/s00228-015-1988-7](https://doi.org/10.1007/s00228-015-1988-7) | [26613955](https://www.ncbi.nlm.nih.gov/pubmed/26613955) | metadata signals extractable PGX data (CYP1A2) |
 
-<sub>queue written 2026-10-07 07:56 UTC</sub>
+<sub>queue written 2026-12-07 00:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -147,6 +141,7 @@ _61 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 |---|---|---|---|---|---|
 | PD | Ahad_2020 | not_relevant | 2 | 0 | SBP effects and losartan PK are reported separately, but no numeric losartan exposure- or dose-response relationship or derivable PD parameters are provided. |
 | PD | Ahad_2022 | not_relevant | 2 | 1 | Reports group-level blood-pressure changes and losartan exposure changes, but no analyzed or derivable exposure-effect relationship or numeric PD parameters. |
+| popPK | Alberg_2026_PAGE | relevant | 9 | 2 | This is a PBPK modeling study of losartan (relevant), but it is a conference abstract that only reports model performance metrics (e.g., 48/58 within two-fold) without listing the specific quantitative PK parameter values (CL, V, etc.). |
 | PD | Alnajjar_2020 | not_relevant | 0 | 0 | Losartan is evaluated by docking, but no losartan exposure- or dose-response relationship or numeric PD parameters are reported; the stated IC50 is for olmesartan. |
 | PD | Anderson_2009 | not_relevant | 1 | 0 | This review-style summary mentions renal effects of losartan but reports no dose-response relationship or numeric PD parameters. |
 | popPK | Angeli_2018 | irrelevant | 0 | 0 | The paper is a review of fimasartan, a different drug, and does not report quantitative PK parameters for losartan. |
@@ -342,5 +337,5 @@ _61 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blosartan%5D&body=Drug%3A%20losartan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_losartan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blosartan%5D&amp;body=Drug%3A%20losartan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_losartan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

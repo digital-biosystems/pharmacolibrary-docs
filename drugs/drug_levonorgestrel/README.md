@@ -54,7 +54,7 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:33 | 8:47 | 0/1/0 | 2/0/0 | 1/0/2 | 251,482/10,063 | einfracz / qwen3.8-27b | 16 | 1/15 | 16/0 | 0 |
+| 2026-12-07 02:43 | 0:01 | 0/1/0 | 2/0/0 | 1/0/2 | 1,435/77 | einfracz / qwen3.8-27b | 16 | 1/15 | 16/0 | 0 |
 
 ## Coverage
 
@@ -63,27 +63,12 @@ Levonorgestrel is a synthetic progestin used for hormonal contraception and the 
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Hofmann_2020.pdf` | Hofmann BM et al., Comparative pharmacokinetic analysis of…, The European journal of con… (2020) | popPK | 10 | [10.1080/13625187.2020.1815008](https://doi.org/10.1080/13625187.2020.1815008) | [33006493](https://pubmed.ncbi.nlm.nih.gov/33006493) | This is a population pharmacokinetic study of levonorgestrel, but the provided text only contains relative exposure comparisons (folds) and qualitative statements, lacking specific numeric PK parameter values (CL, V, ka, etc.). |
-| `Jensen_2023.pdf` | Jensen JT et al., Extended use of levonorgestrel-releasin…, Contraception (2023) | popPK | 10 | [10.1016/j.contraception.2023.109954](https://doi.org/10.1016/j.contraception.2023.109954) | [36634730](https://pubmed.ncbi.nlm.nih.gov/36634730) | The paper reports a population PK model for levonorgestrel with specific exposure (concentration) values in the abstract, but the core PK parameters (CL, V) are not explicitly listed in the provided text. |
-| `Luo_2019.pdf` | Luo D et al., Altered pharmacokinetics of combined or…, Contraception (2019) | popPK | 10 | [10.1016/j.contraception.2018.12.009](https://doi.org/10.1016/j.contraception.2018.12.009) | [30684471](https://pubmed.ncbi.nlm.nih.gov/30684471) | The paper is a population PK study of levonorgestrel, but the provided evidence contains only statistical trends and p-values, with specific numeric parameter values likely in tables or figures not included. |
-| `Reinecke_2017.pdf` | Reinecke I et al., Model-Based Dose Selection for Intravag…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.846](https://doi.org/10.1002/jcph.846) | [27925651](https://pubmed.ncbi.nlm.nih.gov/27925651) | The paper describes a population PK analysis for levonorgestrel, but no specific quantitative parameter values (CL, V, etc.) are present in the provided evidence text. |
-| `Reinecke_2018.pdf` | Reinecke I et al., An Integrated Population Pharmacokineti…, Journal of clinical pharmac… (2018) | popPK | 10 | [10.1002/jcph.1288](https://doi.org/10.1002/jcph.1288) | [30207604](https://pubmed.ncbi.nlm.nih.gov/30207604) | The paper describes an integrated population PK analysis for levonorgestrel, but the abstract provided does not list specific numeric parameter values (CL, V, etc.), which are likely in the main text or tables not included in the evidence. |
-| `Naqvi_1984.pdf` | Naqvi RH et al., Pharmacokinetics of levonorgestrel in t…, Contraception (1984) | popPK | 9 | [10.1016/0010-7824(84)90081-7](https://doi.org/10.1016/0010-7824(84)90081-7) | [6434231](https://pubmed.ncbi.nlm.nih.gov/6434231) | The paper reports quantitative PK parameters (half-lives) from a compartmental model for levonorgestrel in rats. |
-| `Madhavan_1981.pdf` | Madhavan Nair K et al., The rabbit as an animal model to study…, Contraception (1981) | popPK | 8 | [10.1016/0010-7824(81)90117-7](https://doi.org/10.1016/0010-7824(81)90117-7) | [7471747](https://pubmed.ncbi.nlm.nih.gov/7471747) | The study reports a compartmental model and qualitative agreement of half-lives, MCR, and Vd with human data, but specific numeric values for these parameters are not provided in the text. |
-
-<sub>queue written 2026-10-07 08:31 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Abel_2008 | not_relevant | 0 | 0 | The study investigates drug-drug interactions with maraviroc in a mixed-phenotype population and does not report genotype-stratified PK/PD results for levonorgestrel. |
+| popPK | Balazki_2025_PAGE | irrelevant | 0 | 0 | The paper describes a simulation software tool (CTS) for predicting drug-drug interactions and does not report original quantitative pharmacokinetic parameters (e.g., CL, V) derived from data for levonorgestrel. |
 | popPK | Cano-Nicolau_2016 | irrelevant | 0 | 0 | This is an in-vitro mechanistic study using zebrafish and cell lines to investigate endocrine disruption, not a pharmacokinetic study, and it contains no disposition parameters (CL, V, etc.). |
 | PGx | Chen_2013 | not_relevant | 0 | 0 | The study evaluates drug-drug interactions (vortioxetine with oral contraceptives) and does not report on pharmacogenomic effects of gene variants on levonorgestrel. |
 | PGx | Cherala_2014 | not_relevant | 0 | 0 | The study examines the effect of the drug levonorgestrel on CYP2C9 activity (a drug-drug interaction), rather than the effect of a genetic variant on the PK/PD of levonorgestrel. |
@@ -94,7 +79,9 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Edelman_2012 | not_relevant | 0 | 0 | The paper studies the effect of the drug (COC) on CYP3A4 activity (midazolam clearance) in obese women, but does not report on genetic variants or genotypes affecting levonorgestrel PK/PD. |
 | PGx | Falcão_2013 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (eslicarbazepine) rather than the effect of a gene variant or genotype. |
 | PGx | Fallah_2012 | not_relevant | 0 | 0 | The paper compares the effects of oral contraceptives on metabolic markers (leptin, adiponectin, lipids) between two groups but does not measure the pharmacokinetic (e.g., plasma concentrations) or pharmacodynamic parameters of levonorgestrel itself. |
+| popPK | FischerHolzhausen_2025_PAGE | relevant | 8 | 3 | The paper describes a PBPK model for levonorgestrel and reports specific concentration values (in µmol/L) for plasma and tissues (myometrium/endometrium), but does not list standard compartmental PK parameters like CL, V, or half-life directly in the text, relying instead on simulated predictions compared to observed data. |
 | popPK | Fotherby_1990 | irrelevant | 3 | 0 | The paper is a review discussing problems in pharmacokinetic analysis and lacks specific quantitative parameter values in the provided evidence. |
+| popPK | Fraczkiewicz_2025_PAGE | irrelevant | 2 | 0 | The paper describes a PBPK modeling study where levonorgestrel is one of several comedications used to validate the model for gastric emptying effects, but no specific quantitative PK parameters for levonorgestrel are reported in the text or evidence. |
 | PGx | Frey_2016 | not_relevant | 0 | 0 | The study evaluates a drug-drug interaction between riociguat and levonorgestrel, not a pharmacogenomic effect. |
 | popPK | García_2024 | irrelevant | 2 | 0 | The paper focuses on developing novel analytical mathematical solutions for convolution in PK models, using levonorgestrel only as a theoretical application case to demonstrate the method, without reporting original quantitative population or compartmental PK parameter values for levonorgestrel. |
 | PGx | Hatorp_2003 | not_relevant | 0 | 0 | The study investigates drug-drug interactions on the pharmacokinetics of repaglinide, not pharmacogenomic effects on levonorgestrel. |
@@ -114,6 +101,8 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Madhavan_1981 | relevant | 8 | 2 | The study reports a compartmental model and qualitative agreement of half-lives, MCR, and Vd with human data, but specific numeric values for these parameters are not provided in the text. |
 | PGx | Malhotra_2009 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions involving fesoterodine; while it mentions CYP2D6 metabolizer status for fesoterodine's metabolite (5-HMT), it does not report any pharmacogenomic effect on the PK or PD parameters of levonorgestrel. |
 | popPK | Markiewicz_1994 | irrelevant | 0 | 0 | The study reports in vitro receptor binding potency (EC50, efficacy) rather than in vivo pharmacokinetic disposition parameters like clearance or volume of distribution. |
+| popPK | Massaux_2025_PAGE | relevant | 6 | 2 | The paper reports a single simulated Cmax value for levonorgestrel in a PBPK comparison, but lacks a full set of quantitative disposition parameters (CL, V, Q) required for comprehensive PK extraction. |
+| popPK | Massaux_2026_PAGE | irrelevant | 3 | 6 | The study uses levonorgestrel as a test case to compare PBPK platform structures (ADAM/R vs Simcyp vs PK-Sim) rather than estimating population PK parameters (CL, V, Q, ka) for the drug itself, focusing instead on absorption metrics (Fa, Cmax, AUC) from virtual simulations. |
 | PGx | Mazzarino_2018 | not_relevant | 0 | 0 | The paper focuses on the metabolic profile of SR9009, not the pharmacokinetics or pharmacodynamics of levonorgestrel. |
 | PGx | McGready_2003 | not_relevant | 0 | 0 | The study investigates the effect of pregnancy and oral contraceptives (containing levonorgestrel) on the metabolism of proguanil, not the effect of a genetic variant on levonorgestrel's PK/PD. |
 | PGx | Natale_2016 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (netupitant increasing levonorgestrel exposure), not a pharmacogenomic effect involving a gene variant. |

@@ -49,7 +49,7 @@ Dupilumab is a monoclonal antibody used to treat allergic conditions such as ato
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:18 | 7:01 | 2/2/0 | 2/1/0 | 0/0/0 | 269,183/46,512 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-06 23:58 | 0:00 | 2/2/0 | 2/1/0 | 0/0/0 | 3,156/34 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 

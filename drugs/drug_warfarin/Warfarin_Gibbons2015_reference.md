@@ -45,7 +45,7 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.32). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ Gibbons JA, de Vries M, Krauwinkel W, Ohtsu Y, Noukens J, van der Walt JS et al.
 
 A reported unit could not be converted (AUC∞, Cmax, Ctrough and AUCt), so that value has no SI equivalent. Extracted — warfarin: AUC∞ 9.19 ng·h/mL, Cmax 3.22 ng/mL, Ctrough 12 μg/mL, AUCt 322 μg·h/mL, CL/F 0.52 L/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has enzalutamide → n-desmethyl enzalutamide (metabolism); enzalutamide → enzalutamide carboxylic acid metabolite (metabolism); n-desmethyl enzalutamide → enzalutamide carboxylic acid metabolite (metabolism), the second reading enzalutamide → n-desmethyl enzalutamide (metabolism); enzalutamide → enzalutamide carboxylic acid metabolite (metabolism); n-desmethyl enzalutamide → enzalutamide carboxylic acid metabolite (metabolism) …; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has enzalutamide → n-desmethyl enzalutamide (metabolism); enzalutamide → enzalutamide carboxylic acid metabolite (metabolism); n-desmethyl enzalutamide → enzalutamide carboxylic acid metabolite (metabolism), the second reading enzalutamide → n-desmethyl enzalutamide (metabolism); enzalutamide → enzalutamide carboxylic acid metabolite (metabolism); n-desmethyl enzalutamide → enzalutamide carboxylic acid metabolite (interconversion); it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -117,14 +117,29 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.8 (8/10 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.32 (8/25 fields) | 17 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>17 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['enzalutamide', 'n-desmethyl enzalutamide', 'metabolism'], ['enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism'], ['n-desmethyl enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism']] | [['enzalutamide', 'n-desmethyl enzalutamide', 'metabolism'], ['enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism'], ['n-desmethyl enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism'], ['warfarin', '7-hydroxy-s-warfarin', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['enzalutamide', 'n-desmethyl enzalutamide', 'metabolism'], ['enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism'], ['n-desmethyl enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism']] | [['enzalutamide', 'n-desmethyl enzalutamide', 'metabolism'], ['enzalutamide', 'enzalutamide carboxylic acid metabolite', 'metabolism'], ['n-desmethyl enzalutamide', 'enzalutamide carboxylic acid metabolite', 'interconversion']] | mismatch |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 535 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 4100 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 0.63 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 30.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 955 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 9370 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[aucinf]` |  | 6890 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[aucτ (ug h/ml)a].parameter_id` | Q19 | Q18 | mismatch |
+| `gpt-oss-120b` | `parameters[c max]` |  | 144 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 39.8 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 313 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 9.45 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 333 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 695 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c max]` |  | 397 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t max (h)b]` |  | 1.0 | only_one_extracted |
 
 </details>
 

@@ -21,7 +21,7 @@ Venetoclax is an antineoplastic agent used to treat conditions such as chronic l
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| venetoclax | parent | 868.45 | C45H50ClN7O7S | DrugBank | [49846579](https://pubchem.ncbi.nlm.nih.gov/compound/49846579) | Dave_2019, Liu_2026, Yang_2025, Zhao_2024 |
+| venetoclax | parent | 868.45 | C45H50ClN7O7S | DrugBank | [49846579](https://pubchem.ncbi.nlm.nih.gov/compound/49846579) | Alimpertis_2026_PAGE_3, Dave_2019, Liu_2026, Yang_2025, Zhao_2024 |
 
 ## Start here
 
@@ -47,6 +47,7 @@ Venetoclax is an antineoplastic agent used to treat conditions such as chronic l
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [↳ minocha_201817](drugs/drug_venetoclax/Venetoclax_Zhao2024_minocha_201817.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [↳ samineni_2022a18](drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022a18.md) | ▶ model + simulator | 2-compartment, oral | 6 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [↳ samineni_2022b19](drugs/drug_venetoclax/Venetoclax_Zhao2024_samineni_2022b19.md) | ▶ model + simulator | 2-compartment, oral | 6 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Alimpertis_2026_PAGE_3_reference](drugs/drug_venetoclax/Venetoclax_Alimpertis2026_reference.md) | — | 1-compartment (no model) | 7 | Nikos Alimpertis et al., Finite Pharmacokinetics (FTPK) software…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Dave_2019_reference](drugs/drug_venetoclax/Venetoclax_Dave2019_reference.md) | — | 1-compartment (no model) | 9 (+1 cov.) | Dave N et al., Model-Informed Dosing of Venetoclax in…, Clinical and translational… (2019) | [10.1111/cts.12665](https://doi.org/10.1111/cts.12665) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Deng_2019_reference](drugs/drug_venetoclax/Venetoclax_Deng2019_reference.md) | — | 1-compartment (no model) | 0 | Deng R et al., Bayesian Population Model of the Pharma…, Clinical pharmacokinetics (2019) | [10.1007/s40262-019-00788-8](https://doi.org/10.1007/s40262-019-00788-8) |
 
@@ -87,27 +88,24 @@ Venetoclax is an antineoplastic agent used to treat conditions such as chronic l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:54 | 3:25 | 8/2/0 | 20/0/0 | 0/0/0 | 281,101/22,739 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-07 01:04 | 0:45 | 8/3/0 | 20/0/0 | 0/0/0 | 24,182/7,010 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 36 matched, 20 returned
-- **screened:** 7  ·  **relevant:** 7
-- **records:** 10  ·  extracted 1  ·  needs review 7  ·  rejected 2  ·  stale 0
+- **screened:** 8  ·  **relevant:** 8
+- **records:** 11  ·  extracted 1  ·  needs review 7  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Badawi_2024.pdf` | Badawi M et al., Dosing of Venetoclax in Pediatric Patie…, Clinical therapeutics (2024) | popPK | 10 | [10.1016/j.clinthera.2024.09.008](https://doi.org/10.1016/j.clinthera.2024.09.008) | [39368878](https://pubmed.ncbi.nlm.nih.gov/39368878) | The paper describes a population PK model for venetoclax, but the specific numeric parameter values (CL, V, etc.) are not present in the provided text or evidence. |
-| `Deng_2019.pdf` | Deng R et al., Bayesian Population Model of the Pharma…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-019-00788-8](https://doi.org/10.1007/s40262-019-00788-8) | [31209657](https://pubmed.ncbi.nlm.nih.gov/31209657) | The paper reports a population PK model with specific quantitative parameter shifts (e.g., CL/F changes) and covariate effects for venetoclax in humans. |
-| `Gong_2023.pdf` | Gong JQX et al., Pooled Population Pharmacokinetic Analy…, Journal of clinical pharmac… (2023) | popPK | 10 | [10.1002/jcph.2248](https://doi.org/10.1002/jcph.2248) | [37055934](https://pubmed.ncbi.nlm.nih.gov/37055934) | This is a pooled population PK study of venetoclax reporting qualitative findings (e.g., % changes), but specific parameter values (CL, V, Tlag) are not listed in the provided text/abstract. |
-| `Mukherjee_2023.pdf` | Mukherjee D et al., Impact of Multiple Concomitant CYP3A In…, Journal of clinical pharmac… (2023) | popPK | 8 | [10.1002/jcph.2140](https://doi.org/10.1002/jcph.2140) | [35996877](https://pubmed.ncbi.nlm.nih.gov/35996877) | The paper describes a population PK/PBPK analysis for venetoclax, but the extracted evidence consists only of the abstract and lacks the specific numeric parameter values (e.g., CL, V) typically found in the results or supplementary material. |
+| `Alimpertis_2026_PAGE_3.pdf` | Nikos Alimpertis et al., Finite Pharmacokinetics (FTPK) software…, PAGE (2026) | popPK | 5 |  |  | The paper analyzes published human microdosing data for venetoclax and provides a specific compartmental model with quantitative parameter estimates (k10, k12, alpha, beta), although the precision of the estimates is poor and the study is a methodological validation rather than a primary PK discovery study. |
 
-<sub>queue written 2026-10-06 21:51 UTC</sub>
+<sub>queue written 2026-12-07 01:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -127,5 +125,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bvenetoclax%5D&body=Drug%3A%20venetoclax%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_venetoclax/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-06 21:52 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenetoclax%5D&amp;body=Drug%3A%20venetoclax%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_venetoclax%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 01:03 UTC</sub>

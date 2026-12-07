@@ -21,13 +21,14 @@ Clopidogrel is a thienopyridine antiplatelet medication used to treat conditions
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| clopidogrel | parent | 321.822 | C16H16ClNO2S | DrugBank | [60606](https://pubchem.ncbi.nlm.nih.gov/compound/60606) | Danielak_2017, Ernest_2008, Grafeneder_2024, Jiang_2016, Jung_2024, Lee_2012, Simon_2015, Xie_2014, Yousef_2013 |
+| clopidogrel | parent | 321.822 | C16H16ClNO2S | DrugBank | [60606](https://pubchem.ncbi.nlm.nih.gov/compound/60606) | Danielak_2017, Ernest_2008, Gaspar_2025_PAGE, Grafeneder_2024, Jiang_2016, Jung_2024, Lee_2012, Simon_2015, Xie_2014, Yousef_2013 |
 | clopi-H4 | metabolite | — (mass units only) | — | — | — | — |
 | clopidogrel active metabolite | metabolite | 355.833 | C16H18ClNO4S | PubChem | [10066813](https://pubchem.ncbi.nlm.nih.gov/compound/10066813) | Ernest_2008, Grafeneder_2024, Jiang_2016, Xie_2014 |
 | clopidogrel carboxylic acid | metabolite | 307.8 | — | the paper | — | Jung_2024 |
 | clopidogrel H4 | metabolite | 355.83 | — | the paper | — | Jung_2024 |
 | clopidogrel metabolite | metabolite | — (mass units only) | — | — | — | — |
 | clopidogrel-IM | metabolite | — (mass units only) | — | — | — | — |
+| clopiH4 | metabolite | — (mass units only) | — | — | — | — |
 | prasugrel active metabolite | metabolite | — (mass units only) | — | — | — | — |
 | prasugrel thiolactone | metabolite | — (mass units only) | — | — | — | — |
 
@@ -60,6 +61,7 @@ Clopidogrel is a thienopyridine antiplatelet medication used to treat conditions
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Ernest_2008_between](drugs/drug_clopidogrel/Clopidogrel_Ernest2008_between.md) | — | general linear (no model) | 7 | Ernest CS et al., Population pharmacokinetics and pharmac…, Journal of pharmacokinetics… (2008) | [10.1007/s10928-008-9103-7](https://doi.org/10.1007/s10928-008-9103-7) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ between_subject_inter_occasion](drugs/drug_clopidogrel/Clopidogrel_Ernest2008_between_subject_inter_occasion.md) | — | general linear (no model) | 9 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [↳ reference](drugs/drug_clopidogrel/Clopidogrel_Ernest2008_reference.md) | — | general linear (no model) | 9 |  |  |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Gaspar_2025_PAGE_reference](drugs/drug_clopidogrel/Clopidogrel_Gaspar2025_reference.md) | — | 1-compartment (no model) | 5 | Frédéric Gaspar et al., Beyond Genotype: The Added Value of CYP…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Jiang_2016_reference](drugs/drug_clopidogrel/Clopidogrel_Jiang2016_reference.md) | — | nonlinear / manual (no model) | 10 | Jiang XL et al., Development of a physiology-directed po…, European journal of pharmac… (2016) | [10.1016/j.ejps.2015.10.024](https://doi.org/10.1016/j.ejps.2015.10.024) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C8 unreachable/orphan compartment or unlinked metabolite</sub> | [Lee_2012_reference](drugs/drug_clopidogrel/Clopidogrel_Lee2012_reference.md) | — | 1-compartment (no model) | 4 | Lee J et al., Population pharmacokinetic/pharmacodyna…, Journal of clinical pharmac… (2012) | [10.1177/0091270011409228](https://doi.org/10.1177/0091270011409228) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Xie_2014_reference](drugs/drug_clopidogrel/Clopidogrel_Xie2014_reference.md) | — | 1-compartment (no model) | 5 | Xie C et al., [Population pharmacokinetics and pharma…, Yao xue xue bao = Acta phar… (2014) | — |
@@ -218,27 +220,22 @@ Clopidogrel is a thienopyridine antiplatelet medication used to treat conditions
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 07:15 | 1:30:40 | 10/6/0 | 11/2/0 | 17/0/95 | 2,336,961/311,396 | einfracz / qwen3.8-27b | 130 | 51/71 | 65/65 | 0 |
+| 2026-12-07 02:09 | 1:15 | 10/7/0 | 11/2/0 | 17/0/95 | 25,918/7,440 | einfracz / qwen3.8-27b | 130 | 51/71 | 65/65 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3543 matched, 243 returned
-- **screened:** 48  ·  **relevant:** 11
-- **records:** 16  ·  extracted 0  ·  needs review 8  ·  rejected 6  ·  stale 0
+- **screened:** 49  ·  **relevant:** 12
+- **records:** 17  ·  extracted 0  ·  needs review 8  ·  rejected 7  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Pejčić_2024.pdf` | Pejčić Z et al., Integrating Clopidogrel's First-Pass Ef…, Pharmaceutics (2024) | popPK | 10 | [10.3390/pharmaceutics16050685](https://doi.org/10.3390/pharmaceutics16050685) | [38794348](https://pubmed.ncbi.nlm.nih.gov/38794348) | The study is a population PK model for clopidogrel, but specific numeric disposition parameters (CL, V, Q) are not listed in the text, only derived metrics like bioavailability and first-pass fractions. |
-| `Xie_2014.pdf` | Xie C et al., [Population pharmacokinetics and pharma…, Yao xue xue bao = Acta phar… (2014) | popPK | 10 |  | [25577873](https://pubmed.ncbi.nlm.nih.gov/25577873) | The abstract explicitly reports the population typical values for CL/F, V/F, and K12 for the clopidogrel active metabolite. |
-| `Zhang_2022.pdf` | Zhang L et al., Semi-mechanistic population pharmacokin…, European journal of pharmac… (2022) | popPK | 10 | [10.1016/j.ejps.2022.106264](https://doi.org/10.1016/j.ejps.2022.106264) | [35868434](https://pubmed.ncbi.nlm.nih.gov/35868434) | The paper describes a population PK model for the active metabolite M15-2 formed from clopidogrel, which is relevant, but specific numeric parameter values are not provided in the text. |
-| `Zhang_2026.pdf` | Zhang Z et al., Clopidogrel-indobufen conjugates as dua…, Drug metabolism and disposi… (2026) | popPK | 9 | [10.1016/j.dmd.2025.100212](https://doi.org/10.1016/j.dmd.2025.100212) | [41421299](https://pubmed.ncbi.nlm.nih.gov/41421299) | The paper reports qualitative PK changes and semi-quantitative time-points (Tmax) for a clopidogrel prodrug in rats, but specific numeric parameters (CL, V, ka) are not present in the provided text. |
-| `Yun_2014.pdf` | Yun HY et al., Semi-mechanistic modelling and simulati…, Basic & clinical pharmacolo… (2014) | popPK | 8 | [10.1111/bcpt.12222](https://doi.org/10.1111/bcpt.12222) | [24612881](https://pubmed.ncbi.nlm.nih.gov/24612881) | The study describes a semi-mechanistic PK/PD model for clopidogrel, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided abstract text. |
-| `Zheng_2023.pdf` | Zheng D et al., Evaluation of herb-drug interactions be…, Biomedical chromatography :… (2023) | popPK | 8 | [10.1002/bmc.5684](https://doi.org/10.1002/bmc.5684) | [37194377](https://pubmed.ncbi.nlm.nih.gov/37194377) | Although the study reports pharmacokinetics of clopidogrel's active metabolite in rats, no specific numeric parameter values (Cmax, AUC, etc.) are provided in the extracted evidence. |
+| `Gaspar_2025_PAGE.pdf` | Frédéric Gaspar et al., Beyond Genotype: The Added Value of CYP…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for clopidogrel's active metabolite (clopiH4) with explicit numeric parameter values (CL, V, Ka) provided in the abstract. |
 | `Ma_2024.pdf` | Ma S et al., Drug-herb Synergistic Interactions betw…, Cardiovascular & hematologi… (2024) | pd | 5 | [10.2174/1871525722666230907112509](https://doi.org/10.2174/1871525722666230907112509) | [37691215](https://www.ncbi.nlm.nih.gov/pubmed/37691215) | metadata signals extractable PD data (PK-PD) |
 | `Åstrand_2019.pdf` | Åstrand M et al., Pharmacokinetic-pharmacodynamic modelli…, British journal of clinical… (2019) | pd | 5 | [10.1111/bcp.13812](https://doi.org/10.1111/bcp.13812) | [30414387](https://www.ncbi.nlm.nih.gov/pubmed/30414387) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Lim_2007.pdf` | Lim E et al., Dose-related efficacy of aspirin after…, The Annals of thoracic surg… (2007) | pd | 4 | [10.1016/j.athoracsur.2006.08.002](https://doi.org/10.1016/j.athoracsur.2006.08.002) | [17184645](https://www.ncbi.nlm.nih.gov/pubmed/17184645) | metadata signals extractable PD data (EC50) |
@@ -248,7 +245,7 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Varenhorst_2015.pdf` | Varenhorst C et al., Effect of genetic variations on ticagre…, European heart journal (2015) | pgx | 8 | [10.1093/eurheartj/ehv116](https://doi.org/10.1093/eurheartj/ehv116) | [25935875](https://www.ncbi.nlm.nih.gov/pubmed/25935875) | metadata signals extractable PGX data (SLCO1B1, PK/PD-context) |
 | `Chen_2025.pdf` | Chen Y et al., CYP2C19 Genotype and Efficacy of Clopid…, Stroke (2025) | pgx | 5 | [10.1161/STROKEAHA.125.052167](https://doi.org/10.1161/STROKEAHA.125.052167) | [40964718](https://www.ncbi.nlm.nih.gov/pubmed/40964718) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-11-20 05:49 UTC</sub>
+<sub>queue written 2026-12-07 02:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -451,4 +448,4 @@ _14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclopidogrel%5D&amp;body=Drug%3A%20clopidogrel%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clopidogrel%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-20 05:52 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:07 UTC</sub>

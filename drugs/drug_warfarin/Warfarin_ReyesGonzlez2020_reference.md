@@ -44,7 +44,7 @@ Reyes-González S, de Las Barreras C, Reynaldo G, Rodríguez-Vera L, Vlaar C, Me
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Reyes-González S, de Las Barreras C, Reynaldo G, Rodríguez-Vera L, Vlaar C, Me
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aoyama_2022, Gomeni_2026) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — warfarin: Cmax 0.36 vs., CL 0.22 L/h, AUC 20.4 vs., V 14.3 L, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of area under the curve: this record has 20.43, the second reading none; it also differs on 6 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of area under the curve: this record has 20.43, the second reading none; it also differs on 5 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -108,19 +108,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
+| `gpt-oss-120b` | partly confirmed | 0.4 (4/10 fields) | 6 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[area under the curve]` | 20.43 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc]` |  | 20.43 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` |  | 0.22 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` |  | 0.36 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ke]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the average clearance (cl) parameter ... non-carriers]` | 0.22 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[the mean peak concentration (cmax) ... wild-type]` | 0.36 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
 
 </details>
 

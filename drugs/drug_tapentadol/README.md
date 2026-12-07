@@ -21,7 +21,7 @@ Tapentadol is a synthetic opioid analgesic used to treat moderate to severe pain
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| tapentadol | parent | 221.339 | C14H23NO | DrugBank | [9838022](https://pubchem.ncbi.nlm.nih.gov/compound/9838022) | Jończyk_2022, Khalil_2020, Watson_2019 |
+| tapentadol | parent | 221.339 | C14H23NO | DrugBank | [9838022](https://pubchem.ncbi.nlm.nih.gov/compound/9838022) | Jończyk_2022, Khalil_2020, Papatryfonos_2025_PAGE, Watson_2019 |
 | tapentadol-O-glucuronide | metabolite | 397.468 | C20H31NO7 | PubChem | [71752323](https://pubchem.ncbi.nlm.nih.gov/compound/71752323) | Jończyk_2022 |
 | tapentadol-O-sulfate | metabolite | 301.401 | C14H23NO4S | PubChem | [71752327](https://pubchem.ncbi.nlm.nih.gov/compound/71752327) | Jończyk_2022 |
 
@@ -45,12 +45,14 @@ Tapentadol is a synthetic opioid analgesic used to treat moderate to severe pain
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q47 — no SI value to build from</sub><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [↳ final_final_model_with_fixed_exponents](drugs/drug_tapentadol/Tapentadol_Khalil2020_final_final_model_with_fixed_exponents.md) | — | 1-compartment (no model) | 6 (+3 cov.) |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Watson_2019_reference](drugs/drug_tapentadol/Tapentadol_Watson2019_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+2 cov.) | Watson E et al., Population pharmacokinetic modeling to…, Journal of pain research (2019) | [10.2147/JPR.S208454](https://doi.org/10.2147/JPR.S208454) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q19 — no SI value to build from</sub> | [Jończyk_2022_reference](drugs/drug_tapentadol/Tapentadol_Joczyk2022_reference.md) | — | general linear (no model) | 6 | Jończyk R et al., Multiple Dose Pharmacokinetics of Tapen…, Journal of pain research (2022) | [10.2147/JPR.S364902](https://doi.org/10.2147/JPR.S364902) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [Papatryfonos_2025_PAGE_reference](drugs/drug_tapentadol/Tapentadol_Papatryfonos2025_reference.md) | — | 1-compartment (no model) | 3 | Orestis Papatryfonos et al., Development of a Population PK-PD Model…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Zhang_2017_reference](drugs/drug_tapentadol/Tapentadol_Zhang2017_reference.md) | — | 1-compartment (no model) | 0 | Zhang L et al., Quantifying the Exposure of Tapentadol…, Clinical drug investigation (2017) | [10.1007/s40261-016-0482-z](https://doi.org/10.1007/s40261-016-0482-z) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Papatryfonos_2025_PAGE_CAS](drugs/drug_tapentadol/pd_Papatryfonos_2025_PAGE_CAS.md) | postoperative acute pain ← Tapentadol · indirect response — drug inhibits the production of postoperative acute pain | — | Orestis Papatryfonos et al., Development of a Population PK-PD Model…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span> | [Steel_2026_N1](drugs/drug_tapentadol/pd_Steel_2026_N1.md) | N1 amplitude evoked by low-intensity electrical stimulation ← tapentadol · direct Emax (saturable) effect | — | Steel KAJ et al., Preclinical assay of the effects of lac…, Pain (2026) | [10.1097/j.pain.0000000000003810](https://doi.org/10.1097/j.pain.0000000000003810) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Xu_2012_constipation](drugs/drug_tapentadol/pd_Xu_2012_constipation.md) | constipation ← tapentadol · time-to-event model | — | Xu XS et al., Pharmacokinetic and pharmacodynamic mod…, Pharmaceutical research (2012) | [10.1007/s11095-012-0786-5](https://doi.org/10.1007/s11095-012-0786-5) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Xu_2012_nausea](drugs/drug_tapentadol/pd_Xu_2012_nausea.md) | nausea ← tapentadol · time-to-event model | — | Xu XS et al., Pharmacokinetic and pharmacodynamic mod…, Pharmaceutical research (2012) | [10.1007/s11095-012-0786-5](https://doi.org/10.1007/s11095-012-0786-5) |
@@ -82,31 +84,28 @@ Tapentadol is a synthetic opioid analgesic used to treat moderate to severe pain
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 05:43 | 2:38 | 4/1/0 | 4/0/0 | 0/0/2 | 237,097/15,289 | einfracz / qwen3.8-27b | 15 | 4/11 | 13/2 | 0 |
+| 2026-12-07 03:21 | 0:26 | 4/2/0 | 5/0/0 | 0/0/2 | 15,456/4,219 | einfracz / qwen3.8-27b | 15 | 4/11 | 13/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 46 matched, 46 returned
-- **screened:** 5  ·  **relevant:** 4
-- **records:** 5  ·  extracted 2  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 6  ·  **relevant:** 5
+- **records:** 6  ·  extracted 2  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Göhler_2013.pdf` | Göhler K et al., Comparative pharmacokinetics and bioava…, International journal of cl… (2013) | popPK | 10 | [10.5414/CP201722](https://doi.org/10.5414/CP201722) | [23357834](https://pubmed.ncbi.nlm.nih.gov/23357834) | The paper reports quantitative pharmacokinetic parameters for tapentadol in humans, including clearance, volume of distribution, half-life, and bioavailability, which are explicitly provided in the results text. |
-| `Lavy_2014.pdf` | Lavy E et al., Use of the novel atypical opioid tapent…, Journal of veterinary pharm… (2014) | popPK | 10 | [10.1111/jvp.12123](https://doi.org/10.1111/jvp.12123) | [24611613](https://pubmed.ncbi.nlm.nih.gov/24611613) | The study reports PK parameters for tapentadol in goats, but specific numeric values for clearance (CL) and volume of distribution (V) are not present in the provided text, only half-life and bioavailability. |
-| `Xu_2010.pdf` | Xu XS et al., Population pharmacokinetics of tapentad…, Clinical pharmacokinetics (2010) | popPK | 10 | [10.2165/11535390-000000000-00000](https://doi.org/10.2165/11535390-000000000-00000) | [20818833](https://pubmed.ncbi.nlm.nih.gov/20818833) | The paper reports a population PK model for tapentadol but the specific numeric values for clearance, volume, and half-life are not listed in the provided abstract text, only variability percentages and qualitative covariate effects. |
-| `Xu_2012.pdf` | Xu XS et al., Pharmacokinetic and pharmacodynamic mod…, Pharmaceutical research (2012) | popPK | 10 | [10.1007/s11095-012-0786-5](https://doi.org/10.1007/s11095-012-0786-5) | [22618801](https://pubmed.ncbi.nlm.nih.gov/22618801) | The paper describes population PK modeling for tapentadol in humans, but no numeric parameter values (CL, V, etc.) are present in the provided evidence. |
+| `Papatryfonos_2025_PAGE.pdf` | Orestis Papatryfonos et al., Development of a Population PK-PD Model…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for tapentadol in humans with specific numeric values for clearance, volume of distribution, and absorption rate provided in the text. |
 | `Karbownik_2020.pdf` | Karbownik A et al., In vivo assessment of potential for UGT…, Biomedicine & pharmacothera… (2020) | pgx | 7 | [10.1016/j.biopha.2020.110530](https://doi.org/10.1016/j.biopha.2020.110530) | [32712531](https://www.ncbi.nlm.nih.gov/pubmed/32712531) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 | `Natoli_2021.pdf` | Natoli S et al., Should we be concerned when COVID-19-po…, European review for medical… (2021) | pgx | 7 | [10.26355/eurrev_202107_26399](https://doi.org/10.26355/eurrev_202107_26399) | [34337735](https://www.ncbi.nlm.nih.gov/pubmed/34337735) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Muriel_2024.pdf` | Muriel J et al., Use of CYP2D6 substrates and inhibitors…, Biomedicine & pharmacothera… (2024) | pgx | 5 | [10.1016/j.biopha.2024.116882](https://doi.org/10.1016/j.biopha.2024.116882) | [38876046](https://www.ncbi.nlm.nih.gov/pubmed/38876046) | metadata signals extractable PGX data (CYP2D6) |
 | `Pesce_2025.pdf` | Pesce AJ et al., CYP450-based reclassification of urinar…, Journal of opioid management (2025) | pgx | 5 | [10.5055/jom.1001](https://doi.org/10.5055/jom.1001) | [42429026](https://www.ncbi.nlm.nih.gov/pubmed/42429026) | metadata signals extractable PGX data (CYP450) |
 
-<sub>queue written 2026-10-07 05:41 UTC</sub>
+<sub>queue written 2026-12-07 03:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -129,6 +128,7 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Natoli_2021 | not_relevant | 0 | 0 | The paper discusses drug-drug interactions between opioids and COVID-19 therapies, not pharmacogenomic effects on tapentadol. |
 | PGx | Pesce_2025 | not_relevant | 2 | 8 | The paper reclassifies population-level urinary metabolic ratio cutoffs based on CYP450 genotype frequencies rather than reporting specific pharmacokinetic or pharmacodynamic changes for tapentadol in genetically defined subgroups. |
 | PGx | Pesce_2025_2 | not_relevant | 0 | 0 | The paper provides reference intervals for urinary metabolic ratios to detect deviations but does not report specific gene-variant effects on tapentadol pharmacokinetics. |
+| popPK | Quintairos_2025_PAGE | relevant | 8 | 1 | The study presents a population PK model for tapentadol, but the specific numeric parameter estimates (CL, V, Ka) are not provided in the text, only bioequivalence simulation intervals. |
 | PGx | Roulet_2021 | not_relevant | 1 | 0 | The paper is a general narrative review comparing tapentadol and tramadol; it mentions that tapentadol is not significantly metabolized by CYP450 enzymes, but it does not report specific pharmacogenomic effects of gene variants on tapentadol's PK or PD parameters. |
 | PGx | Roulet_2021_2 | not_relevant | 0 | 0 | The paper states tapentadol is not significantly metabolized by CYP450 and lacks genetic variability, but does not report a specific pharmacogenomic effect or provide data on how a variant changes PK/PD parameters. |
 | PGx | Sloan_2022 | not_relevant | 0 | 0 | The paper is a review of treatments for diabetic neuropathy and does not report pharmacogenomic effects on tapentadol PK/PD parameters. |
@@ -146,4 +146,4 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btapentadol%5D&amp;body=Drug%3A%20tapentadol%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tapentadol%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 05:41 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:21 UTC</sub>

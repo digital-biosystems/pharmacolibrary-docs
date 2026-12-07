@@ -60,7 +60,7 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:59 | 0:04 | 2/0/0 | 1/0/0 | 0/0/0 | 3,698/184 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
+| 2026-12-07 00:47 | 0:00 | 2/0/0 | 1/0/0 | 0/0/0 | 1,408/83 | einfracz / qwen3.8-27b | 10 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
@@ -68,6 +68,16 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 - **screened:** 4  ·  **relevant:** 3
 - **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `TRAN_2026_PAGE.pdf` | THI THANH TRAN et al., Physiologically Based Pharmacokinetic M…, PAGE (2026) | popPK | 5 |  |  | The study is a PBPK simulation/modeling paper that references literature data but does not report original quantitative disposition parameters (CL, V, etc.) in the provided evidence, nor does it explicitly list the specific numeric inputs derived from the digitized profiles. |
+
+<sub>queue written 2026-12-07 00:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -102,6 +112,8 @@ Rilpivirine belongs to the non-nucleoside reverse transcriptase inhibitor class 
 | popPK | Prener_2023 | irrelevant | 0 | 0 | Medicinal chemistry paper on novel NNRTI analogues; rilpivirine is only a comparator, with no PK disposition parameters reported (only in-vitro microsomal CLint, referenced to a table). |
 | popPK | Sang_2023 | irrelevant | 1 | 0 | The study focuses on the design and in-vitro characterization of novel NNRTI derivatives (compound 8r), using rilpivirine only as a comparator for selectivity and providing no population PK parameters for rilpivirine itself. |
 | PGx | Sang_2023 | not_relevant | 0 | 0 | The paper reports in vitro potency and preliminary pharmacokinetic data for novel NNRTI compounds but does not investigate pharmacogenomic effects on rilpivirine. |
+| popPK | Shenkoya_2022_WCoP | irrelevant | 4 | 8 | The paper reports exposure metrics (AUC, Cmax, C24) for rilpivirine from a PBPK simulation, but does not report the specific compartmental pharmacokinetic parameters (CL, V, ka, Q) required for extraction. |
+| popPK | TRAN_2026_PAGE | irrelevant | 5 | 1 | The study is a PBPK simulation/modeling paper that references literature data but does not report original quantitative disposition parameters (CL, V, etc.) in the provided evidence, nor does it explicitly list the specific numeric inputs derived from the digitized profiles. |
 
 
 </details>

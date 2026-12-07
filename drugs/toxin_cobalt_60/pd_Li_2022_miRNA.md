@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Cobalt-60&quot;,&quot;href&quot;:&quot;drugs/toxin_cobalt_60/&quot;},{&quot;label&quot;:&quot;Li_2022 \u00b7 PD miRNA expression&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Cobalt60_CORBUS1957_reference&quot;,&quot;label&quot;:&quot;CORBUS_1957_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_cobalt_60/Cobalt60_CORBUS1957_reference.md&quot;,&quot;status&quot;:&quot;Not simulated&quot;,&quot;css&quot;:&quot;pk-badge--neutral&quot;,&quot;here&quot;:false}]"></div>
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # miRNA expression — PD  <span class="pk-badge pk-badge--neutral">Not simulated</span>
@@ -16,6 +17,10 @@
 **As extracted:** Cobalt-60 gamma rays (the dose) drives miRNA expression (in fold change / relative expression): direct linear effect.
 
 **Model:** No model was generated from this record.
+
+> The paper does not provide full text excerpts to specify the mechanism of action for Cobalt-60 gamma rays on miRNA expression. No potency or rate values are available in the provided record or excerpts.
+>
+> <sub>Source-based summary by qwen3.8-27b from the paper's text; not human-verified</sub>
 
 - **paper:** `Li_2022`
 - **model family:** `linear`
@@ -54,5 +59,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcobalt_60%5D%20pd_Li_2022_miRNA&body=Drug%3A%20cobalt_60%0ARecord%3A%20pd_Li_2022_miRNA%0APaper%3A%20Li_2022%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_cobalt_60/pd_Li_2022_miRNA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcobalt_60%5D%20pd_Li_2022_miRNA&amp;body=Drug%3A%20cobalt_60%0ARecord%3A%20pd_Li_2022_miRNA%0APaper%3A%20Li_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_cobalt_60%2Fpd_Li_2022_miRNA%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [Cobalt-60](drugs/toxin_cobalt_60/)</sub>

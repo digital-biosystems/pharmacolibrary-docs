@@ -39,7 +39,7 @@ Lin RF, Lin WW, Wang CL, Huang PF, Fang SJ. [Population pharmacokinetic/pharmaco
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.571). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -53,7 +53,7 @@ Lin RF, Lin WW, Wang CL, Huang PF, Fang SJ. [Population pharmacokinetic/pharmaco
 
 No clearance, volume or rate constant of the model is reported in it. Only the abstract was available, so reported summary statistics stand in for a fitted model. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has none, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of θcyp: this record has 0.708, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -83,23 +83,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (4/10 fields) | 6 |
+| `gpt-oss-120b` | partly confirmed | 0.571 (4/7 fields) | 3 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>3 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θcyp].parameter_id` | Q900 | Q45 | mismatch |
-| `gpt-oss-120b` | `parameters[θcyp].value` | 0.708 |  | mismatch |
-| `gpt-oss-120b` | `parameters[θvkor].parameter_id` | Q900 | Q61 | mismatch |
-| `gpt-oss-120b` | `parameters[θvkor].value` | 2.01 |  | mismatch |
+| `gpt-oss-120b` | `parameters[θcyp = 1]` |  | 1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θcyp]` | 0.708 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[θvkor]` | 2.01 |  | only_one_extracted |
 
 </details>
 

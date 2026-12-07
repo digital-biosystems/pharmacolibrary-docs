@@ -48,7 +48,7 @@ Cirincione B, Mager DE. Population pharmacokinetics of exenatide. British journa
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.889). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.654). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Cirincione B, Mager DE. Population pharmacokinetics of exenatide. British journa
 
 A reported unit could not be converted (CLint and Vmax), so that value has no SI equivalent. Extracted — exenatide: CLint 4.58 l h −1, Km 0.838, Q 3.72 l h −1, Vmax 1.55 μg h −1, V2 7.04 l, Vnorm 2.67 L/kg, Fab 1, FR 0.628, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of vc=vc_int⋅weight84.8vc_wtkg: this record has none, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 2: this record has none, the second reading 38; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -132,15 +132,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.889 (24/27 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.654 (17/26 fields) | 9 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[2]` |  | 38 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate constant for the initial release]` | 2.98 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl = cl_int ⋅egfr80 cl_egfr]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl_egfr].parameter_id` | Q1 | Q22 | mismatch |
+| `gpt-oss-120b` | `parameters[k a_max]` |  | 12.8 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k m]` |  | 567 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vc=vc_int⋅weight84.8vc_wtkg]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc_int].parameter_id` | Q61 | Q63 | mismatch |
-| `gpt-oss-120b` | `parameters[vc_wtkg]` |  | 2.67 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vc_int]` |  | 7.03 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vc_wtkg]` | 2.67 |  | only_one_extracted |
 
 </details>
 

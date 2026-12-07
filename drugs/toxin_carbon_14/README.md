@@ -1,4 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Industrial and workplace toxins&quot;,&quot;href&quot;:&quot;toxins/IND.md&quot;},{&quot;label&quot;:&quot;Carbon-14&quot;}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Carbon14_Bhardwaj2024_reference&quot;,&quot;label&quot;:&quot;Bhardwaj_2024_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_carbon_14/Carbon14_Bhardwaj2024_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbon14_Edelson1976_reference&quot;,&quot;label&quot;:&quot;Edelson_1976_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_carbon_14/Carbon14_Edelson1976_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Carbon14_Holmberg2022_reference&quot;,&quot;label&quot;:&quot;Holmberg_2022_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/toxin_carbon_14/Carbon14_Holmberg2022_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 # Carbon-14
 
@@ -25,19 +26,13 @@ Carbon-14, 14C, or radiocarbon, is a radioactive isotope of carbon with a nucleu
 |---|---|---|---|---|---|---|
 | Carbon-14 (carbon_14) | parent | 16.043 | CH4 | PubChem | [26873](https://pubchem.ncbi.nlm.nih.gov/compound/26873) | Edelson_1976, Westendorf_1978 |
 
-## Parameters across studies
-
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Holmberg_2022 · CL</text><circle cx="338.6" cy="30.0" r="4" fill="#78909c"><title>Holmberg_2022 · CL: 70.7 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bhardwaj_2024 · CL/F</text><circle cx="439.4" cy="46.0" r="4" fill="#78909c"><title>Bhardwaj_2024 · CL/F: 266 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Holmberg_2022 · V</text><circle cx="344.0" cy="30.0" r="4" fill="#78909c"><title>Holmberg_2022 · V: 2754 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Bhardwaj_2024 · V/F</text><circle cx="277.1" cy="46.0" r="4" fill="#78909c"><title>Bhardwaj_2024 · V/F: 1774 L</title></circle></svg></div>
-
-<sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
-
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bhardwaj_2024_reference](drugs/toxin_carbon_14/Carbon14_Bhardwaj2024_reference.md) | — | 1-compartment (no model) | 2 | Bhardwaj R et al., Mass balance and pharmacokinetic charac…, Clinical and translational… (2024) | [10.1111/cts.70015](https://doi.org/10.1111/cts.70015) |
-| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Edelson_1976_reference](drugs/toxin_carbon_14/Carbon14_Edelson1976_reference.md) | — | retention function (no model) | 1 | Edelson J et al., Hexachlorophene metabolism in rats: the…, Archives internationales de… (1976) | — |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Holmberg_2022_reference](drugs/toxin_carbon_14/Carbon14_Holmberg2022_reference.md) | — | 1-compartment (no model) | 2 | Holmberg AA et al., Characterization of Clinical Absorption…, Drug metabolism and disposi… (2022) | [10.1124/dmd.121.000632](https://doi.org/10.1124/dmd.121.000632) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Bhardwaj_2024_reference](drugs/toxin_carbon_14/Carbon14_Bhardwaj2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 2 | Bhardwaj R et al., Mass balance and pharmacokinetic charac…, Clinical and translational… (2024) | [10.1111/cts.70015](https://doi.org/10.1111/cts.70015) |
+| <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Edelson_1976_reference](drugs/toxin_carbon_14/Carbon14_Edelson1976_reference.md) | ▶ model + simulator | retention, 1 pool | 1 | Edelson J et al., Hexachlorophene metabolism in rats: the…, Archives internationales de… (1976) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="yes"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: paper_subject_is_other_drug</sub> | [Holmberg_2022_reference](drugs/toxin_carbon_14/Carbon14_Holmberg2022_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Holmberg AA et al., Characterization of Clinical Absorption…, Drug metabolism and disposi… (2022) | [10.1124/dmd.121.000632](https://doi.org/10.1124/dmd.121.000632) |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Wells_1988_reference](drugs/toxin_carbon_14/Carbon14_Wells1988_reference.md) | — | 1-compartment (no model) | 0 | Wells DA et al., Disposition and metabolism of double-la…, Drug metabolism and disposi… (1988) | — |
 | <span class="pk-rf" hidden data-species="rat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Westendorf_1978_reference](drugs/toxin_carbon_14/Carbon14_Westendorf1978_reference.md) | — | 1-compartment (no model) | 0 | Westendorf J et al., [Studies on the pharmacokinetics of C-1…, Zeitschrift fur Ernahrungsw… (1978) | [10.1007/BF02020689](https://doi.org/10.1007/BF02020689) |
 
@@ -53,13 +48,13 @@ Carbon-14, 14C, or radiocarbon, is a radioactive isotope of carbon with a nucleu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 20:55 | 17:02 | 3/2/0 | 0/0/0 | 0/0/0 | 298,346/19,999 | einfracz / qwen3.8-flash-next | 12 | 2/9 | 12/0 | 0 |
+| 2026-11-19 20:55 | 17:02 | 0/5/0 | 0/0/0 | 0/0/0 | 298,346/19,999 | einfracz / qwen3.8-flash-next | 12 | 2/9 | 12/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 3338 matched, 88 returned
 - **screened:** 9  ·  **relevant:** 9
-- **records:** 5  ·  extracted 3  ·  needs review 0  ·  rejected 2  ·  stale 0
+- **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -153,5 +148,5 @@ _13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bcarbon_14%5D&body=Drug%3A%20carbon_14%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/toxin_carbon_14/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarbon_14%5D&amp;body=Drug%3A%20carbon_14%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_carbon_14%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-19 20:52 UTC</sub>

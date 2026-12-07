@@ -46,7 +46,7 @@ Asif M, Sushko K, Razak A, Borhan S, Rieder M, van den Anker J et al. A Retrospe
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.3), gpt-5.6-luna (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.4), gpt-5.6-luna (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Asif M, Sushko K, Razak A, Borhan S, Rieder M, van den Anker J et al. A Retrospe
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aranda_1997, Li_2012) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — ibuprofen: AUCt 486, AUC 1.53e+03, CL 2.06 ml/kg/h, V 62.1 ml/kg, kabs 23.7 h -1, tlag 0.1 hours.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-5.6-luna`) disagrees on which molecule was measured: this record has ibuprofen, the second reading R- and S-ibuprofen; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -113,14 +113,14 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.3 (3/10 fields) | 7 |
+| `gpt-oss-120b` | partly confirmed | 0.4 (4/10 fields) | 6 |
 | `gpt-5.6-luna` | not confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>11 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -129,13 +129,12 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | `gpt-5.6-luna` | `parameters[first-order absorption rate constant]` | 1.1 |  | only_one_extracted |
 | `gpt-5.6-luna` | `parameters[v,,]` | 22.37 |  | only_one_extracted |
 | `gpt-5.6-luna` | `screen.primary_analyte` | ibuprofen | R- and S-ibuprofen | mismatch |
-| `gpt-oss-120b` | `parameters[feeding intolerance]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[first-order absorption rate constant]` | 1.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag time]` | 34.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[plasma clearance]` | 0.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd]` | 0.13 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | ibuprofen | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[auc0‐24 h].value` | 486 | 509 | mismatch |
+| `gpt-oss-120b` | `parameters[auc0‐72 h]` | 1529 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 2.06 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 62.1 |  | only_one_extracted |
 
 </details>
 

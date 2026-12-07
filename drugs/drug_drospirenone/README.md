@@ -48,7 +48,7 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:51 | 7:11 | 1/0/0 | 0/3/0 | 0/0/0 | 256,176/10,521 | einfracz / qwen3.8-27b | 13 | 2/8 | 12/1 | 0 |
+| 2026-12-07 02:16 | 0:00 | 1/0/0 | 0/3/0 | 0/0/0 | 1,427/61 | einfracz / qwen3.8-27b | 13 | 2/8 | 12/1 | 0 |
 
 ## Coverage
 
@@ -57,20 +57,11 @@ Drospirenone is a progestogen medication used for contraception and hormone ther
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sutter_2014.pdf` | Sutter G et al., Population pharmacokinetic/pharmacodyna…, Menopause (New York, N.Y.) (2014) | popPK | 10 | [10.1097/GME.0b013e31829c12e8](https://doi.org/10.1097/GME.0b013e31829c12e8) | [23963309](https://pubmed.ncbi.nlm.nih.gov/23963309) | The study describes a population PK model for drospirenone (linear open two-compartment model) in humans, but the specific numeric parameter values (CL, V, Q, ka) are not present in the provided evidence text. |
-
-<sub>queue written 2026-10-07 08:48 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Balazki_2025_PAGE | irrelevant | 1 | 0 | This is a software/methodology paper describing a tool for DDI prediction; it does not report quantitative PK parameters for drospirenone. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | The study is a pharmacodynamic model-based meta-analysis of breakthrough bleeding side effects, not a pharmacokinetic study, and does not report quantitative PK parameters for drospirenone. |
 | PGx | Chun_2025 | not_relevant | 0 | 0 | The paper establishes a general PK/PD framework for drospirenone involving drug-drug interactions (CYP3A4 induction) and BMI, but does not report pharmacogenomic effects based on gene variants or genotypes. |
 | PGx | Cicali_2022 | not_relevant | 0 | 0 | The paper discusses CYP3A4-mediated drug-drug interactions involving inducers/inhibitors (rifampicin), not pharmacogenomic effects (genetic variants). |
@@ -79,6 +70,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Jensen_2023 | irrelevant | 1 | 0 | This is an analytical method validation paper for measuring drug concentrations to check protocol compliance, not a pharmacokinetic study reporting disposition parameters for drospirenone. |
 | PGx | Liang_2025 | not_relevant | 0 | 0 | The study investigates the effects of combined oral contraceptives on PON1 enzyme activity and lipid metabolism, not the PK/PD of the drug drospirenone. |
 | popPK | Marqueño_2019 | irrelevant | 0 | 0 | The paper is an in vitro toxicology/lipidomics study on fish cells, not a pharmacokinetic study reporting quantitative disposition parameters like clearance or volume. |
+| popPK | Massaux_2025_PAGE | irrelevant | 4 | 0 | The paper is a simulation study comparing PBPK software platforms for DDI assessment, and the specific quantitative PK parameters or simulated values for drospirenone are not explicitly listed in the provided text, only general differences and an example for levonorgestrel are shown. |
 | PGx | Piscitelli_2012 | not_relevant | 0 | 0 | The paper evaluates drug-drug interactions of GSK2248761 and does not investigate any pharmacogenomic effects on drospirenone. |
 | PGx | Richter_2020 | not_relevant | 0 | 0 | The paper studies drug-drug interactions (drospirenone and ethinyl estradiol) and formulation differences, but does not report pharmacogenomic effects or gene variants. |
 | popPK | Sutter_2014 | relevant | 10 | 3 | The study describes a population PK model for drospirenone (linear open two-compartment model) in humans, but the specific numeric parameter values (CL, V, Q, ka) are not present in the provided evidence text. |

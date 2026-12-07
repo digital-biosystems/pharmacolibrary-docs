@@ -90,7 +90,7 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 06:11 | 0:06 | 3/2/0 | 3/0/0 | 1/0/11 | 3,795/192 | einfracz / qwen3.8-27b | 12 | 3/10 | 9/3 | 0 |
+| 2026-12-07 03:28 | 0:01 | 3/2/0 | 3/0/0 | 1/0/11 | 1,478/90 | einfracz / qwen3.8-27b | 12 | 3/10 | 9/3 | 0 |
 
 ## Coverage
 
@@ -107,6 +107,7 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 | PGx | Barnett_2022 | not_relevant | 0 | 0 | The study investigates population pharmacokinetics and dosing in neonates/infants but does not report any association with gene variants or genotypes. |
 | popPK | Beraldo-Neto_2024 | irrelevant | 0 | 0 | The paper is a proteomic study on multidrug resistance mechanisms in an in-vitro cell line, containing no pharmacokinetic parameters or quantitative disposition data for vincristine. |
 | PGx | Beraldo-Neto_2024 | not_relevant | 0 | 0 | The paper investigates the cellular mechanisms of multidrug resistance in a leukemia cell line using proteomics and does not report any pharmacogenomic data (gene variants) affecting pharmacokinetic or pharmacodynamic parameters in patients. |
+| popPK | Brandon_2025_PAGE | irrelevant | 2 | 0 | The paper focuses on software translation validation for vincristine models but reports only performance metrics (RMSE) and derived exposure parameters (Cmax, AUC) for specific patients, without extracting or presenting the underlying population PK parameter estimates (CL, V, etc.) in the evidence. |
 | popPK | Błauż_2017 | irrelevant | 0 | 0 | This is an in-vitro study on drug-resistant cell lines, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) for vincristine in a living organism. |
 | PGx | Błauż_2017 | not_relevant | 1 | 0 | The paper describes cell line selection experiments to model MDR transporters, not a clinical or preclinical study linking specific human gene variants to pharmacokinetic or pharmacodynamic parameters of vincristine in vivo. |
 | popPK | Casanova_2023 | irrelevant | 2 | 0 | The study evaluates the pharmacokinetics of the combination partners (regorafenib and irinotecan), while vincristine is used only as a standard-dose co-administered agent, and no specific PK parameters for vincristine are reported. |
@@ -205,10 +206,12 @@ Vincristine is a plant-derived chemotherapy agent used to treat various cancers,
 | PGx | Wilde_2007 | not_relevant | 2 | 1 | The study reports population pharmacokinetics and general CYP3A4 involvement but does not report specific gene variant/genotype effects on vincristine PK/PD parameters. |
 | popPK | Yuan_2025 | relevant | 10 | 0 | The study describes a population PK/PD model for vincristine, but the specific numeric parameter values are not present in the provided text evidence. |
 | PGx | Yuan_2025 | not_relevant | 5 | 0 | The study reports that ABCB1-rs1128503 genotype significantly improved the PopPK model fit (indicating a pharmacokinetic effect), but no specific quantitative effect sizes or parameter estimates for the genotype are provided in the text. |
+| popPK | Zats_2025_PAGE | relevant | 8 | 2 | The paper describes a population PK model for vincristine but the text only reports performance metrics (RMSE, bias) rather than the specific quantitative disposition parameter values (CL, V), which are likely in figures or supplementary material not provided. |
 | popPK | Zhou-Pan_1993 | irrelevant | 0 | 0 | The study focuses on in vitro vinblastine metabolism; vincristine is only mentioned as an inhibitor/comparator without any PK parameters reported. |
 | PGx | Zhou-Pan_1993 | not_relevant | 0 | 0 | The paper focuses on vinblastine metabolism and CYP3A4 activity, and only speculates that vincristine metabolism might also be influenced, without reporting actual pharmacogenomic data for vincristine. |
 | popPK | Zhou_2018 | irrelevant | 0 | 0 | This is a clinical case report regarding an adverse drug reaction involving vindesine (a different drug) and itraconazole, with no quantitative pharmacokinetic parameters reported for vincristine or vindesine. |
 | PGx | Zhou_2018 | not_relevant | 2 | 1 | The paper reports a case of adverse drug interaction driven by a CYP3A5 genotype, but it focuses on a clinical event (SIADH/neurotoxicity) without reporting quantitative changes in pharmacokinetic (e.g., AUC, Cmax) or pharmacodynamic parameters. |
+| popPK | Zwep_2026_PAGE | irrelevant | 0 | 0 | The study focuses on a statistical method (copulas) for assessing model suitability and does not report original quantitative pharmacokinetic parameter values (CL, V, Q, ka) for vincristine. |
 
 
 </details>

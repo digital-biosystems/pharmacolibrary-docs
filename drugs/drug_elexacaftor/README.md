@@ -61,7 +61,7 @@ Elexacaftor is a medication classified as a cystic fibrosis transmembrane conduc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 17:59 | 14:26 | 1/0/0 | 0/0/0 | 0/0/1 | 614,182/33,602 | einfracz / qwen3.8-27b | 28 | 2/24 | 28/0 | 0 |
+| 2026-12-06 23:58 | 0:00 | 1/0/0 | 0/0/0 | 0/0/1 | 1,894/76 | einfracz / qwen3.8-27b | 28 | 2/24 | 28/0 | 0 |
 
 ## Coverage
 
@@ -72,17 +72,15 @@ Elexacaftor is a medication classified as a cystic fibrosis transmembrane conduc
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Magnas_2025.pdf` | Magnas P et al., Population Pharmacokinetics of Elexacaf…, Clinical pharmacokinetics (2025) | popPK | 10 | [10.1007/s40262-025-01516-1](https://doi.org/10.1007/s40262-025-01516-1) | [40405059](https://pubmed.ncbi.nlm.nih.gov/40405059) | The study reports a population PK model for elexacaftor, but specific numeric parameter values (CL, V, etc.) are not present in the extracted abstract; only AUC ranges are provided. |
-| `Sanders_2026.pdf` | Sanders M et al., Evaluation of the drug interaction betw…, Journal of cystic fibrosis… (2026) | popPK | 7 | [10.1016/j.jcf.2025.09.002](https://doi.org/10.1016/j.jcf.2025.09.002) | [40957819](https://pubmed.ncbi.nlm.nih.gov/40957819) | The study reports non-compartmental PK parameters (Cmax, AUC, and GMRs) for elexacaftor in humans, but specific numeric values for Cmax and AUC are not provided in the abstract text, only the ratios. |
 | `Hong_2023.pdf` | Hong E et al., Safety of elexacaftor/tezacaftor/ivacaf…, Pharmacotherapy (2023) | pd | 5 | [10.1002/phar.2786](https://doi.org/10.1002/phar.2786) | [36866442](https://www.ncbi.nlm.nih.gov/pubmed/36866442) | metadata signals extractable PD data (PK-PD) |
 | `Hong_2024.pdf` | Hong E et al., Preliminary evidence for sustained effi…, Journal of cystic fibrosis… (2024) | pd | 5 | [10.1016/j.jcf.2023.11.015](https://doi.org/10.1016/j.jcf.2023.11.015) | [38036321](https://www.ncbi.nlm.nih.gov/pubmed/38036321) | metadata signals extractable PD data (EC50) |
 | `Smith_2022.pdf` | Smith M et al., Ivacaftor-elexacaftor-tezacaftor and ta…, Journal of cystic fibrosis… (2022) | pgx | 7 | [10.1016/j.jcf.2021.05.008](https://doi.org/10.1016/j.jcf.2021.05.008) | [34130909](https://www.ncbi.nlm.nih.gov/pubmed/34130909) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 17:52 UTC</sub>
+<sub>queue written 2026-12-06 23:58 UTC</sub>
 
 ## Screened and excluded
 
@@ -116,6 +114,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Kogias_2026 | not_relevant | 5 | 5 | The paper reports PD response to ETI stratified by genotype but concludes the genotype effect is minor and does not report a fitted pharmacogenomic effect size. |
 | popPK | Magnas_2025 | relevant | 10 | 3 | The study reports a population PK model for elexacaftor, but specific numeric parameter values (CL, V, etc.) are not present in the extracted abstract; only AUC ranges are provided. |
 | popPK | Magnas_2026 | relevant | 8 | 4 | The study is a human population PK analysis of elexacaftor (ELX) as part of the ETI combination, reporting specific effects on ELX clearance (19% decrease) and using a compartmental model, though full parameter tables appear to be in supplementary material or figures not fully detailed in the text. |
+| popPK | Magnas_2026_PAGE | irrelevant | 2 | 1 | The study is a PBPK modeling exercise that reports qualitative trends and exposure ratios (AUC reductions) rather than standard quantitative population PK parameters (CL, V, Q, ka) for elexacaftor. |
 | popPK | Mainz_2022 | irrelevant | 0 | 0 | The study focuses on gastrointestinal symptom scores (CFAbd-Score) and pulmonary function, reporting no pharmacokinetic parameters (CL, V, ka, etc.) for elexacaftor. |
 | PGx | Mall_2022 | not_relevant | 0 | 0 | The paper reports the clinical efficacy (PD endpoints like LCI, sweat chloride) of the drug in a specific patient population (F508del carriers) but does not report pharmacokinetic parameters or effects of gene variants on the drug's PK/PD relationship. |
 | PGx | Mall_2025 | not_relevant | 2 | 2 | The paper reports clinical safety and efficacy of elexacaftor in CF patients but does not analyze the effect of gene variants on pharmacokinetic or pharmacodynamic parameters. |

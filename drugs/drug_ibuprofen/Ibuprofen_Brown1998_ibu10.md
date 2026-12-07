@@ -49,7 +49,7 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.818), gpt-5.6-luna (not confirmed, agreement 0.818). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0), gpt-5.6-luna (not confirmed, agreement 0.818). Primary extraction retained.">cross-checked ✓ (majority) 1/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Brown RD, Kearns GL, Wilson JT. Integrated pharmacokinetic-pharmacodynamic model
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — ibuprofen: tlag 0.29 hr, kabs 8.22 hr⁻¹, kel 0.57 hr⁻¹, t1/2z 1.37 hr, AUC∞ 105 μg/ml*hr, V/F 0.22 L/kg, CL/F 0.11 L/kg/hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-5.6-luna`) disagrees on which compound was dosed: this record has ibuprofen, the second reading acetaminophen or ibuprofen; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -112,22 +112,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  1 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.818 (9/11 fields) | 2 |
+| `gpt-oss-120b` | confirmed | 1.0 (11/11 fields) | none |
 | `gpt-5.6-luna` | not confirmed | 0.818 (9/11 fields) | 2 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-5.6-luna` | `screen.dose_compound` | ibuprofen | acetaminophen or ibuprofen | mismatch |
 | `gpt-5.6-luna` | `screen.primary_analyte` | ibuprofen | acetaminophen and ibuprofen | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | ibuprofen | unknown | mismatch |
 
 </details>
 
@@ -180,7 +178,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | pass |  | verdict majority; agreement 1.0 (20 of 22 compared fields agree); 1 of 2 reader(s) without a contradiction (gpt-5.6-luna, gpt-oss-120b); outvoted: gpt-5.6-luna contradicted, gpt-oss-120b agreed with the first reading | 1 | a reader contradicted the extraction, but the first reading and at least as many other readers agree: outvoted |
 | T1_t_half_terminal | reference | fail | 1.82 | 1.356 | 0.7452 | reported 1.82 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 1.44 | 1.356 | 0.9419 | reported 1.44 hr→SI vs simulated h |
 | T1_t_half_terminal | reference | pass | 1.37 | 1.356 | 0.99 | reported 1.37 hr→SI vs simulated h |

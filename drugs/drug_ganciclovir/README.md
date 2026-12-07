@@ -21,8 +21,8 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| ganciclovir | parent | 255.231 | C9H13N5O4 | DrugBank | [3454](https://pubchem.ncbi.nlm.nih.gov/compound/3454) | Dvořáčková_2026, Itohara_2025, Li_2020_2, Märtson_2022, Sudarsono_2026 |
-| valganciclovir | metabolite | 354.367 | C14H22N6O5 | PubChem | [135413535](https://pubchem.ncbi.nlm.nih.gov/compound/135413535) | Itohara_2025 |
+| ganciclovir | parent | 255.231 | C9H13N5O4 | DrugBank | [3454](https://pubchem.ncbi.nlm.nih.gov/compound/3454) | Dvořáčková_2026, Itohara_2025, Li_2020_2, Märtson_2022, Sudarsono_2026, Wenker_2026_PAGE |
+| valganciclovir | metabolite | 354.367 | C14H22N6O5 | PubChem | [135413535](https://pubchem.ncbi.nlm.nih.gov/compound/135413535) | Itohara_2025, Wenker_2026_PAGE |
 
 ## Start here
 
@@ -53,6 +53,7 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Itohara_2025_reference](drugs/drug_ganciclovir/Ganciclovir_Itohara2025_reference.md) | — | 1-compartment (no model) | 4 | Itohara K et al., Pharmacokinetic and Pharmacodynamic Ass…, Therapeutic drug monitoring (2025) | [10.1097/FTD.0000000000001257](https://doi.org/10.1097/FTD.0000000000001257) |
 | <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Krens_2020_reference](drugs/drug_ganciclovir/Ganciclovir_Krens2020_reference.md) | — | 1-compartment (no model) | 0 | Krens SD et al., Population Pharmacokinetics of Ganciclo…, Therapeutic drug monitoring (2020) | [10.1097/FTD.0000000000000689](https://doi.org/10.1097/FTD.0000000000000689) |
 | <span class="pk-rf" hidden data-species="in vitro" data-age="unknown" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span><br><sub>blocking: C9 clearance/volume outside physiological window (implausible magnitude — unit/…</sub> | [Sudarsono_2026_reference](drugs/drug_ganciclovir/Ganciclovir_Sudarsono2026_reference.md) | — | 1-compartment (no model) | 4 | Sudarsono LM et al., A novel hollow-fiber infection model (H…, Antimicrobial agents and ch… (2026) | [10.1128/aac.00381-26](https://doi.org/10.1128/aac.00381-26) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C7 apparent-parameter coherence violated (double correction)</sub> | [Wenker_2026_PAGE_reference](drugs/drug_ganciclovir/Ganciclovir_Wenker2026_reference.md) | — | parent + metabolite (no model) | 6 | Suzanne A.M. Wenker et al., (Val)ganciclovir against cytomegaloviru…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -73,14 +74,24 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:32 | 0:05 | 9/4/0 | 2/0/0 | 0/0/0 | 4,188/188 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:24 | 0:02 | 9/5/0 | 2/0/0 | 0/0/0 | 5,602/124 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 148 matched, 20 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 13  ·  extracted 0  ·  needs review 9  ·  rejected 4  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 14  ·  extracted 0  ·  needs review 9  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Michalickova_2025_PAGE.pdf` | Danica Michalickova et al., Pharmacokinetic optimization of valganc…, PAGE (2025) | popPK | 9 |  |  | The paper describes a population PK model for ganciclovir with specific structural features and covariate effects, but the final numeric parameter estimates (median CL, V, Q, IIV) are not listed in the provided abstract text, likely residing in the full poster or supplementary tables. |
+
+<sub>queue written 2026-12-07 02:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -99,6 +110,7 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 | popPK | Guo_2022 | irrelevant | 0 | 0 | Ganciclovir is only mentioned as an in-vitro activity comparator, with no pharmacokinetic parameters reported. |
 | popPK | Koloskoff_2025 | irrelevant | 2 | 1 | This pediatric PK/PD study reports AUC and pharmacodynamic values, but no numeric ganciclovir disposition parameters; the PK model estimates are from a prior study. |
 | popPK | Lynch_2025 | irrelevant | 0 | 0 | This review does not report ganciclovir pharmacokinetic parameters or numeric values. |
+| popPK | Michalickova_2025_PAGE | relevant | 9 | 1 | The paper describes a population PK model for ganciclovir with specific structural features and covariate effects, but the final numeric parameter estimates (median CL, V, Q, IIV) are not listed in the provided abstract text, likely residing in the full poster or supplementary tables. |
 | PGx | Märtson_2022 | not_relevant | 0 | 0 | The paper is a review of therapeutic drug monitoring and pharmacokinetics, and does not report pharmacogenomic effects (gene variants) on ganciclovir PK/PD parameters. |
 | popPK | Sauer_2020 | irrelevant | 1 | 1 | The study measures intracellular triphosphate accumulation in vitro, not population pharmacokinetic parameters (CL, V, ka) in human or animal subjects. |
 | PGx | Sauer_2020 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of MBX-2168 and its metabolites in cells but does not report pharmacogenomic effects on ganciclovir. |
@@ -106,6 +118,7 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 | PGx | Selby_2023 | not_relevant | 0 | 0 | The study focuses on population pharmacokinetics using non-genetic covariates like creatinine clearance and does not report any gene variants or pharmacogenomic effects. |
 | popPK | Stockmann_2015 | irrelevant | 3 | 0 | This is a review article describing clinical pharmacokinetics and pharmacodynamics, but it does not report original quantitative disposition parameters (such as CL, V, Q, ka) for ganciclovir, nor does it provide a specific population PK model with parameter estimates. |
 | PGx | Stockmann_2015 | not_relevant | 0 | 0 | The paper describes clinical PK/PD and dosing for children with CMV but contains no pharmacogenomic (gene variant/genotype) data. |
+| popPK | Sun_2025_PAGE | irrelevant | 6 | 2 | This is a poster presentation for a PBPK model using ganciclovir as a subject drug, but specific numeric disposition parameters (CL, V, Q) are not explicitly listed in the text, only simulation results and fit metrics. |
 | popPK | Zhang_2023 | irrelevant | 0 | 0 | The study focuses on the antiviral mechanism of new thioxothiazolo[3,4-a]quinazoline derivatives against HCMV, with ganciclovir serving only as a comparator for drug resistance, and no ganciclovir pharmacokinetic data are reported. |
 | PGx | Zhang_2023 | not_relevant | 0 | 0 | The paper investigates a new antiviral compound class targeting HCMV alkaline nuclease and does not report pharmacogenomic effects on ganciclovir PK/PD. |
 
@@ -114,4 +127,4 @@ Ganciclovir is a nucleoside analogue antiviral used to treat cytomegalovirus inf
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bganciclovir%5D&amp;body=Drug%3A%20ganciclovir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ganciclovir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 13:42 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:07 UTC</sub>

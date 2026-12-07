@@ -57,7 +57,7 @@ Hydrocortisone is a glucocorticoid steroid hormone used to treat inflammatory co
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:14 | 1:20 | 3/3/0 | 1/0/0 | 0/0/0 | 121,493/12,851 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 1 |
+| 2026-12-07 02:26 | 0:02 | 3/3/0 | 1/0/0 | 0/0/0 | 6,789/113 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 1 |
 
 ## Coverage
 
@@ -68,16 +68,13 @@ Hydrocortisone is a glucocorticoid steroid hormone used to treat inflammatory co
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hamitouche_2017.pdf` | Hamitouche N et al., Population Pharmacokinetic-Pharmacodyna…, The AAPS journal (2017) | popPK | 10 | [10.1208/s12248-016-0041-9](https://doi.org/10.1208/s12248-016-0041-9) | [28083797](https://pubmed.ncbi.nlm.nih.gov/28083797) | The paper reports quantitative population PK parameters (clearance, half-life) for intravenous hydrocortisone in healthy volunteers. |
-| `Melin_2020.pdf` | Melin J et al., Pharmacokinetic/Pharmacodynamic Evaluat…, The Journal of clinical end… (2020) | popPK | 10 | [10.1210/clinem/dgaa071](https://doi.org/10.1210/clinem/dgaa071) | [32052005](https://pubmed.ncbi.nlm.nih.gov/32052005) | The study reports a compartmental PK model for hydrocortisone in humans with specific parameter estimates (bioavailability, IC50) in the abstract, but full clearance/volume values are likely in the results section not fully excerpted here. |
-| `Michelet_2020.pdf` | Michelet R et al., Paediatric population pharmacokinetic m…, European journal of endocri… (2020) | popPK | 10 | [10.1530/EJE-20-0231](https://doi.org/10.1530/EJE-20-0231) | [32621587](https://pubmed.ncbi.nlm.nih.gov/32621587) | The paper is a population pharmacokinetic study of hydrocortisone in children, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Hong_2007.pdf` | Hong Y et al., Population pharmacokinetic/pharmacodyna…, Pharmaceutical research (2007) | popPK | 9 | [10.1007/s11095-006-9232-x](https://doi.org/10.1007/s11095-006-9232-x) | [17385022](https://pubmed.ncbi.nlm.nih.gov/17385022) | The paper describes a population PK/PD study for hydrocortisone, but the specific numeric parameter values are not provided in the extracted evidence. |
+| `Bindellini_2025_PAGE.pdf` | Davide Bindellini et al., Comparison of immediate- and modified-r…, PAGE (2025) | popPK | 8 |  |  | The study compares PK formulations of hydrocortisone using a model and provides some absorption kinetics values (Ktr, F), but does not provide the full set of disposition parameters (CL, V) for the drug in the text. |
 
-<sub>queue written 2026-10-07 19:13 UTC</sub>
+<sub>queue written 2026-12-07 02:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +83,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Al-Rayess_2025 | irrelevant | 0 | 0 | The study focuses on anastrozole's effect on height outcomes in CAH patients, with hydrocortisone serving only as a background therapy and covariate, not as the subject of pharmacokinetic analysis. |
 | popPK | Bellissant_2000 | irrelevant | 0 | 0 | The study investigates the effect of hydrocortisone on the pharmacodynamic response (mean arterial pressure) to phenylephrine, reporting dose-response curve parameters (Emax, ED50, gamma) rather than pharmacokinetic parameters (CL, V, t1/2) for hydrocortisone. |
 | popPK | Bindellini_2025 | relevant | 5 | 1 | The paper reports hydrocortisone pharmacokinetic parameters (CL, Q, Vc) within a population model for CAH patients, but the specific numeric values in the text are garbled and the primary focus is on enzymatic activity estimation rather than PK characterization. |
+| popPK | Bindellini_2025_PAGE | relevant | 8 | 3 | The study compares PK formulations of hydrocortisone using a model and provides some absorption kinetics values (Ktr, F), but does not provide the full set of disposition parameters (CL, V) for the drug in the text. |
 | popPK | Czock_2005 | irrelevant | 2 | 0 | This is a review article that describes general pharmacokinetic principles for glucocorticoids but does not report specific quantitative parameter values for hydrocortisone. |
 | popPK | Glatstein_2022 | irrelevant | 0 | 0 | The study is a clinical case series on snake envenomation treatment where hydrocortisone was used only for allergic reactions, with no pharmacokinetic data reported. |
 | popPK | Hong_2007 | relevant | 9 | 0 | The paper describes a population PK/PD study for hydrocortisone, but the specific numeric parameter values are not provided in the extracted evidence. |

@@ -45,7 +45,7 @@ Brooks GA, Ness DB, Hourdequin KC, Ripple GH, Amin M, Lord-Halvorson S et al. As
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.222). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ Brooks GA, Ness DB, Hourdequin KC, Ripple GH, Amin M, Lord-Halvorson S et al. As
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Arshad_2020, Deyme_2019, Valderrama_2025) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — fluorouracil: logit_intercept 0.55, fu 0.14, CL 256 L/h, V 161 L, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil, the second reading unknown; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of 5-fu dose: this record has 0.14, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -104,24 +104,22 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.222 (2/9 fields) | 7 |
+| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[5-fu dose, mg/m2]` | 0.14 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[5-fu dose]` | 0.14 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl5fu]` | 256.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[intercept]` | 0.55 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka, absorption rate constant]` | 0.757 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume]` | 0.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | 5-fluorouracil | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 
 </details>
 

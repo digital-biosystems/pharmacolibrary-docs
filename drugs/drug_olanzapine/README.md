@@ -21,7 +21,7 @@ Olanzapine is an atypical antipsychotic prescribed for schizophrenia, bipolar di
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| olanzapine | parent | 312.432 | C17H20N4S | DrugBank | [4585](https://pubchem.ncbi.nlm.nih.gov/compound/4585) | Johnson_2011, Maharaj_2021, Zang_2024, Zhang_2024, Zhang_2025 |
+| olanzapine | parent | 312.432 | C17H20N4S | DrugBank | [4585](https://pubchem.ncbi.nlm.nih.gov/compound/4585) | Jauslin_2026_PAGE, Johnson_2011, Maharaj_2021, Zang_2024, Zhang_2024, Zhang_2025 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Olanzapine is an atypical antipsychotic prescribed for schizophrenia, bipolar di
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="106" stroke="#ddd"/><text x="365.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Johnson_2011 · CL ·/kg</text><circle cx="424.4" cy="30.0" r="4" fill="#ef6c00"><title>Johnson_2011 · CL ·/kg: 218.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zang_2024 · CL/F</text><circle cx="192.8" cy="46.0" r="4" fill="#78909c"><title>Zang_2024 · CL/F: 10.38 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Maharaj_2021 · CL/F</text><circle cx="229.4" cy="62.0" r="4" fill="#ef6c00"><title>Maharaj_2021 · CL/F: 16.8 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Zhang_2025 · CL/F</text><circle cx="241.1" cy="78.0" r="4" fill="#78909c"><title>Zhang_2025 · CL/F: 19.6 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Zhang_2024 · CL/F</text><circle cx="267.2" cy="94.0" r="4" fill="#78909c"><title>Zhang_2024 · CL/F: 27.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="106" stroke="#ddd"/><text x="190.0" y="120" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="106" stroke="#ddd"/><text x="540.0" y="120" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhang_2025 · V/F</text><circle cx="293.1" cy="30.0" r="4" fill="#78909c"><title>Zhang_2025 · V/F: 197 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zang_2024 · V/F ·/kg</text><circle cx="476.5" cy="46.0" r="4" fill="#78909c"><title>Zang_2024 · V/F ·/kg: 658.7 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Maharaj_2021 · V/F</text><circle cx="477.5" cy="62.0" r="4" fill="#ef6c00"><title>Maharaj_2021 · V/F: 663 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Zhang_2024 · V/F</text><circle cx="516.0" cy="78.0" r="4" fill="#78909c"><title>Zhang_2024 · V/F: 854 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Johnson_2011 · V1 ·/kg</text><circle cx="352.8" cy="94.0" r="4" fill="#ef6c00"><title>Johnson_2011 · V1 ·/kg: 291.9 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="122" stroke="#ddd"/><text x="365.0" y="136" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Johnson_2011 · CL ·/kg</text><circle cx="424.4" cy="30.0" r="4" fill="#ef6c00"><title>Johnson_2011 · CL ·/kg: 218.4 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zang_2024 · CL/F</text><circle cx="192.8" cy="46.0" r="4" fill="#78909c"><title>Zang_2024 · CL/F: 10.38 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Jauslin_2026_PAGE · CL/F</text><circle cx="227.6" cy="62.0" r="4" fill="#78909c"><title>Jauslin_2026_PAGE · CL/F: 16.4 L/h</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Maharaj_2021 · CL/F</text><circle cx="229.4" cy="78.0" r="4" fill="#ef6c00"><title>Maharaj_2021 · CL/F: 16.8 L/h</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Zhang_2025 · CL/F</text><circle cx="241.1" cy="94.0" r="4" fill="#78909c"><title>Zhang_2025 · CL/F: 19.6 L/h</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Zhang_2024 · CL/F</text><circle cx="267.2" cy="110.0" r="4" fill="#78909c"><title>Zhang_2024 · CL/F: 27.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="144" viewBox="0 0 560 144" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="122" stroke="#ddd"/><text x="190.0" y="136" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="122" stroke="#ddd"/><text x="540.0" y="136" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Zhang_2025 · V/F</text><circle cx="293.1" cy="30.0" r="4" fill="#78909c"><title>Zhang_2025 · V/F: 197 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Zang_2024 · V/F ·/kg</text><circle cx="476.5" cy="46.0" r="4" fill="#78909c"><title>Zang_2024 · V/F ·/kg: 658.7 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Maharaj_2021 · V/F</text><circle cx="477.5" cy="62.0" r="4" fill="#ef6c00"><title>Maharaj_2021 · V/F: 663 L</title></circle><text x="184" y="82.0" font-size="11" text-anchor="end">Zhang_2024 · V/F</text><circle cx="516.0" cy="78.0" r="4" fill="#78909c"><title>Zhang_2024 · V/F: 854 L</title></circle><text x="184" y="98.0" font-size="11" text-anchor="end">Jauslin_2026_PAGE · V1</text><circle cx="304.9" cy="94.0" r="4" fill="#78909c"><title>Jauslin_2026_PAGE · V1: 213 L</title></circle><text x="184" y="114.0" font-size="11" text-anchor="end">Johnson_2011 · V1 ·/kg</text><circle cx="352.8" cy="110.0" r="4" fill="#ef6c00"><title>Johnson_2011 · V1 ·/kg: 291.9 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. ·/kg: given per kg in the paper, shown for a 70 kg adult. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Olanzapine is an atypical antipsychotic prescribed for schizophrenia, bipolar di
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Jauslin_2026_PAGE_reference](drugs/drug_olanzapine/Olanzapine_Jauslin2026_reference.md) | — | 2-compartment (no model) | 4 | Petra Jauslin et al., POPULATION PHARMACOKINETIC ANALYSIS OF…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Zang_2024_reference](drugs/drug_olanzapine/Olanzapine_Zang2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zang YN et al., Population pharmacokinetics of olanzapi…, Expert opinion on drug meta… (2024) | [10.1080/17425255.2024.2380472](https://doi.org/10.1080/17425255.2024.2380472) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Zhang_2024_reference](drugs/drug_olanzapine/Olanzapine_Zhang2024_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhang C et al., Effects of Aripiprazole on Olanzapine P…, Neuropsychiatric disease an… (2024) | [10.2147/NDT.S455183](https://doi.org/10.2147/NDT.S455183) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub> | [Zhang_2025_reference](drugs/drug_olanzapine/Olanzapine_Zhang2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 | Zhang C et al., Drug-drug interaction of paroxetine on…, Frontiers in psychiatry (2025) | [10.3389/fpsyt.2025.1538996](https://doi.org/10.3389/fpsyt.2025.1538996) |
@@ -73,14 +74,24 @@ Olanzapine is an atypical antipsychotic prescribed for schizophrenia, bipolar di
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:41 | 0:14 | 5/1/0 | 10/0/0 | 0/0/0 | 6,054/1,253 | einfracz / qwen3.8-27b | 14 | 1/5 | 5/1 | 0 |
+| 2026-12-07 00:37 | 0:20 | 6/1/0 | 10/0/0 | 0/0/0 | 11,026/2,823 | einfracz / qwen3.8-27b | 14 | 1/5 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 109 matched, 20 returned
-- **screened:** 6  ·  **relevant:** 6
-- **records:** 6  ·  extracted 3  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 7  ·  **relevant:** 7
+- **records:** 7  ·  extracted 4  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jauslin_2026_PAGE.pdf` | Petra Jauslin et al., POPULATION PHARMACOKINETIC ANALYSIS OF…, PAGE (2026) | popPK | 10 |  |  | The text explicitly reports quantitative population pharmacokinetic parameters including apparent clearance (16.4 L/h), central volume (213 L), intercompartmental clearance (56.3 L/h), and peripheral volume (673 L) for olanzapine. |
+
+<sub>queue written 2026-12-07 00:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -122,4 +133,4 @@ Olanzapine is an atypical antipsychotic prescribed for schizophrenia, bipolar di
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D&amp;body=Drug%3A%20olanzapine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olanzapine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-24 02:40 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:37 UTC</sub>

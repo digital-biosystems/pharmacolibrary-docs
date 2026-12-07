@@ -18,6 +18,12 @@ Indapamide is a thiazide-like diuretic used to treat arterial hypertension and c
 
 _not available_
 
+## Pharmacodynamics (PD)
+
+| status | detail | about | model | citation | doi |
+|---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_indapamide/pd_Croixmarie_2025_PAGE_SBP.md) | systolic blood pressure ← indapamide · indirect response — drug inhibits the production of systolic blood pressure | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
+
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
 <table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
@@ -30,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:02 | 0:28 | 0/0/0 | 0/0/0 | 0/0/0 | 93,473/1,752 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
+| 2026-12-07 02:30 | 0:07 | 0/0/0 | 0/1/0 | 0/0/0 | 8,972/1,304 | einfracz / qwen3.8-27b | 6 | 3/7 | 6/0 | 0 |
 
 ## Coverage
 
@@ -41,12 +47,11 @@ _not available_
 
 ## Full-text requests
 
-_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Li_2013.pdf` | Li G et al., Pharmacokinetics and bioequivalence stu…, Drug research (2013) | popPK | 8 | [10.1055/s-0032-1331181](https://doi.org/10.1055/s-0032-1331181) | [23447043](https://pubmed.ncbi.nlm.nih.gov/23447043) | The study reports quantitative non-compartmental PK parameters (Cmax, AUC, t1/2) for indapamide in humans, though it lacks explicit volume and clearance values. |
-| `Meyrier_1998.pdf` | Meyrier A et al., Fixed low-dose perindopril-indapamide c…, American journal of hyperte… (1998) | popPK | 8 | [10.1016/s0895-7061(98)00128-9](https://doi.org/10.1016/s0895-7061(98)00128-9) | [9752894](https://pubmed.ncbi.nlm.nih.gov/9752894) | The study reports a population pharmacokinetic analysis of indapamide in humans, but the specific quantitative parameter values (clearance, volume, etc.) are not present in the provided evidence text. |
+| `Croixmarie_2025_PAGE.pdf` | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for indapamide (two-compartment, first-order absorption) in healthy volunteers, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | `Khalifa_1999.pdf` | Khalifa M et al., Block of potassium currents in guinea p…, The Journal of pharmacology… (1999) | pd | 5 |  | [9918600](https://www.ncbi.nlm.nih.gov/pubmed/9918600) | metadata signals extractable PD data (IC50) |
 | `Nazaret_1987.pdf` | Nazaret C et al., Inhibition of the Cl-/NaCO3- anion exch…, European journal of pharmac… (1987) | pd | 5 | [10.1016/0014-2999(87)90388-8](https://doi.org/10.1016/0014-2999(87)90388-8) | [3440481](https://www.ncbi.nlm.nih.gov/pubmed/3440481) | metadata signals extractable PD data (IC50) |
 | `Chu_2007.pdf` | Chu XY et al., Transport of the dipeptidyl peptidase-4…, The Journal of pharmacology… (2007) | pd | 4 | [10.1124/jpet.106.116517](https://doi.org/10.1124/jpet.106.116517) | [17314201](https://www.ncbi.nlm.nih.gov/pubmed/17314201) | metadata signals extractable PD data (IC50) |
@@ -55,7 +60,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Wang_2014.pdf` | Wang TH et al., Genetic polymorphisms of metabolic enzy…, The AAPS journal (2014) | pgx | 8 | [10.1208/s12248-013-9535-x](https://doi.org/10.1208/s12248-013-9535-x) | [24357089](https://www.ncbi.nlm.nih.gov/pubmed/24357089) | metadata signals extractable PGX data (CYP2A6, PK/PD-context) |
 | `Anfinogenova_2026.pdf` | Anfinogenova ND et al., Pharmacogenetic Drug Administration and…, Archives of medical research (2026) | pgx | 5 | [10.1016/j.arcmed.2025.103307](https://doi.org/10.1016/j.arcmed.2025.103307) | [40997434](https://www.ncbi.nlm.nih.gov/pubmed/40997434) | metadata signals extractable PGX data (CYP3A5) |
 
-<sub>queue written 2026-10-07 16:01 UTC</sub>
+<sub>queue written 2026-12-07 02:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +79,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Chaffman_1984 | not_relevant | 2 | 1 | The text is a qualitative review summary that discusses mechanisms and efficacy but does not provide specific numeric PD parameters, concentration-effect curves, or quantitative dose-response data. |
 | popPK | Chu_2007 | irrelevant | 0 | 0 | The study focuses on the transport mechanisms of sitagliptin, and indapamide is only mentioned as an inhibitor in an in-vitro assay, not as the subject of a pharmacokinetic study. |
 | PD | Chu_2007 | not_relevant | 0 | 0 | The paper reports in vitro transporter inhibition data (IC50) for sitagliptin, not a pharmacodynamic exposure-response or dose-response relationship for indapamide. |
+| popPK | Croixmarie_2025_PAGE | relevant | 10 | 0 | The paper describes a population PK model for indapamide (two-compartment, first-order absorption) in healthy volunteers, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
 | popPK | De_1984 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of calcium antagonistic properties in isolated vascular smooth muscle, not a pharmacokinetic study. |
 | PD | De_1984 | not_relevant | 0 | 0 | The study reports that indapamide failed to show any relaxation effect or calcium antagonistic properties, providing no numeric PD parameters or dose-response relationship for the drug. |
 | popPK | Del_1993 | irrelevant | 0 | 0 | The study is a mechanistic vascular reactivity experiment in rabbits and does not report any pharmacokinetic parameters for indapamide. |
@@ -130,5 +136,5 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bindapamide%5D&body=Drug%3A%20indapamide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_indapamide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bindapamide%5D&amp;body=Drug%3A%20indapamide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_indapamide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

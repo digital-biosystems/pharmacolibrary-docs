@@ -47,6 +47,7 @@ Doxycycline is a tetracycline antibiotic used to treat various bacterial and par
 | <span class="pk-rf" hidden data-species="pig" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (pig), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">pig</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: peripheral parameter(s) of a multi-compartment model left to…</sub> | [Toutain_2025_reference](drugs/drug_doxycycline/Doxycycline_Toutain2025_reference.md) | held back | 3-compartment, IV | 6 (+1 cov.) | Toutain PL et al., Pharmacokinetic-Pharmacodynamic Cutoff…, Journal of veterinary pharm… (2025) | [10.1111/jvp.13511](https://doi.org/10.1111/jvp.13511) |
 | <span class="pk-rf" hidden data-species="bird" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">bird</span><br><sub>blocking: C6_cl_magnitude failed (ratio None)</sub> | [Yang_2016_reference](drugs/drug_doxycycline/Doxycycline_Yang2016_reference.md) | — | 1-compartment (no model) | 8 | Yang F et al., Pharmacokinetics of doxycycline in layi…, British poultry science (2016) | [10.1080/00071668.2016.1184228](https://doi.org/10.1080/00071668.2016.1184228) |
 | <span class="pk-rf" hidden data-species="bird" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">bird</span><br><sub>blocking: param_derived: model built from a non-compartmental / descriptive PK analysis,…</sub> | [Zhang_2016_reference](drugs/drug_doxycycline/Doxycycline_Zhang2016_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Zhang N et al., The PK/PD Interactions of Doxycycline a…, Frontiers in microbiology (2016) | [10.3389/fmicb.2016.00653](https://doi.org/10.3389/fmicb.2016.00653) |
+| <span class="pk-rf" hidden data-species="goat" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (goat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">goat</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Kotsiopoulou_2025_PAGE_reference](drugs/drug_doxycycline/Doxycycline_Kotsiopoulou2025_reference.md) | — | 1-compartment (no model) | 0 | Marina Kotsiopoulou et al., Is flip-flop kinetics a myth?, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -68,34 +69,30 @@ Doxycycline is a tetracycline antibiotic used to treat various bacterial and par
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 01:08 | 28:24 | 8/0/0 | 3/0/0 | 0/0/0 | 629,528/76,420 | ollama / qwen3.8:27b-mtp-q8_0 | 30 | 4/27 | 30/0 | 0 |
+| 2026-12-07 02:16 | 0:01 | 8/1/0 | 3/0/0 | 0/0/0 | 4,434/73 | einfracz / qwen3.8-27b | 30 | 4/27 | 30/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 164 matched, 60 returned
-- **screened:** 11  ·  **relevant:** 11
-- **records:** 8  ·  extracted 0  ·  needs review 8  ·  rejected 0  ·  stale 0
+- **screened:** 12  ·  **relevant:** 12
+- **records:** 9  ·  extracted 0  ·  needs review 8  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hopkins_2017.pdf` | Hopkins AM et al., Population Pharmacokinetic Model of Dox…, Antimicrobial agents and ch… (2017) | popPK | 10 | [10.1128/AAC.02401-16](https://doi.org/10.1128/AAC.02401-16) | [28052851](https://pubmed.ncbi.nlm.nih.gov/28052851) | The paper describes a population PK model for doxycycline, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, only qualitative effects and one lag time. |
-| `Santos_1996.pdf` | Santos MD et al., Pharmacokinetics and bioavailability of…, Journal of veterinary pharm… (1996) | popPK | 10 | [10.1111/j.1365-2885.1996.tb00049.x](https://doi.org/10.1111/j.1365-2885.1996.tb00049.x) | [8866455](https://pubmed.ncbi.nlm.nih.gov/8866455) | The study reports quantitative pharmacokinetic parameters (CL, Vss, t1/2) for doxycycline in turkeys, with all numeric values explicitly provided in the text. |
-| `Thompson_2019.pdf` | Thompson EJ et al., Population Pharmacokinetics of Doxycycl…, Antimicrobial agents and ch… (2019) | popPK | 10 | [10.1128/AAC.01508-19](https://doi.org/10.1128/AAC.01508-19) | [31548185](https://pubmed.ncbi.nlm.nih.gov/31548185) | The abstract explicitly reports quantitative population PK parameters (clearance, volume, bioavailability) for doxycycline in children. |
-| `Yang_2016.pdf` | Yang F et al., Pharmacokinetics of doxycycline in layi…, British poultry science (2016) | popPK | 10 | [10.1080/00071668.2016.1184228](https://doi.org/10.1080/00071668.2016.1184228) | [27137900](https://pubmed.ncbi.nlm.nih.gov/27137900) | The study reports quantitative compartmental pharmacokinetic parameters (Vd, Cl, Ka, etc.) for doxycycline in laying hens, with all numeric values explicitly provided in the abstract. |
-| `Pedersen_1980.pdf` | Pedersen PV et al., Pharmacokinetics of doxycycline reabsor…, Journal of pharmaceutical s… (1980) | popPK | 8 | [10.1002/jps.2600690224](https://doi.org/10.1002/jps.2600690224) | [7359326](https://pubmed.ncbi.nlm.nih.gov/7359326) | The paper describes compartmental PK models for doxycycline reabsorption, but no specific numeric parameter values (CL, V, ka, etc.) are present in the provided evidence. |
-| `Zhang_2018.pdf` | Zhang L et al., Integration of pharmacokinetic-pharmaco…, Journal of veterinary pharm… (2018) | popPK | 8 | [10.1111/jvp.12512](https://doi.org/10.1111/jvp.12512) | [29696661](https://pubmed.ncbi.nlm.nih.gov/29696661) | The study reports quantitative PK parameters (AUC, T1/2, MRT) for doxycycline in pigs, though it lacks explicit clearance (CL) or volume (V) values. |
+| `Alimpertis_2025_PAGE_2.pdf` | Nikolaos Alimpertis et al., The Finite Absorption Time (F.A.T.) Con…, PAGE (2025) | popPK | 6 |  |  | Doxycycline is used as a case study to validate a PK model, providing a specific absorption duration (0.44h) but lacking other core disposition parameters like clearance or volume. |
 
-<sub>queue written 2026-10-04 00:42 UTC</sub>
+<sub>queue written 2026-12-07 02:16 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2025_PAGE_2 | relevant | 6 | 2 | Doxycycline is used as a case study to validate a PK model, providing a specific absorption duration (0.44h) but lacking other core disposition parameters like clearance or volume. |
 | PD | Altan_2024 | not_relevant | 3 | 2 | The study performs PK/PD integration using static indices (AUC/MIC) to assess target attainment, but does not report a dynamic concentration-effect model or numeric PD parameters like Emax or EC50. |
 | popPK | Alves_2025 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of doxycycline's neuroprotective effects in mouse midbrain cultures, not a pharmacokinetic study, and reports no disposition parameters. |
 | PD | Alves_2025 | not_relevant | 0 | 0 | The paper investigates the neuroprotective effects of oxytetracycline and its derivative DOT, not doxycycline, and does not report any pharmacodynamic or exposure-response parameters for doxycycline. |
@@ -151,4 +148,4 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxycycline%5D&amp;body=Drug%3A%20doxycycline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxycycline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 00:43 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:15 UTC</sub>

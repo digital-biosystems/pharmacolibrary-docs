@@ -48,7 +48,7 @@ Nimodipine is a calcium channel blocker used to prevent vasospasm following suba
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:45 | 7:18 | 1/1/0 | 0/0/0 | 0/0/0 | 150,423/15,295 | ollama / qwen3.8:27b-mtp-q8_0 | 11 | 4/7 | 10/1 | 0 |
+| 2026-12-07 02:57 | 0:01 | 1/1/0 | 0/0/0 | 0/0/0 | 2,894/97 | einfracz / qwen3.8-27b | 11 | 4/7 | 10/1 | 0 |
 
 ## Coverage
 
@@ -59,16 +59,10 @@ Nimodipine is a calcium channel blocker used to prevent vasospasm following suba
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bellapart_2026.pdf` | Bellapart J et al., Nimodipine dosing and pharmacokinetic v…, Journal of clinical neurosc… (2026) | popPK | 10 | [10.1016/j.jocn.2026.111940](https://doi.org/10.1016/j.jocn.2026.111940) | [41712995](https://pubmed.ncbi.nlm.nih.gov/41712995) | The paper describes a population PK model for nimodipine in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Terziivanov_1999.pdf` | Terziivanov D et al., Pharmacokinetic variability of nimodipi…, International journal of cl… (1999) | popPK | 10 |  | [10475143](https://pubmed.ncbi.nlm.nih.gov/10475143) | The study is a population PK analysis of nimodipine in humans, but the evidence only provides variability metrics (CVs) and model validation statistics, lacking the specific central parameter estimates (CL, V, ka) required for extraction. |
-| `Yan_1993.pdf` | Yan XF et al., [Studies on the bioavailability and pha…, Yao xue xue bao = Acta phar… (1993) | popPK | 10 |  | [8328270](https://pubmed.ncbi.nlm.nih.gov/8328270) | The study reports quantitative pharmacokinetic parameters (ka, t1/2, Vd, AUC) for nimodipine in humans, with all numeric values explicitly provided in the text. |
-| `Shi_1997.pdf` | Shi XJ et al., [Comparison of bioavailability between…, Yao xue xue bao = Acta phar… (1997) | popPK | 9 |  | [11596299](https://pubmed.ncbi.nlm.nih.gov/11596299) | The study reports a two-compartment PK model for nimodipine in humans, but the specific numeric parameter values are located in Table 1 and Figure 1, which are not included in the provided evidence. |
-| `Seker_2017.pdf` | Seker F et al., Pharmacokinetic Modeling of Intra-arter…, Clinical neuroradiology (2017) | popPK | 8 | [10.1007/s00062-015-0464-1](https://doi.org/10.1007/s00062-015-0464-1) | [26350588](https://pubmed.ncbi.nlm.nih.gov/26350588) | The paper presents a pharmacokinetic model for nimodipine and explicitly states a clearance value of 70 l/h in the results, although it is a simulation study rather than a primary population PK analysis of new data. |
-| `Wu_2014.pdf` | Wu C et al., Effect of natural borneol on the pharma…, European journal of drug me… (2014) | popPK | 8 | [10.1007/s13318-013-0135-z](https://doi.org/10.1007/s13318-013-0135-z) | [23673491](https://pubmed.ncbi.nlm.nih.gov/23673491) | The study reports quantitative PK parameters (AUC) for nimodipine in mice, but specific numeric values for clearance, volume, or half-life are not explicitly listed in the provided text, only percentage changes. |
 | `Diochot_1995.pdf` | Diochot S et al., Dihydropyridines, phenylalkylamines and…, Pflugers Archiv : European… (1995) | pd | 4 | [10.1007/BF00374372](https://doi.org/10.1007/BF00374372) | [8584405](https://www.ncbi.nlm.nih.gov/pubmed/8584405) | metadata signals extractable PD data (EC50) |
 | `Hamilton_1987.pdf` | Hamilton SL et al., A comparison between the binding and el…, Molecular pharmacology (1987) | pd | 4 |  | [2436031](https://www.ncbi.nlm.nih.gov/pubmed/2436031) | metadata signals extractable PD data (EC50) |
 | `Hu_2022.pdf` | Hu X et al., The effect of CYP3A4 genetic polymorphi…, Chemico-biological interact… (2022) | pgx | 8 | [10.1016/j.cbi.2022.110123](https://doi.org/10.1016/j.cbi.2022.110123) | [36007633](https://www.ncbi.nlm.nih.gov/pubmed/36007633) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
@@ -79,7 +73,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Chen_2025.pdf` | Chen X et al., Inhibitory effects of nimodipine, nitre…, Biochemical pharmacology (2025) | pgx | 7 | [10.1016/j.bcp.2025.116854](https://doi.org/10.1016/j.bcp.2025.116854) | [40054784](https://www.ncbi.nlm.nih.gov/pubmed/40054784) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Cho_2011.pdf` | Cho YA et al., Effects of the antioxidant baicalein on…, Pharmacological reports : PR (2011) | pgx | 7 | [10.1016/s1734-1140(11)70624-7](https://doi.org/10.1016/s1734-1140(11)70624-7) | [22001996](https://www.ncbi.nlm.nih.gov/pubmed/22001996) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-07 04:39 UTC</sub>
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +89,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Crespo_2018 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of vascular reactivity in aortic rings, not a pharmacokinetic study, and reports no disposition parameters for nimodipine. |
 | popPK | Cui_2016 | irrelevant | 0 | 0 | The paper is a virology study on cyclopiazonic acid, and nimodipine is only mentioned as a negative control calcium channel blocker with no pharmacokinetic data. |
 | PD | Cui_2016 | not_relevant | 0 | 0 | The paper focuses on cyclopiazonic acid and only mentions nimodipine as a negative control (calcium channel blocker) that did not inhibit RSV, providing no PD parameters or exposure-response data for nimodipine. |
+| popPK | Demeester_2025_PAGE | irrelevant | 0 | 0 | The paper focuses on PBPK model parameters for plasma proteins and CYP3A4 ontogeny in older adults; nimodipine is only mentioned as one of several drugs used for validation, and no specific quantitative disposition parameters (CL, V, etc.) for nimodipine are reported in the text. |
 | popPK | Diochot_1995 | irrelevant | 0 | 0 | no_text gate: only 99 chars of text extracted (&lt; 400) |
 | PD | Diochot_1995 | not_relevant | 0 | 0 | The paper describes electrophysiological mechanisms of calcium channel blockers on different calcium current types and does not report pharmacokinetic or pharmacodynamic exposure-response relationships or numeric PD parameters for nimodipine. |
 | popPK | Fleishaker_1994 | irrelevant | 2 | 0 | The study focuses on tirilazad mesylate as the primary subject with quantitative PK parameters, while nimodipine is a co-administered agent for which no specific numeric PK values (CL, V, etc.) are reported in the evidence. |

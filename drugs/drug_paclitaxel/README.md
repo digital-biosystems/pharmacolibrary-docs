@@ -54,8 +54,10 @@ Paclitaxel is a taxane chemotherapy agent used to treat cancers of the breast, o
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Danesi_1999_decrease_in_neutrophil_count](drugs/drug_paclitaxel/pd_Danesi_1999_decrease_in_neutrophil_count.md) | decrease in neutrophil count ← paclitaxel · direct Emax (saturable) effect | — | Danesi R et al., Pharmacokinetic optimisation of treatme…, Clinical pharmacokinetics (1999) | [10.2165/00003088-199937030-00002](https://doi.org/10.2165/00003088-199937030-00002) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kearns_1995_neutropenia](drugs/drug_paclitaxel/pd_Kearns_1995_neutropenia.md) | neutropenia ← paclitaxel · direct sigmoid Emax (Hill) effect | — | Kearns CM et al., Paclitaxel pharmacokinetics and pharmac…, Seminars in oncology (1995) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from keyword rules on the title and abstract — no LLM answer yet).">mouse</span> | [Rodallec_2025_PAGE_tumor_growth](drugs/drug_paclitaxel/pd_Rodallec_2025_PAGE_tumor_growth.md) | tumor growth ← Paclitaxel · disease-progression model | — | Anne Rodallec et al., Model-driven scheduling of a novel anti…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Sun_2025_CIPN8](drugs/drug_paclitaxel/pd_Sun_2025_CIPN8.md) | CIPN8 ← paclitaxel · delayed effect through an effect compartment | ▶ model + simulator | Sun Y et al., Pharmacokinetic-Pharmacodynamic Model o…, Clinical and translational… (2025) | [10.1111/cts.70404](https://doi.org/10.1111/cts.70404) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Castor_2005_Tumor_size](drugs/drug_paclitaxel/pd_Castor_2005_Tumor_size.md) | Tumor growth biomarker turnover ← paclitaxel | — | Castor TP, Phospholipid nanosomes, Current drug delivery (2005) | [10.2174/156720105774370195](https://doi.org/10.2174/156720105774370195) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Zhang_2025_PAGE_2_PFS](drugs/drug_paclitaxel/pd_Zhang_2025_PAGE_2_PFS.md) | progression-free survival ← paclitaxel · time-to-event model | — | Renwei Zhang et al., Model-based meta-analysis of combinatio…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,7 +71,7 @@ Paclitaxel is a taxane chemotherapy agent used to treat cancers of the breast, o
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 18:24 | 3:47 | 2/6/0 | 4/0/0 | 0/0/0 | 352,184/17,100 | einfracz / qwen3.8-27b | 20 | 4/5 | 9/0 | 0 |
+| 2026-12-07 03:00 | 0:01 | 2/6/0 | 6/0/0 | 0/0/0 | 2,415/105 | einfracz / qwen3.8-27b | 20 | 4/5 | 9/0 | 0 |
 
 ## Coverage
 
@@ -78,32 +80,23 @@ Paclitaxel is a taxane chemotherapy agent used to treat cancers of the breast, o
 - **records:** 8  ·  extracted 0  ·  needs review 2  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Ait-Oudhia_2012.pdf` | Ait-Oudhia S et al., Meta-analysis of nanoparticulate paclit…, Pharmaceutical research (2012) | popPK | 10 | [10.1007/s11095-012-0775-8](https://doi.org/10.1007/s11095-012-0775-8) | [22588463](https://pubmed.ncbi.nlm.nih.gov/22588463) | The paper reports a population-PK model for paclitaxel formulations and provides specific numeric values for drug-release rate constants in the abstract, though core disposition parameters (CL, V) are likely in the body or figures not fully detailed in the snippet. |
-| `De_2026.pdf` | De Sutter PJ et al., Population pharmacokinetics and pharmac…, British journal of clinical… (2026) | popPK | 10 | [10.1002/bcp.70529](https://doi.org/10.1002/bcp.70529) | [41841238](https://pubmed.ncbi.nlm.nih.gov/41841238) | The study reports quantitative population PK parameters (CL, V, Tlag) for paclitaxel in humans, with values explicitly listed in the abstract results. |
-| `Henningsson_2001.pdf` | Henningsson A et al., Mechanism-based pharmacokinetic model f…, Journal of clinical oncolog… (2001) | popPK | 10 | [10.1200/JCO.2001.19.20.4065](https://doi.org/10.1200/JCO.2001.19.20.4065) | [11600609](https://pubmed.ncbi.nlm.nih.gov/11600609) | The paper describes a population pharmacokinetic model for paclitaxel in humans, but the specific numeric parameter values (CL, V, Q) are not present in the provided evidence text. |
-
-<sub>queue written 2026-10-07 18:21 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Babiker_2025_PAGE | irrelevant | 3 | 0 | This is a simulation study using an existing population PK model (Joerger et al. 2006) to explore sex differences, and while it cites a PTX model, it does not report the quantitative disposition parameters (CL, V, Q) or individual PK data points itself, only derived exposure metrics (AUC/Cmax percentiles). |
 | popPK | Castor_2005 | irrelevant | 1 | 0 | The paper is a formulation and efficacy study for phospholipid nanosomes, reporting toxicity and efficacy data (EC50) rather than quantitative pharmacokinetic parameters (CL, V, etc.) for paclitaxel. |
 | popPK | Clarke_1999 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of docetaxel, not paclitaxel. |
 | popPK | Danesi_1999 | irrelevant | 3 | 2 | The paper describes pharmacokinetic interactions with anthracyclines and reports specific numerical values for epirubicinol (an anthracycline metabolite) AUC, but does not provide the specific quantitative disposition parameters (CL, V, t1/2, ka) for paclitaxel itself in the text. |
 | popPK | Delahousse_2024 | irrelevant | 2 | 0 | The paper is a systematic review that categorizes paclitaxel as having significant sex differences but does not provide the specific numeric PK parameter values (e.g., CL in L/h) for paclitaxel in the provided text. |
 | popPK | Eljack_2022 | irrelevant | 0 | 0 | The paper is a review on nanoparticle design for drug delivery and chemoresistance reversal, containing no original pharmacokinetic parameter values (CL, V, ka) for paclitaxel. |
+| popPK | Ferrara_2026_PAGE | irrelevant | 0 | 0 | The paper evaluates an LLM method for model discovery using other drugs (Theophylline, Warfarin, Docetaxel, Irinotecan) as primary test cases; Paclitaxel is only mentioned as a synthetic benchmark that failed to resolve, and no paclitaxel PK parameters are reported. |
 | popPK | Friberg_2002_2 | irrelevant | 1 | 0 | This is a pharmacodynamic model of chemotherapy-induced myelosuppression, not a pharmacokinetic study reporting quantitative disposition parameters (CL, V, etc.) for paclitaxel. |
 | popPK | Henningsson_2001 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model for paclitaxel in humans, but the specific numeric parameter values (CL, V, Q) are not present in the provided evidence text. |
 | popPK | Kearns_1995 | irrelevant | 2 | 0 | The paper is a narrative review summarizing paclitaxel PK characteristics without presenting original quantitative parameter values or specific model coefficients. |
 | popPK | Li_2025 | irrelevant | 0 | 0 | The study investigates the pharmacodynamic interaction between paclitaxel and isoflurane (anesthetic sensitivity) in mice, but does not report quantitative pharmacokinetic parameters (e.g., clearance, volume of distribution) for paclitaxel. |
 | popPK | Niu_2020 | irrelevant | 0 | 0 | The study is an in vitro pharmacodynamic mechanistic modeling paper of drug synergy, not a pharmacokinetic study, and reports no PK parameters (CL, V, ka) for paclitaxel. |
+| popPK | Rodallec_2025_PAGE | relevant | 8 | 2 | The study reports a compartmental PK model for paclitaxel in mice, but specific parameter values (CL, V) are not listed in the provided text, only AUC and bioavailability. |
 | popPK | Stodtmann_2021 | irrelevant | 0 | 0 | The study analyzes the pharmacokinetics of veliparib, with paclitaxel only mentioned as a co-administered chemotherapy agent, and no PK parameters for paclitaxel are provided. |
 | popPK | Sun_2025 | relevant | 9 | 0 | The paper describes a population PK model for paclitaxel and references Table 2 for parameter values, but the actual numeric values for CL, V, and Q are not included in the provided evidence. |
 | popPK | Wai_2018 | irrelevant | 0 | 0 | The paper describes the synthesis of a new steroid compound and reports that it is phenotypically similar to paclitaxel, but it contains no pharmacokinetic data for paclitaxel itself. |

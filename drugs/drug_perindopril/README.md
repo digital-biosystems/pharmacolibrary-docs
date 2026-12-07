@@ -38,6 +38,7 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Bellissant_1990_CEA](drugs/drug_perindopril/pd_Bellissant_1990_CEA.md) | plasma converting enzyme activity ← perindoprilat · delayed effect through an effect compartment | — | Bellissant E et al., [Modeling of the relation between plasm…, Archives des maladies du co… (1990) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Croixmarie_2025_PAGE_SBP](drugs/drug_perindopril/pd_Croixmarie_2025_PAGE_SBP.md) | systolic BP ← Perindoprilat · indirect response — drug inhibits the production of systolic BP | — | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | — |
 
 ## Pharmacogenomics (PGx)
 
@@ -85,7 +86,7 @@ Perindopril is a long-acting ACE inhibitor prescribed for arterial hypertension,
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:13 | 18:43 | 0/5/0 | 1/0/0 | 1/0/21 | 204,961/64,696 | ollama / qwen3.8:27b-mtp-q8_0 | 19 | 15/3 | 5/14 | 0 |
+| 2026-12-07 03:03 | 0:07 | 0/5/0 | 2/0/0 | 1/0/21 | 9,077/1,105 | einfracz / qwen3.8-27b | 19 | 15/3 | 5/14 | 0 |
 
 ## Coverage
 
@@ -100,12 +101,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bellissant_1990.pdf` | Bellissant E et al., [Modeling of the relation between plasm…, Archives des maladies du co… (1990) | popPK | 8 |  | [2175584](https://pubmed.ncbi.nlm.nih.gov/2175584) | The study reports pharmacodynamic parameters (keo, Emax, EC50) for perindoprilat (the active metabolite of perindopril) in humans, which are relevant to PK/PD modeling, but standard disposition parameters (CL, V) are not explicitly listed in the provided text. |
+| `Croixmarie_2025_PAGE.pdf` | Vincent Croixmarie et al., Comprehensive population PK/PD modeling…, PAGE (2025) | popPK | 10 |  |  | The paper is a population PK/PD study for perindopril (via its active metabolite perindoprilat), but the abstract describes the model structure without providing specific numeric parameter values (CL, V, etc.). |
 | `Bellissant_2001.pdf` | Bellissant E et al., Pharmacokinetic-pharmacodynamic model f…, British journal of clinical… (2001) | pd | 5 | [10.1046/j.0306-5251.2001.01410.x](https://doi.org/10.1046/j.0306-5251.2001.01410.x) | [11453887](https://www.ncbi.nlm.nih.gov/pubmed/11453887) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Sennesael_1992.pdf` | Sennesael J et al., The pharmacokinetics of perindopril and…, British journal of clinical… (1992) | pd | 5 | [10.1111/j.1365-2125.1992.tb04006.x](https://doi.org/10.1111/j.1365-2125.1992.tb04006.x) | [1311597](https://www.ncbi.nlm.nih.gov/pubmed/1311597) | metadata signals extractable PD data (IC50) |
 | `Zhou_2012.pdf` | Zhou X et al., Modeling of angiotensin II-angiotensin-…, Pharmacological research (2012) | pd | 4 | [10.1016/j.phrs.2012.04.001](https://doi.org/10.1016/j.phrs.2012.04.001) | [22513176](https://www.ncbi.nlm.nih.gov/pubmed/22513176) | metadata signals extractable PD data (turnovermodel) |
 
-<sub>queue written 2026-10-07 06:55 UTC</sub>
+<sub>queue written 2026-12-07 03:02 UTC</sub>
 
 ## Screened and excluded
 
@@ -118,6 +119,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Brugts_2010 | not_relevant | 0 | 0 | The study reports a pharmacogenomic effect on clinical outcomes (cardiovascular events), not on pharmacokinetic or pharmacodynamic parameters. |
 | PGx | Brugts_2010_2 | not_relevant | 0 | 0 | The paper is a review discussing the feasibility of pharmacogenetic profiling for clinical outcomes (cardiovascular events) and does not report specific pharmacokinetic or pharmacodynamic parameter changes for perindopril. |
 | PGx | Brugts_2011 | not_relevant | 4 | 2 | The study reports that genetic polymorphisms modified blood pressure response to perindopril, but the differences were small and did not remain significant after permutation analysis, failing to establish a robust pharmacogenomic effect. |
+| popPK | Croixmarie_2025_PAGE | relevant | 10 | 0 | The paper is a population PK/PD study for perindopril (via its active metabolite perindoprilat), but the abstract describes the model structure without providing specific numeric parameter values (CL, V, etc.). |
 | PGx | Ding_2000 | not_relevant | 2 | 0 | The paper is a review discussing ethnic differences and mentions the ACE I/D polymorphism, but it does not report specific pharmacogenomic effect sizes for perindopril PK/PD parameters. |
 | PGx | Duke_2003 | not_relevant | 0 | 0 | The study is an animal model investigation of drug efficacy and cardiovascular structure, containing no human genetic data or pharmacogenomic analysis. |
 | popPK | Fang_1996 | irrelevant | 0 | 0 | The study is a pharmacodynamic investigation of endothelial reactivity in rat aorta, not a pharmacokinetic study reporting disposition parameters. |

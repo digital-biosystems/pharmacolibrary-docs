@@ -39,6 +39,7 @@ Alemtuzumab is a monoclonal antibody used to treat multiple sclerosis and chroni
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Chebassier_2025_PAGE_ALC](drugs/drug_alemtuzumab/pd_Chebassier_2025_PAGE_ALC.md) | absolute lymphocyte count ← alemtuzumab · indirect response — drug inhibits the loss of absolute lymphocyte count | — | Tom Chebassier et al., How disability progression is correlate…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Dong_2022_ALC](drugs/drug_alemtuzumab/pd_Dong_2022_ALC.md) | absolute lymphocyte count ← alemtuzumab · direct Emax (saturable) effect | — | Dong M et al., Model-informed precision dosing for ale…, British journal of clinical… (2022) | [10.1111/bcp.14955](https://doi.org/10.1111/bcp.14955) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Mould_2007_WBC](drugs/drug_alemtuzumab/pd_Mould_2007_WBC.md) | white blood cell (WBC) count ← alemtuzumab · indirect response — drug stimulates the production of white blood cell (WBC) count | model (no simulator) | Mould DR et al., Population pharmacokinetics-pharmacodyn…, British journal of clinical… (2007) | [10.1111/j.1365-2125.2007.02914.x](https://doi.org/10.1111/j.1365-2125.2007.02914.x) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [van_2025_Tcells](drugs/drug_alemtuzumab/pd_van_2025_Tcells.md) | T cells ← alemtuzumab · indirect response — drug stimulates the loss of T cells | ▶ model + simulator | van Vugt LK et al., Alemtuzumab Exposure and T Lymphocyte D…, Clinical pharmacology and t… (2025) | [10.1002/cpt.3714](https://doi.org/10.1002/cpt.3714) |
@@ -55,7 +56,7 @@ Alemtuzumab is a monoclonal antibody used to treat multiple sclerosis and chroni
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:05 | 6:13 | 2/2/0 | 3/0/0 | 0/0/0 | 158,457/10,151 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 0/5 | 4/1 | 0 |
+| 2026-12-07 01:49 | 0:12 | 2/2/0 | 4/0/0 | 0/0/0 | 6,244/2,289 | einfracz / qwen3.8-27b | 5 | 0/5 | 4/1 | 0 |
 
 ## Coverage
 

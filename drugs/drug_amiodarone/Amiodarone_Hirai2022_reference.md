@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> No value for amiodarone's bioavailability, volume of distribution and absorption lag time; t3_output_variable (+2 more).
+> No value for amiodarone's bioavailability, volume of distribution and absorption lag time; t3_output_variable (+3 more).
 
 <div class="pk-model-meta" hidden drug="amiodarone" model-id="Amiodarone_Hirai2022_reference" status="model_quarantined" stale="false" population="adult patients" measured-compound="amiodarone" parameterization="mechanistic" topology="parent_metabolite"></div>
 
@@ -48,7 +48,7 @@ Hirai T, Kasai H, Takahashi M, Uchida S, Akai N, Hanada K et al. Population Phar
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.263). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,11 +58,11 @@ Hirai T, Kasai H, Takahashi M, Uchida S, Akai N, Hanada K et al. Population Phar
 
 ### Reviewer guidance
 
-**No value for amiodarone's bioavailability, volume of distribution and absorption lag time; t3_output_variable (+2 more).**
+**No value for amiodarone's bioavailability, volume of distribution and absorption lag time; t3_output_variable (+3 more).**
 
 The model was built, but amiodarone's bioavailability, volume of distribution and absorption lag time had no value, so a library placeholder stood in and the model was held back rather than published with an invented number. A reported unit could not be converted (Fab, Ctrough and Ctrough), so that value has no SI equivalent. Extracted — amiodarone: CL 7.9 L/h, Vnorm 14 L/kg, Fab 54 fixed, kabs 1 1/h, Ctrough 1.08 µg/mL; N-desethylamiodarone: V 14 L/kg, Ctrough 0.9 µg/mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has amiodarone, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl amd: this record has 7.9, the second reading none; it also differs on 13 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -139,25 +139,31 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
+| `gpt-oss-120b` | partly confirmed | 0.263 (5/19 fields) | 14 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['amiodarone', 'n-desethylamiodarone', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cl dea /f m , l/h glucocorticoids on cl dea /f m]` |  | 10.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl dea /f m , l/h glucocorticoids on cl dea /f m]` | 10.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl amd]` | 7.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl_amd]` |  | 7.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl_dea/f_m]` |  | 10.3 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[daily dose mg]` |  | 200 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean trough amd ug/ml]` |  | 1.08 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f oral , %]` | 54.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f_oral, %]` |  | 54.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 1.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k_a]` |  | 1.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mean trough dea]` | 0.90 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[measurement points a)]` | 34 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd amd]` | 14.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd dea]` | 14.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | amiodarone | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | amiodarone | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[vd_amd]` |  | 14.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd_dea]` |  | 14.0 | only_one_extracted |
 
 </details>
 
@@ -187,17 +193,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | fail | Metabolite_C (measured=amiodarone) | C_central | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered | all structural parameters accounted for |
-| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
-| T3_shared_parameters | pass | 2 shared param(s) bound once | bound once | shared params must bind one value to both compartments |
-| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | fail | Metabolite_C (measured=amiodarone) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
+| T3_rate_constant_conversion | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
+| T3_shared_parameters | pass | 2 shared param(s) bound once | bound once |  | shared params must bind one value to both compartments |
+| T3_topology_template | fail | parent_metabolite → PK_3M_9C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict partial; agreement 0.263 (5 of 19 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.263 | cross-check agreement 0.263 is below 0.5: verdict partial; agreement 0.263 (5 of 19 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -94,7 +94,7 @@ Diazepam is a benzodiazepine medication used to treat conditions such as anxiety
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 07:04 | 45:54 | 12/2/0 | 7/0/0 | 0/0/2 | 1,192,399/185,839 | einfracz / qwen3.8-27b | 62 | 31/22 | 26/36 | 1 |
+| 2026-12-06 23:55 | 0:01 | 12/2/0 | 7/0/0 | 0/0/2 | 2,530/75 | einfracz / qwen3.8-27b | 62 | 31/22 | 26/36 | 1 |
 
 ## Coverage
 
@@ -102,21 +102,6 @@ Diazepam is a benzodiazepine medication used to treat conditions such as anxiety
 - **screened:** 25  ·  **relevant:** 14
 - **records:** 14  ·  extracted 1  ·  needs review 11  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Klotz_1976.pdf` | Klotz U et al., Pharmacokinetics and plasma binding of…, The Journal of pharmacology… (1976) | popPK | 10 |  | [789856](https://pubmed.ncbi.nlm.nih.gov/789856) | The abstract explicitly reports quantitative pharmacokinetic parameters (T1/2, Cl) for diazepam in multiple species, including specific values like 32.9 hours and 0.35 ml/min/kg in man. |
-| `Löscher_1981.pdf` | Löscher W et al., Pharmacokinetics of diazepam in the dog, Archives internationales de… (1981) | popPK | 10 |  | [7337498](https://pubmed.ncbi.nlm.nih.gov/7337498) | The study explicitly reports quantitative pharmacokinetic parameters for diazepam in dogs, including triexponential decline, elimination half-life (3.2 hr), compartmental model details (open 2-compartment for sum of drug/metabolites), and steady-state concentrations, all of which are present in the text. |
-| `McCann_2025.pdf` | McCann SM et al., Expansion of a Pharmacokinetic Model fo…, Journal of clinical pharmac… (2025) | popPK | 10 | [10.1002/jcph.70027](https://doi.org/10.1002/jcph.70027) | [40289640](https://pubmed.ncbi.nlm.nih.gov/40289640) | The paper reports a population pharmacokinetic model for diazepam in children, but the specific numeric parameter values are not present in the provided abstract evidence. |
-| `Norman_1997.pdf` | Norman WM et al., Age-related changes in the pharmacokine…, American journal of veterin… (1997) | popPK | 10 |  | [9256974](https://pubmed.ncbi.nlm.nih.gov/9256974) | The paper reports quantitative pharmacokinetic parameters (clearance, volume of distribution, half-life) for diazepam in foals, with all numeric values explicitly listed in the abstract. |
-| `Xiao_2026.pdf` | Xiao HL et al., Pharmacokinetics and Residue Eliminatio…, Journal of veterinary pharm… (2026) | popPK | 10 | [10.1111/jvp.70044](https://doi.org/10.1111/jvp.70044) | [41518013](https://pubmed.ncbi.nlm.nih.gov/41518013) | The paper is a direct pharmacokinetic study of diazepam in zebrafish, and all key quantitative parameters (T1/2, CL, Vd, AUC) are explicitly provided in the abstract text. |
-| `Burkat_2022.pdf` | Burkat PM, Physiologically Based Pharmacokinetic a…, Journal of clinical pharmac… (2022) | popPK | 7 | [10.1002/jcph.2071](https://doi.org/10.1002/jcph.2071) | [35533144](https://pubmed.ncbi.nlm.nih.gov/35533144) | The study develops a PBPK model for diazepam but the evidence only reports derived unbound interstitial brain concentrations rather than standard quantitative disposition parameters like clearance (CL) or volume of distribution (V). |
-
-<sub>queue written 2026-11-20 06:23 UTC</sub>
 
 ## Screened and excluded
 
@@ -192,6 +177,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PD | Huang_2025_2 | not_relevant | 0 | 0 | The paper describes a pipeline for generating initial estimates for pharmacokinetic (PK) models only and does not report any pharmacodynamic (PD) or exposure-response relationships for diazepam or any other drug. |
 | popPK | Huang_2026 | irrelevant | 0 | 0 | The paper describes a methodological study on automated modeling software using 22 unspecified datasets and does not report specific PK parameters for diazepam. |
 | PD | Idvall_1983 | not_relevant | 2 | 1 | The paper reports qualitative changes in ketamine infusion rates and PK parameters (half-life, metabolite levels) due to diazepam premedication, but does not provide numeric PD parameters (Emax, EC50) or a quantitative concentration-effect curve for diazepam itself. |
+| popPK | Issa_2026_PAGE | irrelevant | 0 | 0 | The study uses diazepam only as a benchmark dataset to evaluate a new machine-learning PK modeling algorithm, without reporting the specific quantitative PK parameter values (CL, V, etc.) for diazepam itself. |
 | popPK | Jack_1983 | irrelevant | 4 | 2 | The study reports ex vivo receptor binding kinetics (Kra, Krd) in rats rather than standard population PK parameters (CL, V) for diazepam, which are only cited from other studies. |
 | popPK | Jahn_2018 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and toxicity of the excipient propylene glycol (PG), not the disposition parameters of the subject drug diazepam. |
 | popPK | Jensen_2002 | irrelevant | 0 | 0 | This is an in vitro electrophysiology study on GABA receptor subunit mutations, not a pharmacokinetic study of diazepam. |
@@ -245,6 +231,7 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Patel_1995 | not_relevant | 0 | 0 | The study investigates the inhibition of oxazepam glucuronidation by other drugs (ketoprofen/NSAIDs) in vitro, representing drug-drug interaction, not a pharmacogenomic effect. |
 | PD | Peck_1991 | not_relevant | 1 | 0 | The paper focuses on lamotrigine and only qualitatively mentions that diazepam caused sedation and impaired eye movements, without providing any numeric concentration-effect data, dose-response curves, or PD parameters for diazepam. |
 | PGx | Pedro_2019 | not_relevant | 0 | 0 | The paper discusses ACBP (Diazepam-Binding Inhibitor) as an appetite regulator and does not report on the pharmacokinetics or pharmacodynamics of diazepam itself. |
+| popPK | Petrov_2026_PAGE | irrelevant | 0 | 0 | The paper is a PBPK modeling framework study focused on BBB permeability, and diazepam is used only as one of several reference compounds to validate the model, not as the subject of a population PK parameter estimation. |
 | PGx | Poolsup_2000 | not_relevant | 2 | 1 | The paper is a general review that mentions diazepam is metabolized by CYP2C19 and that polymorphisms affect PK parameters, but it does not provide specific fitted effect sizes or quantitative data for diazepam. |
 | popPK | Radukic_2026 | irrelevant | 0 | 0 | The study investigates alprazolam (a different drug) withdrawal mechanisms and neurochemistry in rats, with no pharmacokinetic parameters for diazepam. |
 | PGx | Ren_2025 | not_relevant | 0 | 0 | The paper studies lavender's effects on sleep and mentions diazepam only as a comparator in an insomnia model, with no data on pharmacogenomic effects on diazepam's PK or PD. |

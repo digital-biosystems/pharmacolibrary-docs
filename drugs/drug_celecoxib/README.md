@@ -108,7 +108,7 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:57 | 40:35 | 5/2/0 | 15/0/0 | 8/0/15 | 767,304/108,781 | ollama / qwen3.8:27b-mtp-q8_0 | 43 | 34/10 | 14/29 | 0 |
+| 2026-12-06 23:46 | 0:00 | 5/2/0 | 15/0/0 | 8/0/15 | 1,417/81 | einfracz / qwen3.8-27b | 43 | 34/10 | 14/29 | 0 |
 
 ## Coverage
 
@@ -116,16 +116,6 @@ Celecoxib is a nonsteroidal anti-inflammatory drug that blocks the COX-2 enzyme 
 - **screened:** 39  ·  **relevant:** 5
 - **records:** 7  ·  extracted 0  ·  needs review 5  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yellepeddi_2018.pdf` | Yellepeddi VK et al., Penetration and pharmacokinetics of non…, The Prostate (2018) | popPK | 8 | [10.1002/pros.23447](https://doi.org/10.1002/pros.23447) | [29105796](https://pubmed.ncbi.nlm.nih.gov/29105796) | The study reports quantitative PK parameters (AUC) for celecoxib in rats, but specific values for clearance, volume, or half-life are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-10-07 02:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -173,6 +163,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Slattery_2001 | irrelevant | 0 | 0 | The study is an in-vitro pharmacodynamic investigation of myometrial contractility, not a pharmacokinetic study, and reports no disposition parameters (CL, V, ka, etc.) for celecoxib. |
 | PD | Slattery_2001 | not_relevant | 1 | 2 | This is an in vitro pharmacology study measuring direct concentration-response (EC50) on isolated tissue, not a population pharmacokinetic/pharmacodynamic modeling study estimating exposure-response parameters in vivo. |
 | popPK | Tanaka_2016 | irrelevant | 2 | 0 | The study is a PK/PD modeling analysis of multiple NSAIDs including celecoxib, but it does not report original quantitative PK parameters for celecoxib, and no numeric values are present in the evidence. |
+| popPK | Toffoletto_2026_PAGE | irrelevant | 2 | 0 | Celecoxib is used as one of several test compounds in a general PBPK model for periocular ocular drug delivery, and specific systemic PK parameters (CL, V) for celecoxib are not reported in the evidence. |
 | popPK | Vera_2014 | irrelevant | 0 | 0 | The study focuses on the formulation and in vitro characterization of celecoxib nanoparticles/microparticles, reporting no in vivo pharmacokinetic parameters (CL, V, t1/2) for the drug. |
 | PD | Vera_2014 | not_relevant | 0 | 0 | The paper describes the development and characterization of celecoxib delivery systems (microspheres and nanoparticles) using in vitro release studies and cell culture assays, but does not report a population pharmacodynamic or exposure-response model. |
 | PGx | Wang_2009 | not_relevant | 2 | 0 | The paper is a general review of CYP2C9 polymorphisms and mentions celecoxib only as a substrate in the introduction, without reporting specific pharmacokinetic or pharmacodynamic data for celecoxib. |

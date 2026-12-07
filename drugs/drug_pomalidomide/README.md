@@ -49,6 +49,7 @@ Pomalidomide is an anti-cancer medication used for multiple myeloma, amyloidosis
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Koiwai_2021_M_protein](drugs/drug_pomalidomide/pd_Koiwai_2021_M_protein.md) | serum M-protein ← pomalidomide · disease-progression model | ▶ model + simulator | Koiwai K et al., PK/PD modeling analysis for dosing regi…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12666](https://doi.org/10.1002/psp4.12666) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Pitoy_2024_MPROT](drugs/drug_pomalidomide/pd_Pitoy_2024_MPROT.md) | serum M-protein ← Pomalidomide · disease-progression model | — | Pitoy A et al., Isatuximab-dexamethasone-pomalidomide c…, CPT: pharmacometrics & syst… (2024) | [10.1002/psp4.13206](https://doi.org/10.1002/psp4.13206) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Thai_2026_PAGE_M_protein](drugs/drug_pomalidomide/pd_Thai_2026_PAGE_M_protein.md) | serum M-protein ← Pomalidomide · disease-progression model | — | Hoai-Thu Thai et al., Isatuximab SC versus IV in patients wit…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +63,7 @@ Pomalidomide is an anti-cancer medication used for multiple myeloma, amyloidosis
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:15 | 3:32 | 2/1/0 | 2/0/0 | 0/0/0 | 379,364/19,765 | einfracz / qwen3.8-27b | 12 | 1/11 | 11/1 | 0 |
+| 2026-12-07 00:43 | 0:11 | 2/1/0 | 3/0/0 | 0/0/0 | 8,685/1,525 | einfracz / qwen3.8-27b | 12 | 1/11 | 11/1 | 0 |
 
 ## Coverage
 
@@ -70,16 +71,6 @@ Pomalidomide is an anti-cancer medication used for multiple myeloma, amyloidosis
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Li_2014.pdf` | Li Y et al., Modeling and simulation to probe the ph…, The Journal of pharmacology… (2014) | popPK | 10 | [10.1124/jpet.114.215251](https://doi.org/10.1124/jpet.114.215251) | [24833703](https://pubmed.ncbi.nlm.nih.gov/24833703) | The paper reports a population PK model for pomalidomide in humans and monkeys, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-
-<sub>queue written 2026-10-07 00:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +88,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Pitoy_2024 | irrelevant | 0 | 0 | The study models serum M-protein kinetics and PFS, using pomalidomide only as a covariate/drug effect with a fixed elimination rate constant (0.15 h-1) rather than estimating its pharmacokinetic parameters. |
 | popPK | Rachedi_2022 | irrelevant | 0 | 0 | The study focuses on exposure-response analysis for isatuximab, with pomalidomide serving only as a co-administered comparator/control agent without any reported PK parameters for pomalidomide itself. |
 | popPK | Takwale_2022 | irrelevant | 0 | 0 | The paper is a structure-activity relationship study on novel GSPT1 degraders, not a pharmacokinetic study of pomalidomide. |
+| popPK | Thai_2026_PAGE | irrelevant | 1 | 0 | The study focuses on the PK/PD of isatuximab and the pharmacodynamics of pomalidomide (via a K-PD model), but does not report quantitative population PK parameters (CL, V, ka) for pomalidomide itself. |
 | popPK | Xu_2018 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of daratumumab; pomalidomide is only mentioned as a co-administered combination therapy agent and no PK parameters for pomalidomide are reported. |
 
 

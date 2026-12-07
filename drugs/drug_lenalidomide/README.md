@@ -21,7 +21,7 @@ Lenalidomide is an immunomodulatory imide drug used to treat multiple myeloma an
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| lenalidomide | parent | 259.261 | C13H13N3O3 | DrugBank | [216326](https://pubchem.ncbi.nlm.nih.gov/compound/216326) | Hughes_2019, Kim_2026, Liang_2024 |
+| lenalidomide | parent | 259.261 | C13H13N3O3 | DrugBank | [216326](https://pubchem.ncbi.nlm.nih.gov/compound/216326) | Hughes_2019, Kim_2025_PAGE_3, Kim_2026, Liang_2024 |
 
 ## Parameters across studies
 
@@ -33,6 +33,7 @@ Lenalidomide is an immunomodulatory imide drug used to treat multiple myeloma an
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Kim_2025_PAGE_3_reference](drugs/drug_lenalidomide/Lenalidomide_Kim2025_reference.md) | — | 1-compartment (no model) | 2 | Hyeonji Kim et al., Population Pharmacokinetic Modeling and…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q22, Q61 — no SI value to build from</sub> | [Kim_2026_nonmem_final_model](drugs/drug_lenalidomide/Lenalidomide_Kim2026_nonmem_final_model.md) | — | 3-compartment (no model) | 7 | Kim H et al., Population Pharmacokinetics and Model-I…, Drug design, development an… (2026) | [10.2147/DDDT.S605741](https://doi.org/10.2147/DDDT.S605741) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ control](drugs/drug_lenalidomide/Lenalidomide_Kim2026_control.md) | — | 3-compartment (no model) | 12 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C2 negative clearance/volume in a covariate scenario or base (implausible — bas…</sub> | [↳ moderate_ri](drugs/drug_lenalidomide/Lenalidomide_Kim2026_moderate_ri.md) | — | 3-compartment (no model) | 12 |  |  |
@@ -61,26 +62,24 @@ Lenalidomide is an immunomodulatory imide drug used to treat multiple myeloma an
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:07 | 5:05 | 2/6/0 | 2/0/0 | 0/0/0 | 459,120/26,331 | einfracz / qwen3.8-27b | 11 | 0/11 | 11/0 | 0 |
+| 2026-12-07 02:37 | 0:32 | 3/6/0 | 2/0/0 | 0/0/0 | 16,079/4,663 | einfracz / qwen3.8-27b | 11 | 0/11 | 11/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 38 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 8  ·  extracted 0  ·  needs review 2  ·  rejected 6  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 9  ·  extracted 1  ·  needs review 2  ·  rejected 6  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Connarn_2018.pdf` | Connarn JN et al., Population Pharmacokinetics of Lenalido…, Clinical pharmacology in dr… (2018) | popPK | 10 | [10.1002/cpdd.372](https://doi.org/10.1002/cpdd.372) | [28724202](https://pubmed.ncbi.nlm.nih.gov/28724202) | The paper describes a population pharmacokinetic model for lenalidomide but the specific numeric parameter values (e.g., typical CL, V) are not present in the provided abstract text, only qualitative correlations and percentage changes. |
-| `Guglieri-López_2017.pdf` | Guglieri-López B et al., Population pharmacokinetics of lenalido…, Cancer chemotherapy and pha… (2017) | popPK | 10 | [10.1007/s00280-016-3228-y](https://doi.org/10.1007/s00280-016-3228-y) | [28039509](https://pubmed.ncbi.nlm.nih.gov/28039509) | The paper reports a population PK model for lenalidomide in humans with qualitative descriptions of parameters (CL, V) and covariates, but specific numeric values are not visible in the provided text snippet. |
-| `Hughes_2019.pdf` | Hughes JH et al., Population pharmacokinetics of lenalido…, British journal of clinical… (2019) | popPK | 10 | [10.1111/bcp.13873](https://doi.org/10.1111/bcp.13873) | [30672004](https://pubmed.ncbi.nlm.nih.gov/30672004) | The paper reports a population pharmacokinetic model for lenalidomide with specific numeric estimates for apparent clearance (12 L/h), volume of distribution (68.8 L), and transit rate constant provided directly in the evidence. |
+| `Kim_2025_PAGE_3.pdf` | Hyeonji Kim et al., Population Pharmacokinetic Modeling and…, PAGE (2025) | popPK | 10 |  |  | The paper presents a population pharmacokinetic model for lenalidomide in humans with explicit numeric values for CL/F, Vc/F, Vp/F, Q/F, Ka, and Fu provided in the results section. |
 
-<sub>queue written 2026-10-07 00:03 UTC</sub>
+<sub>queue written 2026-12-07 02:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,4 +107,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenalidomide%5D&amp;body=Drug%3A%20lenalidomide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenalidomide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 00:03 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:37 UTC</sub>

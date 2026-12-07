@@ -51,7 +51,7 @@ Gregoire N, Desfrere L, Roze JC, Kibleur Y, Koehne P. Population pharmacokinetic
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.786). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.733). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,7 +65,7 @@ Gregoire N, Desfrere L, Roze JC, Kibleur Y, Koehne P. Population pharmacokinetic
 
 A reported unit could not be converted (equation variable and t1/2z), so that value has no SI equivalent. Extracted — S-ibuprofen: kel 0.02 h-1, V 173 mL/kg, CL 3.5 mL/h/kg, t1/2z 34.3 h, kfm 0.014 /h; R-ibuprofen: kel 0.069 h-1, V1 306 mL/kg, CLR 25.5 mL/h/kg, t1/2z 8.3 b h; ibuprofen: kabs 23.7 h -1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading ibuprofen racemate; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -124,15 +124,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.786 (11/14 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.733 (11/15 fields) | 4 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[06, h-1/d a]` | 0.155 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | ibuprofen racemate | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | ibuprofen | ibuprofen enantiomers | mismatch |
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | ibuprofen | R-ibuprofen | mismatch |
 
 </details>
 

@@ -50,6 +50,7 @@ This dihydropyridine compound acts as a calcium channel blocker to treat high bl
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Carrara_2026_PAGE_BP](drugs/drug_clevidipine/pd_Carrara_2026_PAGE_BP.md) | BP ← clevidipine · direct Emax (saturable) effect | — | Letizia Carrara et al., Model-informed pediatric drug developme…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 0.00).">in vitro</span> | [Huraux_1997_U46619_induced_contraction](drugs/drug_clevidipine/pd_Huraux_1997_U46619_induced_contraction.md) | U46619-induced contraction ← clevidipine · direct Emax (saturable) effect | — | Huraux C et al., The vasodilator effects of clevidipine…, Anesthesia and analgesia (1997) | [10.1097/00000539-199711000-00008](https://doi.org/10.1097/00000539-199711000-00008) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Schwieler_1999_BP](drugs/drug_clevidipine/pd_Schwieler_1999_BP.md) | blood pressure ← clevidipine · direct Emax (saturable) effect | — | Schwieler JH et al., Circulatory effects and pharmacology of…, Journal of cardiovascular p… (1999) | [10.1097/00005344-199908000-00013](https://doi.org/10.1097/00005344-199908000-00013) |
 
@@ -65,7 +66,7 @@ This dihydropyridine compound acts as a calcium channel blocker to treat high bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:02 | 4:07 | 3/2/0 | 2/0/0 | 0/0/0 | 37,806/8,479 | ollama / qwen3.8:27b-mtp-q8_0 | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-06 23:49 | 0:05 | 3/2/0 | 3/0/0 | 0/0/0 | 7,911/938 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -76,15 +77,14 @@ This dihydropyridine compound acts as a calcium channel blocker to treat high bl
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ericsson_2001.pdf` | Ericsson H et al., Enantioselective pharmacokinetics of th…, Chirality (2001) | popPK | 10 | [10.1002/1520-636X(2001)13:3&lt;130::AID-CHIR1009&gt;3.0.CO;2-2](https://doi.org/10.1002/1520-636X(2001)13:3<130::AID-CHIR1009>3.0.CO;2-2) | [11270321](https://pubmed.ncbi.nlm.nih.gov/11270321) | The abstract explicitly reports quantitative population PK parameters (clearance, volume of distribution, half-life) for clevidipine enantiomers in humans. |
-| `Schwieler_1999.pdf` | Schwieler JH et al., Circulatory effects and pharmacology of…, Journal of cardiovascular p… (1999) | popPK | 9 | [10.1097/00005344-199908000-00013](https://doi.org/10.1097/00005344-199908000-00013) | [10445679](https://pubmed.ncbi.nlm.nih.gov/10445679) | The study reports quantitative PK parameters (clearance, volume, half-life) for clevidipine in humans, but specific numeric values for CL and V are not explicitly listed in the provided text, only the resulting half-lives. |
+| `Carrara_2026_PAGE.pdf` | Letizia Carrara et al., Model-informed pediatric drug developme…, PAGE (2026) | popPK | 9 |  |  | The paper describes a population PK model for clevidipine, but specific numeric parameter values (CL, V, Q) are not provided in the text, likely residing in supplementary material or figures not included. |
 | `Ericsson_1999.pdf` | Ericsson H et al., Clinical and pharmacokinetic results wi…, British journal of clinical… (1999) | pd | 5 | [10.1046/j.1365-2125.1999.00933.x](https://doi.org/10.1046/j.1365-2125.1999.00933.x) | [10336577](https://www.ncbi.nlm.nih.gov/pubmed/10336577) | metadata signals extractable PD data (Emax) |
 
-<sub>queue written 2026-10-07 02:59 UTC</sub>
+<sub>queue written 2026-12-06 23:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -92,6 +92,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | PGx | Aronson_2008 | not_relevant | 0 | 0 | The paper reports clinical trial results comparing the safety and efficacy of clevidipine to other antihypertensives, but it does not investigate or report any pharmacogenomic effects (gene variants) on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Bailey_2002 | irrelevant | 0 | 0 | no_text gate: only 68 chars of text extracted (&lt; 400) |
+| popPK | Carrara_2026_PAGE | relevant | 9 | 2 | The paper describes a population PK model for clevidipine, but specific numeric parameter values (CL, V, Q) are not provided in the text, likely residing in supplementary material or figures not included. |
 | PGx | Cobb_2018 | not_relevant | 0 | 0 | The paper is a review of therapeutic interchange strategies for sodium nitroprusside and does not report any pharmacogenomic effects on clevidipine PK/PD parameters. |
 | PGx | Cobb_2018_2 | not_relevant | 0 | 0 | The paper is a review of therapeutic interchange strategies for cost containment and does not report any pharmacogenomic effects on PK or PD parameters. |
 | popPK | Ericsson_1999 | irrelevant | 0 | 0 | no_text gate: only 169 chars of text extracted (&lt; 400) |
@@ -108,5 +109,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bclevidipine%5D&body=Drug%3A%20clevidipine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_clevidipine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclevidipine%5D&amp;body=Drug%3A%20clevidipine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clevidipine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 02:59 UTC</sub>

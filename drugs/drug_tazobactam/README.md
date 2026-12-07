@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:48 | 1:14 | 0/0/0 | 0/1/0 | 0/0/0 | 170,656/2,097 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 00:56 | 0:00 | 0/0/0 | 0/1/0 | 0/0/0 | 1,564/68 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
@@ -45,21 +45,12 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Hemmersbach-Miller_2023.pdf` | Hemmersbach-Miller M et al., Population Pharmacokinetics of Piperaci…, Clinical pharmacokinetics (2023) | popPK | 10 | [10.1007/s40262-022-01198-z](https://doi.org/10.1007/s40262-022-01198-z) | [36633812](https://pubmed.ncbi.nlm.nih.gov/36633812) | The study is a population PK analysis of tazobactam in humans, but the specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided text, which focuses on covariate impacts and simulation conclusions. |
-
-<sub>queue written 2026-10-07 10:47 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Abodakpi_2019 | irrelevant | 2 | 0 | The study focuses on in-vitro pharmacodynamics and efficacy using a hollow-fiber infection model rather than reporting quantitative population pharmacokinetic parameters for tazobactam. |
+| popPK | Annane_2026_PAGE | irrelevant | 2 | 2 | The study reports pharmacokinetic parameters for piperacillin, not tazobactam, despite tazobactam being part of the co-administered combination drug. |
 | popPK | Assefa_2024 | irrelevant | 1 | 0 | The paper is a systematic review of PK/PD targets (efficacy indices like fT&gt;CT) and does not report pharmacokinetic disposition parameters (clearance, volume, half-life) for tazobactam. |
 | popPK | Benítez-Cano_2026 | relevant | 7 | 2 | The study is a population PK trial for tazobactam (as part of ceftolozane/tazobactam) in humans, but the specific numeric PK parameters (CL, V, Q) are likely in the supplementary material or tables not provided, with only AUC and penetration ratios visible in the text. |
 | popPK | Cho_2015 | irrelevant | 2 | 0 | This is a general drug monograph/review focusing on ceftolozane, and while it mentions that a two-compartment model describes tazobactam's PK, it does not report specific quantitative parameter values (CL, V, etc.) in the provided text. |
@@ -84,5 +75,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btazobactam%5D&body=Drug%3A%20tazobactam%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tazobactam/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btazobactam%5D&amp;body=Drug%3A%20tazobactam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tazobactam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

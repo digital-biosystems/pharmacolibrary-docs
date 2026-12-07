@@ -33,6 +33,7 @@ Nemonoxacin is a quinolone antibiotic used to fight infections such as pneumonia
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Chen_2026_PAGE_2_bacterial_burden](drugs/drug_nemonoxacin/pd_Chen_2026_PAGE_2_bacterial_burden.md) | bacterial burden ← nemonoxacin · disease-progression model | — | Yinru Chen et al., Defining site-relevant PK/PD targets fo…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from an LLM reading of the title and abstract by qwen3.8-27b, p(non-human) 1.00).">mouse</span> | [Li_2021_Log10CFU](drugs/drug_nemonoxacin/pd_Li_2021_Log10CFU.md) | log10 change in CFU per gram lung ← nemonoxacin · direct sigmoid Emax (Hill) effect | — | Li X et al., Pharmacokinetics and Pharmacodynamics o…, Frontiers in pharmacology (2021) | [10.3389/fphar.2021.658558](https://doi.org/10.3389/fphar.2021.658558) |
 
 <details class="legend">
@@ -47,7 +48,7 @@ Nemonoxacin is a quinolone antibiotic used to fight infections such as pneumonia
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:29 | 0:18 | 2/0/0 | 1/0/0 | 0/0/0 | 6,885/401 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 00:35 | 2:23 | 2/0/0 | 2/0/0 | 0/0/0 | 7,801/1,200 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -62,14 +63,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kang_2019.pdf` | Kang Y et al., Population Pharmacokinetics Study of Ne…, Clinical therapeutics (2019) | popPK | 10 | [10.1016/j.clinthera.2019.01.015](https://doi.org/10.1016/j.clinthera.2019.01.015) | [30819510](https://pubmed.ncbi.nlm.nih.gov/30819510) | The study reports a population PK model for nemonoxacin in humans, but the specific numeric values for CL, V, and Q are not explicitly listed in the provided text (only AUC is given), implying detailed parameters are in the full text or tables not included here. |
+| `Chen_2026_PAGE_2.pdf` | Yinru Chen et al., Defining site-relevant PK/PD targets fo…, PAGE (2026) | popPK | 5 |  |  | The paper describes a PBPK model for nemonoxacin in humans and mice, but the provided text only contains derived ratios (ELF/plasma AUC) and PK/PD targets, not the fundamental disposition parameters (CL, V, Q, ka) required for extraction. |
 
-<sub>queue written 2026-10-07 12:37 UTC</sub>
+<sub>queue written 2026-12-07 00:32 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Chen_2026_PAGE_2 | relevant | 5 | 2 | The paper describes a PBPK model for nemonoxacin in humans and mice, but the provided text only contains derived ratios (ELF/plasma AUC) and PK/PD targets, not the fundamental disposition parameters (CL, V, Q, ka) required for extraction. |
 | popPK | Huang_2022 | irrelevant | 0 | 0 | This is an in-vitro pharmacodynamic study focusing on antibacterial efficacy and resistance, not a pharmacokinetic study reporting disposition parameters for nemonoxacin. |
 | popPK | Kang_2019 | relevant | 10 | 4 | The study reports a population PK model for nemonoxacin in humans, but the specific numeric values for CL, V, and Q are not explicitly listed in the provided text (only AUC is given), implying detailed parameters are in the full text or tables not included here. |
 | popPK | Yuan_2022 | irrelevant | 0 | 0 | The paper is a safety systematic review that discusses pharmacokinetics only to support dose adjustment decisions, without reporting specific quantitative PK parameter values (CL, V, etc.). |
@@ -78,5 +80,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnemonoxacin%5D&body=Drug%3A%20nemonoxacin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nemonoxacin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemonoxacin%5D&amp;body=Drug%3A%20nemonoxacin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemonoxacin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 12:37 UTC</sub>

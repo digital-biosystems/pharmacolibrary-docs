@@ -52,7 +52,7 @@ Kuzuya T, Yamauchi M, Ito A, Hasegawa M, Hasegawa T, Nabeshima T. Pharmacokineti
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.533). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@ Kuzuya T, Yamauchi M, Ito A, Hasegawa M, Hasegawa T, Nabeshima T. Pharmacokineti
 
 Without a unit the value cannot be converted, so the model cannot use it. A reported unit could not be converted (CL/F, V/F, CL/F and V/F), so that value has no SI equivalent. Extracted — fluorouracil: kel 6.94 h⁻¹, kabs 0.71 h⁻¹, CL/F 940 L h⁻¹ m⁻², AUClast 346 μg h L⁻¹, V/F 149 L m⁻²; mitomycin C: kel 2.08 h⁻¹, kabs 0.68 h⁻¹, CL/F 118 L h⁻¹ m⁻², AUClast 59 μg h L⁻¹, V/F 78 L m⁻².
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil and mitomycin C, the second reading 5-fluorouracil; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil and mitomycin C, the second reading fluorouracil; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -116,9 +116,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.533 (8/15 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -128,7 +128,8 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[ka (h-)*]` | 0.68 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[ke]` | 2.08 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd/f]` | 78 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | 5-fluorouracil and mitomycin C | 5-fluorouracil | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | 5-fluorouracil and mitomycin C | fluorouracil | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | fluorouracil | mismatch |
 
 </details>
 

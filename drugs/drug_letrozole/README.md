@@ -56,7 +56,7 @@ Letrozole is an aromatase inhibitor used mainly to treat breast cancer in post-m
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:18 | 2:00 | 3/1/0 | 0/0/0 | 0/0/0 | 164,457/10,327 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 02:38 | 0:01 | 3/1/0 | 0/0/0 | 0/0/0 | 1,889/88 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -67,23 +67,20 @@ Letrozole is an aromatase inhibitor used mainly to treat breast cancer in post-m
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Jin_2012.pdf` | Jin SJ et al., The pharmacokinetics of letrozole: asso…, International journal of cl… (2012) | popPK | 10 | [10.5414/CP201709](https://doi.org/10.5414/CP201709) | [22735458](https://pubmed.ncbi.nlm.nih.gov/22735458) | The study is a population PK analysis of letrozole in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the text evidence. |
-| `Kivrak_2021.pdf` | Kivrak MB et al., The pharmacokinetics of letrozole and i…, Theriogenology (2021) | popPK | 10 | [10.1016/j.theriogenology.2021.09.033](https://doi.org/10.1016/j.theriogenology.2021.09.033) | [34628085](https://pubmed.ncbi.nlm.nih.gov/34628085) | The study reports quantitative PK parameters (clearance, volume, half-life) for letrozole in ewes. |
-| `Kivrak_2024.pdf` | Kivrak MB et al., Pharmacokinetics of letrozole and effec…, Journal of veterinary pharm… (2024) | popPK | 10 | [10.1111/jvp.13414](https://doi.org/10.1111/jvp.13414) | [37920137](https://pubmed.ncbi.nlm.nih.gov/37920137) | The study reports quantitative pharmacokinetic parameters (half-life, total body clearance) for letrozole in ewes, with specific numeric values provided in the abstract. |
-| `Tanii_2011.pdf` | Tanii H et al., Population pharmacokinetic analysis of…, European journal of clinica… (2011) | popPK | 10 | [10.1007/s00228-011-1042-3](https://doi.org/10.1007/s00228-011-1042-3) | [21494765](https://pubmed.ncbi.nlm.nih.gov/21494765) | The paper is a population pharmacokinetic study reporting specific quantitative values for apparent clearance (CL/F) and distribution volume (Vd/F) with covariate effects. |
-| `Xu_2021.pdf` | Xu Y et al., Off-label use of letrozole in Chinese s…, British journal of clinical… (2021) | popPK | 5 | [10.1111/bcp.14775](https://doi.org/10.1111/bcp.14775) | [33576060](https://pubmed.ncbi.nlm.nih.gov/33576060) | Study includes exposure-response analysis with letrozole concentrations in human boys, but no PK parameter values (CL, V, t1/2) are provided in the evidence. |
+| `Castiñeiras_2025_PAGE.pdf` | Adriana Castiñeiras et al., Population analysis of the clinical pha…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK model for letrozole in humans, but the specific numeric estimates for clearance, volume, and half-life are not provided in the text (only qualitative ranges for variability and specific absorption kinetics details), likely residing in the full paper or figures. |
 
-<sub>queue written 2026-10-06 22:17 UTC</sub>
+<sub>queue written 2026-12-07 02:38 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Attardi_2008 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of aromatase substrate specificity where letrozole is used only as a non-steroidal aromatase inhibitor control, with no pharmacokinetic parameters reported for letrozole. |
+| popPK | Castiñeiras_2025_PAGE | relevant | 10 | 3 | The paper describes a population PK model for letrozole in humans, but the specific numeric estimates for clearance, volume, and half-life are not provided in the text (only qualitative ranges for variability and specific absorption kinetics details), likely residing in the full paper or figures. |
 | popPK | Fernández-Guasti_2022 | irrelevant | 0 | 0 | The study is a neuroanatomical investigation of androgen receptor density in rats where letrozole is used only as a prenatal tool to induce behavioral changes, not to characterize pharmacokinetic parameters. |
 | popPK | Fu_2022 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of palbociclib's interaction with ABCB1 transporters, where letrozole is only mentioned as a standard therapy comparator in the introduction. |
 | popPK | Jin_2012 | relevant | 10 | 0 | The study is a population PK analysis of letrozole in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the text evidence. |

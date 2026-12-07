@@ -53,7 +53,7 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:54 | 0:04 | 1/5/0 | 2/0/0 | 0/0/0 | 5,692/144 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
+| 2026-12-07 03:09 | 0:04 | 1/5/0 | 2/0/0 | 0/0/0 | 6,269/176 | einfracz / qwen3.8-27b | 5 | 0/5 | 5/0 | 0 |
 
 ## Coverage
 
@@ -66,6 +66,8 @@ Quizartinib is a protein kinase inhibitor used to treat acute myeloid leukemia. 
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Glatard_2025_PAGE | irrelevant | 1 | 0 | The paper is a methodology poster describing workflow efficiency for a population PK study; it summarizes qualitative findings (no dose adjustments needed) but does not report specific quantitative parameter values (CL, V, t1/2) in the provided text. |
+| PGx | Glatard_2025_PAGE | not_relevant | 0 | 0 | The paper describes MIDD workflows for quizartinib using demographic covariates (age, weight, CYP3A inhibitors) and does not analyze genetic variants or pharmacogenomic genotypes. |
 | PGx | Kang_2020 | not_relevant | 1 | 0 | The paper reports population PK covariates like race and CYP3A inhibitors but does not report specific gene variants/genotypes affecting quizartinib PK. |
 | popPK | Kang_2021 | irrelevant | 1 | 0 | This is a human concentration–QTc analysis, not a disposition study, and no quizartinib PK parameter values are reported here. |
 | popPK | Olíva_2026 | irrelevant | 0 | 0 | The paper focuses on patient-reported outcomes and quality of life in a clinical trial, containing no pharmacokinetic parameters or disposition data for quizartinib. |

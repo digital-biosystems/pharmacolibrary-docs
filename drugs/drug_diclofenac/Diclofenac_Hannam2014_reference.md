@@ -48,7 +48,7 @@ Hannam JA, Anderson BJ, Mahadevan M, Holford NH. Postoperative analgesia using d
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.294). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.188). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Hannam JA, Anderson BJ, Mahadevan M, Holford NH. Postoperative analgesia using d
 
 A reported unit could not be converted (kel and equation variable), so that value has no SI equivalent. Extracted — diclofenac: kel 0.496 h, t1/2z 0.23 h; diclofenac, acetaminophen: CL 10.6 L/h/70kg, V/F 62.3 L/70kg, Q/F 53.5 L/h/70kg, kabs 0.94 h À1, tlag 0 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has diclofenac, acetaminophen, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has diclofenac, acetaminophen, the second reading diclofenac; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -125,24 +125,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.294 (5/17 fields) | 12 |
+| `gpt-oss-120b` | not confirmed | 0.188 (3/16 fields) | 13 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>13 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[b].parameter_id` | Q900 | Q415 | mismatch |
+| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
+| `gpt-oss-120b` | `parameters[b].parameter_id` | Q900 | Q61 | mismatch |
 | `gpt-oss-120b` | `parameters[cl a /f]` | 10.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl a /f]` |  | 10.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl d /f]` | 53.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl d /f]` |  | 53.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.94 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k]` |  | 0.0152 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag time 1]` | 0.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t 1/2 kel pl]` |  | 2.94 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2 keq a].parameter_id` | Q47 | Q57 | mismatch |
-| `gpt-oss-120b` | `parameters[t 1/2 keq d].parameter_id` | Q57 | Q60 | mismatch |
+| `gpt-oss-120b` | `parameters[t 1/2 keq d]` | 0.23 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v a /f]` | 62.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v a /f]` |  | 62.3 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | diclofenac, acetaminophen | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | diclofenac, acetaminophen | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | diclofenac, acetaminophen | diclofenac | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | diclofenac, acetaminophen | diclofenac | mismatch |
 
 </details>
 

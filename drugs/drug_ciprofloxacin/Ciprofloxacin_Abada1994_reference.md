@@ -52,7 +52,7 @@ Abadía AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Saez MP, Bregante MA. Dispo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.727). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.533). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,7 +66,7 @@ Abadía AR, Aramayona JJ, Muñoz MJ, Pla Delfina JM, Saez MP, Bregante MA. Dispo
 
 A reported unit could not be converted (equation variable, A2, V1 and V), so that value has no SI equivalent. Extracted — ciprofloxacin: A2 0.0061 mg/kg, V1 0.72 mg/kg, V 3.06 mg/kg, MRT 241 mg/kg, CL 12.9 L/h, V2 87.6 L, Q 38.8 L/h, kabs 2.25 1/h, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of parameter: this record has none, the second reading 5.0; it also differs on 2 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl: this record has 12.9, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -124,15 +124,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.727 (8/11 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.533 (8/15 fields) | 7 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl]` | 12.9 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[parameter]` |  | 5.0 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[q]` | 38.8 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v2]` | 87.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[y1]` | 6.91 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[y2]` |  | 1.59 | only_one_extracted |
 
 </details>
 

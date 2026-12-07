@@ -84,7 +84,7 @@ Cisplatin is a platinum-based chemotherapy agent used to treat multiple solid tu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 17:51 | 0:33 | 5/1/0 | 16/4/0 | 0/0/0 | 9,657/3,254 | einfracz / qwen3.8-27b | 15 | 20/4 | 13/2 | 0 |
+| 2026-12-07 02:07 | 0:05 | 5/1/0 | 16/4/0 | 0/0/0 | 4,718/108 | einfracz / qwen3.8-27b | 15 | 20/4 | 13/2 | 0 |
 
 ## Coverage
 
@@ -99,9 +99,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `de_2004.pdf` | de Jongh FE et al., Population pharmacokinetics of cisplati…, Cancer chemotherapy and pha… (2004) | popPK | 10 | [10.1007/s00280-004-0790-5](https://doi.org/10.1007/s00280-004-0790-5) | [15127229](https://pubmed.ncbi.nlm.nih.gov/15127229) | The paper reports a population PK model for cisplatin in humans with explicit numeric values for clearance and volume of distribution equations included in the abstract. |
+| `Nativel_2025_PAGE.pdf` | Arnaud Nativel et al., A Physiologically Based Pharmacokinetic…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for cisplatin in humans, but the specific numeric parameter values (clearance, volumes, partition coefficients) are not listed in the text, only performance metrics (deviations). |
 
-<sub>queue written 2026-11-23 17:50 UTC</sub>
+<sub>queue written 2026-12-07 02:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -134,6 +134,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Dowell_2000 | not_relevant | 0 | 0 | The paper reports on a noninvasive radiolabeling method for cisplatin PK measurement, with no mention of gene variants or pharmacogenomic effects. |
 | popPK | Duffull_1997 | irrelevant | 0 | 0 | The paper is a review of carboplatin pharmacokinetics, not cisplatin; while cisplatin is mentioned as a comparator, no quantitative cisplatin PK parameters are reported. |
 | PGx | Duffull_1997 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics of carboplatin and does not report any gene variant or genotype affecting the PK or PD of cisplatin. |
+| popPK | Duruisseaux_2025_PAGE | irrelevant | 1 | 0 | This is a computational disease modeling study that uses cisplatin only as a component of a PBPK model for combination therapy efficacy prediction, rather than reporting original quantitative PK parameters (CL, V, etc.) for cisplatin. |
 | popPK | Eljack_2022 | irrelevant | 0 | 0 | This is a review of nanoparticle delivery and reports no quantitative cisplatin disposition parameters. |
 | PGx | Erdlenbruch_2001 | not_relevant | 0 | 0 | The paper describes pharmacokinetics and nephrotoxicity in pediatric patients but does not investigate or report the effect of any gene variants, genotypes, or genotypes on these parameters. |
 | popPK | Eskander_2015 | irrelevant | 0 | 0 | The paper focuses on the pharmacodynamic modeling and survival impact of bevacizumab, with cisplatin serving only as a standard comparator chemotherapy agent without specific cisplatin PK parameter reporting. |
@@ -175,6 +176,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Nagai_1998 | not_relevant | 0 | 0 | The study analyzes the population PK/PD of cisplatin based on clinical covariates (body weight, renal function) but does not investigate any genetic variants, genotypes, or pharmacogenomic effects. |
 | popPK | Najjar_2001 | relevant | 9 | 0 | The study describes a quantitative PK model for cisplatin in rabbits, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | PGx | Najjar_2001 | not_relevant | 0 | 0 | The study compares pharmacokinetics in diabetic vs. non-diabetic rabbits, which is a comparison of disease states, not genetic variants, so it does not report a pharmacogenomic effect. |
+| popPK | Nativel_2025_PAGE | relevant | 8 | 2 | The paper describes a PBPK model for cisplatin in humans, but the specific numeric parameter values (clearance, volumes, partition coefficients) are not listed in the text, only performance metrics (deviations). |
 | popPK | Obermann_2024 | irrelevant | 0 | 0 | The paper reports on small-molecule antagonists of protein-protein interactions for drug resistance, containing no pharmacokinetic data for cisplatin. |
 | PGx | Obermann_2024 | not_relevant | 0 | 0 | The paper reports small-molecule antagonists of protein-protein interactions but does not report pharmacogenomic effects (gene variants) on cisplatin PK/PD parameters. |
 | popPK | Rangam_2024 | irrelevant | 0 | 0 | The study focuses on the cytotoxicity of nanocomposites in vitro, using cisplatin only as a comparator for potency, and reports no pharmacokinetic parameters. |

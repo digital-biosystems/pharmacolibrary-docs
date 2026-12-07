@@ -47,7 +47,7 @@ _No resolved parameters._
 
 No clearance, volume or rate constant of the model is reported in it. No parameter values were extracted.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has acetaminophen, ibuprofen, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has acetaminophen, ibuprofen, the second reading ibuprofen; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -64,7 +64,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
@@ -79,7 +79,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | `gpt-5.6-luna` | `parameters[v,,]` | 22.37 |  | only_one_extracted |
 | `gpt-5.6-luna` | `screen.dose_compound` | acetaminophen, ibuprofen | ibuprofen and acetaminophen | mismatch |
 | `gpt-5.6-luna` | `screen.primary_analyte` | acetaminophen, ibuprofen | ibuprofen and acetaminophen | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | acetaminophen, ibuprofen | unknown | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | acetaminophen, ibuprofen | ibuprofen | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | acetaminophen, ibuprofen | unknown | mismatch |
 
 </details>

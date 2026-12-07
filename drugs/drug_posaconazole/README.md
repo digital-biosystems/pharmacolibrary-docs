@@ -16,7 +16,9 @@ Posaconazole is an antifungal medication used to treat conditions such as asperg
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Vuong_2026_PAGE_reference](drugs/drug_posaconazole/Posaconazole_Vuong2026_reference.md) | — | 1-compartment (no model) | 0 | Luong Vuong et al., OPTIMISING POSACONAZOLE DOSING IN CHILD…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -38,25 +40,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:48 | 1:46 | 0/0/0 | 3/0/0 | 0/0/0 | 87,115/2,046 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-07 00:43 | 0:34 | 0/1/0 | 3/0/0 | 0/0/0 | 14,863/4,739 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 90 matched, 20 returned
-- **screened:** 0  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 2
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Sugimoto_2024.pdf` | Sugimoto M et al., Population Pharmacokinetic Modeling of…, Therapeutic drug monitoring (2024) | popPK | 10 | [10.1097/FTD.0000000000001198](https://doi.org/10.1097/FTD.0000000000001198) | [38648638](https://pubmed.ncbi.nlm.nih.gov/38648638) | The study performs a population PK model for posaconazole in humans, but the specific numeric parameter values (mean CL/F, V, Q, etc.) are not explicitly listed in the provided abstract text, only relative changes (folds) and covariates. |
-| `Li_2010.pdf` | Li Y et al., Pharmacokinetic/pharmacodynamic profile…, Clinical pharmacokinetics (2010) | popPK | 5 | [10.2165/11319340-000000000-00000](https://doi.org/10.2165/11319340-000000000-00000) | [20481649](https://pubmed.ncbi.nlm.nih.gov/20481649) | The text provides general pharmacokinetic ranges (Cl, V/F, t1/2) consistent with human data but lacks specific population PK parameter estimates or individual subject data, appearing to be a review or summary. |
+| `Vuong_2026_PAGE.pdf` | Luong Vuong et al., OPTIMISING POSACONAZOLE DOSING IN CHILD…, PAGE (2026) | popPK | 10 |  |  | The abstract reports key quantitative model characteristics (nonlinear elimination, one-compartment, specific bioavailability effects and ED50 values) but does not list the primary clearance or volume numeric estimates. |
 
-<sub>queue written 2026-10-07 12:47 UTC</sub>
+<sub>queue written 2026-12-07 00:43 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,5 +82,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bposaconazole%5D&body=Drug%3A%20posaconazole%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_posaconazole/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bposaconazole%5D&amp;body=Drug%3A%20posaconazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_posaconazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:43 UTC</sub>

@@ -62,7 +62,7 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:35 | 6:24 | 1/2/0 | 2/0/0 | 0/0/0 | 284,631/14,454 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 02:06 | 0:00 | 1/2/0 | 2/0/0 | 0/0/0 | 2,065/72 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
@@ -71,23 +71,11 @@ Ceftaroline fosamil is a cephalosporin antibiotic used to treat bacterial infect
 - **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Helfer_2022.pdf` | Helfer VE et al., Population Pharmacokinetic Modeling and…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/aac.00741-22](https://doi.org/10.1128/aac.00741-22) | [36005769](https://pubmed.ncbi.nlm.nih.gov/36005769) | The paper describes a population PK model for ceftaroline with specific covariates and compartment structures, but the actual numeric parameter estimates (CL, V, etc.) are not present in the provided text. |
-| `Helfer_2023.pdf` | Helfer VE et al., Population Pharmacokinetic Modeling of…, Antimicrobial agents and ch… (2023) | popPK | 10 | [10.1128/aac.00382-23](https://doi.org/10.1128/aac.00382-23) | [37367389](https://pubmed.ncbi.nlm.nih.gov/37367389) | The paper is a population PK study of ceftaroline in rats, but specific numeric parameter values (CL, V, etc.) are not present in the provided evidence, only derived ratios (Qin/Qout) and simulation results. |
-| `Le_2017.pdf` | Le J et al., Pharmacokinetics of single-dose ceftaro…, Pediatric pulmonology (2017) | popPK | 10 | [10.1002/ppul.23827](https://doi.org/10.1002/ppul.23827) | [28910514](https://pubmed.ncbi.nlm.nih.gov/28910514) | The paper reports quantitative population PK parameters (CL, V) for ceftaroline fosamil in children with cystic fibrosis, with specific numeric values provided in the text. |
-| `Wölfl-Duchek_2025.pdf` | Wölfl-Duchek M et al., Cerebrospinal fluid concentrations of c…, International journal of an… (2025) | popPK | 9 | [10.1016/j.ijantimicag.2025.107512](https://doi.org/10.1016/j.ijantimicag.2025.107512) | [40239748](https://pubmed.ncbi.nlm.nih.gov/40239748) | This is a population PK study for ceftaroline fosamil in humans that reports specific distribution clearance ratios (0.021 L/h) but relies on two-compartment models where standard CL and V values are likely in tables or figures not fully detailed in the provided text. |
-
-<sub>queue written 2026-10-07 10:30 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Annane_2025_PAGE | irrelevant | 2 | 0 | This is a review poster that lists ceftaroline as one of many beta-lactams but provides only aggregate ranges for all beta-lactams, not specific quantitative parameters for ceftaroline. |
 | popPK | Bhavnani_2013 | irrelevant | 1 | 0 | The paper focuses on clinical efficacy outcomes (success rates) and PK-PD metrics (%T&gt;MIC) rather than reporting quantitative population pharmacokinetic parameters such as clearance, volume of distribution, or half-life. |
 | popPK | Bhavnani_2015 | relevant | 4 | 0 | The paper describes a PK-PD analysis for ceftaroline fosamil in humans, but the provided evidence contains no quantitative PK parameter values (CL, V, t1/2, etc.), only clinical outcomes and qualitative dose recommendations. |
 | popPK | Chauzy_2022 | relevant | 9 | 4 | The paper reports a population PK model for ceftaroline (the active moiety of ceftaroline fosamil) with specific clearance values (e.g., 10.6 L/h) in the text, although the full model parameter table (V, Q, etc.) is in Supplementary Material. |

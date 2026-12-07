@@ -49,7 +49,7 @@ Ohara M, Takahashi H, Lee MT, Wen MS, Lee TH, Chuang HP et al. Determinants of t
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.643). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.429). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Ohara M, Takahashi H, Lee MT, Wen MS, Lee TH, Chuang HP et al. Determinants of t
 
 A reported unit could not be converted (CL, kel and λ1), so that value has no SI equivalent. Extracted — warfarin: CL 240 S, kel 3.48 S, λ1 0.00578 S; S-warfarin: V 14.3 L, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has warfarin, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[effect of npt0 on λ].value`: this record has 0.00578, the second reading 0.00588; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -151,17 +151,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.643 (9/14 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.429 (6/14 fields) | 8 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[effect of npt0 on λ].value` | 0.00578 | 0.00588 | mismatch |
 | `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_cyp2c9].value` | 0.550 | 0.543 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q322_cyp4f2].value` | 1.32 | 1.30 | mismatch |
+| `gpt-oss-120b` | `parameters[theta_q322_vkorc1].value` | 2.11 | 2.07 | mismatch |
 | `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | warfarin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | S-warfarin | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[λe]` | 3.48 |  | only_one_extracted |
 
 </details>
 

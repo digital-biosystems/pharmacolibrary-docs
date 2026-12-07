@@ -48,7 +48,7 @@ Neff-Davis CA, Davis LE, Gillette EL. Warfarin in the dog: pharmacokinetics as r
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.182). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Neff-Davis CA, Davis LE, Gillette EL. Warfarin in the dog: pharmacokinetics as r
 
 A reported unit could not be converted (kel), so that value has no SI equivalent. Extracted — warfarin: V 2.34 litres, Vnorm 0.22 litre/kg, t1/2z 14.5 h, kel 0.05 mg/kg, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of b: this record has none, the second reading 7.55; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has warfarin, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -115,18 +115,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (4/10 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.182 (2/11 fields) | 9 |
 
-<details><summary>6 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[b]` |  | 7.55 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2].value` | 14.48 | 13.17 | mismatch |
 | `gpt-oss-120b` | `parameters[v'd]` | 0.22 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd].value` | 2.34 | 2.07 | mismatch |
-| `gpt-oss-120b` | `parameters[β h-1].parameter_id` | Q47 | Q68 | mismatch |
 | `gpt-oss-120b` | `parameters[β h-1].value` | 0.050 | 0.052 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | warfarin | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | warfarin | unknown | mismatch |
 
 </details>
 

@@ -47,7 +47,7 @@ Anderson BJ, Hannam JA. A target concentration strategy to determine ibuprofen d
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.444). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,7 +61,7 @@ Anderson BJ, Hannam JA. A target concentration strategy to determine ibuprofen d
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aranda_1997, Li_2012) cannot stand in for this paper's evidence. Extracted — ibuprofen: CLnorm 3.81 L/h/70 kg, CL 0.003 L/min/70 kg, V 62.1 ml/kg, kabs 23.7 h -1, tlag 0.1 hours.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has unknown, the second reading ibuprofen; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -101,14 +101,24 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (6/6 fields) | none |
+| `gpt-oss-120b` | not confirmed | 0.444 (4/9 fields) | 5 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>5 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 62.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | unknown | ibuprofen | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | unknown | ibuprofen | mismatch |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

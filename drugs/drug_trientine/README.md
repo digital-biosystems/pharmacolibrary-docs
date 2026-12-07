@@ -22,6 +22,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Cho_2009_copper_excretion](drugs/drug_trientine/pd_Cho_2009_copper_excretion.md) | copper excretion ← trientine · direct linear effect | — | Cho HY et al., Pharmacokinetic and pharmacodynamic mod…, Journal of clinical pharmac… (2009) | [10.1177/0091270009337939](https://doi.org/10.1177/0091270009337939) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Vendel_2025_PAGE_CUCL](drugs/drug_trientine/pd_Vendel_2025_PAGE_CUCL.md) | urinary exchangeable copper clearance ← trientine · direct linear effect | — | Esmee Vendel et al., Integrated PK-PD model relating serum c…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -35,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 12:06 | 2:42 | 0/0/0 | 0/1/0 | 0/0/0 | 64,102/4,279 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 3/13 | 4/1 | 0 |
+| 2026-12-07 03:26 | 0:11 | 0/0/0 | 0/2/0 | 0/0/0 | 10,008/1,884 | einfracz / qwen3.8-27b | 5 | 3/13 | 4/1 | 0 |
 
 ## Coverage
 
@@ -50,7 +51,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Cho_2009.pdf` | Cho HY et al., Pharmacokinetic and pharmacodynamic mod…, Journal of clinical pharmac… (2009) | popPK | 10 | [10.1177/0091270009337939](https://doi.org/10.1177/0091270009337939) | [19602718](https://pubmed.ncbi.nlm.nih.gov/19602718) | The paper describes a population PK study of trientine in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `Vendel_2025_PAGE.pdf` | Esmee Vendel et al., Integrated PK-PD model relating serum c…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for trientine in humans, but specific numeric values for trientine clearance, volume, and half-life are not explicitly listed in the provided evidence (only PD parameters are quantified). |
 | `Babich_1994.pdf` | Babich M et al., A novel phospholipase C inhibitor and p…, The Journal of pharmacology… (1994) | pd | 5 |  | [8169821](https://www.ncbi.nlm.nih.gov/pubmed/8169821) | metadata signals extractable PD data (IC50) |
 | `Tatrai_1994.pdf` | Tatrai A et al., U-73122, a phospholipase C antagonist,…, Biochimica et biophysica ac… (1994) | pd | 5 | [10.1016/0167-4889(94)90296-8](https://doi.org/10.1016/0167-4889(94)90296-8) | [7803518](https://www.ncbi.nlm.nih.gov/pubmed/7803518) | metadata signals extractable PD data (IC50) |
 | `Biancani_1994.pdf` | Biancani P et al., Differential signal transduction pathwa…, The American journal of phy… (1994) | pd | 4 | [10.1152/ajpgi.1994.266.5.G767](https://doi.org/10.1152/ajpgi.1994.266.5.G767) | [8203523](https://www.ncbi.nlm.nih.gov/pubmed/8203523) | metadata signals extractable PD data (Emax) |
@@ -63,7 +64,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Pitt_2005.pdf` | Pitt SJ et al., Potentiation of P2Y receptors by physio…, Molecular pharmacology (2005) | pd | 4 | [10.1124/mol.104.009902](https://doi.org/10.1124/mol.104.009902) | [15710744](https://www.ncbi.nlm.nih.gov/pubmed/15710744) | metadata signals extractable PD data (EC50) |
 | `Soria-Jasso_1996.pdf` | Soria-Jasso LE et al., Histamine H1 receptor activation stimul…, European journal of pharmac… (1996) | pd | 4 | [10.1016/s0014-2999(96)00782-0](https://doi.org/10.1016/s0014-2999(96)00782-0) | [9007531](https://www.ncbi.nlm.nih.gov/pubmed/9007531) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-10-05 12:06 UTC</sub>
+<sub>queue written 2026-12-07 03:26 UTC</sub>
 
 ## Screened and excluded
 
@@ -214,6 +215,7 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Thompson_1991 | not_relevant | 0 | 0 | The paper reports IC50 values for U-73122, not trientine, so it provides no trientine PD or exposure-response relationship. |
 | PD | Tredway_1974 | not_relevant | 0 | 0 | The paper concerns oral contraceptive effects on gonadotrophins and gonadal steroids, not trientine, and reports no trientine exposure-response or dose-response relationship. |
 | PD | Urbina_1995 | not_relevant | 0 | 0 | The paper does not study trientine; its IC50 values concern unrelated sterol analog inhibitors of T. cruzi sterol methyltransferase. |
+| popPK | Vendel_2025_PAGE | relevant | 10 | 3 | The study reports a population PK model for trientine in humans, but specific numeric values for trientine clearance, volume, and half-life are not explicitly listed in the provided evidence (only PD parameters are quantified). |
 | PD | Vickers_1993 | not_relevant | 0 | 0 | The paper studies the pharmacology of U73122, not trientine, and does not report any exposure-response or dose-response relationship for trientine. |
 | PD | Wang_1997 | not_relevant | 0 | 0 | The paper reports concentration-effect IC50 values for acetylshikonin, not trientine. |
 | PD | Wang_1997_2 | not_relevant | 0 | 0 | The paper reports concentration-effect IC50 values for abruquinone A, not for trientine. |
@@ -237,5 +239,5 @@ _12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrientine%5D&body=Drug%3A%20trientine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trientine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrientine%5D&amp;body=Drug%3A%20trientine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trientine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

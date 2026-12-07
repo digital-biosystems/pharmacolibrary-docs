@@ -59,6 +59,7 @@ Levodopa is a dopaminergic agent used primarily to treat Parkinson's disease and
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Trocóniz_1998_UPDRS_motor_score](drugs/drug_levodopa/pd_Troc_niz_1998_UPDRS_motor_score.md) | motor part of the Unified Parkinson's Disease Rating Scale ← levodopa · direct sigmoid Emax (Hill) effect | — | Trocóniz IF et al., Population pharmacodynamic modeling of…, Clinical pharmacology and t… (1998) | [10.1016/S0009-9236(98)90028-5](https://doi.org/10.1016/S0009-9236(98)90028-5) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nelson_1989_global_assessment_of_motor_function](drugs/drug_levodopa/pd_Nelson_1989_global_assessment_of_motor_function.md) | global assessment of motor function ← levodopa · delayed effect through an effect compartment | ▶ model + simulator | Nelson MV et al., Pharmacokinetic and pharmacodynamic mod…, Clinical neuropharmacology (1989) | [10.1097/00002826-198904000-00002](https://doi.org/10.1097/00002826-198904000-00002) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Nelson_1989_tapping_score](drugs/drug_levodopa/pd_Nelson_1989_tapping_score.md) | tapping score ← levodopa · delayed effect through an effect compartment | ▶ model + simulator | Nelson MV et al., Pharmacokinetic and pharmacodynamic mod…, Clinical neuropharmacology (1989) | [10.1097/00002826-198904000-00002](https://doi.org/10.1097/00002826-198904000-00002) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Véronneauveilleux_2022_WCoP_motor_function](drugs/drug_levodopa/pd_V_ronneauveilleux_2022_WCoP_motor_function.md) | motor task response performance biomarker turnover ← levodopa | — | Florence Véronneau-veilleux et al., The increasing challenge of levodopa do…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span> | [Aceves_1991_3H_GABA_release](drugs/drug_levodopa/pd_Aceves_1991_3H_GABA_release.md) | [3H]gamma-aminobutyric acid release ← L-DOPA · direct Emax (saturable) effect | — | Aceves J et al., L-dopa stimulates the release of [3H]ga…, Neuroscience letters (1991) | [10.1016/0304-3940(91)90690-u](https://doi.org/10.1016/0304-3940(91)90690-u) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Westin_2011_motor_ratings](drugs/drug_levodopa/pd_Westin_2011_motor_ratings.md) | motor ratings ← levodopa · direct sigmoid Emax (Hill) effect | ▶ model + simulator | Westin J et al., A pharmacokinetic-pharmacodynamic model…, Clinical neuropharmacology (2011) | [10.1097/WNF.0b013e31820b570a](https://doi.org/10.1097/WNF.0b013e31820b570a) |
 
@@ -97,7 +98,7 @@ Levodopa is a dopaminergic agent used primarily to treat Parkinson's disease and
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:57 | 0:09 | 2/3/0 | 15/2/0 | 1/0/10 | 4,146/153 | einfracz / qwen3.8-27b | 36 | 8/23 | 33/3 | 0 |
+| 2026-12-06 16:53 | 0:06 | 2/3/0 | 16/2/0 | 1/0/10 | 5,984/690 | einfracz / qwen3.8-27b | 36 | 8/23 | 33/3 | 0 |
 
 ## Coverage
 
@@ -105,6 +106,16 @@ Levodopa is a dopaminergic agent used primarily to treat Parkinson's disease and
 - **screened:** 6  ·  **relevant:** 4
 - **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Véronneauveilleux_2022_WCoP.pdf` | Florence Véronneau-veilleux et al., The increasing challenge of levodopa do…, CPT: Pharmacometrics & Syst… (2022) | popPK | 5 |  |  | The paper describes a physiologically based pharmacokinetic-pharmacodynamic (PBPK-PD) model but does not report specific quantitative parameter values (CL, V, ka, etc.) in the provided text. |
+
+<sub>queue written 2026-12-06 16:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -368,6 +379,7 @@ Levodopa is a dopaminergic agent used primarily to treat Parkinson's disease and
 | PGx | Venuto_2021 | not_relevant | 0 | 0 | The paper analyzes the pharmacokinetics of isradipine and its effects on Parkinson's progression, but does not report any association between genetic variants and the pharmacokinetics or pharmacodynamics of levodopa. |
 | popPK | Vu_2012 | irrelevant | 0 | 0 | The paper reports pharmacodynamic effects (symptomatic and disease-modifying) and disease progression rates, not pharmacokinetic disposition parameters (CL, V, ka) for levodopa. |
 | PGx | Vu_2012 | not_relevant | 0 | 0 | The paper analyzes disease progression and treatment efficacy in Parkinson's disease but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
+| popPK | Véronneauveilleux_2022_WCoP | irrelevant | 5 | 0 | The paper describes a physiologically based pharmacokinetic-pharmacodynamic (PBPK-PD) model but does not report specific quantitative parameter values (CL, V, ka, etc.) in the provided text. |
 | popPK | Wahl_1996 | relevant | 5 | 4 | The study reports quantitative kinetic rate constants (k21) for the analog 6-fluoro-L-Dopa (F-Dopa) in humans, which serves as a surrogate for levodopa disposition but is not the parent drug itself. |
 | PGx | Wahl_1996 | not_relevant | 0 | 0 | The paper describes the PK modeling of the PET tracer 6-fluoro-L-Dopa and compares kinetics between healthy subjects and Parkinson's patients, but it does not report any pharmacogenomic effects (gene variants) on these parameters. |
 | popPK | Wang_2022 | irrelevant | 0 | 0 | This is an in vitro mechanistic study on the inhibition of UGTs by opicapone, with no quantitative pharmacokinetic parameters (CL, V, ka, etc.) reported for levodopa. |

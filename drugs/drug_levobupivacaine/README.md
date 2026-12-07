@@ -21,7 +21,7 @@ Levobupivacaine is an amide local anesthetic used to treat pain. It is authorise
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| levobupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [92253](https://pubchem.ncbi.nlm.nih.gov/compound/92253) | Araneda_2025, Vincent_2020 |
+| levobupivacaine | parent | 288.428 | C18H28N2O | DrugBank | [92253](https://pubchem.ncbi.nlm.nih.gov/compound/92253) | Araneda_2025, Duflot_2025_PAGE, Vincent_2020 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Levobupivacaine is an amide local anesthetic used to treat pain. It is authorise
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Araneda_2025 · CL</text><circle cx="406.6" cy="30.0" r="4" fill="#78909c"><title>Araneda_2025 · CL: 17.28 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Vincent_2020 · CL/F</text><circle cx="357.0" cy="46.0" r="4" fill="#ef6c00"><title>Vincent_2020 · CL/F: 9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Araneda_2025 · V</text><circle cx="407.8" cy="30.0" r="4" fill="#78909c"><title>Araneda_2025 · V: 41.9 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Vincent_2020 · V/F</text><circle cx="241.1" cy="46.0" r="4" fill="#ef6c00"><title>Vincent_2020 · V/F: 14 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Araneda_2025 · CL</text><circle cx="406.6" cy="30.0" r="4" fill="#78909c"><title>Araneda_2025 · CL: 17.28 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Vincent_2020 · CL/F</text><circle cx="357.0" cy="46.0" r="4" fill="#ef6c00"><title>Vincent_2020 · CL/F: 9 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Araneda_2025 · V</text><circle cx="298.9" cy="30.0" r="4" fill="#78909c"><title>Araneda_2025 · V: 41.9 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Duflot_2025_PAGE · V</text><circle cx="391.2" cy="46.0" r="4" fill="#78909c"><title>Duflot_2025_PAGE · V: 141.3 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Vincent_2020 · V/F</text><circle cx="215.6" cy="62.0" r="4" fill="#ef6c00"><title>Vincent_2020 · V/F: 14 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -40,15 +40,18 @@ Levobupivacaine is an amide local anesthetic used to treat pain. It is authorise
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Simulated" data-sim="yes"></span><span class="pk-badge pk-badge--blue">Simulated</span> | [Araneda_2025_reference](drugs/drug_levobupivacaine/Levobupivacaine_Araneda2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Araneda A et al., Pharmacokinetic modelling and simulatio…, British journal of anaesthe… (2025) | [10.1016/j.bja.2025.05.047](https://doi.org/10.1016/j.bja.2025.05.047) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duflot_2025_PAGE_reference](drugs/drug_levobupivacaine/Levobupivacaine_Duflot2025_reference.md) | — | 1-compartment (no model) | 4 | Thomas Duflot et al., Population PK/PD modeling of levobupiva…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: T1_t_half_terminal</sub> | [Vincent_2020_reference](drugs/drug_levobupivacaine/Levobupivacaine_Vincent2020_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 (+1 cov.) | Vincent M et al., Population Pharmacokinetics of Levobupi…, Therapeutic drug monitoring (2020) | [10.1097/FTD.0000000000000702](https://doi.org/10.1097/FTD.0000000000000702) |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duflot_2025_PAGE_Bromage_2](drugs/drug_levobupivacaine/pd_Duflot_2025_PAGE_Bromage_2.md) | Motor block ← levobupivacaine · stimulation effect | — | Thomas Duflot et al., Population PK/PD modeling of levobupiva…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lemoine_2016_discharge_time](drugs/drug_levobupivacaine/pd_Lemoine_2016_discharge_time.md) | time to hospital discharge ← bupivacaine · direct Emax (saturable) effect | — | Lemoine A et al., Modelling of the optimal bupivacaine do…, European journal of anaesth… (2016) | [10.1097/EJA.0000000000000528](https://doi.org/10.1097/EJA.0000000000000528) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Lemoine_2016_motor_block_duration](drugs/drug_levobupivacaine/pd_Lemoine_2016_motor_block_duration.md) | time to recovery of motor function ← bupivacaine · direct Emax (saturable) effect | — | Lemoine A et al., Modelling of the optimal bupivacaine do…, European journal of anaesth… (2016) | [10.1097/EJA.0000000000000528](https://doi.org/10.1097/EJA.0000000000000528) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Storgaard_2024_WDT](drugs/drug_levobupivacaine/pd_Storgaard_2024_WDT.md) | Warmth detection threshold ← bupivacaine · direct linear effect | ▶ model + simulator | Storgaard IK et al., Population pharmacokinetic-pharmacodyna…, Basic & clinical pharmacolo… (2024) | [10.1111/bcpt.14004](https://doi.org/10.1111/bcpt.14004) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Duflot_2025_PAGE_Bromage](drugs/drug_levobupivacaine/pd_Duflot_2025_PAGE_Bromage.md) | Motor block ← levobupivacaine · categorical (graded) response model | — | Thomas Duflot et al., Population PK/PD modeling of levobupiva…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Schnider_1996_analgesia](drugs/drug_levobupivacaine/pd_Schnider_1996_analgesia.md) | central neural blockade ← bupivacaine · direct Emax (saturable) effect | — | Schnider TW et al., Population pharmacodynamic modeling and…, Anesthesiology (1996) | [10.1097/00000542-199609000-00009](https://doi.org/10.1097/00000542-199609000-00009) |
 
 <details class="legend">
@@ -63,26 +66,24 @@ Levobupivacaine is an amide local anesthetic used to treat pain. It is authorise
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 04:03 | 1:35 | 2/0/0 | 3/1/0 | 0/0/0 | 146,037/15,754 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 02:42 | 4:03 | 3/0/0 | 5/1/0 | 0/0/0 | 64,690/18,420 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 119 matched, 20 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 2  ·  extracted 1  ·  needs review 1  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 3  ·  extracted 2  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Araneda_2025.pdf` | Araneda A et al., Pharmacokinetic modelling and simulatio…, British journal of anaesthe… (2025) | popPK | 10 | [10.1016/j.bja.2025.05.047](https://doi.org/10.1016/j.bja.2025.05.047) | [40640046](https://pubmed.ncbi.nlm.nih.gov/40640046) | The study reports quantitative population PK parameters (V, CL, bioavailability, absorption half-life) for levobupivacaine derived from a compartmental model in human patients. |
-| `Olofsen_2008.pdf` | Olofsen E et al., Population pharmacokinetic-pharmacodyna…, Anesthesiology (2008) | popPK | 10 | [10.1097/01.anes.0000334302.50559.c9](https://doi.org/10.1097/01.anes.0000334302.50559.c9) | [18813046](https://pubmed.ncbi.nlm.nih.gov/18813046) | Study develops a population PK/PD model for levobupivacaine, but specific numeric clearance/volume parameters are not listed in the provided abstract/evidence text, only effect half-lives. |
-| `Frawley_2022.pdf` | Frawley G et al., Levobupivacaine plasma concentrations f…, Paediatric anaesthesia (2022) | popPK | 8 | [10.1111/pan.14556](https://doi.org/10.1111/pan.14556) | [36106368](https://pubmed.ncbi.nlm.nih.gov/36106368) | The paper describes a population PK model for levobupivacaine in infants, but the specific numeric parameter estimates (CL, V, Q) are not provided in the abstract, only predicted concentrations. |
+| `Duflot_2025_PAGE.pdf` | Thomas Duflot et al., Population PK/PD modeling of levobupiva…, PAGE (2025) | popPK | 10 |  |  | The evidence explicitly lists population PK parameter estimates (V1, ke, ka1, ka2, etc.) for levobupivacaine in the provided algorithm code section. |
 
-<sub>queue written 2026-10-07 04:02 UTC</sub>
+<sub>queue written 2026-12-07 02:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -109,4 +110,4 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevobupivacaine%5D&amp;body=Drug%3A%20levobupivacaine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levobupivacaine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 04:02 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:38 UTC</sub>

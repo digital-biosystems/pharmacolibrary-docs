@@ -21,7 +21,7 @@ Atropine is an anticholinergic agent used for specific poisonings, slow heart ra
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| atropine | parent | 289.369 | C17H23NO3 | DrugBank | [174174](https://pubchem.ncbi.nlm.nih.gov/compound/174174) | Hinderling_1985, Parrot_2024, Ström_2021 |
+| atropine | parent | 289.369 | C17H23NO3 | DrugBank | [174174](https://pubchem.ncbi.nlm.nih.gov/compound/174174) | Hinderling_1985, Parrot_2024, Ström_2021, Zheng_2026_PAGE_2 |
 
 ## Start here
 
@@ -37,6 +37,7 @@ Atropine is an anticholinergic agent used for specific poisonings, slow heart ra
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span><br><sub>blocking: cross_check_disputed</sub> | [Ström_2021_reference](drugs/drug_atropine/Atropine_Strm2021_reference.md) | ▶ model + simulator | 2-compartment, oral | 11 | Ström L et al., Topical ophthalmic atropine in horses,…, BMC veterinary research (2021) | [10.1186/s12917-021-02847-4](https://doi.org/10.1186/s12917-021-02847-4) |
 | <span class="pk-rf" hidden data-species="horse" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Ekstrand_2022_reference](drugs/drug_atropine/Atropine_Ekstrand2022_reference.md) | — | 1-compartment (no model) | 0 | Ekstrand C et al., Plasma atropine concentrations associat…, Frontiers in veterinary sci… (2022) | [10.3389/fvets.2022.951300](https://doi.org/10.3389/fvets.2022.951300) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Parrot_2024_reference](drugs/drug_atropine/Atropine_Parrot2024_reference.md) | — | 1-compartment (no model) | 1 | Parrot M et al., Clinical pharmacokinetics of atropine o…, Clinical and translational… (2024) | [10.1111/cts.13753](https://doi.org/10.1111/cts.13753) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Zheng_2026_PAGE_2_reference](drugs/drug_atropine/Atropine_Zheng2026_reference.md) | — | 1-compartment (no model) | 2 | Aole Zheng et al., AN OCULAR EXPOSURE PREDICTION FOR TOPIC…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,26 +51,24 @@ Atropine is an anticholinergic agent used for specific poisonings, slow heart ra
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:11 | 5:39 | 2/2/0 | 0/0/0 | 0/0/0 | 81,057/16,382 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 23:36 | 0:35 | 2/3/0 | 0/0/0 | 0/0/0 | 18,104/6,634 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 689 matched, 20 returned
-- **screened:** 4  ·  **relevant:** 4
-- **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
+- **screened:** 5  ·  **relevant:** 5
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ekstrand_2022.pdf` | Ekstrand C et al., Plasma atropine concentrations associat…, Frontiers in veterinary sci… (2022) | popPK | 10 | [10.3389/fvets.2022.951300](https://doi.org/10.3389/fvets.2022.951300) | [36118347](https://pubmed.ncbi.nlm.nih.gov/36118347) | The paper reports quantitative population PK parameters (Vc, Vp, Vsp, CL) for atropine in horses with values explicitly listed in the abstract. |
-| `Hinderling_1985.pdf` | Hinderling PH et al., Integrated pharmacokinetics and pharmac…, Journal of pharmaceutical s… (1985) | popPK | 10 | [10.1002/jps.2600740702](https://doi.org/10.1002/jps.2600740702) | [4032240](https://pubmed.ncbi.nlm.nih.gov/4032240) | The abstract explicitly reports quantitative PK parameters for atropine in humans, including half-lives (1 and 140 min), volume of distribution (210 L), and renal clearance (660 mL/min). |
-| `Parrot_2024.pdf` | Parrot M et al., Clinical pharmacokinetics of atropine o…, Clinical and translational… (2024) | popPK | 10 | [10.1111/cts.13753](https://doi.org/10.1111/cts.13753) | [38465519](https://pubmed.ncbi.nlm.nih.gov/38465519) | The study reports quantitative PK parameters (Cmax, AUC, ka) for atropine in humans, though clearance and volume values are not explicitly listed in the provided text. |
+| `Zheng_2026_PAGE_2.pdf` | Aole Zheng et al., AN OCULAR EXPOSURE PREDICTION FOR TOPIC…, PAGE (2026) | popPK | 9 |  |  | The study reports a PBPK model for atropine with specific numeric predictions (Cmax, AUC, peak times) for human ocular tissues, although it relies on rabbit data for initial validation. |
 
-<sub>queue written 2026-10-04 13:06 UTC</sub>
+<sub>queue written 2026-12-06 23:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -84,5 +83,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Batropine%5D&body=Drug%3A%20atropine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_atropine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 13:06 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batropine%5D&amp;body=Drug%3A%20atropine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atropine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-06 23:35 UTC</sub>

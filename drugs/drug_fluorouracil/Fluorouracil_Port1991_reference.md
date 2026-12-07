@@ -48,7 +48,7 @@ Port RE, Bachert P, Semmler W. Kinetic modeling of in vivo--nuclear magnetic res
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.357). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Port RE, Bachert P, Semmler W. Kinetic modeling of in vivo--nuclear magnetic res
 
 No model template covers this structure. Extracted — fluorouracil: Vss 0.22, kel 0.082 min⁻¹, Vmax 445 µmol/min, t1/2z 15 min, Km 520 µmol, kabs 0.13 1/h; FUPA and FBAL: V 0.085, CL 0.0068 min⁻¹.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluorouracil, the second reading 5-fluorouracil; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluorouracil, the second reading 5-fluorouracil; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -123,13 +123,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.357 (5/14 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.333 (5/15 fields) | 10 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['fluorouracil', 'fupa and fbal', 'metabolism']] | [['5-fluorouracil', 'α-fluoro-i3-ureido propanoic acid', 'metabolism'], ['5-fluorouracil', 'α-fluoro-β-alanine', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['fluorouracil', 'fupa and fbal', 'metabolism']] | [['5-fluorouracil', 'a-fluoro-i3-ureido propanoic acid', 'metabolism'], ['5-fluorouracil', 'a-fluoro-b-alanine', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clc/vss]` | 0.0068 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clc/vss]` |  | 0.0068 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[km ⋅ vss]` | 520 |  | only_one_extracted |

@@ -59,7 +59,7 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 21:50 | 20:54 | 6/1/0 | 1/0/0 | 0/0/0 | 241,969/57,712 | ollama / qwen3.8:27b-mtp-q8_0 | 23 | 21/4 | 6/4 | 0 |
+| 2026-12-07 03:09 | 0:02 | 6/1/0 | 1/0/0 | 0/0/0 | 3,174/157 | einfracz / qwen3.8-27b | 23 | 21/4 | 6/4 | 0 |
 
 ## Coverage
 
@@ -68,22 +68,14 @@ Quinidine is a class IA antiarrhythmic medication indicated for atrial fibrillat
 - **records:** 7  ·  extracted 0  ·  needs review 6  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Karbwang_1993.pdf` | Karbwang J et al., A comparison of the pharmacokinetic and…, British journal of clinical… (1993) | popPK | 10 |  | [8471402](https://pubmed.ncbi.nlm.nih.gov/8471402) | The abstract explicitly reports quantitative pharmacokinetic parameters for quinidine, including clearance, volume of distribution, and half-life. |
-
-<sub>queue written 2026-10-08 21:29 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Bergenholm_2016 | irrelevant | 2 | 0 | The study focuses on PKPD modeling of cardiac safety endpoints (PR/QRS intervals) in dogs, and while quinidine is a test compound, no quantitative PK disposition parameters (CL, V, etc.) are reported in the evidence. |
 | popPK | Kharasch_2004 | irrelevant | 0 | 0 | Quinidine is used as a P-gp inhibitor probe to study methadone pharmacokinetics, not as the subject drug for PK parameter estimation. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Quinidine is mentioned only as a P-gp inhibitor within a network of multiple drugs, not as the subject drug for PK parameter extraction, and no specific numeric PK values for quinidine are provided in the evidence. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper develops PBPK models for drug-drug interactions and only lists quinidine as a P-gp inhibitor modulator, not as the index drug, and does not report pharmacogenomic effects on quinidine's PK/PD. |
 | popPK | Luo_2017 | irrelevant | 0 | 0 | The study is a computational simulation of cardiac electrophysiology (action potentials and re-entry) using quinidine as a channel blocker, and does not report pharmacokinetic parameters such as clearance, volume, or half-life. |
 | popPK | Nishimura_1990 | irrelevant | 0 | 0 | The study is an electrophysiological investigation of quinidine's mechanism of action on ion channels in rabbit tissue, not a pharmacokinetic study reporting disposition parameters. |
 | popPK | Nyberg_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and exposure-response of edoxaban, with quinidine mentioned only as a concomitant P-gp inhibitor for dose adjustment. |

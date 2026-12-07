@@ -80,7 +80,7 @@ Fexofenadine is a second-generation antihistamine used to treat allergic rhiniti
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:09 | 0:08 | 3/2/0 | 4/0/0 | 0/0/2 | 6,557/388 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 02:22 | 0:02 | 3/2/0 | 4/0/0 | 0/0/2 | 3,210/159 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -95,9 +95,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhang_2009.pdf` | Zhang R et al., Long-term effects of Panax ginseng on d…, The American journal of Chi… (2009) | popPK | 9 | [10.1142/S0192415X09007144](https://doi.org/10.1142/S0192415X09007144) | [19655405](https://pubmed.ncbi.nlm.nih.gov/19655405) | Study reports quantitative PK parameters (AUC, Cmax, bioavailability) for fexofenadine in rats, though specific values for clearance (CL) or volume (V) are not explicitly listed in the provided text. |
+| `Kilford_2025_PAGE.pdf` | Peter Kilford et al., Development of network-based PBPK model…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for fexofenadine as a P-gp substrate, but specific quantitative parameter values are not provided in the text, only general verification statements. |
 
-<sub>queue written 2026-11-23 21:09 UTC</sub>
+<sub>queue written 2026-12-07 02:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -105,6 +105,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | PGx | Chen_2014 | not_relevant | 0 | 0 | The study reports standard pharmacokinetics in a specific population but does not investigate the impact of gene variants on drug parameters. |
 | popPK | Coelho_2020 | irrelevant | 1 | 1 | Fexofenadine is a probe in an LSS study, not the subject of a disposition-parameter model; AUC table values are not readable in the evidence. |
+| popPK | Kilford_2025_PAGE | relevant | 8 | 0 | The paper describes a PBPK model for fexofenadine as a P-gp substrate, but specific quantitative parameter values are not provided in the text, only general verification statements. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper reports the development and validation of PBPK models for drug-drug interactions (DDIs) involving fexofenadine as a P-gp substrate, but it does not report pharmacogenomic effects (gene variants/genotypes) on its PK or PD parameters. |
 | popPK | Krishna_2004 | relevant | 8 | 2 | The paper reports a population pharmacokinetic analysis for fexofenadine, but specific numeric parameter estimates (CL, V, etc.) are not explicitly listed in the provided text, only relative differences and dose recommendations. |
 | PGx | Krishna_2004 | not_relevant | 0 | 0 | The study analyzes the effect of age and body weight on fexofenadine pharmacokinetics, but does not report any pharmacogenomic (gene variant/genotype) effects. |
 | popPK | Martinez_2014 | relevant | 10 | 0 | A population PK model is described, but no numeric disposition parameter values are provided in the evidence. |

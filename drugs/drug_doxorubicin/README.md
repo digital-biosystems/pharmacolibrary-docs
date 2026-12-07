@@ -1050,7 +1050,7 @@ Doxorubicin is an anthracycline antibiotic chemotherapy drug used to treat vario
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 01:00 | 2:09:31 | 15/20/0 | 22/0/0 | 0/0/48 | 2,768,830/449,791 | einfracz / qwen3.8-27b | 128 | 82/54 | 55/63 | 0 |
+| 2026-12-07 02:15 | 0:03 | 15/20/0 | 22/0/0 | 0/0/48 | 2,407/83 | einfracz / qwen3.8-27b | 128 | 82/54 | 55/63 | 0 |
 
 ## Coverage
 
@@ -1061,19 +1061,16 @@ Doxorubicin is an anthracycline antibiotic chemotherapy drug used to treat vario
 
 ## Full-text requests
 
-_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Xu_2023.pdf` | Xu G et al., Population pharmacokinetics and toxicit…, Cancer chemotherapy and pha… (2023) | popPK | 10 | [10.1007/s00280-023-04559-y](https://doi.org/10.1007/s00280-023-04559-y) | [37378676](https://pubmed.ncbi.nlm.nih.gov/37378676) | The paper describes a population PK study for doxorubicin, but the abstract and provided evidence lack specific numeric parameter values (CL, V, etc.), which are likely in tables or supplementary material not included. |
-| `Klose_2026.pdf` | Klose M et al., TLD-1, a Novel Liposomal Doxorubicin, i…, Clinical pharmacokinetics (2026) | popPK | 9 | [10.1007/s40262-025-01588-z](https://doi.org/10.1007/s40262-025-01588-z) | [41252081](https://pubmed.ncbi.nlm.nih.gov/41252081) | Study reports PK for a doxorubicin formulation with numeric AUC and half-life values, but lacks primary clearance and volume parameters. |
-| `Yamashita_2024.pdf` | Yamashita S et al., Pharmacokinetic-Pharmacodynamic Analysi…, Molecular pharmaceutics (2024) | popPK | 8 | [10.1021/acs.molpharmaceut.3c01171](https://doi.org/10.1021/acs.molpharmaceut.3c01171) | [38798088](https://pubmed.ncbi.nlm.nih.gov/38798088) | The study reports a compartmental PK model for doxorubicin in rats, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text, likely residing in figures or supplementary data. |
 | `Guerrero_2020.pdf` | Guerrero YA et al., A Microfluidic Perfusion Platform for I…, The AAPS journal (2020) | pd | 5 | [10.1208/s12248-020-0430-y](https://doi.org/10.1208/s12248-020-0430-y) | [32124093](https://www.ncbi.nlm.nih.gov/pubmed/32124093) | metadata signals extractable PD data (PK-PD) |
 | `Henningsson_2001.pdf` | Henningsson A et al., Mechanism-based pharmacokinetic model f…, Journal of clinical oncolog… (2001) | pd | 5 | [10.1200/JCO.2001.19.20.4065](https://doi.org/10.1200/JCO.2001.19.20.4065) | [11600609](https://www.ncbi.nlm.nih.gov/pubmed/11600609) | metadata signals extractable PD data (PK/PD) |
 | `Samineni_2022.pdf` | Samineni D et al., Population Pharmacokinetics and Exposur…, Advances in therapy (2022) | pd | 5 | [10.1007/s12325-021-01919-z](https://doi.org/10.1007/s12325-021-01919-z) | [34822104](https://www.ncbi.nlm.nih.gov/pubmed/34822104) | metadata signals extractable PD data (Exposure-Response) |
 | `Roundhill_2019.pdf` | Roundhill EA et al., ABCG1 and Pgp identify drug resistant,…, Cancer letters (2019) | pd | 4 | [10.1016/j.canlet.2019.03.011](https://doi.org/10.1016/j.canlet.2019.03.011) | [30910588](https://www.ncbi.nlm.nih.gov/pubmed/30910588) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-11-19 22:59 UTC</sub>
+<sub>queue written 2026-12-07 02:15 UTC</sub>
 
 ## Screened and excluded
 
@@ -1084,6 +1081,7 @@ _7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Andersen_1999 | not_relevant | 2 | 0 | The paper hypothesizes a genetic polymorphism might cause interindividual variation in metabolism but does not report specific genotypes or quantitative pharmacogenomic data. |
 | popPK | Augustin_2026 | irrelevant | 0 | 0 | The study focuses on the PK/safety of a MAGE-A4 TCR-like bispecific antibody, using doxorubicin only as a positive control in an in vitro cardiotoxicity assay, with no PK parameters reported for doxorubicin. |
 | PD | Augustin_2026 | not_relevant | 0 | 0 | The paper focuses on the pharmacodynamics of a TCR-like T cell bispecific antibody (MAGE-A4-TCB), not doxorubicin; doxorubicin is only mentioned as a positive control in a cardiomyocyte assay. |
+| popPK | Babiker_2025_PAGE | irrelevant | 2 | 0 | The paper is a simulation study using a literature-reviewed model; it reports aggregate exposure metrics (AUC/Cmax thresholds) for a virtual population rather than the underlying quantitative disposition parameters (CL, V, Q, ka) for doxorubicin. |
 | popPK | Bai_2026 | irrelevant | 0 | 0 | The study is a preclinical formulation and efficacy assessment in mice and cell lines, and it does not report pharmacokinetic parameters for doxorubicin. |
 | popPK | Baker_2004 | irrelevant | 0 | 0 | The study focuses on docetaxel pharmacokinetics, with doxorubicin serving only as a co-administered comparator drug without reported PK parameters. |
 | popPK | Becker_2022 | irrelevant | 2 | 0 | The paper presents a mechanistic theoretical model of drug delivery at the tissue/cell scale and does not report quantitative disposition parameters (CL, V, Q, half-life) for doxorubicin in a human or animal subject. |

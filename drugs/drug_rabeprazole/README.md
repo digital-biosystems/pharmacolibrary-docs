@@ -43,7 +43,7 @@ Rabeprazole is a proton pump inhibitor used to treat conditions like gastroesoph
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 11:23 | 5:07 | 0/2/0 | 5/0/0 | 0/0/0 | 89,418/12,863 | ollama / qwen3.8:27b-mtp-q8_0 | 17 | 2/1 | 3/0 | 0 |
+| 2026-12-07 00:46 | 0:00 | 0/2/0 | 5/0/0 | 0/0/0 | 1,873/86 | einfracz / qwen3.8-27b | 17 | 2/1 | 3/0 | 0 |
 
 ## Coverage
 
@@ -52,26 +52,12 @@ Rabeprazole is a proton pump inhibitor used to treat conditions like gastroesoph
 - **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chen_2006.pdf` | Chen ZY et al., Pharmacokinetic and pharmacodynamic pop…, European journal of drug me… (2006) | popPK | 10 | [10.1007/BF03190639](https://doi.org/10.1007/BF03190639) | [16715780](https://pubmed.ncbi.nlm.nih.gov/16715780) | The paper describes a population PK model for rabeprazole, but the specific numeric PK parameter values (CL, V, ka) are not listed in the provided evidence, only PD parameters are shown. |
-| `Jeong_2023.pdf` | Jeong SH et al., Exploring Differences in Pharmacometric…, Biomedicines (2023) | popPK | 10 | [10.3390/biomedicines11113021](https://doi.org/10.3390/biomedicines11113021) | [38002021](https://pubmed.ncbi.nlm.nih.gov/38002021) | The study is a population PK/PD modeling study for rabeprazole in humans, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided abstract text. |
-| `McLeay_2014.pdf` | McLeay SC et al., Population pharmacokinetics of rabepraz…, Clinical pharmacokinetics (2014) | popPK | 10 | [10.1007/s40262-014-0168-8](https://doi.org/10.1007/s40262-014-0168-8) | [25168707](https://pubmed.ncbi.nlm.nih.gov/25168707) | The paper describes a population PK model for rabeprazole, but the specific numeric parameter values (CL, Vc, ka, etc.) are not present in the provided evidence text. |
-| `Sheng_2010.pdf` | Sheng YC et al., Effect of CYP2C19 genotypes on the phar…, European journal of clinica… (2010) | popPK | 10 | [10.1007/s00228-010-0892-4](https://doi.org/10.1007/s00228-010-0892-4) | [20838991](https://pubmed.ncbi.nlm.nih.gov/20838991) | The study reports a population PK model for rabeprazole in humans and provides specific numeric clearance values for different CYP2C19 genotypes in the abstract. |
-| `Patel_2019.pdf` | Patel H et al., Pharmacokinetic evaluation of different…, Drug development and indust… (2019) | popPK | 9 | [10.1080/03639045.2019.1628249](https://doi.org/10.1080/03639045.2019.1628249) | [31216902](https://pubmed.ncbi.nlm.nih.gov/31216902) | The study reports PK parameters for rabeprazole in dogs, but specific numeric values for clearance, volume, or half-life are not present in the provided text, only qualitative descriptions and relative bioavailability. |
-| `Ma_2016.pdf` | Ma Z et al., Pharmacokinetics and bioavailability in…, International journal of cl… (2016) | popPK | 8 | [10.5414/CP202265](https://doi.org/10.5414/CP202265) | [26249765](https://pubmed.ncbi.nlm.nih.gov/26249765) | The study reports non-compartmental PK parameters (Cmax, AUC) for rabeprazole in humans, but lacks specific clearance (CL) or volume (V) values in the provided text. |
-
-<sub>queue written 2026-10-04 11:19 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Chen_2006 | relevant | 10 | 2 | The paper describes a population PK model for rabeprazole, but the specific numeric PK parameter values (CL, V, ka) are not listed in the provided evidence, only PD parameters are shown. |
+| popPK | Cho_2026_PAGE_2 | irrelevant | 2 | 0 | The study focuses on drug-herb interactions using a PBPK model, and while it validates the rabeprazole model, the specific quantitative PK parameter values (CL, V, etc.) are not listed in the text, only performance metrics (GMFE). |
 | popPK | Hayato_2012 | irrelevant | 2 | 0 | The study focuses on pharmacodynamics (gastric acid suppression) and genotype effects, and while it mentions PK-PD relationships, no quantitative PK parameters (CL, V, ka, etc.) are reported in the provided evidence. |
 | popPK | Jeong_2023 | relevant | 10 | 2 | The study is a population PK/PD modeling study for rabeprazole in humans, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided abstract text. |
 | popPK | Kirchheiner_2009_2 | irrelevant | 0 | 0 | The paper is a pharmacodynamic meta-analysis of gastric pH effects and does not report pharmacokinetic parameters (CL, V, ka) for rabeprazole. |

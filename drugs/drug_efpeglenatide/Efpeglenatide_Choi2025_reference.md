@@ -41,7 +41,7 @@ Choi S, Seo J, Park S, Kim NY, Kim H, Lim HS. Population pharmacokinetics of efp
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.562). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.375), gpt-oss-120b (?, agreement 0.0). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,7 +55,7 @@ Choi S, Seo J, Park S, Kim NY, Kim H, Lim HS. Population pharmacokinetics of efp
 
 Extracted — efpeglenatide: CL/F 0.044 L/h, V1 2.8 L, V2 3.96 L, kabs 0.006 h-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q311: this record has none, the second reading 5.52; it also differs on 6 more fields. That field does not shape the model.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on the value of CL/F: this record has 0.044, the second reading 0.032; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -86,24 +86,28 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.562 (9/16 fields) | 7 |
+| `kimi-k3.1-pro` | not confirmed | 0.375 (6/16 fields) | 10 |
+| `gpt-oss-120b` | no answer | – | – (extracted nothing for this record) |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q311]` |  | 5.52 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q312]` |  | 66.93 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 18 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` |  | 24.8 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q57]` | 6 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q87]` |  | 75.2 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q88]` | 21 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q27]` | 0.044 | 0.032 | mismatch |
+| `kimi-k3.1-pro` | `values[Q311]` |  | 5.52 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q32]` | 18 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q40]` |  | 75.2 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q415]` |  | 24.8 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q57]` | 6 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q65]` | 6.8 |  | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q81]` | 2.68 | 46.27 | mismatch |
+| `kimi-k3.1-pro` | `values[Q87]` |  | 66.93 | only_one_extracted |
+| `kimi-k3.1-pro` | `values[Q88]` | 21 |  | only_one_extracted |
 
 </details>
 

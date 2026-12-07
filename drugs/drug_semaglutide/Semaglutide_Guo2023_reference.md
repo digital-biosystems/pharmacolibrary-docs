@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
 
-> paper_subject_is_other_drug; t0_analyte_identity (+1 more).
+> paper_subject_is_other_drug; t0_analyte_identity (+2 more).
 
 <div class="pk-model-meta" hidden drug="semaglutide" model-id="Semaglutide_Guo2023_reference" status="rejected" stale="false" population="healthy adults" measured-compound="semaglutide" parameterization="apparent" topology="1C"></div>
 
@@ -46,7 +46,7 @@ Guo W, Xu Z, Zou H, Li F, Li Y, Feng J et al. Discovery of ecnoglutide - A novel
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.538). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,11 +56,11 @@ Guo W, Xu Z, Zou H, Li F, Li Y, Feng J et al. Discovery of ecnoglutide - A novel
 
 ### Reviewer guidance
 
-**paper_subject_is_other_drug; t0_analyte_identity (+1 more).**
+**paper_subject_is_other_drug; t0_analyte_identity (+2 more).**
 
 Extracted — semaglutide: CL/F 0.0575 L/hr, V/F 13.3 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q174: this record has 1.9248, the second reading 1.7192; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q174: this record has 1.9248, the second reading 1.7192; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -91,21 +91,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 ## Validation
 
 **Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (7/14 fields) | 7 |
+| `gpt-oss-120b` | not confirmed | 0.538 (7/13 fields) | 6 |
 
-<details><summary>7 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `values[Q174]` | 1.9248 | 1.7192 | mismatch |
 | `gpt-oss-120b` | `values[Q18]` | 6611.5447 | 6611.5447 | mismatch |
 | `gpt-oss-120b` | `values[Q322]` | 0.018 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q57]` | 2 | 138.0929 | mismatch |
-| `gpt-oss-120b` | `values[Q60]` |  | 128.6007 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 2 | 124.1109 | mismatch |
 | `gpt-oss-120b` | `values[Q65]` | 10.6958 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q76]` | 13.2773 | 10.6958 | mismatch |
 
@@ -133,16 +132,16 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | fail | semaglutide (or metabolite) | paper about another drug | paper subject is not semaglutide: the screen says the paper does not model this drug: The paper reports quantitative PK parameters for semaglutide in rats (Supplemental Table 3) and provides comparative context in humans, thou |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=semaglutide) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | fail | semaglutide (or metabolite) | paper about another drug |  | paper subject is not semaglutide: the screen says the paper does not model this drug: The paper reports quantitative PK parameters for semaglutide in rats (Supplemental Table 3) and provides comparative context in humans, thou |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=semaglutide) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.615 (8 of 13 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.615 | cross-check contradicted by a second reader: verdict disputed; agreement 0.615 (8 of 13 compared fields agree, 2 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

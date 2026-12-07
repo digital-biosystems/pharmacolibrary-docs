@@ -63,7 +63,7 @@ It is administered via subcutaneous injection. The drug is authorised for use in
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:04 | 18:02 | 3/1/0 | 2/1/0 | 0/0/0 | 290,340/55,312 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 01:49 | 0:01 | 3/1/0 | 2/1/0 | 0/0/0 | 4,680/95 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -72,25 +72,17 @@ It is administered via subcutaneous injection. The drug is authorised for use in
 - **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Scherer_2017.pdf` | Scherer N et al., Alternative Treatment Regimens With the…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.866](https://doi.org/10.1002/jcph.866) | [28263403](https://pubmed.ncbi.nlm.nih.gov/28263403) | The paper describes a population PK/PD model for alirocumab, but the specific numeric parameter values are not present in the provided evidence text. |
-
-<sub>queue written 2026-10-07 09:47 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Djebli_2017 | relevant | 10 | 2 | The paper describes a population PK model for alirocumab, but the specific numeric parameter estimates (CL, V, Q, etc.) are not present in the provided text, likely residing in tables or supplementary material not included. |
+| popPK | Matsuda_2025_PAGE | irrelevant | 0 | 0 | This is a methodological simulation study focusing on parameter identifiability of TMDD models, not a study reporting observed quantitative disposition parameters for alirocumab. |
 | popPK | Nicolas_2019 | relevant | 8 | 2 | The paper reports a population PK/PD model for alirocumab, but the specific quantitative PK parameters (CL, V, etc.) are referenced as being in "Part I" or supplementary material, while the provided text only contains PD parameters (Kout, Emax, EC50). |
 | popPK | Peng_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of a novel antibody SAL003, with alirocumab mentioned only as a background comparator. |
 | popPK | Scherer_2017 | relevant | 10 | 0 | The paper describes a population PK/PD model for alirocumab, but the specific numeric parameter values are not present in the provided evidence text. |
 | popPK | Schwagerle_2026 | irrelevant | 2 | 0 | The study uses alirocumab as a test case in a porcine model to validate a PBPK prediction method, but the evidence provided contains no quantitative PK parameter values (CL, V, etc.) for alirocumab. |
+| popPK | Stader_2025_PAGE | irrelevant | 2 | 0 | This is a PBPK modeling study for hepatic impairment that does not report baseline quantitative disposition parameters (CL, V, ka, t1/2) for alirocumab, only relative exposure changes. |
 | popPK | Watts_2020 | irrelevant | 2 | 0 | The study reports kinetic parameters (FCR, PR) for the substrate lipoprotein(a)/apo(a), not for the drug alirocumab itself. |
 
 

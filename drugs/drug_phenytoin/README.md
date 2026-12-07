@@ -41,7 +41,7 @@ Phenytoin is an antiepileptic drug used primarily for epilepsy and tonic–cloni
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 07:09 | 2:02 | 0/1/0 | 4/0/0 | 0/0/0 | 165,783/9,791 | einfracz / qwen3.8-27b | 23 | 2/3 | 4/1 | 0 |
+| 2026-12-07 03:03 | 0:00 | 0/1/0 | 4/0/0 | 0/0/0 | 2,353/83 | einfracz / qwen3.8-27b | 23 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
@@ -49,19 +49,6 @@ Phenytoin is an antiepileptic drug used primarily for epilepsy and tonic–cloni
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Hennig_2015.pdf` | Hennig S et al., Population pharmacokinetics of phenytoi…, Journal of clinical pharmac… (2015) | popPK | 10 | [10.1002/jcph.417](https://doi.org/10.1002/jcph.417) | [25331445](https://pubmed.ncbi.nlm.nih.gov/25331445) | The study reports quantitative population PK parameters for phenytoin, but specific numeric values for clearance, volume, and half-life are not present in the provided abstract evidence. |
-| `Moffett_2018.pdf` | Moffett BS et al., Fosphenytoin Population Pharmacokinetic…, Pediatric critical care med… (2018) | popPK | 10 | [10.1097/PCC.0000000000001627](https://doi.org/10.1097/PCC.0000000000001627) | [29927880](https://pubmed.ncbi.nlm.nih.gov/29927880) | The paper describes a population PK model for phenytoin but the specific numeric parameter estimates (CL, V, Q) are not listed in the provided evidence. |
-| `Della_1998_2.pdf` | Della Paschoa OE et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1998) | popPK | 8 |  | [9454785](https://pubmed.ncbi.nlm.nih.gov/9454785) | The study reports phenytoin PK in rats with Michaelis-Menten parameters (Vmax, Km) and ke0 values, but lacks a complete compartmental PK profile (e.g., clearance, volume of distribution) required for full population-PK extraction. |
-| `Miyazaki_2016.pdf` | Miyazaki S et al., Pharmacokinetic model analysis of inter…, International journal of cl… (2016) | popPK | 8 | [10.5414/CP202416](https://doi.org/10.5414/CP202416) | [27390048](https://pubmed.ncbi.nlm.nih.gov/27390048) | The paper describes a phenytoin PK model and reports parameters for the inhibitor (5-FU/CYP2C9), but the specific quantitative disposition parameters for phenytoin itself (CL, V) are not explicitly listed in the provided text. |
-
-<sub>queue written 2026-10-07 07:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -72,10 +59,12 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Brouwers_1994 | irrelevant | 0 | 0 | This is a review of drug interactions where phenytoin is mentioned only as a co-administered agent affected by NSAIDs, without reporting original quantitative PK parameters for phenytoin. |
 | popPK | Chan_2001 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for lamotrigine, with phenytoin mentioned only as a concomitant drug influencing lamotrigine clearance. |
 | popPK | Della_1998_2 | relevant | 8 | 4 | The study reports phenytoin PK in rats with Michaelis-Menten parameters (Vmax, Km) and ke0 values, but lacks a complete compartmental PK profile (e.g., clearance, volume of distribution) required for full population-PK extraction. |
+| popPK | DiazDeLeonOrtega_2025_PAGE | irrelevant | 0 | 0 | The study is a PBPK simulation of drug-drug interactions caused by semaglutide, where phenytoin is used only as a co-administered probe drug to predict interaction ratios, not to report its own population pharmacokinetic parameters. |
 | popPK | Falcão_2012 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of eslicarbazepine acetate, and phenytoin is only mentioned as a co-administered drug that does not affect eslicarbazepine or whose clearance is not altered by eslicarbazepine. |
 | popPK | Fuhr_2022 | irrelevant | 0 | 0 | The paper is a PBPK study of felodipine where phenytoin serves only as a perpetrator drug in DDI simulations, so no phenytoin PK parameters are reported. |
 | popPK | Guerciolini_1997 | irrelevant | 0 | 0 | The paper discusses the mode of action of orlistat and states that it does not affect phenytoin's pharmacokinetics, but it is not a PK study of phenytoin and provides no numeric PK parameters for phenytoin. |
 | popPK | Hennig_2015 | relevant | 10 | 2 | The study reports quantitative population PK parameters for phenytoin, but specific numeric values for clearance, volume, and half-life are not present in the provided abstract evidence. |
+| popPK | Huang_2026_PAGE_2 | irrelevant | 0 | 0 | The paper describes a software package for automated population PK modelling using phenytoin only as a generic example dataset, without reporting original quantitative disposition parameters for phenytoin. |
 | popPK | Li_2021 | irrelevant | 0 | 0 | no_text gate: only 336 chars of text extracted (&lt; 400) |
 | popPK | Miyazaki_2016 | relevant | 8 | 2 | The paper describes a phenytoin PK model and reports parameters for the inhibitor (5-FU/CYP2C9), but the specific quantitative disposition parameters for phenytoin itself (CL, V) are not explicitly listed in the provided text. |
 | popPK | Moffett_2018 | relevant | 10 | 2 | The paper describes a population PK model for phenytoin but the specific numeric parameter estimates (CL, V, Q) are not listed in the provided evidence. |

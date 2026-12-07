@@ -63,7 +63,7 @@ This monoclonal antibody targets HER2-positive breast cancer and stomach cancer.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:33 | 12:50 | 3/2/0 | 1/0/0 | 0/0/0 | 256,759/26,380 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 1/7 | 7/1 | 0 |
+| 2026-12-07 03:26 | 0:01 | 3/2/0 | 1/0/0 | 0/0/0 | 2,673/87 | einfracz / qwen3.8-27b | 8 | 1/7 | 7/1 | 0 |
 
 ## Coverage
 
@@ -72,24 +72,14 @@ This monoclonal antibody targets HER2-positive breast cancer and stomach cancer.
 - **records:** 5  ·  extracted 1  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Petitcollin_2021.pdf` | Petitcollin A et al., Population pharmacokinetics and exposur…, European journal of clinica… (2021) | popPK | 10 | [10.1007/s00228-021-03179-w](https://doi.org/10.1007/s00228-021-03179-w) | [34245336](https://pubmed.ncbi.nlm.nih.gov/34245336) | The paper reports a population PK model for trastuzumab with qualitative parameter descriptions (e.g., half-life ~14 days), but specific numeric values for clearance, volume, and intercompartmental clearance are not provided in the evidence text. |
-| `Bae_2019.pdf` | Bae DJ et al., Whole-Body Physiologically Based Pharma…, Journal of pharmaceutical s… (2019) | popPK | 9 | [10.1016/j.xphs.2019.01.024](https://doi.org/10.1016/j.xphs.2019.01.024) | [30716331](https://pubmed.ncbi.nlm.nih.gov/30716331) | The study reports a PBPK model for trastuzumab in mice and predicts human PK, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided text, only simulation ratios. |
-| `van_2011.pdf` | van Hasselt JG et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (2011) | popPK | 8 | [10.1038/clpt.2011.74](https://doi.org/10.1038/clpt.2011.74) | [21633346](https://pubmed.ncbi.nlm.nih.gov/21633346) | The study reports a population PK-PD model for trastuzumab, but the evidence only provides the LVEF recovery half-life (49.7 days) and EC50 changes, lacking specific quantitative PK parameters like clearance (CL) or volume (V) for the drug itself. |
-
-<sub>queue written 2026-10-07 21:22 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Aliafifi_2026_PAGE | relevant | 5 | 0 | The paper describes a simulation study using a 'published population PK model' for trastuzumab, but the actual numeric parameter values (CL, V, etc.) are not provided in the text, only referred to as 'published' or 'True Model'. |
 | popPK | Bae_2019 | relevant | 9 | 2 | The study reports a PBPK model for trastuzumab in mice and predicts human PK, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the provided text, only simulation ratios. |
 | popPK | Bloch_2025 | irrelevant | 0 | 0 | The paper describes the engineering and in vitro functional characterization (binding/ADCC) of masked trastuzumab constructs, but does not report any pharmacokinetic parameters (CL, V, t1/2) for trastuzumab. |
+| popPK | Campanile_2025_PAGE | irrelevant | 0 | 0 | The paper focuses on PBPK modeling of mRNA-encoded therapeutics in mice, where trastuzumab is only listed as one of several drugs (including a typo "TrastuzumAb") within a general platform, not as the subject of specific PK parameter extraction. |
 | popPK | Chang_2024 | irrelevant | 2 | 2 | The study reports PK parameters for Fc-engineered trastuzumab variants in mice (preclinical), not for the standard drug in humans, and the values are for variants rather than the reference drug. |
 | popPK | Cherifi_2024 | irrelevant | 1 | 0 | This is a review of antibody-drug conjugates (ADCs) containing trastuzumab, not a study of trastuzumab itself, and it lacks specific quantitative PK parameter values. |
 | popPK | Davies_2012 | irrelevant | 0 | 0 | The study focuses on the pharmacology of AZD5363, with trastuzumab serving only as a comparator agent in combination studies. |
@@ -108,5 +98,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btrastuzumab%5D&body=Drug%3A%20trastuzumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_trastuzumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrastuzumab%5D&amp;body=Drug%3A%20trastuzumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trastuzumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 21:23 UTC</sub>

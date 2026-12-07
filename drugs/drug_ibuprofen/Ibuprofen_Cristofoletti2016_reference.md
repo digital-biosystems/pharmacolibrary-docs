@@ -48,7 +48,7 @@ Cristofoletti R, Dressman JB. Bridging the Gap Between In Vitro Dissolution and
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.643). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.714). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Cristofoletti R, Dressman JB. Bridging the Gap Between In Vitro Dissolution and
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — ibuprofen: kabs 7 h À1, Vss 0.1 L/kg, fu 0.01, Kp 0.55, CL 3.5 L/h, Cmax 1.54, kel 1.26 h À1, V 62.1 ml/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading ibuprofen free acid (IBU-H); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ibuprofen, the second reading ibuprofen free acid (IBU-H) and ibuprofen salts (IBU-Lys, IBU-Na); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -120,17 +120,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.643 (9/14 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.714 (10/14 fields) | 4 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[blood to plasma]` | 0.55 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[dose]` |  | 400 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[p eff,man]` |  | 17 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[p max]` | 1.54 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | ibuprofen free acid (IBU-H) | mismatch |
+| `gpt-oss-120b` | `parameters[vd]` | 62.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | ibuprofen | ibuprofen free acid (IBU-H) and ibuprofen salts (IBU-Lys, IBU-Na) | mismatch |
 
 </details>
 

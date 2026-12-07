@@ -50,7 +50,7 @@ Gieschke R, Reigner B, Blesch KS, Steimer JL. Population pharmacokinetic analysi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.158). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.176). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Gieschke R, Reigner B, Blesch KS, Steimer JL. Population pharmacokinetic analysi
 
 Extracted — 5'-deoxy-5-fluorouridine: CL 76.6 L/hr, V 88.7 L; alpha-fluoro-beta-alanine: V 64.1 L, CL 21.6 L/hr; fluorouracil: CLm/F 1.23e+03 L/hr, kabs 1.37 1/hr, tlag 0.174 h, V 17.8 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading 5-FU; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-fluorouracil, the second reading 5-FU; it also differs on 13 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -119,23 +119,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.158 (3/19 fields) | 16 |
+| `gpt-oss-120b` | not confirmed | 0.176 (3/17 fields) | 14 |
 
-<details><summary>16 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-deoxy-5-fluorocytidine", 'metabolism'], ["5'-deoxy-5-fluorocytidine", "5'-deoxy-5-fluorouridine", 'metabolism'], ["5'-deoxy-5-fluorouridine", '5-fluorouracil', 'metabolism'], ['5-fluorouracil', 'alpha-fluoro-beta-alanine', 'metabolism']] | [['capecitabine', '5′-dfcr', 'metabolism'], ['5′-dfcr', '5′-dfur', 'metabolism'], ['5′-dfur', '5-fu', 'metabolism'], ['5-fu', 'fbal', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl1]` | 76.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['capecitabine', "5'-deoxy-5-fluorocytidine", 'metabolism'], ["5'-deoxy-5-fluorocytidine", "5'-deoxy-5-fluorouridine", 'metabolism'], ["5'-deoxy-5-fluorouridine", '5-fluorouracil', 'metabolism'], ['5-fluorouracil', 'alpha-fluoro-beta-alanine', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
 | `gpt-oss-120b` | `parameters[cl1]` |  | 76.6 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl1]` | 76.6 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl2]` |  | 1230 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl2]` | 1230 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl3]` |  | 21.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl3]` | 21.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tlag]` | 0.174 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tlag]` |  | 0.174 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` | 88.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v1]` |  | 88.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v1]` | 88.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v2]` |  | 17.8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v2]` | 17.8 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v3]` |  | 64.1 | only_one_extracted |

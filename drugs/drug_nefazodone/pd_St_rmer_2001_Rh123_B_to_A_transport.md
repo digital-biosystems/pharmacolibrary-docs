@@ -80,5 +80,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this record](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnefazodone%5D%20pd_St_rmer_2001_Rh123_B_to_A_transport&body=Drug%3A%20nefazodone%0ARecord%3A%20pd_St_rmer_2001_Rh123_B_to_A_transport%0APaper%3A%20St%C3%B6rmer_2001%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nefazodone/pd_St_rmer_2001_Rh123_B_to_A_transport%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnefazodone%5D%20pd_St_rmer_2001_Rh123_B_to_A_transport&amp;body=Drug%3A%20nefazodone%0ARecord%3A%20pd_St_rmer_2001_Rh123_B_to_A_transport%0APaper%3A%20St%C3%B6rmer_2001%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nefazodone%2Fpd_St_rmer_2001_Rh123_B_to_A_transport%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
 <sub>← back to [nefazodone](drugs/drug_nefazodone/)</sub>

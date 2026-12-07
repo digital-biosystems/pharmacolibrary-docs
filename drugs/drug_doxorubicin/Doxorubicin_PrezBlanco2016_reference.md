@@ -53,7 +53,7 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.938). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.938), gpt-oss-120b (not confirmed, agreement 0.938). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,7 +67,7 @@ Pérez-Blanco JS, Santos-Buelga D, Fernández de Gatta MD, Hernández-Rivas JM, 
 
 Extracted — doxorubicin: CL 63.4 l h⁻¹, V1 17.7 l, Q 52.4 l h⁻¹, V2 1.83e+03 l, Q3 29.9 l h⁻¹, V3 71 l; doxorubicinol: V1 79.8 l, CL 37 l h⁻¹, CLfm 0.232 L/h, V2 653 l, Q 469 l h⁻¹.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[fr].parameter_id`: this record has Q370, the second reading Q45. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[fr].parameter_id`: this record has Q370, the second reading Q45. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -135,18 +135,20 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.938 (15/16 fields) | 1 |
 | `gpt-oss-120b` | not confirmed | 0.938 (15/16 fields) | 1 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>2 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[fr].parameter_id` | Q370 | Q45 | mismatch |
+| `kimi-k3.1-pro` | `parameters[fr].parameter_id` | Q370 | Q45 | mismatch |
 
 </details>
 
@@ -197,7 +199,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_shared_parameters | skipped |  |  |  | parent–metabolite template: every compound has its own slot |
 | T3_topology_template | pass | parent_metabolite_central → PK_3M_9C* | PK_3M_9C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.938 (15 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.938 | cross-check contradicted by a second reader: verdict disputed; agreement 0.938 (15 of 16 compared fields agree); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.938 (30 of 32 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.938 | cross-check contradicted by a second reader: verdict disputed; agreement 0.938 (30 of 32 compared fields agree); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

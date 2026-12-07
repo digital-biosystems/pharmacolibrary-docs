@@ -48,7 +48,7 @@ Idkaidek NM, Amidon GL, Smith DE, Najib NM, Hassan MM. Determination of the popu
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.368). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.318). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Idkaidek NM, Amidon GL, Smith DE, Najib NM, Hassan MM. Determination of the popu
 
 A model needs both clearance and volume; without the clearance it could only be built on a library default, so it was not. Extracted — diclofenac: k13 2.01 h -1, kcomp 0.667 h -1, ki0 7.2 h -1, V/F 4.7 L, kabs 0.94 h À1, tlag 0 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has diclofenac, the second reading diclofenac sodium; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has diclofenac, the second reading diclofenac sodium; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -112,18 +112,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.368 (7/19 fields) | 12 |
+| `gpt-oss-120b` | not confirmed | 0.318 (7/22 fields) | 15 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>15 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[a 2 j]` |  | 0.432 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[auc 0-]` |  | 7134 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[c max (ng ml -1 ) i]` |  | 2050 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl/f (ml min -1 ) c]` |  | 421 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[f relative]` |  | 55 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fraction absorbed from depot 1]` |  | 0.394 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[i (h -1 ) g]` |  | 0.392 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.94 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag time 1]` | 0.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mat (h) f]` |  | 1.26 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2 depot1 (h) h]` |  | 0.345 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t 1/2 i (h) h]` |  | 1.768 | only_one_extracted |

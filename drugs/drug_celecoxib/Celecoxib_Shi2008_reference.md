@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> Ka use library defaults, not estimates from this paper; t6_deviations.
+> Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="celecoxib" model-id="Celecoxib_Shi2008_reference" status="needs_review" stale="false" population="unknown" measured-compound="celecoxib" parameterization="apparent" topology="1C"></div>
 
@@ -44,7 +44,7 @@ Shi S, Klotz U. Clinical use and pharmacological properties of selective COX-2 i
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.438). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.462). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,11 +54,11 @@ Shi S, Klotz U. Clinical use and pharmacological properties of selective COX-2 i
 
 ### Reviewer guidance
 
-**Ka use library defaults, not estimates from this paper; t6_deviations.**
+**Ka use library defaults, not estimates from this paper; t6_deviations (+1 more).**
 
 These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. Extracted — celecoxib: CL/F 450 ml/min, V/F 467 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has 10.7, the second reading 75; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q21: this record has 10.7, the second reading 60; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -93,20 +93,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.438 (7/16 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.462 (6/13 fields) | 7 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>7 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q21]` | 10.7 | 75 | mismatch |
-| `gpt-oss-120b` | `values[Q31]` |  | 185 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q32]` | 25 | 1.2 | mismatch |
+| `gpt-oss-120b` | `values[Q21]` | 10.7 | 60 | mismatch |
+| `gpt-oss-120b` | `values[Q32]` | 25 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q33]` |  | 25 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q38]` |  | 60 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q45]` |  | 80 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q54]` |  | 60 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q84]` |  | 60 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q45]` |  | 60 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 12 | 3.7 | mismatch |
+| `gpt-oss-120b` | `values[Q60]` |  | 12 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q88]` | 60 | 10.7 | mismatch |
 
 </details>
@@ -133,16 +131,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction | apparent params must not be double-corrected |
-| T3_output_variable | pass | C_central (measured=celecoxib) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral | engineer template must match the scholar topology |
-| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_apparent_invariant | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable | pass | C_central (measured=celecoxib) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations | fail |  | defaulted_parameters: not acceptable; invented_absorption: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.462 | cross-check contradicted by a second reader: verdict disputed; agreement 0.462 (6 of 13 compared fields agree, 4 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

@@ -16,12 +16,15 @@ Tetracosactide is a synthetic hormone fragment used to diagnose adrenal gland fu
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Mirasbekov_2025_PAGE_reference](drugs/drug_tetracosactide/Tetracosactide_Mirasbekov2025_reference.md) | — | 1-compartment (no model) | 0 | Yersultan Mirasbekov et al., Quantification of tetracosactide (synth…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mirasbekov_2025_PAGE_cortisol_production](drugs/drug_tetracosactide/pd_Mirasbekov_2025_PAGE_cortisol_production.md) | cortisol production ← tetracosactide · direct sigmoid Emax (Hill) effect | — | Yersultan Mirasbekov et al., Quantification of tetracosactide (synth…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Dorin_2012_CSR](drugs/drug_tetracosactide/pd_Dorin_2012_CSR.md) | cortisol secretion rate ← ACTH · direct sigmoid Emax (Hill) effect | — | Dorin RI et al., Estimation of maximal cortisol secretio…, The Journal of clinical end… (2012) | [10.1210/jc.2011-2227](https://doi.org/10.1210/jc.2011-2227) |
 
 <details class="legend">
@@ -36,14 +39,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 09:45 | 11:54 | 0/0/0 | 0/1/0 | 0/0/0 | 545,287/5,061 | einfracz / qwen3.8-27b | 40 | 2/27 | 40/0 | 0 |
+| 2026-12-07 03:25 | 0:36 | 0/1/0 | 1/1/0 | 0/0/0 | 18,447/7,033 | einfracz / qwen3.8-27b | 40 | 2/27 | 40/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10040 matched, 71 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Mirasbekov_2025_PAGE.pdf` | Yersultan Mirasbekov et al., Quantification of tetracosactide (synth…, PAGE (2025) | popPK | 10 |  |  | The paper explicitly reports quantitative PK parameters (CL, Vc, Q, Vp) for tetracosactide in humans. |
+
+<sub>queue written 2026-12-07 03:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -77,5 +90,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Btetracosactide%5D&body=Drug%3A%20tetracosactide%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_tetracosactide/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btetracosactide%5D&amp;body=Drug%3A%20tetracosactide%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tetracosactide%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:25 UTC</sub>

@@ -15,7 +15,9 @@ Reslizumab is a monoclonal antibody used to treat severe eosinophilic asthma. It
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Haguet_2026_PAGE_reference](drugs/drug_reslizumab/Reslizumab_Haguet2026_reference.md) | — | 2-compartment (no model) | 5 | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -40,13 +42,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 22:12 | 3:38 | 0/0/0 | 1/5/0 | 0/0/0 | 97,440/2,310 | einfracz / qwen3.8-27b | 6 | 0/4 | 6/0 | 0 |
+| 2026-12-07 00:46 | 0:29 | 1/0/0 | 1/5/0 | 0/0/0 | 13,560/5,822 | einfracz / qwen3.8-27b | 6 | 0/4 | 6/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 20 matched, 17 returned
-- **screened:** 0  ·  **relevant:** 0
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 1  ·  **relevant:** 1
+- **records:** 1  ·  extracted 1  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -55,9 +57,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Passarell_2020.pdf` | Passarell J et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2020) | popPK | 10 | [10.1002/jcph.1609](https://doi.org/10.1002/jcph.1609) | [32333684](https://pubmed.ncbi.nlm.nih.gov/32333684) | The study is a population PK analysis of reslizumab, but the specific numeric parameter values are not provided in the extracted evidence, which contains only the abstract and methods description. |
+| `Haguet_2026_PAGE.pdf` | Helene Haguet et al., MODEL-BASED META-ANALYSIS POPULATION PK…, PAGE (2026) | popPK | 8 |  |  | The paper reports quantitative population PK parameters (CL, V1, Q, V2, ka) for the "anti-IL-5" class, which explicitly includes reslizumab, derived from a meta-analysis of clinical studies. |
 
-<sub>queue written 2026-10-07 22:12 UTC</sub>
+<sub>queue written 2026-12-07 00:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -76,5 +78,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Breslizumab%5D&body=Drug%3A%20reslizumab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_reslizumab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Breslizumab%5D&amp;body=Drug%3A%20reslizumab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_reslizumab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:46 UTC</sub>

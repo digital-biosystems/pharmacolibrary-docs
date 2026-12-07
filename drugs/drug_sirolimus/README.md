@@ -79,7 +79,7 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:50 | 0:14 | 3/2/0 | 4/0/0 | 0/0/1 | 6,461/1,116 | einfracz / qwen3.8-27b | 8 | 7/1 | 8/0 | 0 |
+| 2026-12-07 03:20 | 0:00 | 3/2/0 | 4/0/0 | 0/0/1 | 1,364/80 | einfracz / qwen3.8-27b | 8 | 7/1 | 8/0 | 0 |
 
 ## Coverage
 
@@ -87,6 +87,16 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 - **screened:** 5  ·  **relevant:** 4
 - **records:** 5  ·  extracted 0  ·  needs review 3  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Jeong_2025_PAGE.pdf` | Seongmee Jeong et al., Model-based dosage optimization of siro…, PAGE (2025) | popPK | 9 |  |  | The paper describes a population PK study of sirolimus in pediatric patients, but specific numeric parameter values (CL, V, Q, etc.) are not reported in the evidence, appearing to be part of the model implementation not provided. |
+
+<sub>queue written 2026-12-07 03:20 UTC</sub>
 
 ## Screened and excluded
 
@@ -106,6 +116,7 @@ Sirolimus is an mTOR kinase inhibitor used to prevent organ transplant rejection
 | popPK | Giménez_2023 | irrelevant | 0 | 0 | This is an in-vitro antiviral activity study; it reports sirolimus EC50 values, not pharmacokinetic disposition parameters. |
 | popPK | Golubovic_2016 | irrelevant | 1 | 0 | The paper is a review of population pharmacokinetic models and does not report original quantitative parameter values for sirolimus in the provided evidence. |
 | PGx | Golubovic_2016 | not_relevant | 5 | 0 | This is a review article summarizing existing literature rather than a primary study reporting specific fitted pharmacogenomic parameter estimates. |
+| popPK | Jeong_2025_PAGE | relevant | 9 | 2 | The paper describes a population PK study of sirolimus in pediatric patients, but specific numeric parameter values (CL, V, Q, etc.) are not reported in the evidence, appearing to be part of the model implementation not provided. |
 | popPK | Jiang_2021 | irrelevant | 0 | 0 | The study investigates the antifungal activity of rapamycin (sirolimus) against a plant pathogen in vitro, not pharmacokinetics. |
 | PGx | Jiang_2021 | not_relevant | 0 | 0 | The paper studies the antifungal properties of rapamycin (sirolimus) against plant pathogens, not pharmacogenomics or human PK/PD. |
 | popPK | Kahan_2002 | irrelevant | 1 | 0 | This is a review article discussing PK/PD concepts qualitatively without reporting specific quantitative disposition parameters (CL, V, etc.) for sirolimus. |

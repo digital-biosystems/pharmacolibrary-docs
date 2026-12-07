@@ -53,7 +53,7 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 21:41 | 0:03 | 1/0/0 | 1/0/0 | 0/0/0 | 3,685/154 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-06 23:58 | 0:01 | 1/0/0 | 1/0/0 | 0/0/0 | 4,518/111 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -69,6 +69,7 @@ Encorafenib is a protein kinase inhibitor used to treat melanoma and colorectal 
 | popPK | Kim_2019 | irrelevant | 2 | 0 | The paper is a review article discussing the clinical PK and PD of melanoma treatments including encorafenib, but the provided evidence contains no original quantitative PK parameter values. |
 | PGx | Kim_2019 | not_relevant | 0 | 0 | The paper is a general review of melanoma therapies and does not report specific pharmacogenomic effects of gene variants on encorafenib PK/PD parameters. |
 | popPK | Pétermann_2026 | relevant | 10 | 3 | The human popPK model is described and numeric exposure metrics and half-life are given, but numeric model parameter estimates are not. |
+| PGx | Tosca_2026_PAGE | not_relevant | 0 | 0 | The paper describes a translational modeling tool (CliP) for predicting clinical response rates using PDX data; while it mentions BRAF status in melanoma, it does not report specific pharmacogenomic effects on PK or PD parameters of encorafenib. |
 
 
 </details>

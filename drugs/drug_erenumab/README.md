@@ -50,7 +50,7 @@ Erenumab is a monoclonal antibody that blocks the calcitonin gene-related peptid
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:37 | 3:53 | 0/1/0 | 1/0/0 | 0/0/1 | 268,715/21,981 | einfracz / qwen3.8-27b | 9 | 2/15 | 9/0 | 0 |
+| 2026-12-07 00:01 | 0:00 | 0/1/0 | 1/0/0 | 0/0/1 | 3,007/37 | einfracz / qwen3.8-27b | 9 | 2/15 | 9/0 | 0 |
 
 ## Coverage
 

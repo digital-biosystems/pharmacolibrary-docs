@@ -72,7 +72,7 @@ Ibrutinib is a protein kinase inhibitor used for cancers such as mantle cell lym
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:13 | 0:07 | 2/1/0 | 10/2/0 | 0/0/0 | 3,667/184 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
+| 2026-12-07 00:12 | 0:03 | 2/1/0 | 10/2/0 | 0/0/0 | 4,601/98 | einfracz / qwen3.8-27b | 9 | 0/9 | 9/0 | 0 |
 
 ## Coverage
 
@@ -98,6 +98,7 @@ Ibrutinib is a protein kinase inhibitor used for cancers such as mantle cell lym
 | popPK | Ibrahim_2023 | relevant | 8 | 2 | Human ibrutinib PK-PD modeling uses a referenced two-compartment PK model, but its disposition parameter values are not reported here. |
 | popPK | Kimura_2025 | irrelevant | 3 | 1 | The study applies a previously reported model and reports only individual AUC values and qualitative outcomes, lacking the full set of quantitative PK parameters (CL, V, etc.) for extraction. |
 | PGx | Kimura_2025 | not_relevant | 0 | 0 | The paper focuses on perioperative withdrawal simulations using a PopPK model and does not investigate or report the impact of genetic variants on ibrutinib pharmacokinetics. |
+| popPK | Marku_2026_PAGE | irrelevant | 0 | 0 | The paper is a conceptual modeling framework combining PK with gene regulatory networks and does not report quantitative PK parameter values (CL, V, etc.) for ibrutinib. |
 | PGx | Ogawa_2023 | not_relevant | 3 | 2 | The study reports PK effects driven by CYP3A inhibitors (extrinsic) and ethnicity (demographic), but does not report a specific gene variant/genotype (pharmacogenomic) effect. |
 | popPK | Sauvey_2021 | irrelevant | 0 | 0 | This is an in-vitro anti-amoebic efficacy study, not a PK study, and the referenced EC50 tables and figures are not provided. |
 | popPK | Schulz_2024 | irrelevant | 0 | 0 | This models CLL cell kinetics under ibrutinib, not ibrutinib pharmacokinetics, and reports no drug disposition parameter values. |

@@ -21,7 +21,8 @@ Emtricitabine is a nucleoside reverse-transcriptase inhibitor used to treat and 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| emtricitabine | parent | 247.247 | C8H10FN3O3S | DrugBank | [60877](https://pubchem.ncbi.nlm.nih.gov/compound/60877) | Chen_2016, Valade_2014 |
+| emtricitabine | parent | 247.247 | C8H10FN3O3S | DrugBank | [60877](https://pubchem.ncbi.nlm.nih.gov/compound/60877) | Chen_2016, Valade_2014, Wang_2025_PAGE_5 |
+| emtricitabine triphosphate | metabolite | — (mass units only) | — | — | — | — |
 | FTC-triphosphate | metabolite | — (mass units only) | — | — | — | — |
 | TFV-diphosphate | metabolite | — (mass units only) | — | — | — | — |
 
@@ -33,7 +34,7 @@ Emtricitabine is a nucleoside reverse-transcriptase inhibitor used to treat and 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chen_2016 · CL/F</text><circle cx="215.6" cy="30.0" r="4" fill="#ef6c00"><title>Chen_2016 · CL/F: 0.1658 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Valade_2014 · CL/F</text><circle cx="444.2" cy="46.0" r="4" fill="#ef6c00"><title>Valade_2014 · CL/F: 15.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Valade_2014 · V</text><circle cx="474.6" cy="30.0" r="4" fill="#ef6c00"><title>Valade_2014 · V: 42.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Chen_2016 · V1/F</text><circle cx="325.0" cy="46.0" r="4" fill="#ef6c00"><title>Chen_2016 · V1/F: 5.91 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Chen_2016 · CL/F</text><circle cx="215.6" cy="30.0" r="4" fill="#ef6c00"><title>Chen_2016 · CL/F: 0.1658 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Valade_2014 · CL/F</text><circle cx="444.2" cy="46.0" r="4" fill="#ef6c00"><title>Valade_2014 · CL/F: 15.1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Valade_2014 · V</text><circle cx="474.6" cy="30.0" r="4" fill="#ef6c00"><title>Valade_2014 · V: 42.3 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2025_PAGE_5 · V</text><circle cx="506.6" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2025_PAGE_5 · V: 64.4 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Chen_2016 · V1/F</text><circle cx="325.0" cy="62.0" r="4" fill="#ef6c00"><title>Chen_2016 · V1/F: 5.91 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -43,6 +44,8 @@ Emtricitabine is a nucleoside reverse-transcriptase inhibitor used to treat and 
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q305 — no SI value to build from</sub><br><sub>blocking: C1_half_life_beta failed (ratio 0.0185)</sub> | [Chen_2016_reference](drugs/drug_emtricitabine/Emtricitabine_Chen2016_reference.md) | — | general linear (no model) | 8 (+1 cov.) | Chen X et al., Model Linking Plasma and Intracellular…, PloS one (2016) | [10.1371/journal.pone.0165505](https://doi.org/10.1371/journal.pone.0165505) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Valade_2014_reference](drugs/drug_emtricitabine/Emtricitabine_Valade2014_reference.md) | ▶ model + simulator | 1-compartment, oral | 5 | Valade E et al., Population pharmacokinetics of emtricit…, Antimicrobial agents and ch… (2014) | [10.1128/AAC.02058-13](https://doi.org/10.1128/AAC.02058-13) |
+| <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only volume extracted — the engineer needs clearance/e…</sub> | [Wang_2025_PAGE_5_reference](drugs/drug_emtricitabine/Emtricitabine_Wang2025_reference.md) | — | 1-compartment (no model) | 1 | Xiaoning (Shelly) Wang et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | — |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Yu_2025_PAGE_2_reference](drugs/drug_emtricitabine/Emtricitabine_Yu2025_reference.md) | — | parent + metabolite (no model) | 0 | Yifan Yu et al., Multi-Objective Optimization for Popula…, PAGE (2025) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -65,27 +68,24 @@ Emtricitabine is a nucleoside reverse-transcriptase inhibitor used to treat and 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:05 | 7:10 | 2/0/0 | 4/0/0 | 0/0/0 | 335,586/28,915 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
+| 2026-12-07 02:19 | 1:36 | 3/1/0 | 4/0/0 | 0/0/0 | 11,540/16,884 | einfracz / qwen3.8-27b | 7 | 2/5 | 7/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 132 matched, 20 returned
-- **screened:** 2  ·  **relevant:** 2
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Valade_2014.pdf` | Valade E et al., Population pharmacokinetics of emtricit…, Antimicrobial agents and ch… (2014) | popPK | 10 | [10.1128/AAC.02058-13](https://doi.org/10.1128/AAC.02058-13) | [24492366](https://pubmed.ncbi.nlm.nih.gov/24492366) | The study provides specific numeric population pharmacokinetic parameters (clearance, volume) and AUC values for emtricitabine in the abstract text. |
-| `Garrett_2018.pdf` | Garrett KL et al., A Pharmacokinetic/Pharmacodynamic Model…, The Journal of pharmacology… (2018) | popPK | 9 | [10.1124/jpet.118.251009](https://doi.org/10.1124/jpet.118.251009) | [30150483](https://pubmed.ncbi.nlm.nih.gov/30150483) | The paper describes a population PK/PD model for emtricitabine, but specific quantitative parameter values (CL, V, etc.) are not present in the provided abstract. |
-| `Labarthe_2022.pdf` | Labarthe L et al., Pharmacokinetics and tissue distributio…, The Journal of antimicrobia… (2022) | popPK | 8 | [10.1093/jac/dkab501](https://doi.org/10.1093/jac/dkab501) | [35022753](https://pubmed.ncbi.nlm.nih.gov/35022753) | The study reports pharmacokinetics of emtricitabine in mice using non-compartmental analysis, but specific numeric parameter values are not provided in the text (only TPF trends and qualitative comparisons are described). |
-| `Hurwitz_2002.pdf` | Hurwitz SJ et al., Viral pharmacodynamic model for (-)-bet…, Antiviral chemistry & chemo… (2002) | popPK | 5 | [10.1177/095632020201300303](https://doi.org/10.1177/095632020201300303) | [12448689](https://pubmed.ncbi.nlm.nih.gov/12448689) | The paper focuses on a viral pharmacodynamic model in woodchucks and does not report original quantitative pharmacokinetic disposition parameters (CL, V, etc.) for emtricitabine in the provided evidence. |
+| `Yu_2025_PAGE_2.pdf` | Yifan Yu et al., Multi-Objective Optimization for Popula…, PAGE (2025) | popPK | 10 |  |  | The paper is a population PK study on emtricitabine reporting model fit statistics (OFV) and bias, but it does not provide the specific numeric point estimates for clearance, volume, or half-life in the text provided. |
 
-<sub>queue written 2026-10-07 12:59 UTC</sub>
+<sub>queue written 2026-12-07 02:17 UTC</sub>
 
 ## Screened and excluded
 
@@ -103,6 +103,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Néant_2019 | irrelevant | 0 | 0 | The study focuses on the pharmacodynamics of rilpivirine, and emtricitabine is only mentioned as part of the co-administered regimen, with no pharmacokinetic parameters reported for it. |
 | popPK | Sun_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of bictegravir, not emtricitabine, despite emtricitabine being part of the fixed-dose combination. |
 | popPK | Uglietti_2012 | irrelevant | 2 | 0 | This is a narrative review discussing PK/PD features qualitatively but does not provide specific quantitative parameter values in the provided evidence. |
+| popPK | VegasRodriguez_2025_PAGE | irrelevant | 2 | 0 | The study is a PK/PD viral dynamics model for five HIV drugs where emtricitabine is one of several, and no specific quantitative PK disposition parameters (CL, V, ka) for emtricitabine are reported in the evidence. |
 | popPK | Vegas_2025 | relevant | 9 | 2 | The paper reports a population PK model for emtricitabine (FTC), but the specific quantitative PK parameter estimates (CL, V, etc.) are explicitly stated to be in Supplementary Material 1, which is not included in the provided evidence. |
 | popPK | Yu_2022 | irrelevant | 0 | 0 | The study models the pharmacokinetics of cabotegravir, while emtricitabine is only mentioned as a comparator in the background. |
 | popPK | Zhang_2022 | irrelevant | 0 | 0 | The study focuses on the design and synthesis of novel HIV capsid modulators (2-pyridone-bearing phenylalanine derivatives) and does not investigate the pharmacokinetics of emtricitabine. |
@@ -111,5 +112,5 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bemtricitabine%5D&body=Drug%3A%20emtricitabine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_emtricitabine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:59 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemtricitabine%5D&amp;body=Drug%3A%20emtricitabine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emtricitabine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:18 UTC</sub>

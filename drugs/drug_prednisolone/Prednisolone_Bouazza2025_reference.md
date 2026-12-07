@@ -46,7 +46,7 @@ Bouazza N, Semeraro M, Lui G, Froelicher-Bournaud L, Choupeaux L, Treluyer JM et
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.389). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.579), gpt-oss-120b (not confirmed, agreement 0.389). Primary extraction retained.">cross-check: disputed 0/2</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Bouazza N, Semeraro M, Lui G, Froelicher-Bournaud L, Choupeaux L, Treluyer JM et
 
 Extracted — prednisolone: tlag 0.17 h, kabs 1.19 h−1, CLm/F 54.3 L.h−1.70 kg−1, V/F 235 L.70 kg−1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has prednisolone, the second reading unknown; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which molecule was measured: this record has prednisolone, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -106,14 +106,15 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.579 (11/19 fields) | 8 |
 | `gpt-oss-120b` | not confirmed | 0.389 (7/18 fields) | 11 |
 
-<details><summary>11 field discrepancies</summary>
+<details><summary>19 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
@@ -128,6 +129,14 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[tlag]` |  | 0.17 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[tlag]` | 0.17 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | prednisolone | unknown | mismatch |
+| `kimi-k3.1-pro` | `model.bioavailability.theta` |  | 1 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[bmax]` |  | 6.77 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[clu/f].parameter_id` | Q351 | Q27 | mismatch |
+| `kimi-k3.1-pro` | `parameters[f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
+| `kimi-k3.1-pro` | `parameters[f].value` |  | 1 | mismatch |
+| `kimi-k3.1-pro` | `parameters[note: % rse, percent relative standard error; ω, between‐subject variability; f, bioavailability; dose, prednisone dose in nmol; βfdose, dose effect on bioavailability (as an indication, 80 000 nmol corresponds to 30 mg of prednisone); clu, clearance of unbound prednisolone; vu central volumes of distribution of unbound prednisolone; * fixed value.]` |  |  | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[theta_fab_dose]` |  | -0.28 | only_one_extracted |
+| `kimi-k3.1-pro` | `screen.primary_analyte` | prednisolone | unknown | mismatch |
 
 </details>
 
@@ -163,7 +172,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.389 (7 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.389 | cross-check contradicted by a second reader: verdict disputed; agreement 0.389 (7 of 18 compared fields agree, 7 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.389 (18 of 37 compared fields agree, 11 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.389 | cross-check contradicted by a second reader: verdict disputed; agreement 0.389 (18 of 37 compared fields agree, 11 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

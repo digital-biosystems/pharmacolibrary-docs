@@ -39,6 +39,8 @@ Secukinumab is an interleukin inhibitor and monoclonal antibody used to treat ps
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rodriguez-Fernandez_2024_PASI](drugs/drug_secukinumab/pd_Rodriguez_Fernandez_2024_PASI.md) | Psoriasis Area and Severity Index ← secukinumab · indirect response — drug inhibits the production of Psoriasis Area and Severity Index | ▶ model + simulator | Rodriguez-Fernandez K et al., Personalized Secukinumab Treatment in P…, Pharmaceutics (2024) | [10.3390/pharmaceutics16121576](https://doi.org/10.3390/pharmaceutics16121576) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Tsyplakova_2026_PAGE_BSA_3](drugs/drug_secukinumab/pd_Tsyplakova_2026_PAGE_BSA_3.md) | time to first achievement of BSA &lt;3% ← secukinumab · time-to-event model | — | Anastasia Tsyplakova et al., Modeling Treatment Response to Secukinu…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Tsyplakova_2026_PAGE_PASI75](drugs/drug_secukinumab/pd_Tsyplakova_2026_PAGE_PASI75.md) | time to first achievement of PASI75 ← secukinumab · time-to-event model | — | Anastasia Tsyplakova et al., Modeling Treatment Response to Secukinu…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,7 +54,7 @@ Secukinumab is an interleukin inhibitor and monoclonal antibody used to treat ps
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:32 | 2:47 | 2/1/0 | 1/0/0 | 0/0/0 | 284,408/20,047 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
+| 2026-12-07 03:18 | 0:03 | 2/1/0 | 3/0/0 | 0/0/0 | 4,579/109 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 0 |
 
 ## Coverage
 
@@ -61,27 +63,18 @@ Secukinumab is an interleukin inhibitor and monoclonal antibody used to treat ps
 - **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zhiwei_2025.pdf` | Zhiwei L et al., Physiologically Based Pharmacokinetic/P…, Journal of clinical pharmac… (2025) | popPK | 9 | [10.1002/jcph.70056](https://doi.org/10.1002/jcph.70056) | [40464650](https://pubmed.ncbi.nlm.nih.gov/40464650) | The study describes a PBPK model for secukinumab in humans but provides no specific numeric PK parameter values (CL, V, etc.) in the text. |
-| `Liu_2026.pdf` | Liu Y et al., Model-Based Meta-Analysis of IL-17 A In…, Clinical reviews in allergy… (2026) | popPK | 5 | [10.1007/s12016-025-09123-5](https://doi.org/10.1007/s12016-025-09123-5) | [41543629](https://pubmed.ncbi.nlm.nih.gov/41543629) | The paper is a model-based meta-analysis that uses secukinumab PK parameters extracted from FDA/EMA documents to build an exposure-response model, but the specific numeric PK values are not presented in the provided evidence. |
-
-<sub>queue written 2026-10-07 00:30 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alavi_2026 | relevant | 8 | 2 | The study describes a population PK model for secukinumab and reports qualitative covariate effects (e.g., % change in concentration), but the specific quantitative parameter values (CL, V, ka, half-life) are not explicitly stated in the text. |
+| popPK | Dumortier_2025_PAGE | irrelevant | 4 | 0 | The text describes a model-informed drug development approach for secukinumab but does not provide any specific quantitative pharmacokinetic parameter values (e.g., CL, V, T1/2) in the evidence provided. |
 | popPK | Fromage_2024 | irrelevant | 4 | 0 | The paper describes a case report using a population PK model for secukinumab but provides no quantitative disposition parameter values (CL, V, etc.) in the evidence. |
 | popPK | Liu_2023 | irrelevant | 2 | 0 | The paper focuses on exposure-response modeling for efficacy outcomes (PASI scores) to optimize dose regimens, not on characterizing the population pharmacokinetic parameters (CL, V, ka, half-life) of secukinumab itself. |
 | popPK | Liu_2026 | relevant | 5 | 0 | The paper is a model-based meta-analysis that uses secukinumab PK parameters extracted from FDA/EMA documents to build an exposure-response model, but the specific numeric PK values are not presented in the provided evidence. |
 | popPK | Marzo-Ortega_2017 | irrelevant | 0 | 0 | The paper reports long-term efficacy and safety outcomes for secukinumab in ankylosing spondylitis but does not contain pharmacokinetic disposition parameters. |
 | popPK | McInnes_2017 | irrelevant | 0 | 0 | This is a clinical efficacy and safety study (FUTURE 2) reporting ACR/PASI outcomes and adverse events, with no population pharmacokinetic parameter estimation or quantitative disposition data for secukinumab. |
+| popPK | Monchietto_2026_PAGE | irrelevant | 0 | 0 | This is a methodological framework paper that uses secukinumab only as a generic case study to illustrate simulation techniques; it does not report original quantitative PK parameter values for secukinumab itself. |
 | popPK | Ramanathan_2025 | relevant | 4 | 0 | Secukinumab is one of 13 antibodies used to validate a diffusion dimensionality absorption model, but no specific quantitative PK parameters (e.g., CL, V, ka) are reported in the provided evidence. |
 | popPK | Zhiwei_2025 | relevant | 9 | 0 | The study describes a PBPK model for secukinumab in humans but provides no specific numeric PK parameter values (CL, V, etc.) in the text. |
 | popPK | van_2020 | irrelevant | 0 | 0 | The paper is a Phase 3 clinical efficacy study reporting radiographic progression and clinical responses, containing no pharmacokinetic parameters (CL, V, t1/2) for secukinumab. |

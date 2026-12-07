@@ -55,7 +55,7 @@ Ribociclib is a kinase inhibitor used to treat certain kinds of breast cancer. I
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 03:56 | 0:05 | 4/2/0 | 5/0/0 | 0/0/0 | 4,094/189 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 03:09 | 0:00 | 4/2/0 | 5/0/0 | 0/0/0 | 2,361/85 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
@@ -73,10 +73,12 @@ Ribociclib is a kinase inhibitor used to treat certain kinds of breast cancer. I
 | popPK | Cohen_2025 | irrelevant | 1 | 0 | This is an ECG monitoring study, not a ribociclib pharmacokinetic study; the cited half-life is background information. |
 | popPK | Deb_2023 | irrelevant | 0 | 0 | The study is an in silico simulation of drug-drug interactions and does not report quantitative population PK parameters (CL, V, etc.) for ribociclib. |
 | PGx | Deb_2023 | not_relevant | 0 | 0 | The paper focuses on in silico drug-drug interactions (CYP inhibition/induction) and does not report pharmacogenomic effects (gene variants/genotypes) on the PK or PD of ribociclib. |
+| popPK | DiazDeLeonOrtega_2025_PAGE | irrelevant | 0 | 0 | The paper focuses on semaglutide (Rybelsus) and its drug-drug interactions; ribociclib is only mentioned as a co-administered drug in a DDI simulation, not as the subject of a PK parameter extraction study. |
 | popPK | Ji_2023 | irrelevant | 2 | 0 | The paper describes an exposure-response analysis for dose justification rather than reporting specific quantitative disposition parameters (CL, V, Q, ka) or a new compartmental model, and no numeric values are present in the evidence. |
 | PGx | Ji_2023 | not_relevant | 0 | 0 | The paper analyzes population PK/PD and exposure-response relationships to justify dosing but does not report the effect of specific gene variants, genotypes, or phenotypes on ribociclib pharmacokinetics or pharmacodynamics. |
 | popPK | Lu_2021 | relevant | 9 | 0 | The paper describes a population pharmacokinetic study of ribociclib, but the abstract and provided evidence contain no quantitative parameter estimates (e.g., CL, V values), which are typically found in tables or figures not included here. |
 | PGx | Lu_2021 | not_relevant | 0 | 0 | The study analyzes population PK/PD using clinical covariates (age, weight, organ function) but does not investigate or report the impact of gene variants or genotypes on ribociclib parameters. |
+| popPK | Nasim_2025_PAGE | irrelevant | 1 | 0 | This is a preclinical study comparing AI and PKPD methods for tumor xenograft extrapolation, lacking specific quantitative ribociclib disposition parameters (CL, V, ka) in the provided text. |
 | popPK | Patel_2019 | relevant | 9 | 2 | The study reports a population PK model for ribociclib in mice with specific compartmental parameters (Kp,uu), but most specific quantitative disposition parameters (CL, V) are not explicitly detailed in the provided evidence. |
 | PGx | Patel_2019 | not_relevant | 0 | 0 | The study investigates the CNS penetration of ribociclib in mice (comparing tumor vs. non-tumor) and does not report any genetic or pharmacogenomic analysis. |
 | popPK | Roncato_2022 | irrelevant | 1 | 1 | The human case series reports ribociclib concentrations but no quantitative disposition parameters or PK model. |
@@ -84,6 +86,7 @@ Ribociclib is a kinase inhibitor used to treat certain kinds of breast cancer. I
 | PGx | Samant_2018 | not_relevant | 0 | 0 | The paper evaluates the impact of gastric pH changes and food intake on ribociclib pharmacokinetics, not gene variants or genotypes. |
 | popPK | Sorf_2018 | irrelevant | 1 | 0 | The study is purely in vitro mechanistic (transporter inhibition/substrate characterization) and does not report quantitative population pharmacokinetic parameters (CL, V, Q, ka, t1/2) for ribociclib. |
 | PGx | Sorf_2018 | not_relevant | 0 | 0 | The paper describes general pharmacokinetic interactions (DDIs) and transport mechanisms in vitro, but does not report pharmacogenomic effects (gene variant/genotype) on PK/PD parameters. |
+| popPK | Turković_2026_PAGE | relevant | 9 | 2 | The paper utilizes a population PK model for ribociclib to simulate adherence, but the specific numeric parameter values (CL, V, Q) are not reported in the text, only the source model citation and simulation results. |
 | popPK | Zhang_2022 | irrelevant | 0 | 0 | This is an in vitro transporter study and reports no quantitative ribociclib disposition parameters. |
 
 

@@ -47,7 +47,7 @@ Aprepitant is a neurokinin-1 receptor antagonist used to prevent nausea and vomi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 13:47 | 4:54 | 1/1/0 | 0/0/0 | 0/0/0 | 64,208/15,509 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 1/0 | 1/0 | 0 |
+| 2026-12-07 01:53 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 3,513/78 | einfracz / qwen3.8-27b | 1 | 1/0 | 1/0 | 0 |
 
 ## Coverage
 
@@ -56,27 +56,17 @@ Aprepitant is a neurokinin-1 receptor antagonist used to prevent nausea and vomi
 - **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Chain_2020.pdf` | Chain A et al., Modeling and Simulation Analysis of Apr…, The journal of pediatric ph… (2020) | popPK | 10 | [10.5863/1551-6776-25.6.528](https://doi.org/10.5863/1551-6776-25.6.528) | [32839657](https://pubmed.ncbi.nlm.nih.gov/32839657) | The paper describes a population PK model for aprepitant in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
-| `Nakade_2008.pdf` | Nakade S et al., Population pharmacokinetics of aprepita…, Cancer chemotherapy and pha… (2008) | popPK | 10 | [10.1007/s00280-008-0713-y](https://doi.org/10.1007/s00280-008-0713-y) | [18317761](https://pubmed.ncbi.nlm.nih.gov/18317761) | The paper reports a population pharmacokinetic model for aprepitant with explicit numeric values for CL/F, Vd/F, Ka, and lag time in the abstract. |
-| `Shono_2010.pdf` | Shono Y et al., Forecasting in vivo oral absorption and…, European journal of pharmac… (2010) | popPK | 8 | [10.1016/j.ejpb.2010.05.009](https://doi.org/10.1016/j.ejpb.2010.05.009) | [20576487](https://pubmed.ncbi.nlm.nih.gov/20576487) | The study reports a PBPK model for aprepitant in humans, but specific numeric parameter values (CL, V, ka) are not explicitly listed in the provided text, likely residing in figures or supplementary data. |
-
-<sub>queue written 2026-10-04 13:43 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2026_PAGE | irrelevant | 2 | 0 | The paper is a methodological poster applying a specific modeling approach to literature data, and while it mentions aprepitant, it provides no quantitative PK parameters (CL, V, ka, etc.) in the text. |
 | popPK | Chain_2020 | relevant | 10 | 0 | The paper describes a population PK model for aprepitant in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
 | popPK | Imbs_2016 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of pazopanib and cisplatin, with aprepitant mentioned only as a co-administered antiemetic agent potentially causing interaction, not as the subject of PK parameter estimation. |
 | popPK | Nijstad_2022 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of dexamethasone and the effect of aprepitant on it, rather than reporting quantitative disposition parameters for aprepitant itself. |
 | popPK | Shadle_2012 | irrelevant | 2 | 0 | The study is a bioequivalence assessment reporting AUC ratios and P-values, but does not provide quantitative disposition parameters (CL, V, ka, t1/2) for aprepitant. |
 | popPK | Shono_2010 | relevant | 8 | 2 | The study reports a PBPK model for aprepitant in humans, but specific numeric parameter values (CL, V, ka) are not explicitly listed in the provided text, likely residing in figures or supplementary data. |
+| popPK | Toulitsis_2025_PAGE | irrelevant | 2 | 5 | The study analyzes absorption characteristics (duration and rate) for aprepitant but does not report standard quantitative disposition parameters like clearance (CL), volume of distribution (V), or a full population PK model for aprepitant itself. |
 | popPK | Valentin_2023 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of ifosfamide and its metabolites, using aprepitant only as a co-administered agent to test for drug-drug interactions, without reporting PK parameters for aprepitant itself. |
 | popPK | de_2005 | irrelevant | 1 | 0 | The study focuses on the pharmacokinetics of cyclophosphamide and thiotepa in the presence of aprepitant, not on the disposition parameters of aprepitant itself. |
 
@@ -84,5 +74,5 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baprepitant%5D&body=Drug%3A%20aprepitant%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_aprepitant/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baprepitant%5D&amp;body=Drug%3A%20aprepitant%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aprepitant%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 13:43 UTC</sub>

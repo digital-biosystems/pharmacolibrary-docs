@@ -120,7 +120,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
 | `gpt-oss-120b` | `parameters[cl/f]` | 0.17 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[creatinine clearance]` |  | .015067 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[loop diuretics]` |  | .00001 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vd/f]` | 1.63 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.dose_compound` | tolvaptan | unknown | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | tolvaptan | unknown | mismatch |

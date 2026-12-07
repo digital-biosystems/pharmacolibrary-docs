@@ -23,6 +23,8 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Vegas_2025_HIV_RNA](drugs/drug_lenacapavir/pd_Vegas_2025_HIV_RNA.md) | HIV-RNA biomarker turnover ← lenacapavir | — | Vegas Rodriguez A et al., Integrated Population Pharmacokinetic-p…, The AAPS journal (2025) | [10.1208/s12248-025-01136-4](https://doi.org/10.1208/s12248-025-01136-4) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [VegasRodriguez_2025_PAGE_CD4](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_CD4.md) | CD4+ T cells ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [VegasRodriguez_2025_PAGE_HIV_RNA](drugs/drug_lenacapavir/pd_VegasRodriguez_2025_PAGE_HIV_RNA.md) | viral RNA ← lenacapavir · disease-progression model | — | Alberto Vegas Rodriguez et al., INTEGRATED POPULATION PKPD MODELLING OF…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:47 | 1:12 | 0/0/0 | 1/0/0 | 0/0/0 | 124,839/1,260 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 02:37 | 0:00 | 0/0/0 | 1/2/0 | 0/0/0 | 1,955/73 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
@@ -45,13 +47,25 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Imperial_2025_PAGE.pdf` | Marjorie Imperial et al., Population Pharmacokinetic Analysis of…, PAGE (2025) | popPK | 9 |  |  | The paper reports a population PK model for lenacapavir with qualitative covariate effects, but specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text. |
+
+<sub>queue written 2026-12-07 02:37 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Canales_2025 | irrelevant | 4 | 2 | The paper is a medicinal chemistry discovery review that primarily reports in vitro/in silico parameters (predCL, EC50) and qualitative PK characteristics, rather than providing a quantitative population-PK model with CL/V/Q values for lenacapavir. |
+| popPK | Imperial_2025_PAGE | relevant | 9 | 3 | The paper reports a population PK model for lenacapavir with qualitative covariate effects, but specific numeric parameter values (CL, V, Q, ka) are not listed in the provided text. |
 | popPK | Jogiraju_2025 | relevant | 3 | 5 | The study reports non-compartmental pharmacokinetic parameters (Cmax, AUC, Ctrough, Tmax) for lenacapavir in humans, but does not report specific disposition parameters like clearance (CL), volume of distribution (V), or half-life, nor does it provide a compartmental or population-PK model. |
 | popPK | Margot_2021 | irrelevant | 0 | 0 | The study reports in-vitro virological susceptibility (EC50) data for HIV mutants, not pharmacokinetic parameters (CL, V, ka) for lenacapavir. |
+| popPK | VegasRodriguez_2025_PAGE | relevant | 6 | 0 | The paper describes a population PK model for lenacapavir, but specific quantitative disposition parameters (CL, V, etc.) for lenacapavir are not reported in the text provided. |
 | popPK | Xu_2024 | irrelevant | 0 | 0 | The paper focuses on the design of new benzothiazole HIV capsid modulators, and lenacapavir is only mentioned as a comparator for ligand efficiency, with no PK parameters for lenacapavir reported. |
 | popPK | Zhang_2026 | irrelevant | 0 | 0 | The study focuses on a novel compound (IC-2i) with lenacapavir only mentioned as a control for activity comparison, not as the subject of PK analysis. |
 
@@ -59,5 +73,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Blenacapavir%5D&body=Drug%3A%20lenacapavir%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_lenacapavir/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenacapavir%5D&amp;body=Drug%3A%20lenacapavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenacapavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

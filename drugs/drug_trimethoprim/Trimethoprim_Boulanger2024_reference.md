@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
-> The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+2 more).
+> The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+3 more).
 
 <div class="pk-model-meta" hidden drug="trimethoprim" model-id="Trimethoprim_Boulanger2024_reference" status="needs_review" stale="false" population="broilers" measured-compound="trimethoprim" parameterization="mechanistic" topology="1C"></div>
 
@@ -59,7 +59,7 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.308). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.222). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">bird</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,11 +69,11 @@ Boulanger M, Taillandier JF, Henri J, Devreese M, De Baere S, Ferran AA et al. P
 
 ### Reviewer guidance
 
-**The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+2 more).**
+**The model does not reproduce the paper's terminal half-life (paper 1.49, model 0.582); f use library defaults, not estimates from this paper (+3 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. These values affect the simulated profile but are not supported by this paper; they need to be extracted or explicitly justified as conventions. The base model was simulated, not the covariate effects the record defines. Extracted — trimethoprim: kabs 20.1 1/h, V 7.81 L/kg, CL 6 L/h/kg, CLmp 4.77 L/h/kg, t1/2β 2 h, AUC∞ 187 h × µg/mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has trimethoprim, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of aucinf sdz: this record has 187.00, the second reading none; it also differs on 13 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -145,26 +145,31 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.308 (4/13 fields) | 9 |
+| `gpt-oss-120b` | partly confirmed | 0.222 (4/18 fields) | 14 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>14 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['unknown', 'unknown', 'unknown']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cl_sdz].value` | 6.00 | 0.15 | mismatch |
+| `gpt-oss-120b` | `parameters[aucinf sdz]` | 187.00 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl_sdz]` | 6.00 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[cl_tmp]` | 4.77 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka_sdz].value` | 20.10 | 0.71 | mismatch |
-| `gpt-oss-120b` | `parameters[vd_sdz].value` | 7.81 | 0.51 | mismatch |
-| `gpt-oss-120b` | `parameters[β_cl_tmp_bw]` | 23.10 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[β_vd_sdz_bw]` | 40.70 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | trimethoprim | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | trimethoprim | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[clearance of smx]` |  | 0.15 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[f_tmp]` | 99 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka_sdz]` | 20.10 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t1/2β sdz]` | 2.00 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_mp_bw]` | 23.10 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_cl_sdz_bw]` | 41.40 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_v_sdz_bw]` | 40.70 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[theta_v_smx_bw]` | 46.40 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd_sdz]` | 7.81 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution of tmp]` |  | 3.14 | only_one_extracted |
 
 </details>
 
@@ -203,7 +208,7 @@ Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
 | T3_param_coverage |  | pass | 3 scholar param(s) emitted or defaulted | 3 covered |  | all structural parameters accounted for |
 | T3_topology_template |  | pass | 1C → PK_1C* | PK_1C_enteral |  | engineer template must match the scholar topology |
 | T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| X1_cross_check |  | fail | no second reader contradicts | verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.222 | cross-check agreement 0.222 is below 0.5: verdict partial; agreement 0.222 (4 of 18 compared fields agree, 14 extracted by one reader only); 1 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 | T1_t_half_beta | reference | fail | 1.49 | 0.5817 | 0.3904 | reported 1.49 h→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 2.01 | 0.5817 | 0.2894 | reported 2.01 h→SI vs simulated h |
 | T1_t_half_beta | reference | fail | 2.83 | 0.5817 | 0.2056 | reported 2.83 h→SI vs simulated h |

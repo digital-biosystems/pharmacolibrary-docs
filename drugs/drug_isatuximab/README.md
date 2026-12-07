@@ -39,6 +39,7 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Cerou_2026_PAGE_M_protein](drugs/drug_isatuximab/pd_Cerou_2026_PAGE_M_protein.md) | serum M-protein ← Isatuximab · disease-progression model | — | Marc Cerou et al., Model-based assessment of isatuximab mo…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Koiwai_2021_M_protein](drugs/drug_isatuximab/pd_Koiwai_2021_M_protein.md) | serum M-protein concentrations ← isatuximab · disease-progression model | ▶ model + simulator | Koiwai K et al., PK/PD modeling analysis for dosing regi…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12666](https://doi.org/10.1002/psp4.12666) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Koiwai_2021_M_protein_2](drugs/drug_isatuximab/pd_Koiwai_2021_M_protein_2.md) | serum M-protein concentrations ← isatuximab and lenalidomide · disease-progression model | ▶ model + simulator | Koiwai K et al., PK/PD modeling analysis for dosing regi…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12666](https://doi.org/10.1002/psp4.12666) |
 | <span class="pk-badge pk-badge--blue">Simulated</span> | [Koiwai_2021_M_protein_3](drugs/drug_isatuximab/pd_Koiwai_2021_M_protein_3.md) | serum M-protein concentrations ← isatuximab and pomalidomide · disease-progression model | ▶ model + simulator | Koiwai K et al., PK/PD modeling analysis for dosing regi…, CPT: pharmacometrics & syst… (2021) | [10.1002/psp4.12666](https://doi.org/10.1002/psp4.12666) |
@@ -46,6 +47,7 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rachedi_2022_ORR](drugs/drug_isatuximab/pd_Rachedi_2022_ORR.md) | Overall response rate ← isatuximab · direct log-linear effect | — | Rachedi F et al., Exposure-response analyses for selectio…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12789](https://doi.org/10.1002/psp4.12789) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rachedi_2022_ORR_2](drugs/drug_isatuximab/pd_Rachedi_2022_ORR_2.md) | Overall response rate ← isatuximab · direct log-linear effect | — | Rachedi F et al., Exposure-response analyses for selectio…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12789](https://doi.org/10.1002/psp4.12789) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Rachedi_2022_ORR_3](drugs/drug_isatuximab/pd_Rachedi_2022_ORR_3.md) | Overall response rate ← isatuximab · direct linear effect | — | Rachedi F et al., Exposure-response analyses for selectio…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12789](https://doi.org/10.1002/psp4.12789) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Thai_2026_PAGE_M_protein](drugs/drug_isatuximab/pd_Thai_2026_PAGE_M_protein.md) | serum M-protein ← isatuximab · disease-progression model | — | Hoai-Thu Thai et al., Isatuximab SC versus IV in patients wit…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Rachedi_2022_PFS](drugs/drug_isatuximab/pd_Rachedi_2022_PFS.md) | Progression-free survival ← isatuximab · time-to-event model | — | Rachedi F et al., Exposure-response analyses for selectio…, CPT: pharmacometrics & syst… (2022) | [10.1002/psp4.12789](https://doi.org/10.1002/psp4.12789) |
 
 <details class="legend">
@@ -60,7 +62,7 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 14:28 | 0:36 | 2/2/0 | 8/0/0 | 0/0/0 | 39,072/3,258 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
+| 2026-12-07 00:17 | 0:11 | 2/2/0 | 10/0/0 | 0/0/0 | 9,082/1,933 | einfracz / qwen3.8-27b | 6 | 0/6 | 6/0 | 0 |
 
 ## Coverage
 
@@ -69,11 +71,23 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 - **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Cerou_2026_PAGE.pdf` | Marc Cerou et al., Model-based assessment of isatuximab mo…, PAGE (2026) | popPK | 7 |  |  | The paper describes a two-compartment PK model for isatuximab in humans, but no specific numeric PK parameter values (CL, V, etc.) are provided in the text. |
+
+<sub>queue written 2026-12-07 00:17 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Brillac_2025 | not_relevant | 0 | 0 | The paper reports pharmacokinetic modeling based on covariates such as body weight and age, with no mention or analysis of gene variants, genotypes, or genotypes. |
+| popPK | Cerou_2026_PAGE | relevant | 7 | 0 | The paper describes a two-compartment PK model for isatuximab in humans, but no specific numeric PK parameter values (CL, V, etc.) are provided in the text. |
+| PGx | Cerou_2026_PAGE | not_relevant | 0 | 0 | The paper investigates PK/PD modeling and dosing regimens; while a gene variant (FCGR3A) is mentioned, its effect on PFS is described as potentially confounded, and there is no report of a genotype effect on the drug's PK/PD parameters. |
 | PGx | Fau_2020 | not_relevant | 0 | 0 | The paper investigates disease state (IgG vs non-IgG myeloma) as a covariate for PK, but does not report pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
 | popPK | Koiwai_2021 | relevant | 10 | 3 | The paper reports a human population PK model, but its PK parameter table is not provided in readable form; the numeric fragments cannot be reliably mapped to parameters. |
 | popPK | Korver_2019 | irrelevant | 0 | 0 | The study measures TAK-079 in monkeys; isatuximab is mentioned only as a non-crossreactive comparator. |
@@ -81,6 +95,7 @@ Isatuximab is a monoclonal antibody that targets CD38 for the treatment of multi
 | popPK | Pitoy_2024 | irrelevant | 5 | 2 | The study reports pharmacodynamic (serum M-protein) and PFS parameters, and while it uses a complex PK model for isatuximab to simulate exposure, no numeric PK parameter estimates (CL, V, ka, etc.) for isatuximab are provided in the text or tables. |
 | PGx | Pitoy_2024 | not_relevant | 0 | 0 | The paper models pharmacokinetics and progression-free survival based on clinical and baseline covariates (e.g., age, IgG type, cytogenetics), but does not investigate or report effects of specific gene variants or genotypes on PK/PD parameters. |
 | popPK | Rachedi_2022 | irrelevant | 2 | 1 | This is an exposure-response analysis, not a report of readable isatuximab disposition parameters; further model details are referenced in supplementary material. |
+| popPK | Thai_2026_PAGE | irrelevant | 0 | 0 | The paper focuses on tumor growth inhibition and M-protein pharmacodynamics, not the quantitative pharmacokinetic disposition parameters (CL, V, Q) of isatuximab itself. |
 
 
 </details>

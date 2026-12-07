@@ -46,7 +46,7 @@ Tsiros P, Bois FY, Dokoumetzidis A, Tsiliki G, Sarimveis H. Population pharmacok
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.444). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.333). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Tsiros P, Bois FY, Dokoumetzidis A, Tsiliki G, Sarimveis H. Population pharmacok
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Greenblatt_1989) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — diazepam: Q2 0.0013, CLint 0.41, Kp 0.131, CL 0.5 ml/min/kg, V 0.13 L/kg.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of c[1,2]: this record has 0.131, the second reading none; it also differs on 4 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of c[1,2]: this record has 0.131, the second reading none; it also differs on 7 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -132,17 +132,20 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.444 (4/9 fields) | 5 |
+| `gpt-oss-120b` | partly confirmed | 0.333 (4/12 fields) | 8 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[c[1,2]]` | 0.131 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mu[1]]` |  | 4.563 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[c[1,3]]` |  | 0.144 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 0.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mu[2]]` | 0.0013 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[mu[3]]` |  | 1.361 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[s[1]]` | 0.223 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[s[3]]` | 0.410 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v.]` | 0.13 |  | only_one_extracted |
 
 </details>
 

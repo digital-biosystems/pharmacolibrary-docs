@@ -37,6 +37,7 @@ Ivabradine is a pacemaker current inhibitor used to treat stable heart-related c
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Lang_2021_HR](drugs/drug_ivabradine/pd_Lang_2021_HR.md) | heart rate ← ivabradine and metabolite · direct Emax (saturable) effect | — | Lang J et al., Impact of Hepatic CYP3A4 Ontogeny Funct…, Clinical pharmacology and t… (2021) | [10.1002/cpt.2134](https://doi.org/10.1002/cpt.2134) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Skerlep_2025_PAGE_HR](drugs/drug_ivabradine/pd_Skerlep_2025_PAGE_HR.md) | heart rate biomarker turnover ← ivabradine and its active metabolite (S18982) | — | Myra Skerlep et al., Model-Based Approach for a New Prolonge…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -50,28 +51,22 @@ Ivabradine is a pacemaker current inhibitor used to treat stable heart-related c
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 11:29 | 9:30 | 0/5/0 | 0/1/0 | 0/0/0 | 199,810/19,097 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 4/2 | 5/1 | 0 |
+| 2026-12-07 02:35 | 0:05 | 0/5/0 | 0/2/0 | 0/0/0 | 12,401/720 | einfracz / qwen3.8-27b | 6 | 4/2 | 5/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 45 matched, 43 returned
-- **screened:** 7  ·  **relevant:** 4
+- **screened:** 8  ·  **relevant:** 5
 - **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Choi_2016.pdf` | Choi HY et al., Population plasma and urine pharmacokin…, Journal of clinical pharmac… (2016) | popPK | 10 | [10.1002/jcph.614](https://doi.org/10.1002/jcph.614) | [26265098](https://pubmed.ncbi.nlm.nih.gov/26265098) | The paper describes a population PK model for ivabradine, but the specific numeric parameter values are not present in the provided evidence. |
-| `Duffull_2000.pdf` | Duffull SB et al., A pharmacokinetic simulation model for…, European journal of pharmac… (2000) | popPK | 10 | [10.1016/s0928-0987(00)00086-5](https://doi.org/10.1016/s0928-0987(00)00086-5) | [10838018](https://pubmed.ncbi.nlm.nih.gov/10838018) | The paper describes a population PK model for ivabradine in humans, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Riesen_2011.pdf` | Riesen SC et al., Pharmacokinetics of oral ivabradine in…, Journal of veterinary pharm… (2011) | popPK | 10 | [10.1111/j.1365-2885.2010.01253.x](https://doi.org/10.1111/j.1365-2885.2010.01253.x) | [21118419](https://pubmed.ncbi.nlm.nih.gov/21118419) | The study reports compartmental PK models for ivabradine in cats, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Peigné_2016_2.pdf` | Peigné S et al., Model-based approaches for ivabradine d…, Journal of pharmacokinetics… (2016) | popPK | 8 | [10.1007/s10928-015-9451-z](https://doi.org/10.1007/s10928-015-9451-z) | [26563503](https://pubmed.ncbi.nlm.nih.gov/26563503) | The paper describes a population PK and PBPK modeling study for ivabradine in pediatric patients, but the specific numeric parameter values are not present in the provided evidence. |
-| `Vlase_2011.pdf` | Vlase L et al., Pharmacokinetic interaction between iva…, Journal of clinical pharmac… (2011) | popPK | 8 | [10.1111/j.1365-2710.2010.01170.x](https://doi.org/10.1111/j.1365-2710.2010.01170.x) | [21366652](https://pubmed.ncbi.nlm.nih.gov/21366652) | The study reports non-compartmental PK parameters (Cmax, Tmax, AUC) for ivabradine in humans, but specific clearance (CL) and volume (V) values are not explicitly listed in the provided text. |
-| `Vlase_2012.pdf` | Vlase L et al., Pharmacokinetic interaction between iva…, Clinical drug investigation (2012) | popPK | 8 | [10.1007/BF03261904](https://doi.org/10.1007/BF03261904) | [22765768](https://pubmed.ncbi.nlm.nih.gov/22765768) | The study reports quantitative non-compartmental pharmacokinetic parameters (Cmax, Tmax, AUC) for ivabradine in humans, though it lacks compartmental model parameters like clearance or volume of distribution. |
-| `Xu_2019.pdf` | Xu X et al., Pharmacokinetic profile of ivabradine h…, Biomedical chromatography :… (2019) | popPK | 8 | [10.1002/bmc.4662](https://doi.org/10.1002/bmc.4662) | [31328807](https://pubmed.ncbi.nlm.nih.gov/31328807) | The study reports quantitative PK parameters (Cmax, AUC, Tmax) for ivabradine in humans, but lacks specific clearance (CL) or volume (V) values in the provided text. |
+| `Dang_2025_PAGE.pdf` | Huong Tra Dang et al., Physiological-based pharmacokinetics/ph…, PAGE (2025) | popPK | 9 |  |  | The paper reports a PBPK model for ivabradine with specific numeric parameters (fu, logP, permeability, CYP3A4 clearance) for both ivabradine and its metabolite S18982. |
 | `Peigné_2016.pdf` | Peigné S et al., Model-based approaches for ivabradine d…, Journal of pharmacokinetics… (2016) | pd | 5 | [10.1007/s10928-015-9452-y](https://doi.org/10.1007/s10928-015-9452-y) | [26578442](https://www.ncbi.nlm.nih.gov/pubmed/26578442) | metadata signals extractable PD data (PK/PD) |
 | `Ragueneau_1998.pdf` | Ragueneau I et al., Pharmacokinetic-pharmacodynamic modelin…, Clinical pharmacology and t… (1998) | pd | 5 | [10.1016/S0009-9236(98)90153-9](https://doi.org/10.1016/S0009-9236(98)90153-9) | [9728900](https://www.ncbi.nlm.nih.gov/pubmed/9728900) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Cao_2018.pdf` | Cao Y et al., Inhibition of hyperpolarization-activat…, British journal of pharmaco… (2018) | pd | 4 | [10.1111/bph.14469](https://doi.org/10.1111/bph.14469) | [30098004](https://www.ncbi.nlm.nih.gov/pubmed/30098004) | metadata signals extractable PD data (EC50) |
@@ -81,7 +76,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Sun_2015.pdf` | Sun W et al., The effect of clopidogrel on pharmacoki…, Drug development and indust… (2015) | pgx | 7 | [10.3109/03639045.2014.959970](https://doi.org/10.3109/03639045.2014.959970) | [25250618](https://www.ncbi.nlm.nih.gov/pubmed/25250618) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Yu_2018.pdf` | Yu J et al., Risk of Clinically Relevant Pharmacokin…, Drug metabolism and disposi… (2018) | pgx | 7 | [10.1124/dmd.117.078691](https://doi.org/10.1124/dmd.117.078691) | [29572333](https://www.ncbi.nlm.nih.gov/pubmed/29572333) | metadata signals extractable PGX data (CYP3A, PK/PD-context) |
 
-<sub>queue written 2026-10-06 11:20 UTC</sub>
+<sub>queue written 2026-12-07 02:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -113,6 +108,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Ragueneau_1998 | irrelevant | 0 | 0 | no_text gate: only 137 chars of text extracted (&lt; 400) |
 | popPK | Riesen_2011 | relevant | 10 | 2 | The study reports compartmental PK models for ivabradine in cats, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
 | PGx | Rouleau_2011 | not_relevant | 0 | 0 | The paper is a general review of heart failure therapies and mentions ivabradine only in the context of clinical management, without reporting any specific pharmacogenomic effects on its PK or PD parameters. |
+| popPK | Skerlep_2025_PAGE | relevant | 9 | 1 | The study is a population pharmacokinetic analysis of ivabradine, but the specific numeric parameter values are not provided in the evidence text. |
 | PGx | Sun_2015 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (clopidogrel) in rats, not a pharmacogenomic effect (gene variant/genotype) on ivabradine PK/PD. |
 | popPK | Wallman_2021 | irrelevant | 0 | 0 | The study reports pharmacodynamic parameters (potency, efficacy, turnover rates) for cardiovascular safety assessment, not pharmacokinetic disposition parameters (CL, V, ka) for ivabradine. |
 | PGx | Yu_2017 | not_relevant | 0 | 0 | The paper is a systematic review of drug-drug interactions (DDIs) and does not report specific pharmacogenomic effects (gene variants) on ivabradine's PK/PD parameters. |

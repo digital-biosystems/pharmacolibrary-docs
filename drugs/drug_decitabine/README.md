@@ -14,9 +14,19 @@ Decitabine is a pyrimidine analogue antineoplastic agent used to treat acute mye
 
 <small>Summary written by `qwen3.8-27b` from [Wikidata Q1181878](https://www.wikidata.org/wiki/Q1181878), [Wikipedia](https://en.wikipedia.org/wiki/Decitabine?oldid=1356899033) (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small>
 
+## Molecular properties
+
+> Molar masses support mass–molar conversion and metabolite stoichiometry. Sources: DrugBank (parent), reported values or identity-matched PubChem entries (metabolites).
+
+| molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
+|---|---|---|---|---|---|---|
+| decitabine | parent | 228.205 | C8H12N4O4 | DrugBank | [451668](https://pubchem.ncbi.nlm.nih.gov/compound/451668) | Faraj_2026_PAGE |
+
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Faraj_2026_PAGE_reference](drugs/drug_decitabine/Decitabine_Faraj2026_reference.md) | — | 1-compartment (no model) | 2 | Alan Faraj et al., Population pharmacokinetics of an oral…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -36,13 +46,13 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:43 | 1:18 | 0/0/0 | 1/0/0 | 0/0/0 | 150,032/5,843 | einfracz / qwen3.8-27b | 31 | 18/26 | 28/3 | 0 |
+| 2026-12-06 23:50 | 0:47 | 0/1/0 | 1/0/0 | 0/0/0 | 36,602/8,089 | einfracz / qwen3.8-27b | 31 | 18/26 | 28/3 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 297 matched, 128 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** True
 
 ## Full-text requests
@@ -51,7 +61,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Zhou_2019.pdf` | Zhou W et al., Population Pharmacokinetic Analysis of…, Journal of clinical pharmac… (2019) | popPK | 9 | [10.1002/jcph.1357](https://doi.org/10.1002/jcph.1357) | [30536675](https://pubmed.ncbi.nlm.nih.gov/30536675) | The paper is a direct population pharmacokinetic study of decitabine in humans, but the specific numeric parameter values (CL, V, etc.) are described qualitatively in the abstract without providing the actual numbers, which are likely in the full text tables or figures not included in the evidence. |
+| `Faraj_2026_PAGE.pdf` | Alan Faraj et al., Population pharmacokinetics of an oral…, PAGE (2026) | popPK | 10 |  |  | The paper is a population PK study for decitabine in humans, reporting IIV values (CV% 28, 40, 55) and simulated exposure metrics (Cmax, AUC), though specific point estimates for clearance and volume are not explicitly listed in the text. |
 | `Agarwal_2019.pdf` | Agarwal S et al., Optimizing venetoclax dose in combinati…, Hematological oncology (2019) | pd | 5 | [10.1002/hon.2646](https://doi.org/10.1002/hon.2646) | [31251400](https://www.ncbi.nlm.nih.gov/pubmed/31251400) | metadata signals extractable PD data (exposure-response) |
 | `Anders_2016.pdf` | Anders NM et al., Simultaneous quantitative determination…, Journal of chromatography.… (2016) | pd | 5 | [10.1016/j.jchromb.2016.03.029](https://doi.org/10.1016/j.jchromb.2016.03.029) | [27082761](https://www.ncbi.nlm.nih.gov/pubmed/27082761) | metadata signals extractable PD data (exposure-response) |
 | `Minocha_2016.pdf` | Minocha M et al., Blockade of the High-Affinity Interleuk…, Clinical pharmacokinetics (2016) | pd | 5 | [10.1007/s40262-015-0305-z](https://doi.org/10.1007/s40262-015-0305-z) | [26242380](https://www.ncbi.nlm.nih.gov/pubmed/26242380) | metadata signals extractable PD data (sigmoid) |
@@ -61,7 +71,7 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Shirai_2024.pdf` | Shirai K et al., Air-liquid interface culture and modifi…, Drug metabolism and pharmac… (2024) | pgx | 7 | [10.1016/j.dmpk.2023.100994](https://doi.org/10.1016/j.dmpk.2023.100994) | [38452616](https://www.ncbi.nlm.nih.gov/pubmed/38452616) | metadata signals extractable PGX data (CYP2C9, PK/PD-context) |
 | `Tran_2016.pdf` | Tran JQ et al., Therapeutic protein-drug interaction as…, British journal of clinical… (2016) | pgx | 7 | [10.1111/bcp.12936](https://doi.org/10.1111/bcp.12936) | [26991517](https://www.ncbi.nlm.nih.gov/pubmed/26991517) | metadata signals extractable PGX data (CYP1A2, PK/PD-context) |
 
-<sub>queue written 2026-10-07 16:42 UTC</sub>
+<sub>queue written 2026-12-06 23:49 UTC</sub>
 
 ## Screened and excluded
 
@@ -225,5 +235,5 @@ _9 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdecitabine%5D&body=Drug%3A%20decitabine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_decitabine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdecitabine%5D&amp;body=Drug%3A%20decitabine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_decitabine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-06 23:49 UTC</sub>

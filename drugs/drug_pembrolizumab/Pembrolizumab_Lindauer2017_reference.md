@@ -43,7 +43,7 @@ Lindauer A, Valiathan CR, Mehta K, Sriram V, de Greef R, Elassaiss-Schaap J et a
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.722). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.591). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -57,7 +57,7 @@ Lindauer A, Valiathan CR, Mehta K, Sriram V, de Greef R, Elassaiss-Schaap J et a
 
 Extracted — pembrolizumab: CL 0.334 mL/day, V1 1.26 mL, V2 0.819 mL, Q 4.82 mL/day.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q320: this record has none, the second reading 94.7; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q25: this record has none, the second reading 0.0366; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -88,17 +88,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.722 (13/18 fields) | 5 |
+| `gpt-oss-120b` | not confirmed | 0.591 (13/22 fields) | 9 |
 
-<details><summary>5 field discrepancies</summary>
+<details><summary>9 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `values[Q25]` |  | 0.0366 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q320]` |  | 94.7 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q330]` | 0.106 | 6.55 | mismatch |
 | `gpt-oss-120b` | `values[Q358]` | 340 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q47]` |  | 0.0194 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q61]` |  | 170 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q72]` |  | 4.3 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q75]` |  | 49.8 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q900]` |  | 1000 | only_one_extracted |
 
 </details>
 

@@ -40,7 +40,7 @@ Noorani B, Chowdhury EA, Alqahtani F, Sajib MS, Ahn Y, Nozohouri E et al. A Semi
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -54,7 +54,7 @@ Noorani B, Chowdhury EA, Alqahtani F, Sajib MS, Ahn Y, Nozohouri E et al. A Semi
 
 Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — mannitol: CL 0.693 μl.min-1.g-1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of dose: this record has none, the second reading 10; it also differs on 1 more field. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mannitol, the second reading mannitol, sucrose; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -89,19 +89,21 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.714 (5/7 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[dose]` |  | 10 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kin of mannitol]` |  | 0.146 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[brain efflux clearance]` | 0.693 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[brain efflux clearance]` |  | 0.693 | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | mannitol | mannitol, sucrose | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | mannitol | mannitol, sucrose | mismatch |
 
 </details>
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations.
+> model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations (+1 more).
 
 <div class="pk-model-meta" hidden drug="fluorouracil" model-id="Fluorouracil_Coustre1991_wm_jrl" status="model_quarantined" stale="false" population="cancer patients" measured-compound="fluorouracil" parameterization="mechanistic" topology="general_linear"></div>
 
@@ -50,7 +50,7 @@ Coustère C, Mentré F, Sommadossi JP, Diasio RB, Steimer JL. A mathematical mod
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.32). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.36). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,11 +60,11 @@ Coustère C, Mentré F, Sommadossi JP, Diasio RB, Steimer JL. A mathematical mod
 
 ### Reviewer guidance
 
-**model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations.**
+**model_quarantined: core parameter(s) left to base-class default: CLelim[central]; t6_deviations (+1 more).**
 
 Extracted — fluorouracil: V1 6.3 L, V2 228 L, Q 0.042 L/min, kel 0.181 1/min, k21 0.116 1/min, kabs 0.13 1/h; FUH2: V1 34 L, V2 6.85 L; FUPA: k41 0.058 1/min; FBAL: kel 0.041 1/min.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluorouracil, the second reading 5-fluorouracil; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluorouracil, the second reading 5-fluorouracil; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -140,26 +140,25 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.32 (8/25 fields) | 17 |
+| `gpt-oss-120b` | not confirmed | 0.36 (9/25 fields) | 16 |
 
-<details><summary>17 field discrepancies</summary>
+<details><summary>16 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['fluorouracil', 'fuh2', 'metabolism'], ['fuh2', 'fupa', 'metabolism'], ['fupa', 'fbal', 'metabolism'], ['fbal', 'cfbal', 'metabolism']] | [['5-fluorouracil', 'fuh2', 'metabolism'], ['5-fluorouracil', 'fupa', 'metabolism'], ['5-fluorouracil', 'fbal', 'metabolism'], ['fbal', 'cfbal', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[5-fu anabolic]` |  | 59 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[5-fu urinary]` |  | 11 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fbal biliary]` |  | 7.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fuh2 catabolic]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fuh2 urinary]` |  | 2.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fupa catabolic]` |  | 95 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fupa urinary]` |  | 20 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[5-fu anabolic]` |  | 38.9 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fbal biliary]` |  | 1.8 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fuh2 catabolic]` |  | 99.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fupa catabolic]` |  | 86.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k2 1]` | 0.116 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k2 1]` |  | 0.116 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k2-s]` |  | 0.114 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k4-5]` | 0.058 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k4-5].parameter_id` | Q348 | Q30 | mismatch |
+| `gpt-oss-120b` | `parameters[k5-9].parameter_id` | Q47 | Q370 | mismatch |
 | `gpt-oss-120b` | `parameters[kl 6]` |  | 0.016 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kl-2].parameter_id` | Q47 | Q68 | mismatch |
+| `gpt-oss-120b` | `parameters[kl-2].parameter_id` | Q47 | Q30 | mismatch |
 | `gpt-oss-120b` | `parameters[kl-o].parameter_id` | Q30 | Q47 | mismatch |
 | `gpt-oss-120b` | `screen.dose_compound` | fluorouracil | 5-fluorouracil | mismatch |
 | `gpt-oss-120b` | `screen.primary_analyte` | fluorouracil | 5-fluorouracil | mismatch |
@@ -197,19 +196,19 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | scenario | status | expected | obtained | note |
-|---|---|---|---|---|---|
-| T0_analyte_identity |  | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates |  | skipped |  |  | no covariate effects in record |
-| T3_param_coverage |  | pass | 9 scholar param(s) emitted or defaulted | 9 covered | all structural parameters accounted for |
-| T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model | rate constant must not be used raw as a clearance |
-| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear | engineer template must match the scholar topology |
-| T6_deviations |  | fail |  | defaulted_parameters: not acceptable | LLM adjudication → deterministic rule |
-| X1_cross_check |  | skipped |  |  | no second reading of this record |
-| T1_t_half_terminal | reference | skipped | 6.9 |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 225 |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 7.6 |  | no simulated metric for this quantity (single reference sim) |
-| T1_t_half_terminal | reference | skipped | 9.6 |  | no simulated metric for this quantity (single reference sim) |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates |  | skipped |  |  |  | no covariate effects in record |
+| T3_param_coverage |  | pass | 9 scholar param(s) emitted or defaulted | 9 covered |  | all structural parameters accounted for |
+| T3_rate_constant_conversion |  | pass | Kfm (rate_constant) → CL = k·V | no explicit k·V edge found in model |  | rate constant must not be used raw as a clearance |
+| T3_topology_template |  | pass | general_linear → PK_General_Linear* | PK_General_Linear |  | engineer template must match the scholar topology |
+| T6_deviations |  | fail |  | defaulted_parameters: not acceptable |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | fail | no second reader contradicts | verdict disputed; agreement 0.36 (9 of 25 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.36 | cross-check contradicted by a second reader: verdict disputed; agreement 0.36 (9 of 25 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| T1_t_half_terminal | reference | skipped | 6.9 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | skipped | 225 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | skipped | 7.6 |  |  | no simulated metric for this quantity (single reference sim) |
+| T1_t_half_terminal | reference | skipped | 9.6 |  |  | no simulated metric for this quantity (single reference sim) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

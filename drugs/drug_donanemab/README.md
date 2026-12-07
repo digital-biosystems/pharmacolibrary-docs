@@ -28,6 +28,7 @@ Donanemab is an anti-dementia drug used to treat Alzheimer disease. It is author
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gueorguieva_2025_CDR_SB](drugs/drug_donanemab/pd_Gueorguieva_2025_CDR_SB.md) | Clinical Dementia Rating Scale-Sum of Boxes ← donanemab · disease-progression model | — | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gueorguieva_2025_amyloid_plaque](drugs/drug_donanemab/pd_Gueorguieva_2025_amyloid_plaque.md) | amyloid plaque level ← donanemab · indirect response — drug stimulates the loss of amyloid plaque level | — | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gueorguieva_2025_iADRS](drugs/drug_donanemab/pd_Gueorguieva_2025_iADRS.md) | integrated Alzheimer's Disease Rating Scale ← donanemab · disease-progression model | — | Gueorguieva I et al., Donanemab exposure-response in early sy…, Alzheimer's & dementia : th… (2025) | [10.1002/alz.70491](https://doi.org/10.1002/alz.70491) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [VanMaanen_2025_PAGE_SUVR](drugs/drug_donanemab/pd_VanMaanen_2025_PAGE_SUVR.md) | amyloid plaque ← donanemab · indirect response — drug inhibits the loss of amyloid plaque | — | Eline Van Maanen et al., Joint Exposure-Response Analysis of PET…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [van_2025_amyloid_plaque](drugs/drug_donanemab/pd_van_2025_amyloid_plaque.md) | amyloid plaque burden ← donanemab · indirect response — drug stimulates the loss of amyloid plaque burden | — | van Maanen E et al., Modeling amyloid plaque turnover dynami…, Alzheimer's & dementia (New… (2025) | [10.1002/trc2.70169](https://doi.org/10.1002/trc2.70169) |
 
 <details class="legend">
@@ -42,7 +43,7 @@ Donanemab is an anti-dementia drug used to treat Alzheimer disease. It is author
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:23 | 3:35 | 0/1/0 | 6/0/0 | 0/0/0 | 66,298/17,745 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 02:15 | 0:10 | 0/1/0 | 7/0/0 | 0/0/0 | 7,272/1,689 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 

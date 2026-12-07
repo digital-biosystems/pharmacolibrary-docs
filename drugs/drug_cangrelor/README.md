@@ -34,6 +34,7 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_activity](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_activity.md) | Mpro activity biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Laddomada_2025_PAGE_PAI](drugs/drug_cangrelor/pd_Laddomada_2025_PAGE_PAI.md) | platelet aggregation inhibition ← cangrelor · indirect response — drug inhibits the production of platelet aggregation inhibition | — | Pietro Laddomada et al., In vitro-in vivo differences in the rel…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_LTA](drugs/drug_cangrelor/pd_Vargas_2021_LTA.md) | maximal platelet aggregation ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Vargas_2021_MF](drugs/drug_cangrelor/pd_Vargas_2021_MF.md) | thrombus growth ← cangrelor · direct Emax (saturable) effect | — | Vargas D et al., Cangrelor PK/PD analysis in post-operat…, Journal of thrombosis and h… (2021) | [10.1111/jth.15141](https://doi.org/10.1111/jth.15141) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span> | [Gupta_2020_Mpro_binding](drugs/drug_cangrelor/pd_Gupta_2020_Mpro_binding.md) | Mpro binding biomarker turnover ← cangrelor | — | Gupta A et al., Structure-Based Virtual Screening and B…, ACS omega (2020) | [10.1021/acsomega.0c04808](https://doi.org/10.1021/acsomega.0c04808) |
@@ -63,7 +64,7 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 12:06 | 0:52 | 0/2/0 | 4/0/0 | 0/0/1 | 20,549/1,721 | einfracz / qwen3.8-27b | 16 | 13/10 | 5/11 | 0 |
+| 2026-12-07 02:05 | 0:11 | 0/2/0 | 5/0/0 | 0/0/1 | 9,874/1,776 | einfracz / qwen3.8-27b | 16 | 13/10 | 5/11 | 0 |
 
 ## Coverage
 
@@ -71,6 +72,16 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 - **screened:** 11  ·  **relevant:** 1
 - **records:** 2  ·  extracted 0  ·  needs review 0  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** True
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Laddomada_2025_PAGE.pdf` | Pietro Laddomada et al., In vitro-in vivo differences in the rel…, PAGE (2025) | popPK | 8 |  |  | The paper describes a one-compartment PK model for cangrelor in humans and reports some predicted exposure metrics (AUC, Cmax), but does not provide the specific numeric values for clearance, volume of distribution, or half-life in the text. |
+
+<sub>queue written 2026-12-07 02:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -110,6 +121,7 @@ Cangrelor is a platelet aggregation inhibitor and P2Y receptor antagonist used f
 | popPK | Holden_2021 | irrelevant | 1 | 0 | The study focuses on platelet function testing and dose-response for antiplatelet effect, not on quantitative pharmacokinetic parameters like clearance or volume of distribution. |
 | popPK | Kubica_2024 | irrelevant | 2 | 1 | The paper is a clinical review that discusses cangrelor's pharmacokinetics qualitatively (e.g., half-life, volume of distribution) but does not report quantitative disposition parameters like clearance (CL) or specific volume values, nor does it present a population-PK model. |
 | PD | Kubica_2024 | not_relevant | 2 | 1 | The paper is a narrative review summarizing clinical trial outcomes and general pharmacological properties (e.g., &gt;90% inhibition, half-life) without presenting specific numeric PD parameters (Emax, EC50) or an exposure-response model. |
+| popPK | Laddomada_2025_PAGE | relevant | 8 | 3 | The paper describes a one-compartment PK model for cangrelor in humans and reports some predicted exposure metrics (AUC, Cmax), but does not provide the specific numeric values for clearance, volume of distribution, or half-life in the text. |
 | PGx | Laine_2016 | not_relevant | 0 | 0 | The paper is a general review of antiplatelet therapy and does not report specific pharmacogenomic effects on the PK or PD parameters of cangrelor. |
 | popPK | Langer_2021 | irrelevant | 0 | 0 | The paper is a mechanistic study on VPAC receptor modulation where cangrelor is used only as an inactive comparator to ticagrelor, with no pharmacokinetic parameters reported. |
 | popPK | Linfante_2021 | irrelevant | 0 | 0 | The paper is a clinical feasibility and safety study of cangrelor use in neuroendovascular procedures and does not report any quantitative pharmacokinetic parameters. |

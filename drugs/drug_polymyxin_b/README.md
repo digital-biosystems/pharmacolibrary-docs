@@ -35,6 +35,7 @@ Polymyxin B is an antibiotic prescribed for severe infections, including meningi
 | <span class="pk-rf" hidden data-species="human + animal" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">human + animal</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Lakota_2018_reference](drugs/drug_polymyxin_b/PolymyxinB_Lakota2018_reference.md) | — | 1-compartment (no model) | 1 | Lakota EA et al., Personalizing Polymyxin B Dosing Using…, Antimicrobial agents and ch… (2018) | [10.1128/AAC.00483-18](https://doi.org/10.1128/AAC.00483-18) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Li_2023_reference](drugs/drug_polymyxin_b/PolymyxinB_Li2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Li X et al., Population pharmacokinetics of polymyxi…, British journal of clinical… (2023) | [10.1111/bcp.15855](https://doi.org/10.1111/bcp.15855) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Manchandani_2018_reference](drugs/drug_polymyxin_b/PolymyxinB_Manchandani2018_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Manchandani P et al., Population Pharmacokinetics of Polymyxi…, Clinical pharmacology and t… (2018) | [10.1002/cpt.981](https://doi.org/10.1002/cpt.981) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Cao_2026_PAGE_reference](drugs/drug_polymyxin_b/PolymyxinB_Cao2026_reference.md) | — | 1-compartment (no model) | 2 | Yixuan Cao et al., Physiologically-based pharmacokinetic m…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -57,31 +58,26 @@ Polymyxin B is an antibiotic prescribed for severe infections, including meningi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 19:55 | 3:14 | 5/0/0 | 4/0/0 | 0/0/0 | 331,496/18,940 | einfracz / qwen3.8-27b | 18 | 3/15 | 17/1 | 0 |
+| 2026-12-07 00:43 | 0:01 | 5/1/0 | 4/0/0 | 0/0/0 | 3,345/29 | einfracz / qwen3.8-27b | 18 | 3/15 | 17/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 151 matched, 41 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 6  ·  extracted 0  ·  needs review 5  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hanafin_2023.pdf` | Hanafin PO et al., A population pharmacokinetic model of p…, Clinical microbiology and i… (2023) | popPK | 10 | [10.1016/j.cmi.2023.05.018](https://doi.org/10.1016/j.cmi.2023.05.018) | [37217076](https://pubmed.ncbi.nlm.nih.gov/37217076) | The paper describes a population pharmacokinetic model for polymyxin B in humans, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided abstract text. |
-| `Li_2023.pdf` | Li X et al., Population pharmacokinetics of polymyxi…, British journal of clinical… (2023) | popPK | 10 | [10.1111/bcp.15855](https://doi.org/10.1111/bcp.15855) | [37461291](https://pubmed.ncbi.nlm.nih.gov/37461291) | The paper explicitly reports a population pharmacokinetic model for polymyxin B in humans with specific numeric values for clearance (2.43 L/h) and volume of distribution (23.11 L) provided in the text. |
-| `Manchandani_2018.pdf` | Manchandani P et al., Population Pharmacokinetics of Polymyxi…, Clinical pharmacology and t… (2018) | popPK | 10 | [10.1002/cpt.981](https://doi.org/10.1002/cpt.981) | [29238962](https://pubmed.ncbi.nlm.nih.gov/29238962) | The study is a population pharmacokinetic analysis of polymyxin B in humans with explicit numeric values for clearance and volume of distribution provided in the abstract. |
-| `Matcha_2026.pdf` | Matcha S et al., Population pharmacokinetics of polymyxi…, Clinical microbiology and i… (2026) | popPK | 10 | [10.1016/j.cmi.2026.05.036](https://doi.org/10.1016/j.cmi.2026.05.036) | [42229684](https://pubmed.ncbi.nlm.nih.gov/42229684) | The paper reports a population PK model for polymyxin B with specific covariate effects (e.g., CrCL, sex, age) and dosing strategies, but the central numeric parameter estimates (CL, V, Q) are not explicitly listed in the provided abstract text. |
-| `Wang_2022.pdf` | Wang P et al., Population pharmacokinetics of polymyxi…, International journal of an… (2022) | popPK | 10 | [10.1016/j.ijantimicag.2022.106599](https://doi.org/10.1016/j.ijantimicag.2022.106599) | [35526750](https://pubmed.ncbi.nlm.nih.gov/35526750) | The paper reports a population PK model for polymyxin B, but specific numeric parameter values (like CL, V) are not explicitly listed in the abstract, only AUC and dose recommendations. |
-| `Bian_2021.pdf` | Bian X et al., Pharmacokinetic/Pharmacodynamic Based B…, Frontiers in pharmacology (2021) | popPK | 8 | [10.3389/fphar.2021.785893](https://doi.org/10.3389/fphar.2021.785893) | [35058776](https://pubmed.ncbi.nlm.nih.gov/35058776) | The study employs population pharmacokinetic parameters for polymyxin B to determine PK/PD breakpoints, but the specific numeric PK values (CL, V, etc.) are not listed in the provided abstract or evidence, only dosing regimens and MIC breakpoints. |
+| `Cao_2026_PAGE.pdf` | Yixuan Cao et al., Physiologically-based pharmacokinetic m…, PAGE (2026) | popPK | 9 |  |  | The paper develops a PBPK model for polymyxin B in humans and reports quantitative disposition metrics (AUC, Cmax, clearance ratios, PTA) in the text, though it lacks explicit compartmental parameters (CL, V, Q) typically required for population-PK extraction. |
 | `Rao_2021.pdf` | Rao GG et al., Antibiotic pharmacokinetic/pharmacodyna…, International journal of an… (2021) | pd | 5 | [10.1016/j.ijantimicag.2021.106368](https://doi.org/10.1016/j.ijantimicag.2021.106368) | [34058336](https://www.ncbi.nlm.nih.gov/pubmed/34058336) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Wang_2020.pdf` | Wang C et al., Pharmacokinetic/Pharmacodynamic Modelin…, Microbial drug resistance (… (2020) | pd | 5 | [10.1089/mdr.2019.0152](https://doi.org/10.1089/mdr.2019.0152) | [31794682](https://www.ncbi.nlm.nih.gov/pubmed/31794682) | metadata signals extractable PD data (PharmacodynamicModel) |
 
-<sub>queue written 2026-10-07 19:53 UTC</sub>
+<sub>queue written 2026-12-07 00:42 UTC</sub>
 
 ## Screened and excluded
 
@@ -130,4 +126,4 @@ _8 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpolymyxin_b%5D&amp;body=Drug%3A%20polymyxin_b%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_polymyxin_b%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 19:53 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:42 UTC</sub>

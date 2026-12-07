@@ -64,7 +64,7 @@ Galcanezumab is a monoclonal antibody used to prevent migraine and treat cluster
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 06:26 | 1:04 | 2/1/0 | 1/0/0 | 1/0/5 | 56,247/1,680 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 00:06 | 0:00 | 2/1/0 | 1/0/0 | 1/0/5 | 3,012/33 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 

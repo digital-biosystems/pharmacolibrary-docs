@@ -42,7 +42,7 @@ Geola FL, Hershman JM, Reed AW, Premachandra BN. Circulating thyroid hormone aut
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Geola FL, Hershman JM, Reed AW, Premachandra BN. Circulating thyroid hormone aut
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Inada_1975) cannot stand in for this paper's evidence. Without a unit the value cannot be converted, so the model cannot use it. Extracted — levothyroxine: kuptake 11.9, V 46.6 liters/60 kg body wt.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has levothyroxine, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has thyroxine autoantibodies, the second reading levothyroxine; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -105,18 +105,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
+| `gpt-oss-120b` | not confirmed | 0.333 (3/9 fields) | 6 |
 
 <details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[24-h thyroid 129i uptake]` | 11.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cholesterol]` |  | 158 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t3 in unextracted serum (ng/100 ml)c]` |  | 74 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[6-h thyroid 129i uptake]` |  | 8.7 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t3 uptake]` |  | 0.86 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t4 in extracted serum (ug/ 100 ml)b]` |  | 1.4 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | levothyroxine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | thyroxine | unknown | mismatch |
+| `gpt-oss-120b` | `parameters[total distribution volume of t3]` | 46.6 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.primary_analyte` | thyroxine autoantibodies | levothyroxine | mismatch |
 
 </details>
 

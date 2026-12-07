@@ -55,7 +55,7 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.722). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (sheep), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">sheep</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -69,7 +69,7 @@ Miralles-García JM, García-Iglesias C, Garcá-Díez LC, De Pablo-Dávilà F. T
 
 A reported unit could not be converted (λ1, equation variable and AUC/dose), so that value has no SI equivalent. Extracted — levothyroxine: λ1 0.211 h-1, kel 0.014 h-1, t1/2α 3.28 h, t1/2β 49.5 h, k12 0.102 h-1, k21 0.09 h-1, k13 0.036 h-1, V1 2.09 l, … (+4).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has triiodothyronine (T3) or thyroxine (T4), the second reading thyroxine (T4); it also differs on 19 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 125I-T3, the second reading thyroxine (T4); it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -133,32 +133,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (5/25 fields) | 20 |
+| `gpt-oss-120b` | not confirmed | 0.722 (13/18 fields) | 5 |
 
-<details><summary>20 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['thyroxine (t4)', 'triiodothyronine (t3)', 'metabolism']] | [['thyroxine (t4)', 'triiodothyronine (t3)', 'interconversion']] | mismatch |
-| `gpt-oss-120b` | `parameters[k12 / k21]` |  | 1.14 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k12].parameter_id` | Q301 | Q30 | mismatch |
-| `gpt-oss-120b` | `parameters[k13]` | 0.036 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k21]` | 0.090 |  | only_one_extracted |
+| `gpt-oss-120b` | `model.links` | [['thyroxine (t4)', 'triiodothyronine (t3)', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[m]` | 8.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mcr]` | 0.047 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mcr]` |  | 0.047 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t 1/2 α]` | 3.28 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t 1/2 α]` |  | 3.28 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t]` | 3.97 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t]` |  | 3.97 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc]` | 2.09 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc]` |  | 2.09 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vdss]` | 4.46 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vdss]` |  | 4.46 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp]` | 2.37 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp]` |  | 2.37 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | triiodothyronine (T3) or thyroxine (T4) | thyroxine (T4) | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | triiodothyronine (T3) or thyroxine (T4) | thyroxine (T4) | mismatch |
+| `gpt-oss-120b` | `parameters[t].parameter_id` | Q189 | Q900 | mismatch |
+| `gpt-oss-120b` | `screen.dose_compound` | 125I-T3 | thyroxine (T4) | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | T3 | thyroxine (T4) and triiodothyronine (T3) | mismatch |
 
 </details>
 

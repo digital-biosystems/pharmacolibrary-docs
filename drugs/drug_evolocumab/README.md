@@ -53,7 +53,7 @@ Evolocumab is a monoclonal antibody and lipid-modifying agent that treats dyslip
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 10:18 | 10:29 | 2/1/0 | 2/0/0 | 0/0/0 | 196,065/25,488 | ollama / qwen3.8:27b-mtp-q8_0 | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 02:21 | 0:00 | 2/1/0 | 2/0/0 | 0/0/0 | 1,839/91 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -64,15 +64,13 @@ Evolocumab is a monoclonal antibody and lipid-modifying agent that treats dyslip
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Scherer_2017.pdf` | Scherer N et al., Alternative Treatment Regimens With the…, Journal of clinical pharmac… (2017) | popPK | 10 | [10.1002/jcph.866](https://doi.org/10.1002/jcph.866) | [28263403](https://pubmed.ncbi.nlm.nih.gov/28263403) | The paper describes a population PK/PD model for evolocumab, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Wang_2019.pdf` | Wang C et al., Lack of ethnic differences in the pharm…, British journal of clinical… (2019) | popPK | 10 | [10.1111/bcp.13767](https://doi.org/10.1111/bcp.13767) | [30225890](https://pubmed.ncbi.nlm.nih.gov/30225890) | The paper reports specific quantitative population PK parameters (clearance 0.24 l/day, volume 2.75 l) for evolocumab in humans. |
-| `Lu_2020.pdf` | Lu H et al., Pharmacokinetic/pharmacodynamic and saf…, International journal of cl… (2020) | popPK | 8 | [10.5414/CP203765](https://doi.org/10.5414/CP203765) | [32729822](https://pubmed.ncbi.nlm.nih.gov/32729822) | The study reports quantitative PK parameters (Cmax, AUC, t1/2, tmax) for evolocumab in humans, though it lacks compartmental model parameters like CL or V. |
+| `Stader_2025_PAGE.pdf` | Felix Stader et al., Physiologically based pharmacokinetic m…, PAGE (2025) | popPK | 8 |  |  | The paper uses a PBPK model to predict evolocumab PK in hepatic impairment and reports quantitative changes in exposure (AUC/Cmax ratios), but the specific numeric disposition parameters (CL, V, ka) are not listed, only the prediction/observation ratios and percent decreases. |
 
-<sub>queue written 2026-10-07 10:09 UTC</sub>
+<sub>queue written 2026-12-07 02:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -81,6 +79,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Peng_2024 | irrelevant | 1 | 0 | The study focuses on the PK/PD of a novel antibody (SAL003), using evolocumab only as a comparator for qualitative comparison without reporting evolocumab's specific quantitative parameters. |
 | popPK | Revaiah_2026 | irrelevant | 0 | 0 | The study is a clinical trial assessing plaque morphology and transcriptomics, not a pharmacokinetic study, and contains no PK parameters for evolocumab. |
 | popPK | Scherer_2017 | relevant | 10 | 0 | The paper describes a population PK/PD model for evolocumab, but the specific numeric parameter values are not present in the provided evidence text. |
+| popPK | Stader_2025_PAGE | relevant | 8 | 2 | The paper uses a PBPK model to predict evolocumab PK in hepatic impairment and reports quantitative changes in exposure (AUC/Cmax ratios), but the specific numeric disposition parameters (CL, V, ka) are not listed, only the prediction/observation ratios and percent decreases. |
 | popPK | Watts_2018 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for the substrate Lp(a), not for the drug evolocumab itself. |
 
 

@@ -50,7 +50,7 @@ Di Marco MP, Chen J, Wainer IW, Ducharme MP. A population pharmacokinetic-metabo
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.625). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,7 +64,7 @@ Di Marco MP, Chen J, Wainer IW, Ducharme MP. A population pharmacokinetic-metabo
 
 A reported unit could not be converted (CLnorm), so that value has no SI equivalent. Extracted — ciprofloxacin: kcomp 0.244 1/h, V3/F 122 L, CLnorm 20.6 L/1.73 m2, kel 0.17 1/h, t1/2z 5 h, AUC∞ 134 mg · h/L, CL 75 mL/min, V/F 5.75 L/kg, … (+2).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of average creatinine clearance: this record has 75, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of average creatinine clearance: this record has 75, the second reading none; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -116,14 +116,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.769 (10/13 fields) | 3 |
+| `gpt-oss-120b` | not confirmed | 0.625 (10/16 fields) | 6 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[average creatinine clearance]` | 75 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clt/f].parameter_id` | Q354 | Q27 | mismatch |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v d /f]` | 5.75 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v5s/f].parameter_id` | Q78 | Q76 | mismatch |
 
 </details>

@@ -40,7 +40,7 @@ Bosentan is a dual endothelin receptor antagonist used to treat pulmonary arteri
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Miura_2026_reference](drugs/drug_bosentan/Bosentan_Miura2026_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Miura M et al., Development of a population pharmacokin…, British journal of clinical… (2026) | [10.1002/bcp.70676](https://doi.org/10.1002/bcp.70676) |
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a review's consolidated values, not a model the…</sub> | [Nahar_2023_reference](drugs/drug_bosentan/Bosentan_Nahar2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Nahar S et al., Current Status of Endothelin Receptor A…, Cureus (2023) | [10.7759/cureus.42748](https://doi.org/10.7759/cureus.42748) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Nahar_2023_reference](drugs/drug_bosentan/Bosentan_Nahar2023_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Nahar S et al., Current Status of Endothelin Receptor A…, Cureus (2023) | [10.7759/cureus.42748](https://doi.org/10.7759/cureus.42748) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Taguchi_2011_reference](drugs/drug_bosentan/Bosentan_Taguchi2011_reference.md) | — | 1-compartment (no model) | 1 | Taguchi M et al., Pharmacokinetics of bosentan in routine…, Drug metabolism and pharmac… (2011) | [10.2133/dmpk.DMPK-10-RG-113](https://doi.org/10.2133/dmpk.DMPK-10-RG-113) |
 
 <details class="legend">
@@ -55,7 +55,7 @@ Bosentan is a dual endothelin receptor antagonist used to treat pulmonary arteri
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 15:27 | 20:54 | 3/0/0 | 0/0/0 | 0/0/0 | 458,562/51,633 | ollama / qwen3.8:27b-mtp-q8_0 | 22 | 6/17 | 21/1 | 0 |
+| 2026-12-07 01:57 | 0:01 | 3/0/0 | 0/0/0 | 0/0/0 | 2,417/76 | einfracz / qwen3.8-27b | 22 | 6/17 | 21/1 | 0 |
 
 ## Coverage
 
@@ -66,13 +66,11 @@ Bosentan is a dual endothelin receptor antagonist used to treat pulmonary arteri
 
 ## Full-text requests
 
-_28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_26 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Taguchi_2011.pdf` | Taguchi M et al., Pharmacokinetics of bosentan in routine…, Drug metabolism and pharmac… (2011) | popPK | 10 | [10.2133/dmpk.DMPK-10-RG-113](https://doi.org/10.2133/dmpk.DMPK-10-RG-113) | [21383523](https://pubmed.ncbi.nlm.nih.gov/21383523) | The paper reports quantitative population pharmacokinetic parameters (CL/F and elimination rate constant) for bosentan in pediatric patients, with specific numeric values provided in the text. |
-| `Volz_2019.pdf` | Volz AK et al., Target-Mediated Population Pharmacokine…, Pharmaceutical research (2019) | popPK | 10 | [10.1007/s11095-019-2723-3](https://doi.org/10.1007/s11095-019-2723-3) | [31823033](https://pubmed.ncbi.nlm.nih.gov/31823033) | The paper describes a population PK model for bosentan, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Zisowsky_2017.pdf` | Zisowsky J et al., Pediatric Development of Bosentan Facil…, Paediatric drugs (2017) | popPK | 9 | [10.1007/s40272-016-0206-0](https://doi.org/10.1007/s40272-016-0206-0) | [28078552](https://pubmed.ncbi.nlm.nih.gov/28078552) | The paper describes a population PK model for bosentan in pediatric patients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
+| `Huang_2025_PAGE.pdf` | Miao-Chan Huang et al., Physiologically-based pharmacokinetic m…, PAGE (2025) | popPK | 8 |  |  | The paper describes a PBPK model for bosentan in humans and reports a derived hepatic intrinsic clearance value, but standard population PK parameters like CL, V, or Q are not explicitly listed in the provided text. |
 | `Angus_2017.pdf` | Angus JA et al., Distortion of KB estimates of endotheli…, Pharmacology research & per… (2017) | pd | 5 | [10.1002/prp2.374](https://doi.org/10.1002/prp2.374) | [29226623](https://www.ncbi.nlm.nih.gov/pubmed/29226623) | metadata signals extractable PD data (EC50) |
 | `Klein_2016.pdf` | Klein S et al., In Silico Modeling for the Prediction o…, Toxicological sciences : an… (2016) | pd | 5 | [10.1093/toxsci/kfv218](https://doi.org/10.1093/toxsci/kfv218) | [26420750](https://www.ncbi.nlm.nih.gov/pubmed/26420750) | metadata signals extractable PD data (EC50) |
 | `Saleh_2016.pdf` | Saleh S et al., Population pharmacokinetics and the pha…, Pulmonary circulation (2016) | pd | 5 | [10.1086/685404](https://doi.org/10.1086/685404) | [27162632](https://www.ncbi.nlm.nih.gov/pubmed/27162632) | metadata signals extractable PD data (PK/PD) |
@@ -99,7 +97,7 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Weiss_2015.pdf` | Weiss J et al., Desmethyl bosentan displays a similar i…, Pulmonary pharmacology & th… (2015) | pgx | 7 | [10.1016/j.pupt.2014.12.001](https://doi.org/10.1016/j.pupt.2014.12.001) | [25535031](https://www.ncbi.nlm.nih.gov/pubmed/25535031) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `van_2002.pdf` | van Giersbergen PL et al., Single- and multiple-dose pharmacokinet…, British journal of clinical… (2002) | pgx | 7 | [10.1046/j.1365-2125.2002.01608.x](https://doi.org/10.1046/j.1365-2125.2002.01608.x) | [12047483](https://www.ncbi.nlm.nih.gov/pubmed/12047483) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 15:10 UTC</sub>
+<sub>queue written 2026-12-07 01:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -132,8 +130,10 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Hallow_2024 | irrelevant | 0 | 0 | The study models the pharmacokinetics of endothelin-1 (ET-1) and the effects of receptor antagonists, not the pharmacokinetic parameters (CL, V, etc.) of bosentan itself. |
 | popPK | Hill_2020 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of ambrisentan, not bosentan. |
 | PD | Hill_2020 | not_relevant | 0 | 0 | The paper studies ambrisentan, not bosentan, and does not report a concentration-effect model or numeric PD parameters (Emax/EC50) for the target drug. |
+| popPK | Huang_2025_PAGE | relevant | 8 | 4 | The paper describes a PBPK model for bosentan in humans and reports a derived hepatic intrinsic clearance value, but standard population PK parameters like CL, V, or Q are not explicitly listed in the provided text. |
 | popPK | Hughes_2012 | irrelevant | 0 | 0 | Bosentan is used only as a pharmacological antagonist to block endothelin receptors in a study of box jellyfish venom, not as the subject of a pharmacokinetic analysis. |
 | PD | Hughes_2012 | not_relevant | 0 | 0 | The paper investigates the pharmacology of box jellyfish venom; bosentan is only mentioned as an antagonist that did not affect the venom's response, providing no PD or exposure-response data for bosentan itself. |
+| popPK | Karamitsou_2025_PAGE | irrelevant | 0 | 0 | The study focuses on a PBPK/QSP pipeline for predicting DILI in dogs using bosentan as a toxicant/challenge agent, but it does not report quantitative PK disposition parameters (CL, V, t1/2) for bosentan. |
 | popPK | Kenna_2015 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of drug-induced liver injury mechanisms (BSEP inhibition, covalent binding) and does not report pharmacokinetic disposition parameters for bosentan. |
 | PD | Kenna_2015 | not_relevant | 3 | 2 | The paper reports in vitro IC50/EC50 values and exposure-adjusted ratios for toxicity mechanisms, but does not provide a clinical pharmacodynamic (exposure-response) model or dose-response curve for the drug's therapeutic effect in humans. |
 | PGx | Kenyon_2003 | not_relevant | 0 | 0 | The paper is a general review of bosentan's pharmacology and clinical efficacy, reporting no specific pharmacogenomic effects of gene variants on PK or PD parameters. |

@@ -46,7 +46,7 @@ Port RE, Schlemmer HP, Bachert P. Pharmacokinetic analysis of sparse in vivo NMR
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.231). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,7 +60,7 @@ Port RE, Schlemmer HP, Bachert P. Pharmacokinetic analysis of sparse in vivo NMR
 
 A reported unit could not be converted (equation variable, CL, Km and V2), so that value has no SI equivalent. Extracted — 5-fluoro-2'-ureido-propanoic acid: CL 121 γ, Km 2.59e+03 γ, V2 0.0648 γ; fluorouracil: V 161 L, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has 5-fluorouracil → 5-fluoro-2'-ureido-propanoic acid (metabolism); 5-fluorouracil → 5-fluoro-beta-alanine (metabolism), the second reading 5-fluorouracil → fupa (metabolism); 5-fluorouracil → fbal (metabolism); it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has 5-fluorouracil → 5-fluoro-2'-ureido-propanoic acid (metabolism); 5-fluorouracil → 5-fluoro-beta-alanine (metabolism), the second reading none; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -112,20 +112,21 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (3/12 fields) | 9 |
+| `gpt-oss-120b` | not confirmed | 0.231 (3/13 fields) | 10 |
 
-<details><summary>9 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['5-fluorouracil', "5-fluoro-2'-ureido-propanoic acid", 'metabolism'], ['5-fluorouracil', '5-fluoro-beta-alanine', 'metabolism']] | [['5-fluorouracil', 'fupa', 'metabolism'], ['5-fluorouracil', 'fbal', 'metabolism']] | mismatch |
+| `gpt-oss-120b` | `model.links` | [['5-fluorouracil', "5-fluoro-2'-ureido-propanoic acid", 'metabolism'], ['5-fluorouracil', '5-fluoro-beta-alanine', 'metabolism']] | [] | mismatch |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[clcat/vcat]` |  | 0.0555 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km vfu]` |  | 2590 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[km vfu]` | 2590 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vcat/vfu]` | 0.0648 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vcat/vfu]` |  | 0.0648 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax]` | 121 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vcat/vfu]` | 0.0648 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vmax]` |  | 121 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vmax]` | 121 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[γ*]` | 2620 |  | only_one_extracted |
 
 </details>

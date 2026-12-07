@@ -23,6 +23,7 @@ _not available_
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Brekkan_2018_ANC](drugs/drug_pegfilgrastim/pd_Brekkan_2018_ANC.md) | absolute neutrophil count ← pegfilgrastim · indirect response — drug stimulates the production of absolute neutrophil count | — | Brekkan A et al., A Population Pharmacokinetic-Pharmacody…, The AAPS journal (2018) | [10.1208/s12248-018-0249-y](https://doi.org/10.1208/s12248-018-0249-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Singh_2021_ANC](drugs/drug_pegfilgrastim/pd_Singh_2021_ANC.md) | Absolute Neutrophil Count biomarker turnover ← pegfilgrastim | — | Singh I et al., Single-Dose Pharmacokinetics, Pharmacod…, Clinical drug investigation (2021) | [10.1007/s40261-020-00987-3](https://doi.org/10.1007/s40261-020-00987-3) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Kollmann_2026_PAGE_2_ANC](drugs/drug_pegfilgrastim/pd_Kollmann_2026_PAGE_2_ANC.md) | ANC ← pegfilgrastim · target-mediated drug disposition | — | Stephanie Kollmann et al., Model-Informed Biosimilar Study Design…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Macaire_2020_ANC](drugs/drug_pegfilgrastim/pd_Macaire_2020_ANC.md) | absolute neutrophil count ← pegfilgrastim · indirect response — drug stimulates the production of absolute neutrophil count | — | Macaire P et al., Impact of granulocyte colony-stimulatin…, British journal of clinical… (2020) | [10.1111/bcp.14356](https://doi.org/10.1111/bcp.14356) |
 
 <details class="legend">
@@ -37,7 +38,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 23:07 | 1:18 | 0/0/0 | 2/1/0 | 0/0/0 | 104,579/3,752 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 03:02 | 0:00 | 0/0/0 | 2/2/0 | 0/0/0 | 1,628/78 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -46,23 +47,13 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Roskos_2006.pdf` | Roskos LK et al., Pharmacokinetic/pharmacodynamic modelin…, Journal of clinical pharmac… (2006) | popPK | 10 | [10.1177/0091270006288731](https://doi.org/10.1177/0091270006288731) | [16809800](https://pubmed.ncbi.nlm.nih.gov/16809800) | The paper reports a PK/PD model for pegfilgrastim, but no specific numeric parameter values are present in the provided evidence. |
-| `Singh_2021.pdf` | Singh I et al., Single-Dose Pharmacokinetics, Pharmacod…, Clinical drug investigation (2021) | popPK | 5 | [10.1007/s40261-020-00987-3](https://doi.org/10.1007/s40261-020-00987-3) | [33236287](https://pubmed.ncbi.nlm.nih.gov/33236287) | The study reports PK/PD equivalence ratios (AUC, Cmax) for a biosimilar comparison rather than absolute quantitative compartmental parameters (CL, V, ka) or specific concentration-time data for pegfilgrastim. |
-
-<sub>queue written 2026-10-06 23:06 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Brekkan_2019 | irrelevant | 2 | 1 | The paper reports simulation results (AUC/AUEC differences and statistical power) from a PKPD model but does not report the underlying quantitative PK parameter estimates (CL, V, ka, Q, half-life) in the provided text. |
 | popPK | Gattu_2021 | irrelevant | 3 | 2 | The study reports biosimilarity ratios (GMR) and ranges for AUC/Cmax rather than absolute disposition parameters like clearance or volume, and the specific numeric values in the evidence are largely garbled or represent ratios. |
+| popPK | Kollmann_2026_PAGE_2 | irrelevant | 3 | 0 | This is a methodological simulation study for biosimilar design that uses a published PK/PD model but does not report original quantitative PK parameter values (CL, V, etc.) for pegfilgrastim in the provided text. |
 | popPK | Macaire_2020 | irrelevant | 2 | 0 | This is a PK/PD study focusing on the pharmacodynamic effect of G-CSF on neutrophil counts (ANC), not the pharmacokinetic disposition parameters (CL, V, ka) of pegfilgrastim itself. |
 | popPK | Melhem_2018 | irrelevant | 2 | 0 | The study focuses on PD modeling of neutrophil counts, and while a half-life for pegfilgrastim is mentioned, no quantitative PK disposition parameters (CL, V, ka) are reported or extractable from the provided evidence. |
 | popPK | Müller_2012 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rituximab, not pegfilgrastim, despite pegfilgrastim being mentioned in the clinical trial registration context. |
@@ -72,11 +63,12 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Scholz_2012 | irrelevant | 1 | 1 | The text describes a PK model structure for pegfilgrastim but does not provide the numeric parameter values (CL, V, etc.) in the evidence, referring instead to a complete set in "Additional file 1" which is not included. |
 | popPK | Singh_2018 | irrelevant | 3 | 3 | The paper reports only summary bioequivalence ratios and geometric mean percentages (AUC, Cmax) without providing the actual quantitative PK parameter values (like CL, V, t1/2) or compartmental model details. |
 | popPK | Singh_2021 | irrelevant | 5 | 2 | The study reports PK/PD equivalence ratios (AUC, Cmax) for a biosimilar comparison rather than absolute quantitative compartmental parameters (CL, V, ka) or specific concentration-time data for pegfilgrastim. |
+| popPK | Song_2025_PAGE_2 | irrelevant | 0 | 0 | The paper is a methodological comparison of modeling approaches using anonymized "Drug E" (pegfilgrastim) and does not report specific quantitative PK parameter values (CL, V, ka) in the provided text. |
 | popPK | Umoru_2021 | irrelevant | 0 | 0 | This is a clinical efficacy and safety study evaluating absolute neutrophil counts (ANC), not a pharmacokinetic study reporting quantitative disposition parameters. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpegfilgrastim%5D&body=Drug%3A%20pegfilgrastim%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_pegfilgrastim/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpegfilgrastim%5D&amp;body=Drug%3A%20pegfilgrastim%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pegfilgrastim%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

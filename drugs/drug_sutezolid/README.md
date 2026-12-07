@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:18 | 1:13 | 0/0/0 | 1/0/0 | 0/0/0 | 45,209/1,551 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
+| 2026-12-07 00:52 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 5,112/113 | einfracz / qwen3.8-27b | 2 | 1/1 | 2/0 | 0 |
 
 ## Coverage
 
@@ -47,20 +47,20 @@ _not available_
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Kim_2020.pdf` | Kim S et al., Pharmacokinetics of tedizolid, sutezoli…, European journal of pharmac… (2020) | popPK | 8 | [10.1016/j.ejps.2020.105421](https://doi.org/10.1016/j.ejps.2020.105421) | [32531349](https://pubmed.ncbi.nlm.nih.gov/32531349) | The study models sutezolid PK in non-human primates but the specific numeric parameter values are not present in the provided text, likely residing in figures or supplementary material. |
-| `Zhu_2014.pdf` | Zhu T et al., Population pharmacokinetic/pharmacodyna…, Antimicrobial agents and ch… (2014) | popPK | 8 | [10.1128/AAC.01920-13](https://doi.org/10.1128/AAC.01920-13) | [24687496](https://pubmed.ncbi.nlm.nih.gov/24687496) | The study is a population PK/PD analysis for sutezolid in humans, but the specific PK parameter values (CL, V, etc.) are not explicitly listed in the provided abstract text. |
+| `Boaretti_2026_PAGE.pdf` | Daniele Boaretti et al., A lesion-centric extension of a minimal…, PAGE (2026) | popPK | 8 |  |  | The paper models the pharmacokinetics of sutezolid in rabbits using a PBPK model and reports estimated parameters (clearance, absorption rate), but the specific numeric values are not present in the provided text (likely in tables/figures). |
 
-<sub>queue written 2026-10-22 10:18 UTC</sub>
+<sub>queue written 2026-12-07 00:52 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alsultan_2017 | irrelevant | 3 | 0 | The paper reports population PK parameters for AZD-5847, not sutezolid, which is used only as a comparator in simulations. |
+| popPK | Boaretti_2026_PAGE | relevant | 8 | 0 | The paper models the pharmacokinetics of sutezolid in rabbits using a PBPK model and reports estimated parameters (clearance, absorption rate), but the specific numeric values are not present in the provided text (likely in tables/figures). |
 | popPK | Heinrich_2025 | irrelevant | 4 | 2 | This is a dose-finding clinical trial reporting standard PK exposure metrics (AUC, Cmax) rather than quantitative compartmental parameters (CL, V, ka) or a population PK model. |
 | popPK | Karpiuk_2017 | irrelevant | 0 | 0 | The paper is a review of new oxazolidinone agents in clinical trials and does not report original quantitative pharmacokinetic parameter values for sutezolid. |
 | popPK | Kim_2020 | relevant | 8 | 1 | The study models sutezolid PK in non-human primates but the specific numeric parameter values are not present in the provided text, likely residing in figures or supplementary material. |
@@ -72,5 +72,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bsutezolid%5D&body=Drug%3A%20sutezolid%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_sutezolid/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsutezolid%5D&amp;body=Drug%3A%20sutezolid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sutezolid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -58,7 +58,7 @@ Voxelotor is an oral hematological agent indicated for the treatment of sickle c
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 01:56 | 11:33 | 1/0/0 | 6/0/0 | 0/0/0 | 176,978/29,456 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 01:04 | 0:00 | 1/0/0 | 6/0/0 | 0/0/0 | 1,753/67 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -72,6 +72,7 @@ Voxelotor is an oral hematological agent indicated for the treatment of sickle c
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Egesa_2022 | not_relevant | 0 | 0 | The paper is a general review of sickle cell disease epidemiology and management, mentioning voxelotor only as an approved therapy without reporting any pharmacogenomic data or PK/PD parameters. |
+| popPK | Govere_2026_PAGE | irrelevant | 2 | 0 | The study is a methodological simulation of pediatric study design using re-implemented adult models, and the specific numeric parameter values for voxelotor are not provided in the evidence. |
 | popPK | Green_2022 | irrelevant | 4 | 2 | The paper is an exposure-response analysis that uses PK parameters (AUC, Cmax) derived from a separate PopPK model, but it does not report the underlying quantitative disposition parameters (CL, V, Q, ka) or the PopPK model estimates themselves. |
 | popPK | Rivenbark_2026 | irrelevant | 0 | 0 | The study is a claims analysis of prescription rates for sickle cell disease medications and does not report any pharmacokinetic parameters for voxelotor. |
 

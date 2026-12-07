@@ -40,7 +40,7 @@ Fluconazole is an antifungal triazole used to treat conditions such as candidias
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
-| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: param_derived: model built from a descriptive PD paper's PK values, not a model…</sub> | [Matsuno_2024_reference](drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Matsuno VK et al., Changes in fluconazole pharmacokinetics…, Clinics (Sao Paulo, Brazil) (2024) | [10.1016/j.clinsp.2024.100491](https://doi.org/10.1016/j.clinsp.2024.100491) |
+| <span class="pk-rf" hidden data-species="human" data-age="unknown" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Matsuno_2024_reference](drugs/drug_fluconazole/Fluconazole_Matsuno2024_reference.md) | ▶ model + simulator | 1-compartment, IV | 2 | Matsuno VK et al., Changes in fluconazole pharmacokinetics…, Clinics (Sao Paulo, Brazil) (2024) | [10.1016/j.clinsp.2024.100491](https://doi.org/10.1016/j.clinsp.2024.100491) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [Tanzawa_2022_base](drugs/drug_fluconazole/Fluconazole_Tanzawa2022_base.md) | held back | 1-compartment, oral | 1 | Tanzawa A et al., Fluconazole Population Pharmacokinetics…, Microbiology spectrum (2022) | [10.1128/spectrum.01952-21](https://doi.org/10.1128/spectrum.01952-21) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: model_quarantined: Cl, Vd, Tlag left at base-class defaults</sub> | [↳ final](drugs/drug_fluconazole/Fluconazole_Tanzawa2022_final.md) | held back | 1-compartment, oral | 1 |  |  |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — volume from this paper; review-gap-filled from other p…</sub> | [Vuong_2026_reference](drugs/drug_fluconazole/Fluconazole_Vuong2026_reference.md) | — | 2-compartment (no model) | 5 | Vuong ML et al., A fluconazole population pharmacokineti…, Infection (2026) | [10.1007/s15010-025-02663-0](https://doi.org/10.1007/s15010-025-02663-0) |
@@ -64,7 +64,7 @@ Fluconazole is an antifungal triazole used to treat conditions such as candidias
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 13:08 | 17:12 | 5/0/0 | 1/0/0 | 0/0/0 | 312,508/44,422 | ollama / qwen3.8:27b-mtp-q8_0 | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:22 | 0:01 | 5/0/0 | 1/0/0 | 0/0/0 | 3,183/139 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -72,16 +72,6 @@ Fluconazole is an antifungal triazole used to treat conditions such as candidias
 - **screened:** 3  ·  **relevant:** 3
 - **records:** 5  ·  extracted 0  ·  needs review 5  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Wade_2008.pdf` | Wade KC et al., Population pharmacokinetics of fluconaz…, Antimicrobial agents and ch… (2008) | popPK | 10 | [10.1128/AAC.00569-08](https://doi.org/10.1128/AAC.00569-08) | [18809946](https://pubmed.ncbi.nlm.nih.gov/18809946) | The abstract provides explicit numeric values for the population mean clearance equation, volume of distribution equation, and specific clearance ranges for different gestational ages. |
-
-<sub>queue written 2026-10-07 12:53 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +85,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Gumbo_2006 | irrelevant | 0 | 0 | The study focuses on anidulafungin pharmacokinetics and pharmacodynamics, with fluconazole serving only as a comparator for efficacy (E_max) without reporting its own quantitative PK parameters. |
 | popPK | Han_2024 | irrelevant | 0 | 0 | The study focuses on the antifungal activity of novel acrylopimaric acid derivatives, using fluconazole only as a comparator for efficacy (EC50) rather than studying its pharmacokinetics. |
 | popPK | Horcajada_2015 | irrelevant | 0 | 0 | The paper is a review discussing PK/PD concepts for various antimicrobials and does not report quantitative pharmacokinetic parameters for fluconazole. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Fluconazole is used as a moderate inhibitor in a DDI network modeling study, not as the primary subject for PK parameter extraction, and no numeric PK parameters are provided. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling for drug-drug interactions (DDIs) and does not investigate pharmacogenomic variants or genotypes affecting fluconazole pharmacokinetics or pharmacodynamics. |
 | popPK | Li_2010 | irrelevant | 0 | 0 | The paper focuses on the pharmacokinetics of posaconazole, with fluconazole mentioned only as a comparator for antifungal activity. |
 | popPK | Louie_1998 | irrelevant | 2 | 0 | The study is a pharmacodynamic investigation in mice that reports ED50 and dose-response relationships, but does not provide quantitative pharmacokinetic parameters (CL, V, ka, etc.) for fluconazole. |
 | popPK | Matsuno_2024 | relevant | 9 | 4 | The study reports quantitative PK parameters (Vd, CL, t1/2) for fluconazole in humans, but the specific numeric values for the study cohort are presented in Figures 1 and 2 which are not included in the evidence, while reference values for healthy subjects are in Supplementary Table 2. |

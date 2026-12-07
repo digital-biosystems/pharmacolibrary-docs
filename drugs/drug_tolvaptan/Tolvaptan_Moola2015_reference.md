@@ -49,7 +49,7 @@ Moola KS, Challa BSR, Bannoth CK. Quantification of tolvaptan in rabbit plasma b
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.917). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (rabbit), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rabbit</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Moola KS, Challa BSR, Bannoth CK. Quantification of tolvaptan in rabbit plasma b
 
 A model needs both clearance and volume; without the volume it could only be built on a library default, so it was not. A reported unit could not be converted (Ct), so that value has no SI equivalent. Extracted — tolvaptan: AUCt 2.82e+03 ng h/mL, Cmax 270 ng/mL, AUC∞ 2.87e+03 ng h/mL, kel 0.0782 1/h, tmax 3.33 h, t1/2z 8.86 h, Ct 4.01 ng/mL.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tolvaptan, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ct/kel: this record has none, the second reading 51.26. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -103,20 +103,18 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.75 (9/12 fields) | 3 |
+| `gpt-oss-120b` | partly confirmed | 0.917 (11/12 fields) | 1 |
 
-<details><summary>3 field discrepancies</summary>
+<details><summary>1 field discrepancy</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[ct/kel]` |  | 51.26 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | tolvaptan | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | tolvaptan | unknown | mismatch |
 
 </details>
 

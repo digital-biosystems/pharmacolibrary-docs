@@ -49,7 +49,7 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.765). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.692). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Gao W, Jusko WJ. Pharmacokinetic and pharmacodynamic modeling of exendin-4 in ty
 
 A reported unit could not be converted (kon, koff, kint and Rtot), so that value has no SI equivalent. Extracted — exenatide: V 90.5 ml/kg, kon 0.0794 38, koff 0.015 38, kint 0.00358 38, Rtot 5.17 nM, Fab 0.507, CL 5.06 l h−1, kabs 2.98 days -1.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading none → not captured (not captured); it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has exendin-4, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -113,16 +113,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.765 (13/17 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.692 (9/13 fields) | 4 |
 
 <details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['none', '', '']] | mismatch |
-| `gpt-oss-120b` | `parameters[clearance]` | 12.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.006 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v c].parameter_id` | Q61 | Q63 | mismatch |
+| `gpt-oss-120b` | `parameters[absorption rate constant for the initial release]` | 2.98 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[linear clearance]` | 5.06 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | exendin-4 | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | exendin-4 | unknown | mismatch |
 
 </details>
 

@@ -49,7 +49,7 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:07 | 0:04 | 0/4/0 | 1/0/0 | 0/0/0 | 4,011/185 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 02:12 | 0:01 | 0/4/0 | 1/0/0 | 0/0/0 | 5,167/103 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -72,6 +72,7 @@ Deferiprone is an iron chelating agent used to treat thalassemia and other condi
 | PGx | Calvaruso_2014 | not_relevant | 0 | 0 | The paper compares two drugs in sickle cell disease and does not report any pharmacogenomic analysis or gene-variant effects on pharmacokinetic or pharmacodynamic parameters. |
 | popPK | Cen_2024 | irrelevant | 0 | 0 | The study focuses on the synthesis and efficacy of new hydroxypyridinone compounds for acute kidney injury, using deferiprone only as a comparator without reporting any pharmacokinetic parameters for deferiprone. |
 | PGx | Cen_2024 | not_relevant | 0 | 0 | The paper discusses the synthesis and efficacy of new hydroxypyridinones in animal models and compares them to deferiprone, but it does not report pharmacogenomic effects (gene variants) on the PK or PD of deferiprone. |
+| popPK | DellaPasqua_2025_PAGE | irrelevant | 0 | 0 | The paper is a methodological case study on regulatory frameworks (credibility matrices) for model-informed drug development, describing a PK model for deferiprone conceptually but not reporting original quantitative PK parameter values. |
 | popPK | Fischer_2003 | irrelevant | 1 | 0 | The paper reports on liver iron concentrations and chelation efficacy, not the pharmacokinetic parameters (CL, V, ka, etc.) of deferiprone. |
 | PGx | Fischer_2003 | not_relevant | 0 | 0 | The paper describes the efficacy of iron chelation therapy and iron overload dynamics but contains no data on gene variants, genotypes, or pharmacogenomic effects on PK/PD parameters. |
 | popPK | Morales_2009 | irrelevant | 2 | 0 | The study reports only summary bioequivalence parameters (Cmax, AUC) and ratios, lacking specific quantitative disposition parameters (CL, V, ka) or a compartmental/population-PK model. |

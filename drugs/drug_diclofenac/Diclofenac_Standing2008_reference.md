@@ -48,7 +48,7 @@ Standing JF, Howard RF, Johnson A, Savage I, Wong IC. Population pharmacokinetic
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.875). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.737). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Standing JF, Howard RF, Johnson A, Savage I, Wong IC. Population pharmacokinetic
 
 Extracted — diclofenac: MTT 0.68 h, Fab 0.7, t1/2z 0.09 h, V2/F 4.84 l 70 kg⁻¹, CL/F 54 l h⁻¹ 70 kg⁻¹, V/F 40.7 L, kabs 0.94 h À1, tlag 0 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[t1/2a1].parameter_id`: this record has Q57, the second reading Q59; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 0.94, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -121,14 +121,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.875 (14/16 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.737 (14/19 fields) | 5 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[k a]` | 0.94 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag time 1]` | 0.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2a1].parameter_id` | Q57 | Q59 | mismatch |
 | `gpt-oss-120b` | `parameters[t1/2a2]` |  | 1.06 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v d /f]` | 40.7 |  | only_one_extracted |
 
 </details>
 

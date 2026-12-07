@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:23 | 4:53 | 0/0/0 | 0/1/0 | 0/0/0 | 102,574/2,905 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
+| 2026-12-07 02:25 | 0:00 | 0/0/0 | 0/1/0 | 0/0/0 | 2,063/83 | einfracz / qwen3.8-27b | 5 | 2/3 | 5/0 | 0 |
 
 ## Coverage
 
@@ -57,7 +57,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Mazzarino_2018.pdf` | Mazzarino M et al., A further insight into the metabolic pr…, Drug testing and analysis (2018) | pgx | 5 | [10.1002/dta.2538](https://doi.org/10.1002/dta.2538) | [30395700](https://www.ncbi.nlm.nih.gov/pubmed/30395700) | metadata signals extractable PGX data (CYP3A4) |
 | `Wang_1996.pdf` | Wang RW et al., Identification of human liver cytochrom…, Drug metabolism and disposi… (1996) | pgx | 5 |  | [8818577](https://www.ncbi.nlm.nih.gov/pubmed/8818577) | metadata signals extractable PGX data (CYP1A1) |
 
-<sub>queue written 2026-10-07 08:22 UTC</sub>
+<sub>queue written 2026-12-07 02:25 UTC</sub>
 
 ## Screened and excluded
 
@@ -87,6 +87,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Louw-du_2017 | irrelevant | 0 | 0 | The paper is an in-vitro mechanistic study focusing on receptor binding affinities and potencies, not pharmacokinetic parameters like clearance or volume. |
 | popPK | Louw-du_2020 | irrelevant | 0 | 0 | The study is an in vitro mechanistic investigation of transcriptional activities and receptor binding affinities, not a pharmacokinetic study. |
 | popPK | Martin_2025 | irrelevant | 0 | 0 | The study investigates the acute effects of oral contraceptives on exercise and cognition, not the pharmacokinetics of gestodene, and contains no PK parameters for this drug. |
+| popPK | Massaux_2025_PAGE | irrelevant | 1 | 0 | The paper is a comparison of PBPK software platforms (Simcyp vs PKSim) and does not report original quantitative population-PK parameters (CL, V, etc.) for gestodene, using it only as a secondary example in simulations. |
 | PGx | Mazzarino_2018 | not_relevant | 0 | 0 | The paper discusses the metabolic profile of SR9009, not gestodene. |
 | PGx | Nappi_2003 | not_relevant | 0 | 0 | The study examines the clinical effects of gestodene on bone density in a general population without stratifying by genetic variants. |
 | PGx | Salphati_1999 | not_relevant | 0 | 0 | The paper focuses on digoxin metabolism, not gestodene's pharmacokinetic or pharmacodynamic profile. |
@@ -105,5 +106,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgestodene%5D&body=Drug%3A%20gestodene%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gestodene/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgestodene%5D&amp;body=Drug%3A%20gestodene%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gestodene%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

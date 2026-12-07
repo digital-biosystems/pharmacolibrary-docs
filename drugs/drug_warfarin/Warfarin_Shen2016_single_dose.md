@@ -49,7 +49,7 @@ Shen C, Huang X, Li J, Zhang P, Li L, Zhang W et al. Pharmacokinetic and pharmac
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.111). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.0). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Shen C, Huang X, Li J, Zhang P, Li L, Zhang W et al. Pharmacokinetic and pharmac
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aoyama_2022, Gomeni_2026) cannot stand in for this paper's evidence. Extracted — warfarin: Cmax_ratio 1.07; warfarin, salicylic acid: CL 0.348 L/h, V 14.3 L, kabs 0.214 1/h, tlag 1.29 h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has warfarin, aspirin, the second reading warfarin; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has warfarin, aspirin, the second reading unknown; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -125,20 +125,24 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.111 (1/9 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.0 (0/12 fields) | 12 |
 
-<details><summary>8 field discrepancies</summary>
+<details><summary>12 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['aspirin', 'salicylic acid', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[cl and apparent volume of distribution (v d ) mean values]` |  | 7.03 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` |  | 8.02 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ratio].parameter_id` | Q33 | Q21 | mismatch |
+| `gpt-oss-120b` | `parameters[apparent volume of distribution (v d ) mean values for r-warfarin]` |  | 8.47 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl mean values for r-warfarin]` |  | 7.03 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 0.348 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ka]` | 0.214 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[lag]` | 1.29 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[ratio]` | 1.07 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v d]` |  | 10.0 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | warfarin, aspirin | warfarin | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | warfarin, salicylic acid | warfarin | mismatch |
+| `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | warfarin, aspirin | unknown | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | warfarin, salicylic acid | unknown | mismatch |
 
 </details>
 

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted; volume derived as CL·t½/ln2.
+> cross_check_disputed; x1_cross_check.
 
 <div class="pk-model-meta" hidden drug="amiodarone" model-id="Amiodarone_Lesko1989_reference" status="needs_review" stale="false" population="adults with arrhythmias" measured-compound="amiodarone" parameterization="mechanistic" topology="1C"></div>
 
@@ -42,7 +42,7 @@ Lesko LJ. Pharmacokinetic drug interactions with amiodarone. Clinical pharmacoki
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.6). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.286). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -52,11 +52,11 @@ Lesko LJ. Pharmacokinetic drug interactions with amiodarone. Clinical pharmacoki
 
 ### Reviewer guidance
 
-**param_derived: model built from a descriptive PD paper's PK values, not a model the paper fitted; volume derived as CL·t½/ln2.**
+**cross_check_disputed; x1_cross_check.**
 
 Extracted — amiodarone: CL 0.43 L/h/kg, V 165 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q31: this record has none, the second reading 47; it also differs on 3 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q310: this record has none, the second reading 200; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -80,19 +80,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.6 (6/10 fields) | 4 |
+| `gpt-oss-120b` | not confirmed | 0.286 (4/14 fields) | 10 |
 
-<details><summary>4 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q31]` |  | 47 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q33]` |  | 50 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q310]` |  | 200 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q37]` |  | 24.1 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q40]` | 33 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q57]` | 3.8 | 10.2 | mismatch |
+| `gpt-oss-120b` | `values[Q58]` | 10.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `values[Q59]` |  | 3.8 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q71]` |  | 50 | only_one_extracted |
+| `gpt-oss-120b` | `values[Q75]` | 24.1 |  | only_one_extracted |
 | `gpt-oss-120b` | `values[Q79]` |  | 33 | only_one_extracted |
 | `gpt-oss-120b` | `values[Q87]` |  | 33 | only_one_extracted |
 
@@ -120,15 +126,15 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 **Reviewer per-scenario checks:**
 
-| check | status | expected | obtained | note |
-|---|---|---|---|---|
-| T0_analyte_identity | pass |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
-| T2_covariates | skipped |  |  | no covariate effects in record |
-| T3_output_variable | pass | C_central (measured=amiodarone) | central.C | output must be the measured/analyte compartment |
-| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered | all structural parameters accounted for |
-| T3_topology_template | pass | 1C → PK_1C* | PK_1C | engineer template must match the scholar topology |
-| T6_deviations | pass |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | skipped |  |  | no second reading of this record |
+| check | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|
+| T0_analyte_identity | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T2_covariates | skipped |  |  |  | no covariate effects in record |
+| T3_output_variable | pass | C_central (measured=amiodarone) | central.C |  | output must be the measured/analyte compartment |
+| T3_param_coverage | pass | 2 scholar param(s) emitted or defaulted | 2 covered |  | all structural parameters accounted for |
+| T3_topology_template | pass | 1C → PK_1C* | PK_1C |  | engineer template must match the scholar topology |
+| T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.286 (4 of 14 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.286 | cross-check contradicted by a second reader: verdict disputed; agreement 0.286 (4 of 14 compared fields agree, 9 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

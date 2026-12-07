@@ -32,7 +32,7 @@ Inulin is a diagnostic agent used to assess renal function and ureteral injuries
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:01 | 0:04 | 1/1/0 | 0/0/0 | 0/0/0 | 4,084/158 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
+| 2026-12-07 00:16 | 0:00 | 1/1/0 | 0/0/0 | 0/0/0 | 1,507/78 | einfracz / qwen3.8-27b | 23 | 7/13 | 21/2 | 0 |
 
 ## Coverage
 
@@ -53,7 +53,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | `Zhang_2018.pdf` | Zhang Z et al., Drug Clearance from Cerebrospinal Fluid…, Molecular pharmaceutics (2018) | pgx | 8 | [10.1021/acs.molpharmaceut.7b00852](https://doi.org/10.1021/acs.molpharmaceut.7b00852) | [29436232](https://www.ncbi.nlm.nih.gov/pubmed/29436232) | metadata signals extractable PGX data (Slc22a6, PK/PD-context) |
 | `Enokizono_2007.pdf` | Enokizono J et al., Effect of breast cancer resistance prot…, Molecular pharmacology (2007) | pgx | 7 | [10.1124/mol.107.034751](https://doi.org/10.1124/mol.107.034751) | [17644650](https://www.ncbi.nlm.nih.gov/pubmed/17644650) | metadata signals extractable PGX data (Abcg2, PK/PD-context) |
 
-<sub>queue written 2026-11-23 23:01 UTC</sub>
+<sub>queue written 2026-12-07 00:16 UTC</sub>
 
 ## Screened and excluded
 
@@ -78,6 +78,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Chremos_1986 | not_relevant | 0 | 0 | The paper describes the pharmacodynamics of famotidine and mentions inulin clearance as a control for renal function, but it does not report how genetic variants affect inulin's PK/PD. |
 | popPK | Cousins_2002 | irrelevant | 1 | 0 | Inulin is used only as a historical comparator for DTPA and bromide, with no quantitative disposition parameters reported for inulin itself in this study. |
 | PGx | Cousins_2002 | not_relevant | 0 | 0 | The study compares microvascular exchange kinetics of bromide and DTPA in healthy/clinical subjects and does not report pharmacogenomic effects on inulin. |
+| popPK | DeWitte_2026_PAGE | irrelevant | 2 | 0 | The paper is a PBPK model validation study where inulin serves only as one of many comparator molecules for a large-molecule biodistribution model, and no specific numeric PK parameters for inulin are reported in the provided evidence. |
 | popPK | Desrosiers_2018 | irrelevant | 0 | 0 | Inulin is tested as a phytochemical affecting artemisinin permeability, not as the subject drug for PK parameter estimation. |
 | PGx | Desrosiers_2018 | not_relevant | 0 | 0 | The paper investigates the effect of plant matrix phytochemicals (including inulin) on the intestinal permeability of artemisinin, not the pharmacokinetics of inulin or the effect of genetic variants on any drug. |
 | popPK | Dotsenko_2023 | irrelevant | 0 | 0 | The paper studies the thermostability of the enzyme exo-inulinase, not the pharmacokinetics of the substrate inulin. |

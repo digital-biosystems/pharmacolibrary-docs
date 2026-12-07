@@ -47,7 +47,7 @@ Aflibercept is a recombinant fusion protein and VEGF inhibitor used to treat wet
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:59 | 10:14 | 2/8/0 | 0/0/0 | 0/0/0 | 178,796/21,443 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-06 23:32 | 0:03 | 2/8/0 | 0/0/0 | 0/0/0 | 4,501/108 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
@@ -58,15 +58,13 @@ Aflibercept is a recombinant fusion protein and VEGF inhibitor used to treat wet
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Park_2016.pdf` | Park SJ et al., Intraocular Pharmacokinetics of Intravi…, Investigative ophthalmology… (2016) | popPK | 10 | [10.1167/iovs.16-19204](https://doi.org/10.1167/iovs.16-19204) | [27258433](https://pubmed.ncbi.nlm.nih.gov/27258433) | The study reports quantitative intraocular pharmacokinetic parameters (half-life, MRT, AUC) for aflibercept in rabbits with all numeric values present in the text. |
-| `Thai_2011.pdf` | Thai HT et al., A mechanism-based model for the populat…, British journal of clinical… (2011) | popPK | 10 | [10.1111/j.1365-2125.2011.04015.x](https://doi.org/10.1111/j.1365-2125.2011.04015.x) | [21575034](https://pubmed.ncbi.nlm.nih.gov/21575034) | The paper reports a population PK model for aflibercept in healthy subjects with specific numeric values for clearance, volume, and binding parameters provided in the abstract. |
-| `Thai_2013.pdf` | Thai HT et al., Population pharmacokinetic analysis of…, Cancer chemotherapy and pha… (2013) | popPK | 10 | [10.1007/s00280-013-2182-1](https://doi.org/10.1007/s00280-013-2182-1) | [23673444](https://pubmed.ncbi.nlm.nih.gov/23673444) | The paper reports a population PK model for aflibercept in humans with specific numeric values for clearance (CL(f) 0.88 L/day, CL(b) 0.19 L/day) and volume of distribution (~4 L) provided in the abstract. |
+| `PerezPitarch_2026_PAGE.pdf` | Alejandro Perez Pitarch et al., PHARMACOKINETIC/PHARMACODYNAMIC MODELIN…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population PK/PD model for aflibercept with parameters like ocular clearance (QE), but the specific numeric parameter values are not explicitly listed in the provided abstract text. |
 
-<sub>queue written 2026-10-07 21:50 UTC</sub>
+<sub>queue written 2026-12-06 23:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,11 +72,12 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 |---|---|---|---|---|---|
 | popPK | Fetterly_2013 | irrelevant | 2 | 0 | The study focuses on the pharmacokinetics of doxorubicin (DOX) in the presence of aflibercept, not the disposition parameters of aflibercept itself. |
 | popPK | Finley_2015 | relevant | 8 | 4 | The paper presents a mechanistic PK model for aflibercept in humans and reports estimated rates for degradation and internalization, but standard compartmental parameters (CL, V) are not explicitly listed in the provided text, with detailed values likely in supplementary tables. |
+| popPK | PerezPitarch_2026_PAGE | relevant | 10 | 2 | The paper reports a population PK/PD model for aflibercept with parameters like ocular clearance (QE), but the specific numeric parameter values are not explicitly listed in the provided abstract text. |
 | popPK | Sil_2024 | irrelevant | 0 | 0 | The study is a radiomics analysis of OCT images to predict treatment response in nAMD and does not report any pharmacokinetic parameters for aflibercept. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baflibercept%5D&body=Drug%3A%20aflibercept%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_aflibercept/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baflibercept%5D&amp;body=Drug%3A%20aflibercept%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aflibercept%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 21:51 UTC</sub>

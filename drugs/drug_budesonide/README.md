@@ -72,7 +72,7 @@ Budesonide is a glucocorticoid steroid used to treat asthma, obstructive lung di
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 19:31 | 9:51 | 2/1/0 | 6/0/0 | 0/0/1 | 219,219/20,624 | ollama / qwen3.8:27b-mtp-q8_0 | 13 | 1/10 | 13/0 | 0 |
+| 2026-12-06 23:44 | 0:00 | 2/1/0 | 6/0/0 | 0/0/1 | 1,784/72 | einfracz / qwen3.8-27b | 13 | 1/10 | 13/0 | 0 |
 
 ## Coverage
 
@@ -83,12 +83,10 @@ Budesonide is a glucocorticoid steroid used to treat asthma, obstructive lung di
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_13 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Soulele_2018.pdf` | Soulele K et al., On the pharmacokinetics of two inhaled…, Pulmonary pharmacology & th… (2018) | popPK | 10 | [10.1016/j.pupt.2017.12.002](https://doi.org/10.1016/j.pupt.2017.12.002) | [29223508](https://pubmed.ncbi.nlm.nih.gov/29223508) | The paper describes a population PK study for budesonide, but the provided evidence contains only the abstract and no numeric parameter values. |
-| `Meibohm_1999.pdf` | Meibohm B et al., Mechanism-based PK/PD model for the lym…, International journal of cl… (1999) | popPK | 8 |  | [10475139](https://pubmed.ncbi.nlm.nih.gov/10475139) | The study is a PK/PD investigation of budesonide in humans, but the evidence only reports PD parameters (EC50) and qualitative PK descriptions, lacking specific numeric PK values like clearance or volume. |
 | `Daley-Yates_2004.pdf` | Daley-Yates PT et al., Relationship between systemic corticost…, Clinical therapeutics (2004) | pd | 5 | [10.1016/j.clinthera.2004.11.017](https://doi.org/10.1016/j.clinthera.2004.11.017) | [15639702](https://www.ncbi.nlm.nih.gov/pubmed/15639702) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Krishnaswami_2000.pdf` | Krishnaswami S et al., An interactive algorithm for the assess…, AAPS pharmSci (2000) | pd | 5 | [10.1208/ps020322](https://doi.org/10.1208/ps020322) | [11741238](https://www.ncbi.nlm.nih.gov/pubmed/11741238) | metadata signals extractable PD data (PK/PD) |
 | `Stark_2006.pdf` | Stark JG et al., Pharmacokinetic/pharmacodynamic modelin…, Journal of pharmacokinetics… (2006) | pd | 5 | [10.1007/s10928-006-9013-5](https://doi.org/10.1007/s10928-006-9013-5) | [16633890](https://www.ncbi.nlm.nih.gov/pubmed/16633890) | metadata signals extractable PD data (pharmacodynamicmodel) |
@@ -103,7 +101,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `König_2011.pdf` | König J et al., Role of organic anion-transporting poly…, Drug metabolism and disposi… (2011) | pgx | 5 | [10.1124/dmd.110.034991](https://doi.org/10.1124/dmd.110.034991) | [21430235](https://www.ncbi.nlm.nih.gov/pubmed/21430235) | metadata signals extractable PGX data (SLCO1B1) |
 | `Resál_2023.pdf` | Resál T et al., Possible genetical predictors of effica…, Expert opinion on drug safe… (2023) | pgx | 5 | [10.1080/14740338.2023.2181336](https://doi.org/10.1080/14740338.2023.2181336) | [36811412](https://www.ncbi.nlm.nih.gov/pubmed/36811412) | metadata signals extractable PGX data (CYP3A4) |
 
-<sub>queue written 2026-10-04 19:22 UTC</sub>
+<sub>queue written 2026-12-06 23:44 UTC</sub>
 
 ## Screened and excluded
 
@@ -150,6 +148,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Somers_2007 | not_relevant | 0 | 0 | The paper compares enzyme expression and activity in lung vs. liver cells and does not report any pharmacogenomic effects (gene variants) on budesonide PK/PD parameters. |
 | popPK | Soulele_2018 | relevant | 10 | 0 | The paper describes a population PK study for budesonide, but the provided evidence contains only the abstract and no numeric parameter values. |
 | popPK | Stark_2006 | irrelevant | 0 | 0 | no_text gate: only 105 chars of text extracted (&lt; 400) |
+| popPK | Vasilogianni_2026_PAGE | irrelevant | 2 | 0 | Budesonide is used only as a probe substrate in PBPK simulations to illustrate model implications, with no original quantitative disposition parameters (CL, V, etc.) reported for the drug itself. |
 | PGx | Vyhlidal_2021 | not_relevant | 0 | 0 | The paper investigates the impact of Crohn's disease inflammation on CYP3A4 expression and villous length, not the effect of a specific gene variant/genotype on budesonide PK/PD. |
 | PGx | Wilson_2017 | not_relevant | 0 | 0 | The study investigates disease-dependent changes in CYP3A4 activity in Crohn's disease patients, not the effect of a specific gene variant or genotype on budesonide pharmacokinetics. |
 | PGx | Wu_2009 | not_relevant | 0 | 0 | The paper assesses the repeatability (ICC) of asthma outcomes in a clinical trial but does not report any pharmacogenomic effects or gene-drug interactions. |

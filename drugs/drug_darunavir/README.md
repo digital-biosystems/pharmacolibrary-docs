@@ -21,7 +21,7 @@ Darunavir is a protease inhibitor used to treat and prevent HIV and AIDS. It is 
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| darunavir | parent | 547.664 | C27H37N3O7S | DrugBank | [213039](https://pubchem.ncbi.nlm.nih.gov/compound/213039) | Abdalla_2024, Stillemans_2021, Tsirizani_2024 |
+| darunavir | parent | 547.664 | C27H37N3O7S | DrugBank | [213039](https://pubchem.ncbi.nlm.nih.gov/compound/213039) | Abdalla_2024, Duong_2025_PAGE, Stillemans_2021, Tsirizani_2024 |
 
 ## Start here
 
@@ -31,7 +31,7 @@ Darunavir is a protease inhibitor used to treat and prevent HIV and AIDS. It is 
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stillemans_2021 · CL/F</text><circle cx="228.7" cy="30.0" r="4" fill="#ef6c00"><title>Stillemans_2021 · CL/F: 12.9 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Abdalla_2024 · CL/F</text><circle cx="307.1" cy="46.0" r="4" fill="#ef6c00"><title>Abdalla_2024 · CL/F: 21.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Stillemans_2021 · V/F</text><circle cx="221.8" cy="30.0" r="4" fill="#ef6c00"><title>Stillemans_2021 · V/F: 152 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Abdalla_2024 · V/F</text><circle cx="437.6" cy="46.0" r="4" fill="#ef6c00"><title>Abdalla_2024 · V/F: 2601 L</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Duong_2025_PAGE · CL/F</text><circle cx="223.9" cy="30.0" r="4" fill="#78909c"><title>Duong_2025_PAGE · CL/F: 12.5 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stillemans_2021 · CL/F</text><circle cx="228.7" cy="46.0" r="4" fill="#ef6c00"><title>Stillemans_2021 · CL/F: 12.9 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Abdalla_2024 · CL/F</text><circle cx="307.1" cy="62.0" r="4" fill="#ef6c00"><title>Abdalla_2024 · CL/F: 21.6 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">100</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">1000</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">10000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Duong_2025_PAGE · V</text><circle cx="247.5" cy="30.0" r="4" fill="#78909c"><title>Duong_2025_PAGE · V: 213 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Stillemans_2021 · V/F</text><circle cx="221.8" cy="46.0" r="4" fill="#ef6c00"><title>Stillemans_2021 · V/F: 152 L</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Abdalla_2024 · V/F</text><circle cx="437.6" cy="62.0" r="4" fill="#ef6c00"><title>Abdalla_2024 · V/F: 2601 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -39,6 +39,7 @@ Darunavir is a protease inhibitor used to treat and prevent HIV and AIDS. It is 
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Duong_2025_PAGE_reference](drugs/drug_darunavir/Darunavir_Duong2025_reference.md) | — | 1-compartment (no model) | 2 | Khanh Linh Duong et al., Population Pharmacokinetic Model of Dar…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q331 — no SI value to build from</sub> | [Abdalla_2024_reference](drugs/drug_darunavir/Darunavir_Abdalla2024_reference.md) | — | 1-compartment (no model) | 5 (+1 cov.) | Abdalla S et al., Simultaneous pharmacokinetic modeling o…, Antimicrobial agents and ch… (2024) | [10.1128/aac.01004-23](https://doi.org/10.1128/aac.01004-23) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>caveat: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.</sub><br><sub>blocking: cross_check_disputed</sub> | [Stillemans_2021_reference](drugs/drug_darunavir/Darunavir_Stillemans2021_reference.md) | ▶ model + simulator | 1-compartment, oral | 3 (+1 cov.) | Stillemans G et al., Exploration of Reduced Doses and Short-…, Clinical pharmacokinetics (2021) | [10.1007/s40262-020-00920-z](https://doi.org/10.1007/s40262-020-00920-z) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tsirizani_2024_reference](drugs/drug_darunavir/Darunavir_Tsirizani2024_reference.md) | — | 1-compartment (no model) | 0 | Tsirizani L et al., Pharmacokinetics of once-daily darunavi…, The Journal of antimicrobia… (2024) | [10.1093/jac/dkae319](https://doi.org/10.1093/jac/dkae319) |
@@ -55,14 +56,24 @@ Darunavir is a protease inhibitor used to treat and prevent HIV and AIDS. It is 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:30 | 0:05 | 2/1/0 | 0/0/0 | 0/0/0 | 5,285/187 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
+| 2026-12-07 02:12 | 0:20 | 3/1/0 | 0/0/0 | 0/0/0 | 9,216/2,965 | einfracz / qwen3.8-27b | 8 | 1/7 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 92 matched, 20 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 2  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Duong_2025_PAGE.pdf` | Khanh Linh Duong et al., Population Pharmacokinetic Model of Dar…, PAGE (2025) | popPK | 10 |  |  | The text explicitly reports quantitative population PK parameters (CL/F 12.5 L/h, V/F 213 L) for darunavir in pregnant women. |
+
+<sub>queue written 2026-12-07 02:12 UTC</sub>
 
 ## Screened and excluded
 
@@ -101,4 +112,4 @@ Darunavir is a protease inhibitor used to treat and prevent HIV and AIDS. It is 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarunavir%5D&amp;body=Drug%3A%20darunavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darunavir%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-11-23 11:13 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 02:12 UTC</sub>

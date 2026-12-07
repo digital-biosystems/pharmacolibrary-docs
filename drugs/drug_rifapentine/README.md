@@ -42,6 +42,8 @@ Rifapentine is a rifamycin antibiotic indicated for the treatment of pulmonary t
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gewitz_2021_TTP](drugs/drug_rifapentine/pd_Gewitz_2021_TTP.md) | time to positivity (TTP) ← rifapentine · direct linear effect | — | Gewitz AD et al., Longitudinal Model-Based Biomarker Anal…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.01794-20](https://doi.org/10.1128/AAC.01794-20) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Gijasi_2025_PAGE_CFU](drugs/drug_rifapentine/pd_Gijasi_2025_PAGE_CFU.md) | Bacterial colony-forming units (CFU) over time ← rifapentine · direct sigmoid Emax (Hill) effect | — | Asina Gijasi et al., Predicting later-phase clinical trial e…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span> | [Gijasi_2026_PAGE_CFU](drugs/drug_rifapentine/pd_Gijasi_2026_PAGE_CFU.md) | bacterial burden ← rifapentine · direct sigmoid Emax (Hill) effect | — | Gijasi A et al., PRECLINICAL-TO-CLINICAL PREDICTIONS OF…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Liu_2025_TBL](drugs/drug_rifapentine/pd_Liu_2025_TBL.md) | total bilirubin ← rifapentine · indirect response — drug stimulates the production of total bilirubin | — | Liu W et al., Pharmacokinetics and safety of rifapent…, The Journal of antimicrobia… (2025) | [10.1093/jac/dkaf029](https://doi.org/10.1093/jac/dkaf029) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span> | [Radtke_2021_CFU](drugs/drug_rifapentine/pd_Radtke_2021_CFU.md) | lung CFU ← rifapentine · direct Emax (saturable) effect | — | Radtke KK et al., Comparative Efficacy of Rifapentine Alo…, Antimicrobial agents and ch… (2021) | [10.1128/AAC.01705-21](https://doi.org/10.1128/AAC.01705-21) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Savic_2017_TCC](drugs/drug_rifapentine/pd_Savic_2017_TCC.md) | time to stable culture conversion ← rifapentine · time-to-event model | — | Savic RM et al., Defining the optimal dose of rifapentin…, Clinical pharmacology and t… (2017) | [10.1002/cpt.634](https://doi.org/10.1002/cpt.634) |
@@ -58,7 +60,7 @@ Rifapentine is a rifamycin antibiotic indicated for the treatment of pulmonary t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:28 | 3:13 | 2/2/0 | 4/0/0 | 0/0/0 | 186,421/8,587 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
+| 2026-12-07 03:13 | 0:16 | 2/2/0 | 6/0/0 | 0/0/0 | 12,760/2,851 | einfracz / qwen3.8-27b | 6 | 1/5 | 6/0 | 0 |
 
 ## Coverage
 
@@ -67,31 +69,23 @@ Rifapentine is a rifamycin antibiotic indicated for the treatment of pulmonary t
 - **records:** 4  ·  extracted 0  ·  needs review 2  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Liu_2025.pdf` | Liu W et al., Pharmacokinetics and safety of rifapent…, The Journal of antimicrobia… (2025) | popPK | 10 | [10.1093/jac/dkaf029](https://doi.org/10.1093/jac/dkaf029) | [39945044](https://pubmed.ncbi.nlm.nih.gov/39945044) | The abstract reports quantitative population PK findings (one-compartment model, 70.4% clearance increase) and safety data for rifapentine in children. |
-| `Pham_2022.pdf` | Pham MM et al., Population Pharmacokinetic Modeling and…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/aac.02385-21](https://doi.org/10.1128/aac.02385-21) | [35943252](https://pubmed.ncbi.nlm.nih.gov/35943252) | The study reports a population PK model for rifapentine, but the specific numeric parameter estimates (CL, V, Q, etc.) are not listed in the provided abstract text. |
-| `Phaisal_2024.pdf` | Phaisal W et al., Genetic and clinical predictors of rifa…, The Journal of antimicrobia… (2024) | popPK | 9 | [10.1093/jac/dkae059](https://doi.org/10.1093/jac/dkae059) | [38661209](https://pubmed.ncbi.nlm.nih.gov/38661209) | The study reports a compartmental PK model for rifapentine with specific numeric values for non-renal clearance (0.681 L·h-1) and qualitative effects on bioavailability and absorption, though the full set of parameters (V, Q, ka) is likely detailed in the full text or tables not fully provided here. |
-| `Lee_2023.pdf` | Lee MC et al., Isoniazid level and flu-like symptoms d…, British journal of clinical… (2023) | popPK | 8 | [10.1111/bcp.15527](https://doi.org/10.1111/bcp.15527) | [36100960](https://pubmed.ncbi.nlm.nih.gov/36100960) | The paper describes a population pharmacokinetic study of rifapentine in humans, but the evidence provided (abstract only) does not contain any numeric parameter values (e.g., CL, V, Q, ka). |
-
-<sub>queue written 2026-10-07 12:25 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Boaretti_2026_PAGE | relevant | 8 | 2 | The study is a PBPK PK study for rifapentine in rabbits, but specific numeric parameter values (CL, V, Q, etc.) are not provided in the text; only qualitative descriptions of target attainment and non-compartmental metrics agreement are given. |
 | popPK | Gewitz_2021 | irrelevant | 2 | 1 | The paper is a pharmacodynamic/biomarker study that uses rifapentine AUC as a covariate, but the PK parameters are taken from a previously published study (Ref 2) and are not reported here. |
+| popPK | Gijasi_2025_PAGE | irrelevant | 2 | 0 | The study is a translational PKPD modeling effort using a mouse model where rifapentine PK is based on previously published results, and no new quantitative PK parameter values (CL, V, etc.) for rifapentine are reported in the text. |
+| popPK | Gijasi_2026_PAGE | irrelevant | 2 | 0 | This is a preclinical PKPD study in mice that uses a previously published PK model and reports PD parameters (Emax, EAUC50) and efficacy outcomes, but does not report original quantitative disposition parameters (CL, V, ka) for rifapentine. |
 | popPK | Jin_2025 | irrelevant | 0 | 0 | The study is a systematic review focused on the population pharmacokinetics of bedaquiline, not rifapentine, which is only mentioned as a concomitant medication affecting bedaquiline clearance. |
 | popPK | Lee_2023 | relevant | 8 | 0 | The paper describes a population pharmacokinetic study of rifapentine in humans, but the evidence provided (abstract only) does not contain any numeric parameter values (e.g., CL, V, Q, ka). |
+| popPK | Liu_2026_PAGE | irrelevant | 2 | 0 | Rifapentine is a co-administered drug in a combination regimen, not the subject of the study, and no specific PK parameter values for rifapentine are provided in the text. |
 | popPK | Mitchison_2012 | irrelevant | 2 | 0 | The paper is a conceptual review discussing PK/PD principles and peak concentrations but provides no original quantitative disposition parameters (CL, V, ka, etc.) for rifapentine. |
 | popPK | Mourik_2018 | irrelevant | 0 | 0 | The study reports treatment outcome modeling (cure rates) for rifapentine-based regimens in mice, but does not present quantitative pharmacokinetic disposition parameters (CL, V, etc.) for rifapentine. |
 | popPK | Phaisal_2024 | relevant | 9 | 4 | The study reports a compartmental PK model for rifapentine with specific numeric values for non-renal clearance (0.681 L·h-1) and qualitative effects on bioavailability and absorption, though the full set of parameters (V, Q, ka) is likely detailed in the full text or tables not fully provided here. |
 | popPK | Pham_2022 | relevant | 10 | 0 | The study reports a population PK model for rifapentine, but the specific numeric parameter estimates (CL, V, Q, etc.) are not listed in the provided abstract text. |
 | popPK | Radtke_2021 | irrelevant | 1 | 0 | The study is a PK-PD model focusing on efficacy and exposure-response, but it does not report standard disposition parameters (CL, V, Q, ka) in the provided text, and the numeric values are efficacy metrics (Emax, EC50) rather than PK parameters. |
+| popPK | Seriniyom_2026_PAGE | relevant | 8 | 2 | The paper reports pharmacokinetic modeling of rifapentine in cynomolgus macaques (one-compartment, first-order absorption) and provides predicted AUCss, but specific numeric values for clearance, volume, or rate constants are not explicitly listed in the provided text. |
 | popPK | Weld_2025 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters (clearance, trough concentrations) only for dolutegravir, while rifapentine is a co-administered agent without reported PK values. |
 | popPK | Xu_2024 | irrelevant | 1 | 0 | The study focuses on pyrazinamide pharmacokinetics and exposure-response, while rifapentine is merely a comparator drug in the regimen without reported quantitative PK parameters. |
 

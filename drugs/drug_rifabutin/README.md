@@ -59,7 +59,7 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 12:21 | 37:24 | 2/2/0 | 9/0/0 | 0/0/0 | 802,223/106,627 | ollama / qwen3.8:27b-mtp-q8_0 | 31 | 4/31 | 31/0 | 0 |
+| 2026-12-07 03:09 | 0:02 | 2/2/0 | 9/0/0 | 0/0/0 | 3,183/145 | einfracz / qwen3.8-27b | 31 | 4/31 | 31/0 | 0 |
 
 ## Coverage
 
@@ -70,15 +70,10 @@ Rifabutin is a rifamycin antibiotic used to treat tuberculosis and Mycobacterium
 
 ## Full-text requests
 
-_22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_17 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Boulanger_2009.pdf` | Boulanger C et al., Pharmacokinetic evaluation of rifabutin…, Clinical infectious disease… (2009) | popPK | 10 | [10.1086/606056](https://doi.org/10.1086/606056) | [19807276](https://pubmed.ncbi.nlm.nih.gov/19807276) | The study reports population pharmacokinetic parameters for rifabutin in humans, but the specific numeric values are not present in the provided abstract text. |
-| `Gatti_1998.pdf` | Gatti G et al., Population pharmacokinetics of rifabuti…, Antimicrobial agents and ch… (1998) | popPK | 10 | [10.1128/AAC.42.8.2017](https://doi.org/10.1128/AAC.42.8.2017) | [9687400](https://pubmed.ncbi.nlm.nih.gov/9687400) | The paper reports a population PK model for rifabutin in humans with all key numeric parameters (ka, CL/F, V, Q, half-lives) explicitly listed in the abstract. |
-| `Hennig_2016.pdf` | Hennig S et al., Population pharmacokinetic drug-drug in…, The Journal of antimicrobia… (2016) | popPK | 10 | [10.1093/jac/dkv470](https://doi.org/10.1093/jac/dkv470) | [26832753](https://pubmed.ncbi.nlm.nih.gov/26832753) | The paper is a population PK study of rifabutin, but the evidence text only provides percentage changes in parameters rather than absolute numeric values (e.g., CL in L/h), which are likely in the full text or tables not fully detailed here. |
-| `Hennig_2016_2.pdf` | Hennig S et al., Effect of SLCO1B1 Polymorphisms on Rifa…, Antimicrobial agents and ch… (2016) | popPK | 10 | [10.1128/AAC.01195-15](https://doi.org/10.1128/AAC.01195-15) | [26482301](https://pubmed.ncbi.nlm.nih.gov/26482301) | The study reports a population PK model for rifabutin, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Li_1996.pdf` | Li RC et al., A model based assessment of redistribut…, Biopharmaceutics & drug dis… (1996) | popPK | 10 | [10.1002/(SICI)1099-081X(199604)17:3&lt;223::AID-BDD954&gt;3.0.CO;2-S](https://doi.org/10.1002/(SICI)1099-081X(199604)17:3<223::AID-BDD954>3.0.CO;2-S) | [8983397](https://pubmed.ncbi.nlm.nih.gov/8983397) | The study reports quantitative pharmacokinetic parameters (k10, k21, Vss/F) for rifabutin in humans, with specific numeric values provided in the text. |
 | `Bustamante_2019.pdf` | Bustamante C et al., Repurposing of known drugs for leishman…, Journal of computer-aided m… (2019) | pd | 5 | [10.1007/s10822-019-00230-y](https://doi.org/10.1007/s10822-019-00230-y) | [31612362](https://www.ncbi.nlm.nih.gov/pubmed/31612362) | metadata signals extractable PD data (EC50) |
 | `Hong_2024.pdf` | Hong E et al., Preliminary evidence for sustained effi…, Journal of cystic fibrosis… (2024) | pd | 5 | [10.1016/j.jcf.2023.11.015](https://doi.org/10.1016/j.jcf.2023.11.015) | [38036321](https://www.ncbi.nlm.nih.gov/pubmed/38036321) | metadata signals extractable PD data (EC50) |
 | `Kendall_2021.pdf` | Kendall MA et al., Safety and Pharmacokinetics of Double-D…, Clinical infectious disease… (2021) | pd | 5 | [10.1093/cid/ciab097](https://doi.org/10.1093/cid/ciab097) | [34398956](https://www.ncbi.nlm.nih.gov/pubmed/34398956) | metadata signals extractable PD data (PK/PD) |
@@ -97,7 +92,7 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Yee_2021.pdf` | Yee KL et al., Physiologically Based Pharmacokinetic M…, Journal of clinical pharmac… (2021) | pgx | 7 | [10.1002/jcph.1747](https://doi.org/10.1002/jcph.1747) | [32989795](https://www.ncbi.nlm.nih.gov/pubmed/32989795) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `von_1995.pdf` | von Rosensteil NA et al., Macrolide antibacterials. Drug interact…, Drug safety (1995) | pgx | 7 | [10.2165/00002018-199513020-00005](https://doi.org/10.2165/00002018-199513020-00005) | [7576262](https://www.ncbi.nlm.nih.gov/pubmed/7576262) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 11:46 UTC</sub>
+<sub>queue written 2026-12-07 03:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -159,6 +154,8 @@ _22 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Kawuma_2023 | irrelevant | 1 | 0 | The study models the pharmacokinetics of dolutegravir (the subject drug) in the presence of rifabutin (the interacting agent), not the pharmacokinetics of rifabutin itself. |
 | PD | Kawuma_2023 | not_relevant | 1 | 0 | The paper focuses on the population pharmacokinetics of dolutegravir and its interaction with rifabutin, using static IC90/EC90 values for dolutegravir for simulation, but does not report a pharmacodynamic model or exposure-response relationship for rifabutin itself. |
 | PD | Kendall_2021 | not_relevant | 1 | 0 | The paper reports PK parameters (AUC, Ctrough) and clinical outcomes (HIV suppression rates) but does not provide a concentration-effect analysis, dose-response curve, or numeric PD parameters (e.g., EC50, Emax) for rifabutin. |
+| popPK | Kilford_2025_PAGE | irrelevant | 1 | 0 | Rifabutin is used only as a moderate CYP3A4 inducer modulator in a network PBPK study, and no specific quantitative PK parameter values for rifabutin are reported in the evidence. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper describes the development of network-based PBPK models for drug-drug interactions and does not report any pharmacogenomic effects on rifabutin's pharmacokinetic or pharmacodynamic parameters. |
 | PD | Kurbatova_2025 | not_relevant | 0 | 0 | The paper is a study design protocol for a clinical trial and does not report any results, data, or pharmacodynamic parameters. |
 | popPK | Kurosawa_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of bedaquiline and clarithromycin, with no data or parameters reported for rifabutin. |
 | PD | Kurosawa_2021 | not_relevant | 0 | 0 | The paper reports a population pharmacokinetic (PK) analysis of bedaquiline and clarithromycin, focusing on drug-drug interactions and dose selection based on exposure, but it does not report any pharmacodynamic (PD) or exposure-response relationship for rifabutin (or any other drug). |

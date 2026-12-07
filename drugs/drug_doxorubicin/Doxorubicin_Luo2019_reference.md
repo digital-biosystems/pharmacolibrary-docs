@@ -49,7 +49,7 @@ Luo D, Carter KA, Molins EAG, Straubinger NL, Geng J, Shao S et al. Pharmacokine
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.818). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.727), gpt-oss-120b (not confirmed, agreement 0.818). Primary extraction retained.">cross-check: disputed 0/2</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Luo D, Carter KA, Molins EAG, Straubinger NL, Geng J, Shao S et al. Pharmacokine
 
 Extracted — doxorubicin: CL 1.58 mL/h/kg, V2 42.6 mL/kg, Vnorm 11.3 mL/kg, Q 2.15 mL/h/kg, V1 12.4 L.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k2: this record has none, the second reading 0.0258; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which compound was dosed: this record has doxorubicin, the second reading doxorubicin (as long-circulating doxorubicin-PoP liposomes, LC-Dox-PoP); it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -96,19 +96,23 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
+| `kimi-k3.1-pro` | not confirmed | 0.727 (8/11 fields) | 3 |
 | `gpt-oss-120b` | not confirmed | 0.818 (9/11 fields) | 2 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `parameters[k2]` |  | 0.0258 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[vt].parameter_id` | Q352 | Q61 | mismatch |
+| `kimi-k3.1-pro` | `parameters[k1]` |  | 1.01E-5 | only_one_extracted |
+| `kimi-k3.1-pro` | `parameters[vt].parameter_id` | Q352 | Q66 | mismatch |
+| `kimi-k3.1-pro` | `screen.dose_compound` | doxorubicin | doxorubicin (as long-circulating doxorubicin-PoP liposomes, LC-Dox-PoP) | mismatch |
 
 </details>
 
@@ -146,7 +150,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | T3_param_coverage | pass | 4 scholar param(s) emitted or defaulted | 4 covered |  | all structural parameters accounted for |
 | T3_topology_template | pass | 2C → PK_2C* | PK_2C |  | engineer template must match the scholar topology |
 | T6_deviations | pass |  |  |  | no engineer deviations to adjudicate |
-| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.818 (9 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) | 0.818 | cross-check contradicted by a second reader: verdict disputed; agreement 0.818 (9 of 11 compared fields agree, 1 extracted by one reader only); 0 of 1 reader(s) without a contradiction (gpt-oss-120b) |
+| X1_cross_check | fail | no second reader contradicts | verdict disputed; agreement 0.727 (17 of 22 compared fields agree, 2 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) | 0.727 | cross-check contradicted by a second reader: verdict disputed; agreement 0.727 (17 of 22 compared fields agree, 2 extracted by one reader only); 0 of 2 reader(s) without a contradiction (gpt-oss-120b, kimi-k3.1-pro) |
 
 <details class="legend">
 <summary>Validation definitions</summary>

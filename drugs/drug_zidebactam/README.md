@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 10:44 | 7:36 | 0/0/0 | 0/0/0 | 0/0/0 | 205,603/4,142 | einfracz / qwen3.8-27b | 12 | 0/12 | 12/0 | 0 |
+| 2026-12-07 01:05 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 5,711/126 | einfracz / qwen3.8-27b | 12 | 0/12 | 12/0 | 0 |
 
 ## Coverage
 
@@ -41,17 +41,16 @@ _not available_
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Giri_2020.pdf` | Giri P et al., Relevance of preclinical rodent pharmac…, Xenobiotica; the fate of fo… (2020) | popPK | 8 | [10.1080/00498254.2019.1696494](https://doi.org/10.1080/00498254.2019.1696494) | [31755347](https://pubmed.ncbi.nlm.nih.gov/31755347) | The study reports pharmacokinetic parameters (CL, VSS, T1/2) for zidebactam in rats and mice, but only ratio data are explicitly detailed in the abstract; specific individual numeric values for zidebactam are likely in tables or figures not fully provided in the evidence text. |
-| `Lepak_2019.pdf` | Lepak AJ et al., WCK 5222 (Cefepime/Zidebactam) Pharmaco…, Antimicrobial agents and ch… (2019) | popPK | 5 | [10.1128/AAC.01648-19](https://doi.org/10.1128/AAC.01648-19) | [31591114](https://pubmed.ncbi.nlm.nih.gov/31591114) | Study reports PK for zidebactam in mice with specific half-life values (0.3-0.5 h) and ELF penetration data, but lacks standard disposition parameters (CL, Vd) required for population PK modeling. |
+| `Hanuun_2026_PAGE.pdf` | Aanisah Hanuun et al., A SYNCHRONOUS JOINT POPULATION PHARMACO…, PAGE (2026) | popPK | 8 |  |  | The paper describes a population pharmacokinetic analysis for zidebactam in humans, but the specific numerical parameter values (such as volume or intercompartmental clearance) are not explicitly provided in the text, only the re-parameterized clearance link and IIV changes are mentioned. |
 | `Bhagwat_2019.pdf` | Bhagwat SS et al., The Novel β-Lactam Enhancer Zidebactam…, Antimicrobial agents and ch… (2019) | pd | 5 | [10.1128/AAC.02146-18](https://doi.org/10.1128/AAC.02146-18) | [30670419](https://www.ncbi.nlm.nih.gov/pubmed/30670419) | metadata signals extractable PD data (exposure-response) |
 | `Horcajada_2019.pdf` | Horcajada JP et al., Epidemiology and Treatment of Multidrug…, Clinical microbiology revie… (2019) | pd | 5 | [10.1128/CMR.00031-19](https://doi.org/10.1128/CMR.00031-19) | [31462403](https://www.ncbi.nlm.nih.gov/pubmed/31462403) | metadata signals extractable PD data (PK/PD) |
 | `Polati_2025.pdf` | Polati VR et al., Investigational antibiotic cefepime/zid…, European journal of clinica… (2025) | pd | 5 | [10.1007/s10096-025-05106-8](https://doi.org/10.1007/s10096-025-05106-8) | [40100511](https://www.ncbi.nlm.nih.gov/pubmed/40100511) | metadata signals extractable PD data (PK/PD) |
 
-<sub>queue written 2026-10-22 10:44 UTC</sub>
+<sub>queue written 2026-12-07 01:05 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,6 +68,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Gatti_2026 | not_relevant | 0 | 0 | The paper is a review of real-world evidence and therapeutic algorithms for novel beta-lactams, containing no data on pharmacogenomics or gene variants affecting PK/PD parameters. |
 | popPK | Giri_2020 | relevant | 8 | 3 | The study reports pharmacokinetic parameters (CL, VSS, T1/2) for zidebactam in rats and mice, but only ratio data are explicitly detailed in the abstract; specific individual numeric values for zidebactam are likely in tables or figures not fully provided in the evidence text. |
 | popPK | Guo_2022 | irrelevant | 0 | 0 | The paper reports in vitro antimicrobial susceptibility (MICs) for cefepime-zidebactam against bacterial isolates and does not contain pharmacokinetic parameter values (CL, V, etc.). |
+| popPK | Hanuun_2026_PAGE | relevant | 8 | 3 | The paper describes a population pharmacokinetic analysis for zidebactam in humans, but the specific numerical parameter values (such as volume or intercompartmental clearance) are not explicitly provided in the text, only the re-parameterized clearance link and IIV changes are mentioned. |
 | popPK | Horcajada_2019 | irrelevant | 0 | 0 | no_text gate: only 114 chars of text extracted (&lt; 400) |
 | popPK | Isler_2021 | irrelevant | 0 | 0 | The paper is a review of cefepime and combinations, mentioning zidebactam only as a companion agent in in vitro and animal contexts without reporting specific pharmacokinetic parameters for zidebactam. |
 | popPK | Karlowsky_2020 | irrelevant | 0 | 0 | The study is an in vitro susceptibility investigation measuring MIC values, not a pharmacokinetic study reporting disposition parameters for zidebactam. |
@@ -95,5 +95,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bzidebactam%5D&body=Drug%3A%20zidebactam%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_zidebactam/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzidebactam%5D&amp;body=Drug%3A%20zidebactam%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zidebactam%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

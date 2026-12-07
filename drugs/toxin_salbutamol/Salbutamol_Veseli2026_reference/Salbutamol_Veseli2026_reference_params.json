@@ -1,0 +1,30 @@
+{
+ "dose_source": "WHO ATC DDD 12 mg parenteral (R03CC02)",
+ "model_id": "Salbutamol_Veseli2026_reference",
+ "note": "Values for the shared TK_Retention_1.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observables": [
+  "retainedFraction"
+ ],
+ "parameters": {
+  "A[1]": 1.0,
+  "Tb[1]": 121971.31649771746,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 1.2e-05
+ },
+ "reference_peak_times": {
+  "retainedFraction": 660.0000000662126
+ },
+ "reference_peaks": {
+  "retainedFraction": 0.9982974861027453
+ },
+ "stop_time": 691200.0,
+ "template": "TK_Retention_1",
+ "template_fmu": "TK_Retention_1.fmu",
+ "title": "Body burden simulated by the retention function",
+ "y_axis": {
+  "display_unit": "%",
+  "factor": 0.01,
+  "label": "retained fraction of the intake"
+ }
+}

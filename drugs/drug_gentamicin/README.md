@@ -119,7 +119,7 @@ Gentamicin is an aminoglycoside antibiotic used for serious bacterial infections
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 23:07 | 0:09 | 60/1/0 | 1/0/0 | 0/0/0 | 3,991/176 | einfracz / qwen3.8-27b | 16 | 2/6 | 8/0 | 0 |
+| 2026-12-07 02:25 | 0:02 | 60/1/0 | 1/0/0 | 0/0/0 | 4,628/100 | einfracz / qwen3.8-27b | 16 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -127,16 +127,6 @@ Gentamicin is an aminoglycoside antibiotic used for serious bacterial infections
 - **screened:** 5  ·  **relevant:** 4
 - **records:** 61  ·  extracted 1  ·  needs review 59  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Zelenitsky_2016.pdf` | Zelenitsky SA et al., Integrated pharmacokinetic-pharmacodyna…, The Journal of antimicrobia… (2016) | popPK | 8 | [10.1093/jac/dkw247](https://doi.org/10.1093/jac/dkw247) | [27402005](https://pubmed.ncbi.nlm.nih.gov/27402005) | The study uses PK-PD modeling for gentamicin (reporting dose effects) but does not provide explicit numeric parameter values (CL, V, t1/2) in the text; values are likely derived from cited models not detailed here. |
-
-<sub>queue written 2026-11-23 23:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -150,19 +140,27 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Coste_2020 | irrelevant | 0 | 0 | The study measures only a single peak concentration (Cmax) to evaluate target attainment and does not report quantitative disposition parameters such as clearance (CL), volume of distribution (V), or a population PK model for gentamicin. |
 | PGx | Coste_2020 | not_relevant | 0 | 0 | The study evaluates PK/PD targets in ICU patients based on clinical factors like dose and renal clearance, but does not report any data on pharmacogenomic variants or genotypes. |
 | PGx | Crcek_2019 | not_relevant | 0 | 0 | The paper is a review of population pharmacokinetic models focusing on non-genetic covariates (age, weight, renal function) and does not report any pharmacogenomic effects. |
+| popPK | Duong_2022_WCoP | irrelevant | 3 | 0 | This is a conference abstract describing an external evaluation of existing models, but the specific numeric gentamicin PK parameter values (CL, V, etc.) are not provided in the evidence; the only figure shown is for ustekinumab. |
 | popPK | He_2022 | relevant | 9 | 0 | The paper describes a population PK model for gentamicin, but the specific numeric parameter estimates (CL, V, etc.) are not listed in the provided evidence. |
 | PGx | He_2022 | not_relevant | 0 | 0 | The paper focuses on renal function (creatinine clearance) as a covariate for gentamicin PK, not genetic variants or pharmacogenomic factors. |
 | popPK | Hodiamont_2022_2 | irrelevant | 2 | 8 | This is a clinical review rather than an original PK study, though it includes readable gentamicin parameter ranges in a table. |
+| popPK | Kolar_2026_PAGE | relevant | 9 | 0 | The paper describes a population pharmacokinetic analysis of gentamicin in neonates, but the specific parameter estimates (CL, V, etc.) used in the models are referenced from published literature and are not explicitly listed in the provided evidence text. |
 | popPK | Llanos-Paez_2017 | irrelevant | 0 | 0 | This is a review article summarizing literature without reporting original quantitative PK parameter values for gentamicin in the evidence provided. |
 | PGx | Llanos-Paez_2017 | not_relevant | 0 | 0 | The paper reviews population PK/PD models based on clinical covariates (renal function, weight, age) and does not report any pharmacogenomic effects on gentamicin parameters. |
 | popPK | Marsot_2012 | irrelevant | 1 | 0 | The paper is a review summarizing other studies and does not present original quantitative pharmacokinetic parameter values for gentamicin. |
 | PGx | Marsot_2012 | not_relevant | 0 | 0 | The paper is a review of population pharmacokinetic studies in pediatrics and does not report specific pharmacogenomic effects (gene variants) on gentamicin parameters. |
 | popPK | Miskovic-Stankovic_2023 | irrelevant | 2 | 0 | The study models the release of gentamicin from a hydrogel in an in vitro setting, which is not a population pharmacokinetic study of the drug's disposition in a biological system, and no numeric PK parameter values are provided in the evidence. |
 | PGx | Miskovic-Stankovic_2023 | not_relevant | 0 | 0 | The paper focuses on mathematical modeling of drug release from a hydrogel and does not mention any gene variants, genotypes, or pharmacogenomic effects. |
+| popPK | Ratcliffe_2026_PAGE | relevant | 5 | 2 | The study reports qualitative performance metrics (prediction errors) for gentamicin clearance scaling methods in pediatric patients but does not provide specific numeric PK parameter values (CL, V, etc.) in the evidence. |
+| popPK | RodríguezBáez_2026_PAGE | irrelevant | 2 | 0 | This is a methodological study on the impact of body weight normalization on parameter precision, focusing on simulation statistics (RSE/RRMSE) rather than reporting the actual quantitative gentamicin PK parameter values (CL, V) as the primary result. |
+| popPK | Schöning_2026_PAGE | irrelevant | 4 | 0 | The paper describes a methodology for covariate imputation in PopPK models for gentamicin and aminoglycosides, but it does not provide the specific quantitative parameter values (CL, V, etc.) in the evidence, only qualitative comparisons and references to published literature. |
 | popPK | Valero_2019 | irrelevant | 1 | 0 | This is an antimicrobial susceptibility and PK/PD outcome analysis (CFR) study, not a primary pharmacokinetic parameter estimation study; no CL, V, or half-life values for gentamicin are reported in the text. |
 | PGx | Valero_2019 | not_relevant | 0 | 0 | The paper focuses on antimicrobial resistance trends and Monte Carlo PK/PD simulations, not pharmacogenomics. |
+| popPK | VanOs_2025_PAGE | irrelevant | 2 | 0 | The study uses an existing population PK model for gentamicin (reference [4]) for simulation but does not report original quantitative parameter values (CL, V, etc.) within the provided evidence. |
+| popPK | VanOs_2026_PAGE | irrelevant | 2 | 0 | The study is a PK/PD simulation workflow using existing published models rather than an original PK study, and no specific numeric PK parameter values for gentamicin are present in the evidence. |
 | popPK | Wang_2019 | relevant | 10 | 0 | The paper describes a population PK model for gentamicin but the specific numeric parameter values (CL, V, Q) are not present in the provided text. |
 | PGx | Wang_2019 | not_relevant | 0 | 0 | The paper reports population PK modeling based on clinical covariates (age, weight, renal function) but does not investigate gene variants or genotypes. |
+| popPK | Wen_2026_PAGE | relevant | 8 | 4 | The paper describes a PBPK model for gentamicin in humans and rats, but the specific quantitative parameter values (CL, V, Q) are not explicitly listed in the text, only simulated exposure metrics (AUC, trough) are provided. |
 | popPK | Whiting_1986 | irrelevant | 2 | 0 | The text is a general review of population pharmacokinetics methodology and mentions gentamicin only as an example of a drug for which the methods have been applied, without providing any specific quantitative parameter values. |
 | PGx | Whiting_1986 | not_relevant | 0 | 0 | The text is a general review of population pharmacokinetics and mentions gentamicin only as an example of a drug studied with NONMEM, without reporting any specific gene-variant effects on its PK or PD. |
 | popPK | Yalcin_2022 | irrelevant | 2 | 1 | This is a literature review and provides no numeric gentamicin disposition parameters; it only summarizes findings from cited studies. |

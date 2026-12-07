@@ -61,7 +61,7 @@ Caspofungin is a lipopeptide antifungal from the echinocandin class used to trea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:26 | 4:18 | 2/1/0 | 1/0/0 | 0/0/0 | 169,883/13,400 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 1 |
+| 2026-12-07 02:06 | 0:00 | 2/1/0 | 1/0/0 | 0/0/0 | 2,254/85 | einfracz / qwen3.8-27b | 8 | 0/8 | 8/0 | 1 |
 
 ## Coverage
 
@@ -72,15 +72,13 @@ Caspofungin is a lipopeptide antifungal from the echinocandin class used to trea
 
 ## Full-text requests
 
-_3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Pressiat_2022.pdf` | Pressiat C et al., Pharmacokinetics/Pharmacodynamics of Ca…, Antimicrobial agents and ch… (2022) | popPK | 10 | [10.1128/AAC.01187-21](https://doi.org/10.1128/AAC.01187-21) | [34662185](https://pubmed.ncbi.nlm.nih.gov/34662185) | The paper describes a population PK model for caspofungin in humans, but the specific numeric parameter estimates (CL, V, etc.) are not provided in the text, likely residing in a table or supplementary material not included. |
-| `Pérez-Pitarch_2018.pdf` | Pérez-Pitarch A et al., Dosing of caspofungin based on a pharma…, International journal of an… (2018) | popPK | 10 | [10.1016/j.ijantimicag.2017.05.013](https://doi.org/10.1016/j.ijantimicag.2017.05.013) | [28666752](https://pubmed.ncbi.nlm.nih.gov/28666752) | The study describes a population PK model for caspofungin in humans, but the specific numeric parameter values (CL, V, Q, etc.) are not present in the provided evidence, likely residing in tables or supplementary files not included. |
-| `Yang_2016.pdf` | Yang Q et al., Pharmacokinetic/pharmacodynamic adequac…, International journal of an… (2016) | popPK | 8 | [10.1016/j.ijantimicag.2016.02.004](https://doi.org/10.1016/j.ijantimicag.2016.02.004) | [27068676](https://pubmed.ncbi.nlm.nih.gov/27068676) | Study uses PK/PD modeling for caspofungin but relies on previously published PK data rather than reporting new primary PK parameter values. |
+| `Xu_2025_PAGE.pdf` | Nuo Xu et al., Population pharmacokinetics of total an…, PAGE (2025) | popPK | 9 |  |  | The paper reports a PopPK model for caspofungin in humans with model structure details and some covariate effects (e.g., ECMO impact), but specific numeric parameter estimates (CL, V values) are not explicitly listed in the text provided. |
 
-<sub>queue written 2026-10-07 12:23 UTC</sub>
+<sub>queue written 2026-12-07 02:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +95,7 @@ _3 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Snarr_2017 | irrelevant | 0 | 0 | The study investigates the antibiofilm activity of microbial glycoside hydrolases and their synergistic effect with caspofungin, but it does not report any quantitative pharmacokinetic parameters (CL, V, etc.) for caspofungin. |
 | popPK | Venisse_2008 | irrelevant | 2 | 1 | The study uses an in vitro dynamic model with a pre-assumed elimination half-life rather than measuring quantitative disposition parameters for caspofungin in a biological subject. |
 | popPK | Xie_2022 | irrelevant | 2 | 0 | This is a Monte Carlo simulation study using pre-existing models to calculate target attainment rates (CFR) rather than a study reporting original population PK parameter estimates (CL, V, Q) for caspofungin. |
+| popPK | Xu_2025_PAGE | relevant | 9 | 4 | The paper reports a PopPK model for caspofungin in humans with model structure details and some covariate effects (e.g., ECMO impact), but specific numeric parameter estimates (CL, V values) are not explicitly listed in the text provided. |
 | popPK | Yang_2016 | relevant | 8 | 3 | Study uses PK/PD modeling for caspofungin but relies on previously published PK data rather than reporting new primary PK parameter values. |
 
 

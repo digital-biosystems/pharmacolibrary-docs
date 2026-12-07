@@ -21,7 +21,7 @@ Abiraterone is an antineoplastic agent classified as a hormone antagonist used t
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| abiraterone (abiraterone acetate) | parent | 349.509 | C24H31NO | DrugBank | [132971](https://pubchem.ncbi.nlm.nih.gov/compound/132971) | Stuyckens_2014 |
+| abiraterone (abiraterone acetate) | parent | 349.509 | C24H31NO | DrugBank | [132971](https://pubchem.ncbi.nlm.nih.gov/compound/132971) | Song_2025_PAGE, Stuyckens_2014 |
 
 ## Start here
 
@@ -39,6 +39,7 @@ Abiraterone is an antineoplastic agent classified as a hormone antagonist used t
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Song_2025_PAGE_reference](drugs/drug_abiraterone/Abiraterone_Song2025_reference.md) | — | 1-compartment (no model) | 5 | Jisoo Song et al., A population pharmacokinetic model of a…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [Stuyckens_2014_final](drugs/drug_abiraterone/Abiraterone_Stuyckens2014_final.md) | ▶ model + simulator | 2-compartment, oral | 5 | Stuyckens K et al., Population pharmacokinetic analysis of…, Clinical pharmacokinetics (2014) | [10.1007/s40262-014-0178-6](https://doi.org/10.1007/s40262-014-0178-6) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: T3_topology_template</sub> | [↳ final_chemotherapy_pretreated_patients_final_model_1](drugs/drug_abiraterone/Abiraterone_Stuyckens2014_final_chemotherapy_pretreated_pati.md) | ▶ model + simulator | 2-compartment, oral | 5 |  |  |
 
@@ -62,25 +63,24 @@ Abiraterone is an antineoplastic agent classified as a hormone antagonist used t
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:48 | 9:17 | 2/0/0 | 3/0/0 | 0/0/0 | 233,214/15,776 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 4/3 | 5/2 | 0 |
+| 2026-12-07 01:47 | 0:23 | 3/0/0 | 3/0/0 | 0/0/0 | 10,013/4,383 | einfracz / qwen3.8-27b | 7 | 4/3 | 5/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 17 matched, 17 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 2  ·  extracted 0  ·  needs review 2  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 3  ·  extracted 1  ·  needs review 2  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Merdita_2024.pdf` | Merdita S et al., Evaluation of adherence to abiraterone…, British journal of clinical… (2024) | popPK | 10 | [10.1111/bcp.16155](https://doi.org/10.1111/bcp.16155) | [38958217](https://pubmed.ncbi.nlm.nih.gov/38958217) | The paper describes a population pharmacokinetic model for abiraterone, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence. |
-| `Russu_2025.pdf` | Russu A et al., Population Pharmacokinetics of Nirapari…, Advances in therapy (2025) | popPK | 10 | [10.1007/s12325-025-03104-y](https://doi.org/10.1007/s12325-025-03104-y) | [40016438](https://pubmed.ncbi.nlm.nih.gov/40016438) | The paper describes a population PK model for abiraterone in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided evidence text. |
+| `Song_2025_PAGE.pdf` | Jisoo Song et al., A population pharmacokinetic model of a…, PAGE (2025) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for abiraterone in healthy humans with explicit numeric estimates for CL/F, Vd/F, Ka, D2, and ALAG1 in the text. |
 
-<sub>queue written 2026-10-07 21:41 UTC</sub>
+<sub>queue written 2026-12-07 01:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -107,5 +107,5 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Babiraterone%5D&body=Drug%3A%20abiraterone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_abiraterone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 21:41 UTC</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babiraterone%5D&amp;body=Drug%3A%20abiraterone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abiraterone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 01:47 UTC</sub>

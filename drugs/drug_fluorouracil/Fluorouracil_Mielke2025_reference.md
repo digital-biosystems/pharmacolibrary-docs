@@ -45,7 +45,7 @@ Mielke H, Algharably EAE, Gundert-Remy U. 5-Fluorouracil Toxicity: Revisiting th
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.5). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,7 +59,7 @@ Mielke H, Algharably EAE, Gundert-Remy U. 5-Fluorouracil Toxicity: Revisiting th
 
 A reported unit could not be converted (Vmax and Km), so that value has no SI equivalent. Extracted — fluorouracil: Q 402 L/h, fu 8, Vmax 1.22e+03 mg/h, Km 11.7 mg/L, CL 256 L/h, V 161 L, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl5fu: this record has 256.0, the second reading none; it also differs on 7 more fields. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absorption rate: this record has 0.13, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -117,25 +117,25 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.5 (8/16 fields) | 8 |
+| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
 
 <details><summary>8 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[brain]` |  | 46.8 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cardiac output (qc) (l/h) [47]].parameter_id` | Q30 | Q54 | mismatch |
 | `gpt-oss-120b` | `parameters[cl5fu]` | 256.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fat]` |  | 19.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka, absorption rate constant]` | 0.757 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[liver]` |  | 99.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[red marrow]` |  | 11.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[skin]` |  | 20 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vessel-rich tissue]` |  | 44.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume]` | 0.2 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[protein binding (%) [49]]` | 8 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 
 </details>
 

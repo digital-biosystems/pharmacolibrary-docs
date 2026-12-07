@@ -1,0 +1,183 @@
+<div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Toxins&quot;,&quot;href&quot;:&quot;toxins/README.md&quot;},{&quot;label&quot;:&quot;Pesticides&quot;,&quot;href&quot;:&quot;toxins/PEST.md&quot;},{&quot;label&quot;:&quot;Prochloraz&quot;,&quot;href&quot;:&quot;drugs/toxin_prochloraz/&quot;},{&quot;label&quot;:&quot;Ly_2024 \u00b7 posterior_distribution_mpv&quot;}]"></div>
+
+<div class="pk-tab-mark" data-tab="Information"></div>
+
+# Prochloraz — `Prochloraz_Ly2024_posterior_distribution_mpv`
+
+> ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+
+> The values below are the extraction as recorded and are not verified; Evidence & review says what failed.
+
+<div class="pk-model-meta" hidden drug="Prochloraz" model-id="Prochloraz_Ly2024_posterior_distribution_mpv" status="needs_review" stale="false" population="zebrafish, rainbow trout" measured-compound="Prochloraz" parameterization="mechanistic" topology="1C"></div>
+
+## Citation
+Ly TK, De Oliveira J, Chadili E, Le Menach K, Budzinski H, James A et al. Imazalil and prochloraz toxicokinetics in fish probed by a physiologically based kinetic (PBK) model. Environmental science and pollution research international 31(40):52758–52773 (2024).
+  ·  DOI: [10.1007/s11356-024-34642-7](https://doi.org/10.1007/s11356-024-34642-7)
+
+## Population and dosing
+
+**Population:** zebrafish, rainbow trout · condition environmental exposure · age group mixed.
+
+**Dosing:** 0.03, 0.3 µg/mL, waterborne, multiple, every 24 h.
+
+> **Species: fish.** This record comes from an animal study (fish), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
+
+## Model
+
+**Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
+**Parameterization:** mechanistic.  
+**Parameters:** 5 extracted.  
+**Availability:** Model withheld: a core parameter is unspecified.
+
+## Parameters
+> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+
+<div class="pk-prov-rows" hidden data-keys="kp_prochloraz fu_prochloraz blood_air_partition_prochloraz km_prochloraz vmax_prochloraz"></div>
+
+| label | parameter | value | unit |
+|---|---|---|---|
+| Blood:water partition coefficient | Kp | 273.6 | No unit |
+| Unbound fraction | fu | 0.40 | No unit |
+| GIT:blood on partition coefficient | blood_air_partition | 3.0E-3 | No unit |
+| Km | Km | 1.2 | µg/mL |
+| Vmax | Vmax | 0.27 | µg/d/mL liver |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/toxin_prochloraz/Prochloraz_Ly2024_posterior_distribution_mpv/Prochloraz_Ly2024_posterior_distribution_mpv_provenance.json" list="off"></dbs-provenance></details>
+
+<details class="pk-evidence"><summary>Evidence &amp; review</summary>
+
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.308). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span>
+
+<details class="legend">
+<summary>Status and cross-check definitions</summary>
+<table><thead><tr><th>Badge</th><th>Definition</th></tr></thead><tbody><tr><td><span class="pk-badge pk-badge--green">Curated (human-checked)</span></td><td>Authored or checked by a person against the paper.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces paper</span></td><td>The model built from the extracted parameters reproduces the paper's reported reference values; not human-verified.</td></tr><tr><td><span class="pk-badge pk-badge--green">Reproduces with caveats</span></td><td>Reproduces the paper's reference values, but an advisory check is open (for example, covariate scenarios not evaluated).</td></tr><tr><td><span class="pk-badge pk-badge--blue">Simulated</span></td><td>The model is built and runs, and no check contradicts it, but no value the paper reported was compared with its simulation (none reported, or none extracted). Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--neutral">Not simulated</span></td><td>Extracted and checked against closed-form rules, but no simulation has compared it with the paper yet. Not a verdict.</td></tr><tr><td><span class="pk-badge pk-badge--orange">Needs review</span></td><td>Incomplete, inconsistent or implausible extraction, or a failed replication; the values are unverified.</td></tr><tr><td><span class="pk-badge pk-badge--red">Rejected</span></td><td>Not accepted; the values are shown for inspection only.</td></tr><tr><td><span class="pk-badge pk-badge--stale">stale</span></td><td>Reviewed before the paper was last screened; a new review is pending, so the status comes from the automatic checks.</td></tr><tr><td><span class="pk-badge pk-badge--green">cross-checked ✓</span></td><td>All responding readers agree on all compared fields; fractions indicate agreeing/total readers.</td></tr><tr><td><span class="pk-badge pk-badge--orange">cross-check: partial</span></td><td>At least one non-structural discrepancy or incomplete reader agreement.</td></tr><tr><td><span class="pk-badge pk-badge--red">cross-check: disputed</span></td><td>At least one structural-parameter discrepancy; primary extraction retained pending review.</td></tr><tr><td><span class="pk-badge pk-badge--species">rat</span></td><td>Non-human or in-vitro evidence; parameters and simulations describe the stated experimental system.</td></tr></tbody></table>
+<p><small><b>Status</b> reports validation and review outcomes; <b>cross-check</b> reports agreement between independent extractions. Agreement does not establish plausibility, model validity, or clinical applicability.</small></p>
+</details>
+
+### Reviewer guidance
+
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has none, the second reading 0.06; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+
+_No reviewer record yet — the status is the scholar's closed-form checks; simulation-based reviewer checks have not been run._
+
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| Blood:water partition coefficient | `Q410` · Kp | 273.6 | No unit |  |  | no·unit | llm_confirmed (0.6) | tab_2:row2:col4 |
+| Unbound fraction | `Q46` · fu | 0.40 | No unit |  |  | no·unit | llm_confirmed (0.6) | tab_2:row3:col4 |
+| GIT:blood on partition coefficient | `Q411` · blood_air_partition | 3.0E-3 | No unit |  |  | no·unit | llm_corrected (0.6) | tab_2:row6:col4 |
+| Km | `Q1` · Km | 1.2 | µg/mL | 0.0012 | kg/m3 | µg/ml | exact (1) | tab_2:row11:col4 |
+| Vmax | `Q66` · Vmax | 0.27 | µg/d/mL liver |  |  | µg/(d·ml·l·iver) | special_case (0.95) | tab_2:row12:col4 |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+## Departures & gaps
+
+**Interpretation flags:**
+- unit_dimension_unknown: 'No unit' (Kp)
+- unit_dimension_unknown: 'No unit' (fu)
+- dropped duplicate Q46 ('Branchial biodisponibility factor', value '0.02') — already have one for this compound
+- dropped duplicate Q410 ('Poorly perfused:blood partition coefficient', value '0.14') — already have one for this compound
+- unit_dimension_unknown: 'No unit' (blood_air_partition)
+- dropped duplicate Q410 ('Gonads:blood corrective factor on partition coefficient with a low certainty', value '0.32') — already have one for this compound
+- dropped duplicate Q410 ('Gonads:blood corrective factor on partition coefficient with a high certainty', value '0.51') — already have one for this compound
+- dropped duplicate Q410 ('Liver:blood corrective factor on partition coefficient with a low certainty', value '1.4') — already have one for this compound
+- dropped duplicate Q410 ('Liver:blood corrective factor on partition coefficient with a high certainty', value '2.1') — already have one for this compound
+- unit_dimension_unknown: 'µg/d/mL liver' (Vmax)
+- apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=Prochloraz
+- held at status:extracted — NIL link or unit issue (mismatch/unknown/normalisation-failed) present
+- toxin: 1 screen link(s) set aside — no transfer parameter and no metabolite row; one substance's kinetics
+- template fit: none — pbpk model — not a compartmental parent–metabolite model
+- status held at "Needs review" — not promoted
+- population split: 'posterior distribution** / mpv**' subgroup of Ly_2024 (paper reports 2 populations: posterior distribution** / mpv**, posterior distribution** mpv**)
+- row roles (LLM): model_class=pbpk; 19/19 row label(s) assigned, 3 linked by role; re-tagged parent→Imazalil ×1, parent→Prochloraz glucuronate conjugates ×2
+- molar mass: no plausible PubChem entry for 'Prochloraz glucuronate conjugates' ('Prochloraz glucuronide') — left in mass units
+- molar mass: none found for 'Prochloraz glucuronate conjugates' — its concentrations stay mass-only
+- skipped review gap-fill of V2: primary is 1C (peripheral family needs ≥2C)
+- skipped review gap-fill of Q: primary is 1C (peripheral family needs ≥2C)
+
+**Extraction notes:**
+- table tab_2: unparsed_numeric_cell
+- table Ly_2024_table_2: unparsed_numeric_cell
+- companion parameter table 2 transcribed (19 record(s))
+- LLM selected parameter table(s) 2, 3
+
+## Validation
+
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+
+| second reader | verdict | agreement | disagreements |
+|---|---|---|---|
+| `gpt-oss-120b` | not confirmed | 0.308 (4/13 fields) | 9 |
+
+<details><summary>9 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `model.bioavailability.theta` |  | 0.06 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[blood:water partition coefficient].value` | 273.6 | 9.4E-3 | mismatch |
+| `gpt-oss-120b` | `parameters[branchial biodisponibility factor]` |  | 0.02 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[feces elimination rate]` |  | 0.25 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[git:blood on partition coefficient]` | 3.0E-3 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[km].value` | 1.2 | 0.99 | mismatch |
+| `gpt-oss-120b` | `parameters[unbound fraction].value` | 0.40 | 0.99 | mismatch |
+| `gpt-oss-120b` | `parameters[vmax].parameter_id` | Q66 | Q305 | mismatch |
+| `gpt-oss-120b` | `parameters[vmax].value` | 0.27 | 225.4 | mismatch |
+
+</details>
+
+<details class="legend">
+<summary>Cross-check definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
+</details>
+
+
+**Scholar closed-form checks:**
+
+| check | status | expected | obtained | source |
+|---|---|---|---|---|
+| C0_has_structural_params | pass |  | 5 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | fail |  |  |  |
+| C5_dimension_Q1 | pass | [mass] / [length] ** 3 |  | ['tab_2:row11:col4'] |
+| C5_unit_missing_Q66 | fail | [mass] / [time] | µg/d/mL liver | ['tab_2:row12:col4'] |
+| C8_topology | pass |  |  |  |
+
+<details class="legend">
+<summary>Validation definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>check</code></td><td>Validation identifier. C0: structural parameters; C0b: volume or clearance/elimination; C0c: both; C1: half-life consistency; C2: covariate-effect plausibility; C3: clearance–dose–AUC consistency; C4: analytic AUC; C5: dimensional consistency.</td></tr><tr><td><code>status</code></td><td>pass, fail, or skipped. Skipped checks lack required inputs and provide no validation evidence.</td></tr><tr><td><code>expected</code></td><td>Source- or ontology-derived reference value.</td></tr><tr><td><code>obtained</code></td><td>Value derived from the extracted record or simulation.</td></tr><tr><td><code>ratio</code></td><td>Obtained/reference value.</td></tr><tr><td><code>tol</code></td><td>Acceptance tolerance.</td></tr><tr><td><code>source</code></td><td>Reference-value provenance.</td></tr><tr><td><code>scenario</code></td><td>Evaluated covariate scenario (reviewer checks).</td></tr><tr><td><code>note</code></td><td>Evaluation or exclusion rationale.</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
+
+
+</details>
+
+<div class="pk-tab-mark" data-tab="Models"></div>
+
+## Model downloads
+
+<div class="pk-models-grid"><div class="pk-models-table">
+<table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+</tbody></table>
+<p>No model archives available.</p>
+</div></div>
+
+<div class="pk-tab-mark" data-tab="Simulation"></div>
+
+_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+
+<div class="pk-tab-end"></div>
+
+---
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprochloraz%5D%20Prochloraz_Ly2024_posterior_distribution_mpv&amp;body=Drug%3A%20prochloraz%0ARecord%3A%20Prochloraz_Ly2024_posterior_distribution_mpv%0APaper%3A%20Ly_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Ftoxin_prochloraz%2FProchloraz_Ly2024_posterior_distribution_mpv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · extracted 2026-12-06 22:25 UTC</sub>

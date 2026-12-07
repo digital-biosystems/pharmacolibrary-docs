@@ -23,7 +23,10 @@ Elranatamab is a bispecific monoclonal antibody that engages T-cells to treat mu
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Irby_2025_PAGE_CRS_2](drugs/drug_elranatamab/pd_Irby_2025_PAGE_CRS_2.md) | CRS Grade 1 (severity transition 0-1) ← elranatamab · delayed effect through transit (transduction) compartments | — | Donald Irby et al., AN INCIDENCE-SEVERITY MODEL FOR CYTOKIN…, PAGE (2025) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Irby_2025_PAGE_CRS_3](drugs/drug_elranatamab/pd_Irby_2025_PAGE_CRS_3.md) | CRS Grade 2/3 (severity transition 0-2/3) ← elranatamab · delayed effect through transit (transduction) compartments | — | Donald Irby et al., AN INCIDENCE-SEVERITY MODEL FOR CYTOKIN…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Hibma_2026_CRS](drugs/drug_elranatamab/pd_Hibma_2026_CRS.md) | incidence of any-grade CRS after the first step-up priming dose ← free elranatamab · categorical (graded) response model | — | Hibma JE et al., Elranatamab Population Pharmacokinetics…, Clinical pharmacokinetics (2026) | [10.1007/s40262-026-01663-z](https://doi.org/10.1007/s40262-026-01663-z) |
+| <span class="pk-badge pk-badge--orange">Needs review</span> | [Irby_2025_PAGE_CRS](drugs/drug_elranatamab/pd_Irby_2025_PAGE_CRS.md) | CRS yes/no (incidence) ← elranatamab · categorical (graded) response model | — | Donald Irby et al., AN INCIDENCE-SEVERITY MODEL FOR CYTOKIN…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lon_2025_CRR](drugs/drug_elranatamab/pd_Lon_2025_CRR.md) | complete response rate ← elranatamab · categorical (graded) response model | — | Lon HK et al., Population Exposure-Response Efficacy A…, Targeted oncology (2025) | [10.1007/s11523-025-01168-y](https://doi.org/10.1007/s11523-025-01168-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lon_2025_DOR](drugs/drug_elranatamab/pd_Lon_2025_DOR.md) | duration of response ← elranatamab · time-to-event model | — | Lon HK et al., Population Exposure-Response Efficacy A…, Targeted oncology (2025) | [10.1007/s11523-025-01168-y](https://doi.org/10.1007/s11523-025-01168-y) |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Lon_2025_ORR](drugs/drug_elranatamab/pd_Lon_2025_ORR.md) | objective response rate ← elranatamab · categorical (graded) response model | — | Lon HK et al., Population Exposure-Response Efficacy A…, Targeted oncology (2025) | [10.1007/s11523-025-01168-y](https://doi.org/10.1007/s11523-025-01168-y) |
@@ -41,7 +44,7 @@ Elranatamab is a bispecific monoclonal antibody that engages T-cells to treat mu
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:35 | 2:46 | 0/1/0 | 5/0/0 | 0/0/0 | 76,165/14,176 | openai / gpt-6-luna | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-07 02:17 | 0:14 | 0/1/0 | 8/0/0 | 0/0/0 | 6,949/2,195 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 

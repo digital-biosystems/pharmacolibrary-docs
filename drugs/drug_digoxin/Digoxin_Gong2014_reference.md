@@ -42,7 +42,7 @@ Gong Y, Chen Y, Li Q, Li Z. Population pharmacokinetic analysis of digoxin in Ch
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.545). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -56,7 +56,7 @@ Gong Y, Chen Y, Li Q, Li Z. Population pharmacokinetic analysis of digoxin in Ch
 
 Without a unit the value cannot be converted, so the model cannot use it. Extracted — digoxin: CL/F 10.4 L/h/70kg, V/F 1.1e+03 L/70kg, Q3 0.169, kabs 0.1 /min.
 
-Independently confirmed by `gpt-oss-120b`.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl/f: this record has 10.4, the second reading none; it also differs on 4 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -96,14 +96,24 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (10/10 fields) | none |
+| `gpt-oss-120b` | partly confirmed | 0.545 (6/11 fields) | 5 |
 
-_All readers agree on the compared fields of this record._
+<details><summary>5 field discrepancies</summary>
+
+| second reader | field | first reading | second reading | agreement |
+|---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[cl/f]` | 10.4 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[clearance: cl/f (l/h) = q1*(tbw/70) 0.75 *(pna/125) q3]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k a]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v/f]` | 1100.0 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[volume of distribution: v/f (l) = q2*]` |  |  | only_one_extracted |
+
+</details>
 
 <details class="legend">
 <summary>Cross-check definitions</summary>

@@ -71,7 +71,7 @@ Mefloquine is an antimalarial medication used to prevent or treat specific types
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:57 | 0:51 | 3/3/0 | 6/0/0 | 0/0/0 | 15,149/4,526 | einfracz / qwen3.8-27b | 13 | 13/0 | 13/0 | 0 |
+| 2026-12-07 02:47 | 0:00 | 3/3/0 | 6/0/0 | 0/0/0 | 1,851/69 | einfracz / qwen3.8-27b | 13 | 13/0 | 13/0 | 0 |
 
 ## Coverage
 
@@ -86,9 +86,9 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Svensson_2002.pdf` | Svensson US et al., Population pharmacokinetic and pharmaco…, European journal of clinica… (2002) | popPK | 10 | [10.1007/s00228-002-0485-y](https://doi.org/10.1007/s00228-002-0485-y) | [12185558](https://pubmed.ncbi.nlm.nih.gov/12185558) | The study is a population PK model for mefloquine in humans, reporting specific clearance values for enantiomers in the abstract, though full population parameter estimates (V, ka, etc.) may be limited to the full text. |
+| `Jiracheep_2025_PAGE.pdf` | Nicharee Jiracheep et al., Population Pharmacokinetics and Dose Op…, PAGE (2025) | popPK | 10 |  |  | The paper describes a population PK study of mefloquine with a two-compartment model, but it is a conference poster abstract without any numeric parameter values included in the text. |
 
-<sub>queue written 2026-11-24 00:56 UTC</sub>
+<sub>queue written 2026-12-07 02:47 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,6 +97,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Cherkaoui-Rbati_2023 | irrelevant | 0 | 0 | This is a PKPD model of DSM265, not mefloquine; mefloquine is only mentioned as a comparator prophylactic with no PK parameters for it. |
 | popPK | Hoshen_2001 | relevant | 8 | 2 | The study reports PK parameters for mefloquine, but specific numeric values are not present in the evidence text, only described qualitatively or as derived in a table. |
 | PGx | Hoshen_2001 | not_relevant | 0 | 0 | The paper focuses on pharmacokinetic-pharmacodynamic modeling of mefloquine in a general population, with no mention of gene variants, genotypes, or pharmacogenomic effects. |
+| popPK | Jiracheep_2025_PAGE | relevant | 10 | 0 | The paper describes a population PK study of mefloquine with a two-compartment model, but it is a conference poster abstract without any numeric parameter values included in the text. |
 | popPK | Kay_2013 | irrelevant | 3 | 2 | PK/PD methodology paper on artemisinin combination therapies; mefloquine only mentioned as a combination partner, no numeric mefloquine PK parameters present (values appear in supplementary Text S1/figures not provided). |
 | popPK | Lohy_2017 | irrelevant | 1 | 1 | This is a population PK/PD study of artesunate and dihydroartemisinin; mefloquine is only a co-administered partner drug with no mefloquine PK parameters modeled or reported. |
 | popPK | Persoons_2021 | irrelevant | 0 | 0 | The study investigates the in vitro antiviral activity and toxicity of mefloquine against coronaviruses, not its pharmacokinetics. |

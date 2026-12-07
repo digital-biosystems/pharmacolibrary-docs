@@ -62,7 +62,7 @@ Imipenem is a carbapenem antibiotic used to treat serious infections such as sep
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:24 | 15:12 | 2/1/0 | 2/0/0 | 0/0/0 | 335,925/51,264 | einfracz / qwen3.8-27b | 22 | 2/18 | 21/1 | 0 |
+| 2026-12-07 00:13 | 0:00 | 2/1/0 | 2/0/0 | 0/0/0 | 3,164/28 | einfracz / qwen3.8-27b | 22 | 2/18 | 21/1 | 0 |
 
 ## Coverage
 

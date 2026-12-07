@@ -92,6 +92,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['F']
+
 **Interpretation flags:**
 - dropped unlinked row (NIL): 'θ (Health) on Cl2' — extend the ontology if this is a real PK parameter (source ['T4:row8:col1'])
 - apparent-ness (ontology-grounded): parameterization=mechanistic, measured_compound=amoxicillin

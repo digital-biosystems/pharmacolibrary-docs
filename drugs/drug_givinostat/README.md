@@ -23,6 +23,7 @@ _not available_
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mercuri_2026_QTcF](drugs/drug_givinostat/pd_Mercuri_2026_QTcF.md) | placebo-corrected, change-from-baseline QTcF ← givinostat · direct Emax (saturable) effect | — | Mercuri E et al., Thorough QT Study on the Effect of Ther…, Clinical pharmacology in dr… (2026) | [10.1002/cpdd.70047](https://doi.org/10.1002/cpdd.70047) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Bellanti_2026_PAGE_platelet_counts](drugs/drug_givinostat/pd_Bellanti_2026_PAGE_platelet_counts.md) | platelet counts ← givinostat · indirect response — drug inhibits the production of platelet counts | — | Francesco Bellanti et al., Pharmacometric Analysis of Givinostat t…, PAGE (2026) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -36,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 03:33 | 0:16 | 0/0/0 | 1/0/0 | 0/0/0 | 51,293/914 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 00:11 | 0:06 | 0/0/0 | 1/1/0 | 0/0/0 | 7,431/1,156 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -51,14 +52,15 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fiorentini_2023.pdf` | Fiorentini F et al., Population pharmacokinetic-pharmacodyna…, Expert opinion on drug meta… (2023) | popPK | 10 | [10.1080/17425255.2023.2219839](https://doi.org/10.1080/17425255.2023.2219839) | [37306105](https://pubmed.ncbi.nlm.nih.gov/37306105) | The abstract confirms a population PK model for givinostat was developed, but specific numeric parameter values (CL, V, etc.) are not provided in the text, only simulation outcomes. |
+| `Bellanti_2026_PAGE.pdf` | Francesco Bellanti et al., Pharmacometric Analysis of Givinostat t…, PAGE (2026) | popPK | 10 |  |  | The study describes a population PK model for givinostat in humans with allometric coefficients, but specific central PK parameter estimates (CL, V, Q, ka, t1/2) are not provided in the text, only exposure metrics. |
 
-<sub>queue written 2026-10-07 03:33 UTC</sub>
+<sub>queue written 2026-12-07 00:11 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Bellanti_2026_PAGE | relevant | 10 | 2 | The study describes a population PK model for givinostat in humans with allometric coefficients, but specific central PK parameter estimates (CL, V, Q, ka, t1/2) are not provided in the text, only exposure metrics. |
 | popPK | De_2025 | relevant | 4 | 0 | The paper utilizes a givinostat PK-PD model for simulation, but it is a methods/application paper on reinforcement learning for dosing; specific numeric PK parameters (CL, V, etc.) are not provided in the text but are referenced as being in Supplementary Data (Data S2). |
 | popPK | Fiorentini_2023 | relevant | 10 | 2 | The abstract confirms a population PK model for givinostat was developed, but specific numeric parameter values (CL, V, etc.) are not provided in the text, only simulation outcomes. |
 | popPK | Mercuri_2026 | relevant | 7 | 3 | The study reports givinostat pharmacokinetics but key quantitative disposition parameters (AUC, CL/F, Vd/F) are explicitly located in Supplementary Table S1, with only Cmax and half-life partially available in the text. |
@@ -68,5 +70,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgivinostat%5D&body=Drug%3A%20givinostat%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_givinostat/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgivinostat%5D&amp;body=Drug%3A%20givinostat%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_givinostat%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

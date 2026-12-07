@@ -38,7 +38,7 @@ Teclistamab is a bispecific monoclonal antibody used to treat relapsed and refra
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:10 | 5:07 | 1/0/0 | 0/0/0 | 0/0/0 | 137,958/8,655 | ollama / qwen3.8:27b-mtp-q8_0 | 5 | 1/4 | 5/0 | 0 |
+| 2026-12-07 00:56 | 0:01 | 1/0/0 | 0/0/0 | 0/0/0 | 5,466/115 | einfracz / qwen3.8-27b | 5 | 1/4 | 5/0 | 0 |
 
 ## Coverage
 
@@ -47,6 +47,16 @@ Teclistamab is a bispecific monoclonal antibody used to treat relapsed and refra
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Kurosawa_2026_PAGE.pdf` | Ken Kurosawa et al., POPULATION PHARMACOKINETICS AND EXPOSUR…, PAGE (2026) | popPK | 10 |  |  | Although this is a highly relevant population PK study for teclistamab, the provided evidence text describes the model structure and covariate effects but does not list the specific numeric parameter estimates (e.g., CL, V, ka values) required for extraction. |
+
+<sub>queue written 2026-12-07 00:56 UTC</sub>
+
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
@@ -54,12 +64,14 @@ Teclistamab is a bispecific monoclonal antibody used to treat relapsed and refra
 | popPK | Cardé_2026 | relevant | 8 | 2 | The paper uses a population PK model for teclistamab and reports simulated concentration values, but the specific quantitative disposition parameters (CL, V, Q, ka) are not listed in the text, only referenced as previously described or in supplementary material. |
 | popPK | Girgis_2022 | relevant | 8 | 2 | The paper describes a 2-compartment PK model for teclistamab in humans and monkeys, but specific numeric parameter values (CL, V, Q) are not listed in the text, likely residing in figures or supplementary material. |
 | popPK | Guo_2025 | relevant | 8 | 4 | The paper reports population PK modeling and simulation results for teclistamab, providing specific exposure metrics (Ctrough, AUC, Cmax) and simulation comparisons, but lacks explicit structural parameter estimates (CL, V, Q) in the provided text. |
+| popPK | Kurosawa_2026_PAGE | irrelevant | 10 | 0 | Although this is a highly relevant population PK study for teclistamab, the provided evidence text describes the model structure and covariate effects but does not list the specific numeric parameter estimates (e.g., CL, V, ka values) required for extraction. |
 | popPK | Martin_2024 | irrelevant | 0 | 0 | The paper reports health-related quality of life (HRQoL) and patient-reported outcomes, not pharmacokinetic parameters. |
 | popPK | Pillarisetti_2020 | irrelevant | 0 | 0 | The paper reports in vitro and in vivo efficacy (cytotoxicity, EC50) but contains no pharmacokinetic parameters (CL, V, t1/2) for teclistamab. |
+| popPK | Schiavone_2026_PAGE | relevant | 8 | 1 | The paper describes a PBPK model for teclistamab that matches human PK patterns, but the specific numeric parameter values (CL, V, etc.) are not provided in the text, only the fact that simulations matched reported patterns. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bteclistamab%5D&body=Drug%3A%20teclistamab%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_teclistamab/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteclistamab%5D&amp;body=Drug%3A%20teclistamab%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teclistamab%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-07 21:06 UTC</sub>

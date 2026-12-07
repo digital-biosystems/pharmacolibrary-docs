@@ -64,7 +64,7 @@ Lurbinectedin is a synthetic alkaloid analogue antineoplastic agent used to trea
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 20:45 | 0:58 | 3/1/0 | 3/0/0 | 0/0/0 | 101,174/5,259 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
+| 2026-12-07 00:24 | 0:01 | 3/1/0 | 3/0/0 | 0/0/0 | 4,047/113 | einfracz / qwen3.8-27b | 4 | 0/4 | 4/0 | 0 |
 
 ## Coverage
 
@@ -75,14 +75,13 @@ Lurbinectedin is a synthetic alkaloid analogue antineoplastic agent used to trea
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fernandez-Teruel_2019.pdf` | Fernandez-Teruel C et al., Population-Pharmacokinetic and Covariat…, Clinical pharmacokinetics (2019) | popPK | 10 | [10.1007/s40262-018-0701-2](https://doi.org/10.1007/s40262-018-0701-2) | [30090974](https://pubmed.ncbi.nlm.nih.gov/30090974) | The paper reports a population-pharmacokinetic model for lurbinectedin with specific numeric values for total plasma clearance (11.2 L/h) and apparent volume at steady state (438 L) present in the abstract. |
-| `Fernández-Teruel_2021.pdf` | Fernández-Teruel C et al., Population Pharmacokinetic-Pharmacodyna…, Journal of clinical pharmac… (2021) | popPK | 8 | [10.1002/jcph.1886](https://doi.org/10.1002/jcph.1886) | [33914350](https://pubmed.ncbi.nlm.nih.gov/33914350) | The paper reports on a population PK-PD model for lurbinectedin, but no specific quantitative PK parameter values (CL, V, etc.) are present in the provided abstract text. |
+| `IbarraGomez_2026_PAGE.pdf` | Laura Ibarra Gomez, Model-informed approach to Support Dose…, PAGE (2026) | popPK | 10 |  |  | The paper describes a population pharmacokinetic modeling study for lurbinectedin, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the text, only median AUCu ranges and dose recommendations. |
 
-<sub>queue written 2026-10-06 20:44 UTC</sub>
+<sub>queue written 2026-12-07 00:24 UTC</sub>
 
 ## Screened and excluded
 
@@ -91,6 +90,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Fernández-Teruel_2021 | relevant | 8 | 0 | The paper reports on a population PK-PD model for lurbinectedin, but no specific quantitative PK parameter values (CL, V, etc.) are present in the provided abstract text. |
 | popPK | Fernández-Teruel_2022 | irrelevant | 1 | 0 | The study is an exposure-response analysis reporting PK-PD model parameters (Emax, EC50) rather than primary population pharmacokinetic parameter estimates (CL, V, Q, ka), and the specific PopPK parameter estimates are referred to in the text as being in Supplementary Table S2, which is not provided. |
 | popPK | Fudio_2023 | irrelevant | 3 | 0 | This is an exposure-response study that uses a pre-existing population PK model for lurbinectedin but does not report the quantitative PK parameter estimates (CL, V, Q) in the main text, referring instead to Table S1 in supplementary material. |
+| popPK | IbarraGomez_2026_PAGE | relevant | 10 | 2 | The paper describes a population pharmacokinetic modeling study for lurbinectedin, but specific numeric parameter values (CL, V, etc.) are not explicitly listed in the text, only median AUCu ranges and dose recommendations. |
 
 
 </details>

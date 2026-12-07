@@ -20,11 +20,11 @@ Efavirenz is a non-nucleoside reverse transcriptase inhibitor used to treat HIV/
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| efavirenz | parent | 315.675 | C14H9ClF3NO2 | DrugBank | [64139](https://pubchem.ncbi.nlm.nih.gov/compound/64139) | Barrett_2002, Chala_2023, Vucicevic_2025 |
+| efavirenz | parent | 315.675 | C14H9ClF3NO2 | DrugBank | [64139](https://pubchem.ncbi.nlm.nih.gov/compound/64139) | Barrett_2002, Chala_2023, Nwogu_2022_WCoP, Vucicevic_2025 |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Barrett_2002 · CL</text><circle cx="264.1" cy="30.0" r="4" fill="#ef6c00"><title>Barrett_2002 · CL: 2.65 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Vucicevic_2025 · CL</text><circle cx="390.0" cy="46.0" r="4" fill="#ef6c00"><title>Vucicevic_2025 · CL: 13.9 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">1</text><line x1="365.0" y1="18" x2="365.0" y2="74" stroke="#ddd"/><text x="365.0" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Barrett_2002 · CL</text><circle cx="264.1" cy="30.0" r="4" fill="#ef6c00"><title>Barrett_2002 · CL: 2.65 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Vucicevic_2025 · CL</text><circle cx="390.0" cy="46.0" r="4" fill="#ef6c00"><title>Vucicevic_2025 · CL: 13.9 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Nwogu_2022_WCoP · CL/F</text><circle cx="356.7" cy="62.0" r="4" fill="#ef6c00"><title>Nwogu_2022_WCoP · CL/F: 8.96 L/h</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -33,6 +33,7 @@ Efavirenz is a non-nucleoside reverse transcriptase inhibitor used to treat HIV/
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Barrett_2002_reference](drugs/drug_efavirenz/Efavirenz_Barrett2002_reference.md) | — | 1-compartment (no model) | 1 | Barrett JS et al., Population pharmacokinetic meta-analysi…, International journal of cl… (2002) | [10.5414/cpp40507](https://doi.org/10.5414/cpp40507) |
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Nwogu_2022_WCoP_reference](drugs/drug_efavirenz/Efavirenz_Nwogu2022_reference.md) | — | 1-compartment (no model) | 1 | Jacinta Nwogu et al., Influence of CYP2B6 single nucleotide p…, CPT: Pharmacometrics & Syst… (2022) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Vucicevic_2025_reference](drugs/drug_efavirenz/Efavirenz_Vucicevic2025_reference.md) | — | 1-compartment (no model) | 1 | Vucicevic K et al., Population Pharmacokinetic-Pharmacogene…, Cureus (2025) | [10.7759/cureus.88533](https://doi.org/10.7759/cureus.88533) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Chala_2023_reference](drugs/drug_efavirenz/Efavirenz_Chala2023_reference.md) | — | 1-compartment (no model) | 1 | Chala A et al., Genetic and non-genetic factors influen…, CPT: pharmacometrics & syst… (2023) | [10.1002/psp4.12951](https://doi.org/10.1002/psp4.12951) |
 
@@ -54,24 +55,14 @@ Efavirenz is a non-nucleoside reverse transcriptase inhibitor used to treat HIV/
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:41 | 5:19 | 2/1/0 | 1/0/0 | 0/0/0 | 223,209/13,354 | einfracz / qwen3.8-27b | 26 | 1/9 | 10/0 | 0 |
+| 2026-12-07 02:16 | 0:01 | 3/1/0 | 1/0/0 | 0/0/0 | 4,075/63 | einfracz / qwen3.8-27b | 26 | 1/9 | 10/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 217 matched, 20 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 2  ·  rejected 1  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 0  ·  needs review 3  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Barrett_2002.pdf` | Barrett JS et al., Population pharmacokinetic meta-analysi…, International journal of cl… (2002) | popPK | 10 | [10.5414/cpp40507](https://doi.org/10.5414/cpp40507) | [12698988](https://pubmed.ncbi.nlm.nih.gov/12698988) | The paper presents a population pharmacokinetic model for efavirenz in humans with explicit numeric values for clearance (single and multiple dose), intersubject variability for CL and V, and residual variability. |
-
-<sub>queue written 2026-10-07 12:37 UTC</sub>
 
 ## Screened and excluded
 
@@ -82,14 +73,23 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Calderin_2025 | irrelevant |  |  | The paper focuses on dexamethasone pharmacokinetics and only mentions efavirenz as a co-administered covariate without reporting any quantitative PK parameters for it. |
 | popPK | Calderin_2026 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for dexamethasone, with efavirenz mentioned only as a co-administered drug in a small subgroup; no PK parameters for efavirenz are provided. |
 | popPK | Collins_2025 | irrelevant |  |  | The study models the pharmacokinetics of midazolam as a probe drug to quantify CYP3A induction by efavirenz, rather than reporting population-PK parameters for efavirenz itself. |
+| popPK | Costa_2025_PAGE | irrelevant | 2 | 0 | The study is a PBPK modeling simulation using literature data and does not report original quantitative PK parameter values for efavirenz in the provided evidence. |
 | popPK | Cottrell_2013_2 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of dolutegravir, and efavirenz is only mentioned as a comparator drug in clinical trials. |
 | popPK | Courlet_2021 | irrelevant | 0 | 0 | The study investigates the pharmacokinetics of rosuvastatin, with efavirenz serving only as a covariate for cholesterol levels. |
 | popPK | Cvetkovic_2003 | irrelevant | 0 | 0 | This is a review of lopinavir/ritonavir, and efavirenz is only mentioned as a drug interaction requiring dosage adjustment, not as the subject of PK characterization. |
 | popPK | Decloedt_2015 | irrelevant | 1 | 0 | This is a review article that discusses CNS penetration concepts and references a specific CSF:plasma ratio for efavirenz, but it does not report original quantitative disposition parameters like CL, V, or Ka. |
+| popPK | Demeester_2026_PAGE | relevant | 8 | 0 | Efavirenz is used as a probe compound to validate a PBPK population model, representing a population PK approach, but no numeric parameter values are present in the provided text. |
+| popPK | DiazDeLeonOrtega_2025_PAGE | irrelevant | 0 | 0 | The study focuses on PBPK simulation of drug-drug interactions caused by Rybelsus, using efavirenz only as a probe drug where only predicted DDI ratios (AUC/Cmax changes) are reported, not quantitative disposition parameters (CL, V, ka) for efavirenz itself. |
 | popPK | Dickinson_2016 | relevant | 10 | 2 | The study is a population PK analysis of efavirenz in humans, but the specific numeric parameter values (CL/F, V/F, etc.) are referred to as being in "Online Resource 1 and 2" and the text notes they were carried forward from a previous 48-week analysis without listing the primary model parameters in the provided evidence. |
 | popPK | Guidi_2022_2 | irrelevant | 0 | 0 | The paper is a methodological review of population pharmacokinetics that uses efavirenz only as a conceptual example, without reporting original quantitative disposition parameters. |
+| popPK | Kilford_2025_PAGE | irrelevant | 0 | 0 | Efavirenz is used solely as a modulator (inducer) in drug-drug interaction network models, not as the subject drug for PK parameter estimation. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper describes the development and validation of PBPK models for drug-drug interactions, with efavirenz used only as a modulator/inducer, and does not report any gene variant effects on efavirenz PK or PD. |
+| popPK | Mathebula_2022_WCoP | relevant | 7 | 0 | The study reports in vivo pharmacokinetics of efavirenz in humanized mice, but the specific numeric parameter values (e.g., AUC, Cmax, half-life) are not provided in the text evidence, only the qualitative conclusion that they were not altered. |
+| PGx | Mathebula_2022_WCoP | not_relevant | 0 | 0 | The study investigates herb-drug interaction via CYP2B6 inhibition and does not report any pharmacogenomic effects of gene variants or genotypes on efavirenz pharmacokinetics. |
 | popPK | Nemaura_2019 | irrelevant | 4 | 2 | The paper describes a novel theoretical modeling approach for a single patient with vague formula placeholders rather than standard, clearly readable quantitative population PK parameters like CL or V. |
+| popPK | Pereira_2025_PAGE | irrelevant | 3 | 2 | The paper is a PBPK simulation study for drug repurposing in prostate cancer, reporting simulated concentrations (Cmax) rather than original quantitative disposition parameters (CL, V, ka) for efavirenz. |
 | popPK | Salinger_2019 | irrelevant | 0 | 0 | The study reports population pharmacokinetic parameters for the drug pretomanid, with efavirenz mentioned only as a co-administered drug affecting pretomanid exposure. |
+| popPK | Shenkoya_2022_WCoP | irrelevant | 2 | 1 | The paper reports exposure metrics (AUC, Cmax) from a PBPK model rather than disposition parameters (CL, V, ka) for efavirenz. |
 | popPK | Wang_2020 | irrelevant | 0 | 0 | The paper reports population pharmacokinetic parameters for delamanid, not efavirenz; efavirenz is mentioned only as a co-administered covariate affecting delamanid clearance. |
 
 
@@ -97,4 +97,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Befavirenz%5D&amp;body=Drug%3A%20efavirenz%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_efavirenz%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:37 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-06 16:51 UTC</sub>

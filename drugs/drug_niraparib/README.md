@@ -63,7 +63,7 @@ Niraparib is a poly (ADP-ribose) polymerase inhibitor prescribed for ovarian, fa
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 21:11 | 1:54 | 2/2/0 | 2/0/0 | 0/0/0 | 162,627/11,182 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
+| 2026-12-07 02:57 | 0:00 | 2/2/0 | 2/0/0 | 0/0/0 | 1,998/87 | einfracz / qwen3.8-27b | 5 | 2/3 | 4/1 | 0 |
 
 ## Coverage
 
@@ -74,20 +74,21 @@ Niraparib is a poly (ADP-ribose) polymerase inhibitor prescribed for ovarian, fa
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Russu_2025.pdf` | Russu A et al., Population Pharmacokinetics of Nirapari…, Advances in therapy (2025) | popPK | 9 | [10.1007/s12325-025-03104-y](https://doi.org/10.1007/s12325-025-03104-y) | [40016438](https://pubmed.ncbi.nlm.nih.gov/40016438) | The paper describes a population PK model for niraparib in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the text. |
-| `Zhang_2020.pdf` | Zhang J et al., Phase I Pharmacokinetic Study of Nirapa…, The oncologist (2020) | popPK | 9 | [10.1634/theoncologist.2019-0565](https://doi.org/10.1634/theoncologist.2019-0565) | [31439812](https://pubmed.ncbi.nlm.nih.gov/31439812) | The study is a Phase I PK study reporting qualitative PK characteristics and a population PK analysis, but specific numeric values for clearance, volume, or inter-individual variability are not present in the provided text. |
+| `Pokladyuk_2025_PAGE.pdf` | Anatoly Pokladyuk et al., Physiologically-Based Pharmacokinetic M…, PAGE (2025) | popPK | 9 |  |  | The paper describes a PBPK model for niraparib in humans and reports derived PK metrics like AUC, but the specific quantitative parameter values (CL, V, Q, etc.) are optimized within the model and not explicitly listed as numeric values in the provided text. |
 
-<sub>queue written 2026-10-06 21:09 UTC</sub>
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
+| popPK | Alimpertis_2025_PAGE | irrelevant | 1 | 0 | The paper describes a software tool (FTPK) and uses niraparib only as one of several examples for validation, with no specific quantitative parameter values provided in the text. |
 | popPK | Lewandowski_2026 | irrelevant | 2 | 2 | The study is a clinical pilot investigating glycemic adverse effects, and while it cites standard literature values for Vd and half-life in the introduction, it does not report original pharmacokinetic parameters or models. |
+| popPK | Pokladyuk_2025_PAGE | relevant | 9 | 3 | The paper describes a PBPK model for niraparib in humans and reports derived PK metrics like AUC, but the specific quantitative parameter values (CL, V, Q, etc.) are optimized within the model and not explicitly listed as numeric values in the provided text. |
 | popPK | Russu_2025 | relevant | 9 | 2 | The paper describes a population PK model for niraparib in humans, but specific numeric parameter values (CL, V, etc.) are not provided in the text. |
 | popPK | Zhang_2020 | relevant | 9 | 3 | The study is a Phase I PK study reporting qualitative PK characteristics and a population PK analysis, but specific numeric values for clearance, volume, or inter-individual variability are not present in the provided text. |
 

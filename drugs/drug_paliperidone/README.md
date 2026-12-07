@@ -84,7 +84,7 @@ Paliperidone is an atypical antipsychotic used to treat schizophrenia, schizoaff
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:48 | 0:05 | 4/3/0 | 5/1/0 | 0/0/1 | 3,986/178 | einfracz / qwen3.8-27b | 8 | 2/6 | 7/1 | 0 |
+| 2026-12-07 03:00 | 0:01 | 4/3/0 | 5/1/0 | 0/0/1 | 1,886/78 | einfracz / qwen3.8-27b | 8 | 2/6 | 7/1 | 0 |
 
 ## Coverage
 
@@ -99,15 +99,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Taneja_2016.pdf` | Taneja A et al., A comparison of two semi-mechanistic mo…, European journal of pharmac… (2016) | popPK | 6 | [10.1016/j.ejphar.2016.07.005](https://doi.org/10.1016/j.ejphar.2016.07.005) | [27395799](https://pubmed.ncbi.nlm.nih.gov/27395799) | The study reports population PK-PD modeling of paliperidone in rats, providing mechanistic parameters like EC50 and KI, but does not provide the explicit numeric values for primary disposition parameters like clearance or volume in the extracted text. |
+| `Craig_2025_PAGE.pdf` | James Craig et al., Pirana–Simcyp Virtual Bioequivalence (V…, PAGE (2025) | popPK | 5 |  |  | The paper describes a PBPK simulation study for paliperidone palmitate which implies the use of population PK parameters, but the specific numeric values for clearance or volume are not explicitly listed in the provided text or tables. |
 
-<sub>queue written 2026-11-24 02:47 UTC</sub>
+<sub>queue written 2026-12-07 03:00 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Carrascosa-Arteaga_2025 | relevant | 8 | 3 | A compilation of published paliperidone population-PK models (CL, V, ka, F, IIV) in humans, but the text is severely garbled and many values appear to live in tables/figures not cleanly provided. |
+| popPK | Craig_2025_PAGE | relevant | 5 | 0 | The paper describes a PBPK simulation study for paliperidone palmitate which implies the use of population PK parameters, but the specific numeric values for clearance or volume are not explicitly listed in the provided text or tables. |
 | popPK | Gopal_2010 | irrelevant | 5 | 0 | The paper is a review of dosing guidance and mentions using a population PK simulation model, but it does not report specific quantitative PK parameter values (like CL or V) in the provided text. |
 | PGx | Gopal_2010 | not_relevant | 0 | 0 | The paper discusses dosing strategies based on renal/hepatic function and weight, but does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Johnson_2014 | irrelevant | 4 | 0 | The study focuses on PD modeling of D2 receptor occupancy and catalepsy in rats; while PK data may be used, no specific numeric PK parameter values (CL, V, etc.) for paliperidone are presented in the evidence. |
@@ -140,5 +141,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bpaliperidone%5D&body=Drug%3A%20paliperidone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_paliperidone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaliperidone%5D&amp;body=Drug%3A%20paliperidone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paliperidone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-11-23 15:02 UTC</sub>

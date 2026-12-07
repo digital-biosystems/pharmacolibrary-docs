@@ -54,6 +54,7 @@ Oxycodone is a semi-synthetic opioid analgesic prescribed for moderate to severe
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ing_2012_somatic_pain](drugs/drug_oxycodone/pd_Ing_2012_somatic_pain.md) | somatic pain ← oxycodone · delayed effect through an effect compartment | — | Ing Lorenzini K et al., Pharmacokinetic-pharmacodynamic modelli…, Basic & clinical pharmacolo… (2012) | [10.1111/j.1742-7843.2011.00814.x](https://doi.org/10.1111/j.1742-7843.2011.00814.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ing_2012_visceral_pain](drugs/drug_oxycodone/pd_Ing_2012_visceral_pain.md) | visceral pain ← oxycodone · direct linear effect | — | Ing Lorenzini K et al., Pharmacokinetic-pharmacodynamic modelli…, Basic & clinical pharmacolo… (2012) | [10.1111/j.1742-7843.2011.00814.x](https://doi.org/10.1111/j.1742-7843.2011.00814.x) |
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Nallani_2022_drug_liking](drugs/drug_oxycodone/pd_Nallani_2022_drug_liking.md) | drug liking ← oxycodone · direct sigmoid Emax (Hill) effect | — | Nallani SC et al., Concentration-Response Model of Immedia…, Pain medicine (Malden, Mass… (2022) | [10.1093/pm/pnab339](https://doi.org/10.1093/pm/pnab339) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Ning_2022_WCoP_pupil_constriction](drugs/drug_oxycodone/pd_Ning_2022_WCoP_pupil_constriction.md) | pupil constriction ← oxycodone · direct sigmoid Emax (Hill) effect | — | Jia Ning et al., Prediction of drug- drug interactions w…, CPT: Pharmacometrics & Syst… (2022) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,29 +68,24 @@ Oxycodone is a semi-synthetic opioid analgesic prescribed for moderate to severe
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 14:58 | 2:54 | 2/4/0 | 4/0/0 | 0/0/0 | 166,181/9,083 | einfracz / qwen3.8-27b | 17 | 5/2 | 6/1 | 0 |
+| 2026-12-07 00:38 | 0:04 | 2/4/0 | 5/0/0 | 0/0/0 | 6,458/257 | einfracz / qwen3.8-27b | 17 | 5/2 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 95 matched, 20 returned
-- **screened:** 5  ·  **relevant:** 5
+- **screened:** 6  ·  **relevant:** 6
 - **records:** 6  ·  extracted 0  ·  needs review 2  ·  rejected 4  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Chaw_2023.pdf` | Chaw SH et al., Population Pharmacokinetics and Dosing…, European journal of drug me… (2023) | popPK | 10 | [10.1007/s13318-022-00795-4](https://doi.org/10.1007/s13318-022-00795-4) | [36207565](https://pubmed.ncbi.nlm.nih.gov/36207565) | The paper reports a population PK model for oxycodone with specific quantitative parameters (CL and V) provided directly in the abstract text. |
-| `Choi_2017.pdf` | Choi BM et al., Population pharmacokinetics and analges…, British journal of clinical… (2017) | popPK | 10 | [10.1111/bcp.13101](https://doi.org/10.1111/bcp.13101) | [27558774](https://pubmed.ncbi.nlm.nih.gov/27558774) | The study is a population PK analysis of oxycodone in humans, but the specific numeric values for clearance and volume of distribution are described only qualitatively (covariates listed) in the provided evidence, likely residing in tables or figures not included. |
-| `Ladebo_2020.pdf` | Ladebo L et al., Population pharmacokinetic-pharmacodyna…, Basic & clinical pharmacolo… (2020) | popPK | 10 | [10.1111/bcpt.13330](https://doi.org/10.1111/bcpt.13330) | [31597014](https://pubmed.ncbi.nlm.nih.gov/31597014) | The paper reports a population PK-PK model for oxycodone in humans with specific numeric values for absorption rate constants (ka), although clearance and volume values are likely in the full text or figures not fully detailed in the abstract. |
-| `Morse_2021.pdf` | Morse JD et al., Population pharmacokinetics of oxycodon…, Paediatric anaesthesia (2021) | popPK | 10 | [10.1111/pan.14283](https://doi.org/10.1111/pan.14283) | [34469607](https://pubmed.ncbi.nlm.nih.gov/34469607) | The paper reports a full population pharmacokinetic model for oxycodone with all numeric parameter estimates (CL, V, Q, absorption parameters) explicitly listed in the abstract. |
-| `Olsen_2016.pdf` | Olsen R et al., Modelling the PKPD of oxycodone in expe…, European journal of pharmac… (2016) | popPK | 9 | [10.1016/j.ejps.2016.02.021](https://doi.org/10.1016/j.ejps.2016.02.021) | [26946441](https://pubmed.ncbi.nlm.nih.gov/26946441) | The study develops a population PKPD model for oxycodone in humans, but the abstract only reports qualitative findings and does not contain the specific numeric PK parameter values (CL, V, etc.). |
-| `Benziger_1997.pdf` | Benziger DP et al., A pharmacokinetic/pharmacodynamic study…, Journal of pain and symptom… (1997) | popPK | 5 | [10.1016/s0885-3924(96)00300-4](https://doi.org/10.1016/s0885-3924(96)00300-4) | [9095564](https://pubmed.ncbi.nlm.nih.gov/9095564) | The study is a PK/PD bioequivalence trial for oxycodone in humans, but the evidence only contains relative bioequivalence statistics (ratios/percentages) and correlation coefficients, lacking absolute quantitative disposition parameters like clearance (CL) or volume (V). |
+| `VanValkengoed_2026_PAGE.pdf` | Daan Van Valkengoed et al., IN VITRO-IN VIVO EXTRAPOLATION OF ACTIV…, PAGE (2026) | popPK | 5 |  |  | Study is a rat PBPK modeling case study for oxycodone using published in vivo data, not a primary population-PK parameter determination for human subjects. |
 
-<sub>queue written 2026-10-07 14:56 UTC</sub>
+<sub>queue written 2026-12-07 00:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -107,10 +103,13 @@ _6 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Ji_2021 | irrelevant | 1 | 0 | The study is an in silico PBPK modeling simulation of a drug-drug interaction without reporting specific quantitative population PK parameter estimates (like CL/F or V/F) for oxycodone in the provided text. |
 | popPK | Kaiko_1996 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic relationships and AUC comparisons without reporting specific quantitative PK parameters like clearance, volume, or rate constants. |
 | popPK | Nallani_2022 | irrelevant | 2 | 0 | The study focuses on pharmacodynamic concentration-response modeling of drug liking rather than reporting quantitative pharmacokinetic disposition parameters like clearance or volume of distribution. |
+| popPK | Ning_2022_WCoP | irrelevant | 4 | 0 | The study reports qualitative agreement (e.g., "within 1.5-fold") rather than specific quantitative PK parameter values (CL, V, etc.) for oxycodone. |
+| PGx | Ning_2022_WCoP | not_relevant | 7 | 2 | The paper validates a PBPK-PD model capable of simulating CYP2D6 phenotypes, but it reports no original experimental data or fitted parameter estimates specific to those genotypes in this text. |
 | popPK | Olkkola_2013 | irrelevant | 2 | 0 | The paper is a review of oxycodone's pharmacology and pharmacokinetics, but no original quantitative parameter values (CL, V, ka, etc.) are present in the provided evidence. |
 | popPK | Olsen_2016 | relevant | 9 | 2 | The study develops a population PKPD model for oxycodone in humans, but the abstract only reports qualitative findings and does not contain the specific numeric PK parameter values (CL, V, etc.). |
 | popPK | Shram_2023 | irrelevant | 1 | 0 | Oxycodone is used only as a positive control for abuse potential, and no quantitative pharmacokinetic parameter values for oxycodone are reported in the provided text. |
 | PD | Shram_2023 | not_relevant | 0 | 0 | The paper evaluates the abuse potential of esmethadone using oxycodone as a positive control, but it does not report any pharmacodynamic modeling, exposure-response analysis, or numeric PD parameters (e.g., EC50, Emax) for oxycodone itself. |
+| popPK | VanValkengoed_2026_PAGE | irrelevant | 5 | 5 | Study is a rat PBPK modeling case study for oxycodone using published in vivo data, not a primary population-PK parameter determination for human subjects. |
 
 
 </details>

@@ -106,9 +106,9 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `model.links` | [['diazepam', 'desmethyl-diazepam', 'metabolism']] | [] | mismatch |
 | `gpt-oss-120b` | `parameters[cl]` |  | 81.6 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[rates of drug clearance]` | 81.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2(beta)]` |  | 1.1 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[t1/2]` | 32.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t1/2]` |  | 1.1 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v.]` | 0.13 |  | only_one_extracted |
 
 </details>
 

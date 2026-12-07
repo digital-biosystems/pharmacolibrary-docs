@@ -15,7 +15,9 @@ Follitropin alfa is a gonadotropin used to stimulate ovulation in women with spe
 
 ## popPK records
 
-_not available_
+| status | detail | model | model structure | params | citation | doi |
+|---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Michael_2026_PAGE_reference](drugs/drug_follitropin_alfa/FollitropinAlfa_Michael2026_reference.md) | — | 1-compartment (no model) | 0 | Toni Michael et al., POPULATION PHARMACOKINETIC-PHARMACODYNA…, PAGE (2026) | — |
 
 ## Pharmacodynamics (PD)
 
@@ -38,14 +40,24 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 08:57 | 2:57 | 0/0/0 | 4/0/0 | 0/0/0 | 96,605/2,916 | einfracz / qwen3.8-27b | 7 | 1/3 | 6/1 | 0 |
+| 2026-12-07 00:06 | 0:26 | 1/0/0 | 4/0/0 | 0/0/0 | 25,453/4,688 | einfracz / qwen3.8-27b | 7 | 1/3 | 6/1 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 12 matched, 12 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Michael_2026_PAGE.pdf` | Toni Michael et al., POPULATION PHARMACOKINETIC-PHARMACODYNA…, PAGE (2026) | popPK | 10 |  |  | The paper reports a population pharmacokinetic model for follitropin alfa in humans, with specific numeric values for relative clearance (CL/F = 0.53 L/h) and baseline FSH concentrations provided in the text. |
+
+<sub>queue written 2026-12-07 00:06 UTC</sub>
 
 ## Screened and excluded
 
@@ -60,5 +72,5 @@ _not available_
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bfollitropin_alfa%5D&body=Drug%3A%20follitropin_alfa%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_follitropin_alfa/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfollitropin_alfa%5D&amp;body=Drug%3A%20follitropin_alfa%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_follitropin_alfa%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:06 UTC</sub>

@@ -42,7 +42,7 @@ Indometacin is a non-steroidal anti-inflammatory drug used to treat conditions l
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 11:19 | 4:32 | 4/0/0 | 0/0/0 | 0/0/0 | 58,010/13,155 | ollama / qwen3.8:27b-mtp-q8_0 | 12 | 12/0 | 2/0 | 0 |
+| 2026-12-07 00:13 | 0:01 | 4/0/0 | 0/0/0 | 0/0/0 | 1,746/82 | einfracz / qwen3.8-27b | 12 | 12/0 | 2/0 | 0 |
 
 ## Coverage
 
@@ -59,6 +59,7 @@ Indometacin is a non-steroidal anti-inflammatory drug used to treat conditions l
 | PD | Cui_2016_2 | not_relevant | 0 | 0 | The paper focuses on the transdermal delivery of zaltoprofen; indometacin is only used as a commercial comparator for qualitative analgesic effect, with no exposure-response or dose-response modeling or numeric PD parameters reported for it. |
 | popPK | Fu_2010 | irrelevant | 0 | 0 | The study investigates the pharmacological effects of betulinic acid on rat aorta, using indometacin only as a non-specific inhibitor control, and reports no pharmacokinetic parameters for indometacin. |
 | PD | Fu_2010 | not_relevant | 0 | 0 | The paper investigates the pharmacodynamics of betulinic acid, not indometacin; indometacin is only mentioned as a negative control inhibitor. |
+| popPK | Marin_2026_PAGE | irrelevant | 0 | 0 | This is a methodological paper describing an AI framework for PK modeling, using indometacin only as one of 20 benchmark drugs to report prediction error (log-RMSE) rather than reporting actual population PK parameter estimates for the drug. |
 | popPK | Nielsen_2009_2 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of gentamicin, with indometacin mentioned only as a concomitant medication covariate. |
 | popPK | Pesić_2002 | irrelevant | 0 | 0 | The study is a pharmacological investigation of vascular contractions where indometacin is used only as a cyclooxygenase inhibitor tool compound, not as the subject of pharmacokinetic analysis. |
 | PD | Pesić_2002 | not_relevant | 0 | 0 | The paper investigates the pharmacology of acetylcholine on human arteries; indometacin is used only as a control inhibitor and no exposure-response or dose-response relationship for indometacin itself is reported. |

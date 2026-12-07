@@ -37,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 02:20 | 0:04 | 0/0/0 | 1/1/0 | 0/0/0 | 4,426/173 | einfracz / qwen3.8-27b | 5 | 5/1 | 2/3 | 0 |
+| 2026-12-07 00:32 | 0:00 | 0/0/0 | 1/1/0 | 0/0/0 | 1,466/80 | einfracz / qwen3.8-27b | 5 | 5/1 | 2/3 | 0 |
 
 ## Coverage
 
@@ -76,7 +76,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Mazzarino_2018.pdf` | Mazzarino M et al., A further insight into the metabolic pr…, Drug testing and analysis (2018) | pgx | 5 | [10.1002/dta.2538](https://doi.org/10.1002/dta.2538) | [30395700](https://www.ncbi.nlm.nih.gov/pubmed/30395700) | metadata signals extractable PGX data (CYP3A4) |
 | `Pollock_1996.pdf` | Pollock BG et al., Bupropion plasma levels and CYP2D6 phen…, Therapeutic drug monitoring (1996) | pgx | 5 | [10.1097/00007691-199610000-00010](https://doi.org/10.1097/00007691-199610000-00010) | [8885123](https://www.ncbi.nlm.nih.gov/pubmed/8885123) | metadata signals extractable PGX data (CYP2D6) |
 
-<sub>queue written 2026-11-24 02:20 UTC</sub>
+<sub>queue written 2026-12-07 00:32 UTC</sub>
 
 ## Screened and excluded
 
@@ -86,6 +86,7 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Abernethy_2001 | not_relevant | 0 | 0 | The study reports a drug-drug interaction (nefazodone inhibiting CYP3A substrates) in a general population, not a pharmacogenomic effect based on a specific gene variant or genotype. |
 | popPK | Alderman_2001 | irrelevant | 0 | 0 | The paper reports a case study of zopiclone pharmacokinetics in the presence of nefazodone (co-administered/inhibitor), not the disposition parameters of nefazodone itself. |
 | PGx | Alderman_2001 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between zopiclone and nefazodone, not a pharmacogenomic effect based on gene variants. |
+| popPK | Alimpertis_2026_PAGE | irrelevant | 3 | 0 | The study is a methodological analysis of absorption dynamics (PBFTPK) for nefazodone, but no quantitative disposition parameters (CL, V, ka, etc.) are reported in the text, only qualitative model fit descriptions. |
 | popPK | Barbhaiya_1996 | irrelevant | 2 | 0 | The study focuses on the interaction effect on haloperidol, and while nefazodone PK was measured, specific quantitative parameters (CL, V, t1/2) for nefazodone are not provided in the evidence, only qualitative statements that they were unaffected. |
 | PD | Barbhaiya_1996 | not_relevant | 2 | 1 | The study reports qualitative changes in psychomotor performance and PK parameters (AUC, Cmax) but does not provide numeric PD parameters (e.g., Emax, EC50) or a quantitative concentration-effect model for nefazodone. |
 | PGx | Barbhaiya_1996 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions and does not report on the effects of gene variants or genotypes on pharmacokinetic or pharmacodynamic parameters. |
@@ -235,5 +236,5 @@ _23 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bnefazodone%5D&body=Drug%3A%20nefazodone%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_nefazodone/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnefazodone%5D&amp;body=Drug%3A%20nefazodone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nefazodone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

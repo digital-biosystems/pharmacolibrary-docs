@@ -20,12 +20,12 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Wang_2020 |
+| delamanid | parent | 534.492 | C25H25F3N4O6 | DrugBank | — | Sawe_2026_PAGE, Wang_2020 |
 | DM-6705 | metabolite | — (mass units only) | — | — | — | — |
 
 ## Parameters across studies
 
-<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="58" stroke="#ddd"/><text x="306.7" y="72" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="58" stroke="#ddd"/><text x="423.3" y="72" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · CL</text><circle cx="450.2" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL: 17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Wang_2020 · CL/F</text><circle cx="306.7" cy="46.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL/F: 1 L/h</title></circle></svg></div>
+<div class="pk-forest-row"><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="CL across studies"><text x="190" y="14" font-size="12" font-weight="600">CL (L/h, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="74" stroke="#ddd"/><text x="190.0" y="88" font-size="10" text-anchor="middle">0.1</text><line x1="306.7" y1="18" x2="306.7" y2="74" stroke="#ddd"/><text x="306.7" y="88" font-size="10" text-anchor="middle">1</text><line x1="423.3" y1="18" x2="423.3" y2="74" stroke="#ddd"/><text x="423.3" y="88" font-size="10" text-anchor="middle">10</text><line x1="540.0" y1="18" x2="540.0" y2="74" stroke="#ddd"/><text x="540.0" y="88" font-size="10" text-anchor="middle">100</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · CL</text><circle cx="450.2" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL: 17 L/h</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · CL</text><circle cx="477.3" cy="46.0" r="4" fill="#78909c"><title>Sawe_2026_PAGE · CL: 29 L/h</title></circle><text x="184" y="66.0" font-size="11" text-anchor="end">Wang_2020 · CL/F</text><circle cx="306.7" cy="62.0" r="4" fill="#ef6c00"><title>Wang_2020 · CL/F: 1 L/h</title></circle></svg><svg class="pk-forest" xmlns="http://www.w3.org/2000/svg" width="560" height="80" viewBox="0 0 560 80" role="img" aria-label="V across studies"><text x="190" y="14" font-size="12" font-weight="600">V (L, log scale)</text><line x1="190.0" y1="18" x2="190.0" y2="58" stroke="#ddd"/><text x="190.0" y="72" font-size="10" text-anchor="middle">10</text><line x1="365.0" y1="18" x2="365.0" y2="58" stroke="#ddd"/><text x="365.0" y="72" font-size="10" text-anchor="middle">100</text><line x1="540.0" y1="18" x2="540.0" y2="58" stroke="#ddd"/><text x="540.0" y="72" font-size="10" text-anchor="middle">1000</text><text x="184" y="34.0" font-size="11" text-anchor="end">Wang_2020 · V</text><circle cx="209.9" cy="30.0" r="4" fill="#ef6c00"><title>Wang_2020 · V: 13 L</title></circle><text x="184" y="50.0" font-size="11" text-anchor="end">Sawe_2026_PAGE · V</text><circle cx="449.0" cy="46.0" r="4" fill="#78909c"><title>Sawe_2026_PAGE · V: 302 L</title></circle></svg></div>
 
 <sub>One dot per record, coloured by status; values converted from the record's SI value to one unit per parameter. Rejected records are left out.</sub>
 
@@ -33,6 +33,7 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Sawe_2026_PAGE_reference](drugs/drug_delamanid/Delamanid_Sawe2026_reference.md) | — | 1-compartment (no model) | 4 | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: C5 dimensioned parameter(s) without a unit: Q95 — no SI value to build from</sub> | [Wang_2020_reference](drugs/drug_delamanid/Delamanid_Wang2020_reference.md) | — | 2-compartment (no model) | 10 (+3 cov.) | Wang X et al., Population Pharmacokinetic Analysis of…, Antimicrobial agents and ch… (2020) | [10.1128/AAC.01202-20](https://doi.org/10.1128/AAC.01202-20) |
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Sasaki_2022_reference](drugs/drug_delamanid/Delamanid_Sasaki2022_reference.md) | — | parent + metabolite (no model) | 0 | Sasaki T et al., Population Pharmacokinetic and Concentr…, Antimicrobial agents and ch… (2022) | [10.1128/AAC.01608-21](https://doi.org/10.1128/AAC.01608-21) |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Tanneau_2022_reference](drugs/drug_delamanid/Delamanid_Tanneau2022_reference.md) | — | 1-compartment (no model) | 0 | Tanneau L et al., Population Pharmacokinetics of Delamani…, Clinical pharmacokinetics (2022) | [10.1007/s40262-022-01133-2](https://doi.org/10.1007/s40262-022-01133-2) |
@@ -49,13 +50,13 @@ Delamanid is a nitroimidazole antitubercular medication used to treat active mul
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 12:45 | 4:33 | 1/2/0 | 0/0/0 | 0/0/0 | 160,141/9,935 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
+| 2026-12-06 23:54 | 3:35 | 2/2/0 | 0/0/0 | 0/0/0 | 14,958/26,140 | einfracz / qwen3.8-27b | 8 | 8/0 | 8/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 10 matched, 10 returned
-- **screened:** 3  ·  **relevant:** 3
-- **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
+- **screened:** 4  ·  **relevant:** 4
+- **records:** 4  ·  extracted 1  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
@@ -64,15 +65,16 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Alghamdi_2021.pdf` | Alghamdi WA et al., Pharmacokinetics of bedaquiline, delama…, The Journal of antimicrobia… (2021) | popPK | 9 | [10.1093/jac/dkaa550](https://doi.org/10.1093/jac/dkaa550) | [33378452](https://pubmed.ncbi.nlm.nih.gov/33378452) | The study reports delamanid pharmacokinetics using non-compartmental analysis, but only provides exposure metrics (AUC, Cmin) and lacks the specific quantitative disposition parameters (CL, V, ka, half-life) required. |
+| `Sawe_2026_PAGE.pdf` | Sharon Sawe et al., POPULATION PHARMACOKINETICS OF DELAMANI…, PAGE (2026) | popPK | 10 |  |  | The study reports quantitative population PK parameters (clearance, volume of distribution) for delamanid and its metabolite DM-6705 in humans with specific numeric values and CIs provided in the text. |
 
-<sub>queue written 2026-10-07 12:42 UTC</sub>
+<sub>queue written 2026-12-06 23:50 UTC</sub>
 
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Alghamdi_2021 | relevant | 9 | 2 | The study reports delamanid pharmacokinetics using non-compartmental analysis, but only provides exposure metrics (AUC, Cmin) and lacks the specific quantitative disposition parameters (CL, V, ka, half-life) required. |
+| popPK | Boaretti_2026_PAGE | irrelevant | 1 | 0 | Delamanid is one of 16 drugs in a comparative rabbit PBPK study, and no specific quantitative PK parameter values for delamanid are present in the text (results are descriptive or refer to simulations). |
 | popPK | Dierig_2023 | irrelevant | 2 | 0 | The paper is a study protocol for the DECODE trial where delamanid is a co-administered background therapy, not the primary subject drug (which is delpazolid), and it contains no quantitative pharmacokinetic parameters for delamanid. |
 | popPK | Montepiedra_2024 | irrelevant | 2 | 1 | The paper is a simulation study for optimal design and reports relative standard errors (RSE) for parameter estimation, not the actual quantitative population pharmacokinetic parameter values (e.g., mean CL, V) for delamanid. |
 | popPK | Rajoli_2018 | irrelevant | 2 | 0 | The paper is a PBPK modeling study that utilizes existing population PK data for delamanid but does not report original quantitative disposition parameter values (CL, V, etc.) within the provided text. |
@@ -82,4 +84,4 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdelamanid%5D&amp;body=Drug%3A%20delamanid%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_delamanid%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-07 12:43 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-06 23:51 UTC</sub>

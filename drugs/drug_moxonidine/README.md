@@ -56,7 +56,7 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 12:37 | 1:36 | 1/0/0 | 4/0/0 | 0/0/0 | 27,189/2,699 | ollama / qwen3.8:27b-mtp-q8_0 | 0 | 0/0 | 0/0 | 0 |
+| 2026-12-07 02:57 | 0:00 | 1/0/0 | 4/0/0 | 0/0/0 | 2,176/76 | einfracz / qwen3.8-27b | 0 | 0/0 | 0/0 | 0 |
 
 ## Coverage
 
@@ -67,22 +67,17 @@ Moxonidine is an imidazoline receptor agonist antihypertensive used to treat mil
 
 ## Full-text requests
 
-_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Hempel_1998.pdf` | Hempel G et al., Population pharmacokinetic-pharmacodyna…, Clinical pharmacology and t… (1998) | popPK | 10 | [10.1016/S0009-9236(98)90053-4](https://doi.org/10.1016/S0009-9236(98)90053-4) | [9871427](https://pubmed.ncbi.nlm.nih.gov/9871427) | The abstract explicitly reports quantitative pharmacokinetic parameters for moxonidine, including clearance (35 L/h), volume of distribution (132 L), and effect compartment rate constant (kco = 0.198 h-1). |
-| `Karlsson_1998.pdf` | Karlsson MO et al., Assumption testing in population pharma…, Journal of pharmacokinetics… (1998) | popPK | 10 | [10.1023/a:1020561807903](https://doi.org/10.1023/a:1020561807903) | [9795882](https://pubmed.ncbi.nlm.nih.gov/9795882) | The paper describes a population pharmacokinetic analysis of moxonidine in humans, but the provided evidence contains only the abstract and no numeric parameter values. |
-| `Trenk_1987.pdf` | Trenk D et al., Pharmacokinetics of moxonidine after si…, Journal of clinical pharmac… (1987) | popPK | 10 | [10.1002/j.1552-4604.1987.tb05602.x](https://doi.org/10.1002/j.1552-4604.1987.tb05602.x) | [3437071](https://pubmed.ncbi.nlm.nih.gov/3437071) | The study reports quantitative pharmacokinetic parameters (Cmax, Tmax, t1/2, CL/F) for moxonidine in humans directly in the text. |
-| `Savic_2007.pdf` | Savic RM et al., Implementation of a transit compartment…, Journal of pharmacokinetics… (2007) | popPK | 8 | [10.1007/s10928-007-9066-0](https://doi.org/10.1007/s10928-007-9066-0) | [17653836](https://pubmed.ncbi.nlm.nih.gov/17653836) | The paper describes a population PK model for moxonidine, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Trocóniz_2000.pdf` | Trocóniz IF et al., Comparison of manual versus ambulatory…, Clinical pharmacology and t… (2000) | popPK | 8 | [10.1067/mcp.2000.106907](https://doi.org/10.1067/mcp.2000.106907) | [10945312](https://pubmed.ncbi.nlm.nih.gov/10945312) | The study reports a one-compartment PK model for moxonidine in humans, but specific numeric values for clearance, volume, or half-life are not provided in the text, only pharmacodynamic parameters. |
 | `Brynne_2001.pdf` | Brynne L et al., Pharmacodynamic models for the cardiova…, British journal of clinical… (2001) | pd | 5 | [10.1046/j.1365-2125.2001.01320.x](https://doi.org/10.1046/j.1365-2125.2001.01320.x) | [11167663](https://www.ncbi.nlm.nih.gov/pubmed/11167663) | metadata signals extractable PD data (Pharmacodynamicmodel) |
 | `Schäfer_2002.pdf` | Schäfer U et al., Presynaptic effects of moxonidine in is…, The Journal of pharmacology… (2002) | pd | 5 | [10.1124/jpet.102.041657](https://doi.org/10.1124/jpet.102.041657) | [12438540](https://www.ncbi.nlm.nih.gov/pubmed/12438540) | metadata signals extractable PD data (EC50) |
 | `George_2004.pdf` | George OK et al., Moxonidine, an antihypertensive agent,…, Journal of cardiovascular p… (2004) | pd | 4 | [10.1097/00005344-200402000-00022](https://doi.org/10.1097/00005344-200402000-00022) | [14716222](https://www.ncbi.nlm.nih.gov/pubmed/14716222) | metadata signals extractable PD data (EC50) |
 | `Kurko_2014.pdf` | Kurko D et al., Analysis of functional selectivity thro…, Brain research bulletin (2014) | pd | 4 | [10.1016/j.brainresbull.2014.07.005](https://doi.org/10.1016/j.brainresbull.2014.07.005) | [25080296](https://www.ncbi.nlm.nih.gov/pubmed/25080296) | metadata signals extractable PD data (Emax) |
 | `Girardin_2005.pdf` | Girardin F et al., [Antihypertensive therapy and drug-drug…, Revue medicale suisse (2005) | pgx | 7 |  | [16238231](https://www.ncbi.nlm.nih.gov/pubmed/16238231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 12:36 UTC</sub>
+<sub>queue written 2026-12-07 02:57 UTC</sub>
 
 ## Screened and excluded
 
@@ -95,6 +90,7 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | George_2004 | not_relevant | 0 | 0 | The paper describes a qualitative mechanistic observation regarding receptor permissiveness in rat-tail arteries and does not report numeric concentration-effect or dose-response parameters for moxonidine. |
 | PGx | Girardin_2005 | not_relevant | 0 | 0 | The paper discusses general drug-drug interactions and mentions moxonidine has few PK interactions, but it does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | popPK | Hayar_2000 | irrelevant | 0 | 0 | The study is an in-vitro electrophysiological investigation of receptor mechanisms in brain slices, reporting no pharmacokinetic parameters. |
+| popPK | Hsu_2025_PAGE | irrelevant | 3 | 0 | The study focuses on methodological evaluation of automated model building tools using moxonidine data as an example, but does not report the specific quantitative PK parameter values (CL, V, etc.) in the provided text. |
 | popPK | Karlsson_1998 | relevant | 10 | 0 | The paper describes a population pharmacokinetic analysis of moxonidine in humans, but the provided evidence contains only the abstract and no numeric parameter values. |
 | popPK | Kurko_2014 | irrelevant | 0 | 0 | no_text gate: only 131 chars of text extracted (&lt; 400) |
 | PD | Kurko_2014 | not_relevant | 0 | 0 | The paper focuses on the functional selectivity and signaling pathways of the alpha-2C adrenergic receptor, not on the pharmacokinetic or pharmacodynamic modeling of moxonidine. |
@@ -103,10 +99,11 @@ _10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Schäfer_2002 | irrelevant | 0 | 0 | no_text gate: only 130 chars of text extracted (&lt; 400) |
 | popPK | Sun_2007 | irrelevant | 0 | 0 | The study investigates the mechanism of action (insulin sensitivity) of moxonidine in rat adipocytes and does not report pharmacokinetic parameters such as clearance or volume of distribution. |
 | popPK | Trocóniz_2000 | relevant | 8 | 2 | The study reports a one-compartment PK model for moxonidine in humans, but specific numeric values for clearance, volume, or half-life are not provided in the text, only pharmacodynamic parameters. |
+| popPK | Vongjarudech_2025_PAGE | irrelevant | 1 | 0 | This is a methodological study using simulated data based on a reference model for moxonidine, not a primary pharmacokinetic study reporting original disposition parameter values (CL, V, etc.) for the drug. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bmoxonidine%5D&body=Drug%3A%20moxonidine%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_moxonidine/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxonidine%5D&amp;body=Drug%3A%20moxonidine%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxonidine%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-06 12:37 UTC</sub>

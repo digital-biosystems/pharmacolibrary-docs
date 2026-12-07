@@ -46,7 +46,7 @@ Methocarbamol is a centrally acting muscle relaxant used to treat conditions suc
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 02:55 | 3:37 | 1/0/0 | 0/0/0 | 0/0/0 | 137,364/4,530 | einfracz / qwen3.8-27b | 9 | 2/0 | 9/0 | 0 |
+| 2026-12-07 00:27 | 0:00 | 1/0/0 | 0/0/0 | 0/0/0 | 1,915/76 | einfracz / qwen3.8-27b | 9 | 2/0 | 9/0 | 0 |
 
 ## Coverage
 
@@ -57,14 +57,13 @@ Methocarbamol is a centrally acting muscle relaxant used to treat conditions suc
 
 ## Full-text requests
 
-_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Rumpler_2014.pdf` | Rumpler MJ et al., The pharmacokinetics of methocarbamol a…, Journal of veterinary pharm… (2014) | popPK | 10 | [10.1111/jvp.12068](https://doi.org/10.1111/jvp.12068) | [23859819](https://pubmed.ncbi.nlm.nih.gov/23859819) | The paper reports quantitative pharmacokinetic parameters (CL, Vss, t1/2, F) for methocarbamol in horses with numeric values clearly present in the text. |
-| `Knych_2016.pdf` | Knych HK et al., Pharmacokinetics of methocarbamol and p…, Journal of veterinary pharm… (2016) | popPK | 8 | [10.1111/jvp.12298](https://doi.org/10.1111/jvp.12298) | [26924025](https://pubmed.ncbi.nlm.nih.gov/26924025) | The study characterizes the pharmacokinetics of methocarbamol in horses using compartmental analysis, but no specific numeric parameter values are provided in the extracted evidence. |
+| `Sevim_2026_PAGE.pdf` | Kevser Sevim et al., Model‑Informed Strategies for Methocarb…, PAGE (2026) | popPK | 8 |  |  | The study is a PBPK modeling study for methocarbamol, but it does not report specific numeric values for clearance, volume, or half-life in the text, only describing the model validation and simulation ranges. |
 
-<sub>queue written 2026-10-07 02:54 UTC</sub>
+<sub>queue written 2026-12-07 00:27 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +73,7 @@ _2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Knych_2016 | relevant | 8 | 0 | The study characterizes the pharmacokinetics of methocarbamol in horses using compartmental analysis, but no specific numeric parameter values are provided in the extracted evidence. |
 | PGx | Moody_2018 | not_relevant | 0 | 0 | The paper studies drug-drug interactions (inhibition of opioid metabolism) involving methocarbamol, but does not report any pharmacogenomic effects (gene variants) on methocarbamol's PK or PD. |
 | popPK | Schmith_2019 | irrelevant | 0 | 0 | The study focuses on the QT interval effects of buprenorphine, and methocarbamol is only mentioned as a comedication that may affect heart rate, with no pharmacokinetic parameters reported for it. |
+| popPK | Sevim_2026_PAGE | relevant | 8 | 0 | The study is a PBPK modeling study for methocarbamol, but it does not report specific numeric values for clearance, volume, or half-life in the text, only describing the model validation and simulation ranges. |
 
 
 </details>

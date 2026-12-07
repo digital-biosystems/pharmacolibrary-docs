@@ -62,7 +62,7 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 21:47 | 2:12 | 0/1/0 | 1/0/0 | 0/0/4 | 142,181/7,521 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
+| 2026-12-07 02:21 | 0:01 | 0/1/0 | 1/0/0 | 0/0/4 | 2,059/88 | einfracz / qwen3.8-27b | 16 | 2/16 | 13/3 | 0 |
 
 ## Coverage
 
@@ -73,11 +73,10 @@ Ethanol is a chemical compound that acts as a central nervous system depressant 
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_14 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Holford_1987.pdf` | Holford NH, Clinical pharmacokinetics of ethanol, Clinical pharmacokinetics (1987) | popPK | 9 | [10.2165/00003088-198713050-00001](https://doi.org/10.2165/00003088-198713050-00001) | [3319346](https://pubmed.ncbi.nlm.nih.gov/3319346) | The text provides specific quantitative parameters including volume of distribution (37 L/70 kg), Vmax (8.5 g/h/70 kg), and Km (80 mg/L) for ethanol. |
 | `Holford_1997.pdf` | Holford NH, Complex PK/PD models--an alcoholic expe…, International journal of cl… (1997) | pd | 5 |  | [9352397](https://www.ncbi.nlm.nih.gov/pubmed/9352397) | metadata signals extractable PD data (PK/PD) |
 | `Honoré_2014.pdf` | Honoré PM et al., What do we know about steroids metaboli…, Blood purification (2014) | pd | 5 | [10.1159/000368390](https://doi.org/10.1159/000368390) | [25471548](https://www.ncbi.nlm.nih.gov/pubmed/25471548) | metadata signals extractable PD data (PK/PD) |
 | `Grasmäder_2004.pdf` | Grasmäder K et al., Population pharmacokinetic analysis of…, European journal of clinica… (2004) | pgx | 8 | [10.1007/s00228-004-0737-0](https://doi.org/10.1007/s00228-004-0737-0) | [15289959](https://www.ncbi.nlm.nih.gov/pubmed/15289959) | metadata signals extractable PGX data (CYP2D6, PK/PD-context) |
@@ -93,7 +92,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Nakamura_2011.pdf` | Nakamura S et al., Ipso substitution of bisphenol A cataly…, Toxicology letters (2011) | pgx | 5 | [10.1016/j.toxlet.2011.03.010](https://doi.org/10.1016/j.toxlet.2011.03.010) | [21402134](https://www.ncbi.nlm.nih.gov/pubmed/21402134) | metadata signals extractable PGX data (CYP3A4) |
 | `Sam_2011.pdf` | Sam WJ et al., Associations of ABCB1 3435C&gt;T and IL-10…, Transplantation (2011) | pgx | 5 | [10.1097/TP.0b013e3182384ae2](https://doi.org/10.1097/TP.0b013e3182384ae2) | [22094953](https://www.ncbi.nlm.nih.gov/pubmed/22094953) | metadata signals extractable PGX data (ABCB1) |
 
-<sub>queue written 2026-10-07 21:45 UTC</sub>
+<sub>queue written 2026-12-07 02:21 UTC</sub>
 
 ## Screened and excluded
 
@@ -150,6 +149,8 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | North_2020 | irrelevant | 0 | 0 | The study is a mechanistic investigation of vasodilation where ethanol is used as a constricting agent, not as a subject drug for pharmacokinetic analysis. |
 | PGx | Park_2017 | not_relevant | 0 | 0 | The paper reports the association between a genetic variant and bone mineral density in response to glucocorticoid treatment, which is not a pharmacokinetic or pharmacodynamic parameter of ethanol. |
 | PGx | Parkhomenko_2022 | not_relevant | 0 | 0 | The study reports pharmacogenomic effects on Haloperidol, not on ethanol. |
+| popPK | Petrov_2025_PAGE | irrelevant | 2 | 1 | The study is a PBPK modeling sensitivity analysis focusing on blood-brain barrier permeability (PS) variability for multiple compounds, with ethanol used only as a case study to demonstrate model insensitivity, rather than reporting specific disposition parameters (CL, V, ka) for ethanol. |
+| popPK | Petrov_2026_PAGE | relevant | 3 | 0 | The paper uses ethanol as a reference compound to validate a PBPK CNS model for BBB permeability, but it does not report specific quantitative ethanol disposition parameters (CL, V, ka) in the provided text, focusing instead on permeability sources and model sensitivity. |
 | PGx | Pilla_2021 | not_relevant | 0 | 0 | The paper focuses on vincristine pharmacokinetics and interactions with kinase inhibitors, not ethanol. |
 | PGx | Propping_1983 | not_relevant | 5 | 2 | The paper discusses a pharmacogenomic effect (genetic control of EEG response to ethanol) on a pharmacodynamic parameter, but it is a qualitative study without fitted effect sizes or specific genotype-parameter correlations. |
 | PGx | Propping_1983_2 | not_relevant | 7 | 5 | It is a general review/digest of the field and does not report a specific fitted pharmacogenomic effect size on ethanol PK/PD parameters. |

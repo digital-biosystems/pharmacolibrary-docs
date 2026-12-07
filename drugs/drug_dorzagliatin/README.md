@@ -59,7 +59,7 @@ Dorzagliatin is a glucokinase activator being developed to treat diabetes. It is
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 13:27 | 0:23 | 1/0/0 | 0/0/0 | 0/0/1 | 8,541/257 | ollama / qwen3.8:27b-mtp-q8_0 | 2 | 0/2 | 2/0 | 0 |
+| 2026-12-06 23:58 | 0:00 | 1/0/0 | 0/0/0 | 0/0/1 | 1,849/66 | einfracz / qwen3.8-27b | 2 | 0/2 | 2/0 | 0 |
 
 ## Coverage
 
@@ -68,26 +68,17 @@ Dorzagliatin is a glucokinase activator being developed to treat diabetes. It is
 - **records:** 1  ·  extracted 0  ·  needs review 1  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Jin_2025.pdf` | Jin G et al., In Vivo PK-PD and Drug-Drug Interaction…, Pharmaceuticals (Basel, Swi… (2025) | popPK | 8 | [10.3390/ph18060927](https://doi.org/10.3390/ph18060927) | [40573322](https://pubmed.ncbi.nlm.nih.gov/40573322) | The study reports PK parameters for dorzagliatin in mice, but the evidence only provides relative percentage changes in AUC and Cmax, lacking absolute numeric values for clearance, volume, or half-life. |
-
-<sub>queue written 2026-10-04 22:51 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | PGx | Ji_2025 | not_relevant | 0 | 0 | The paper reports that dorzagliatin improved glucose tolerance in a mouse model, but it does not report a pharmacogenomic effect (i.e., how a specific gene variant changes the drug's PK or PD parameters). |
 | popPK | Jin_2025 | relevant | 8 | 2 | The study reports PK parameters for dorzagliatin in mice, but the evidence only provides relative percentage changes in AUC and Cmax, lacking absolute numeric values for clearance, volume, or half-life. |
+| popPK | Perazzolo_2026_PAGE | irrelevant | 0 | 0 | This is a methodology paper developing a machine learning algorithm using *synthetic* data generated from published parameters; it does not report original quantitative PK parameters measured in subjects. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdorzagliatin%5D&body=Drug%3A%20dorzagliatin%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dorzagliatin/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdorzagliatin%5D&amp;body=Drug%3A%20dorzagliatin%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dorzagliatin%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-04 22:51 UTC</sub>

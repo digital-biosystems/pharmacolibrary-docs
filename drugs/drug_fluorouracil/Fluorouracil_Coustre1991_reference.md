@@ -134,24 +134,24 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.links` | [['fluorouracil', 'fuh2', 'metabolism'], ['fuh2', 'fupa', 'metabolism'], ['fupa', 'fbal', 'metabolism'], ['fbal', 'cfbal', 'metabolism']] | [['5-fluorouracil', 'fuh2', 'metabolism'], ['5-fluorouracil', 'fupa', 'metabolism'], ['5-fluorouracil', 'fbal', 'metabolism'], ['fbal', 'cfbal', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[5-fu anabolic]` |  | 59 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[5-fu anabolic]` |  | 38.9 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[5-fu catabolic]` | 54.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[5-fu urinary].parameter_id` | Q24 | Q22 | mismatch |
-| `gpt-oss-120b` | `parameters[5-fu urinary].value` | 6.5 | 11 | mismatch |
+| `gpt-oss-120b` | `parameters[5-fu urinary]` | 6.5 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fbal biliary]` | 1.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fbal biliary]` |  | 7.5 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fbal biliary]` |  | 1.8 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fuh2 catabolic]` | 99.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fuh2 catabolic]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fuh2 urinary]` |  | 2.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fupa catabolic]` |  | 95 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fuh2 catabolic]` |  | 99.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[fupa catabolic]` |  | 86.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[fupa urinary]` | 13.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fupa urinary]` |  | 20 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k2 1]` |  | 0.116 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k2-s]` |  | 0.114 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k4-5]` |  | 0.058 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[k5-9]` |  | 0.041 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[kl 6]` |  | 0.016 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[kl-2]` |  | 0.181 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[kl-o]` |  | 0.042 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[total volume of distribution (v1 + v2) minimum]` | 160.9 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v1]` |  | 6.3 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v3]` |  | 227.7 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[v4]` |  | 33.99 | only_one_extracted |

@@ -49,7 +49,7 @@ Dipyridamole is an antiplatelet drug that inhibits blood clot formation. It is u
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 14:32 | 15:04 | 0/2/0 | 3/0/0 | 0/0/0 | 360,187/29,453 | ollama / qwen3.8:27b-mtp-q8_0 | 6 | 3/3 | 6/0 | 0 |
+| 2026-12-07 02:14 | 0:02 | 0/2/0 | 3/0/0 | 0/0/0 | 2,369/83 | einfracz / qwen3.8-27b | 6 | 3/3 | 6/0 | 0 |
 
 ## Coverage
 
@@ -60,14 +60,10 @@ Dipyridamole is an antiplatelet drug that inhibits blood clot formation. It is u
 
 ## Full-text requests
 
-_11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_7 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Dresse_1982.pdf` | Dresse A et al., Pharmacokinetics of oral dipyridamole (…, European journal of clinica… (1982) | popPK | 10 | [10.1007/BF00547559](https://doi.org/10.1007/BF00547559) | [6756935](https://pubmed.ncbi.nlm.nih.gov/6756935) | The study describes a two-compartment pharmacokinetic model for dipyridamole in humans, but the specific numeric parameter values are not present in the provided evidence. |
-| `Nielsen-Kudsk_1979.pdf` | Nielsen-Kudsk F et al., Pharmacokinetics of dipyridamole, Acta pharmacologica et toxi… (1979) | popPK | 10 | [10.1111/j.1600-0773.1979.tb02350.x](https://doi.org/10.1111/j.1600-0773.1979.tb02350.x) | [474151](https://pubmed.ncbi.nlm.nih.gov/474151) | The study reports quantitative PK parameters (beta, half-life, ka, bioavailability) for dipyridamole in humans, though specific clearance and volume values are not explicitly listed in the text. |
-| `Cheng_2006.pdf` | Cheng J et al., Stability and pharmacokinetic studies o…, International journal of ph… (2006) | popPK | 9 | [10.1016/j.ijpharm.2006.01.031](https://doi.org/10.1016/j.ijpharm.2006.01.031) | [16540271](https://pubmed.ncbi.nlm.nih.gov/16540271) | The study reports pharmacokinetic parameters for dipyridamole in rats using a two-compartment model, but the specific numeric values are not present in the provided evidence. |
-| `Nielsen-Kudsk_1980.pdf` | Nielsen-Kudsk F et al., Myocardial pharmacokinetics and pharmac…, Acta pharmacologica et toxi… (1980) | popPK | 9 | [10.1111/j.1600-0773.1980.tb01559.x](https://doi.org/10.1111/j.1600-0773.1980.tb01559.x) | [7446135](https://pubmed.ncbi.nlm.nih.gov/7446135) | The study reports quantitative pharmacokinetic parameters (half-lives, accumulation) for dipyridamole in an isolated rabbit heart model. |
 | `Li_2020.pdf` | Li Y et al., Metabolism and disposition of corylifol…, Xenobiotica; the fate of fo… (2020) | pgx | 7 | [10.1080/00498254.2020.1732496](https://doi.org/10.1080/00498254.2020.1732496) | [32116078](https://www.ncbi.nlm.nih.gov/pubmed/32116078) | metadata signals extractable PGX data (CYP1A1, PK/PD-context) |
 | `Qin_2018.pdf` | Qin Z et al., Chemical inhibition and stable knock-do…, Food & function (2018) | pgx | 7 | [10.1039/c7fo01298e](https://doi.org/10.1039/c7fo01298e) | [29318243](https://www.ncbi.nlm.nih.gov/pubmed/29318243) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 | `Quan_2015.pdf` | Quan E et al., Characterization of chrysin glucuronida…, Drug metabolism and disposi… (2015) | pgx | 7 | [10.1124/dmd.114.061598](https://doi.org/10.1124/dmd.114.061598) | [25595598](https://www.ncbi.nlm.nih.gov/pubmed/25595598) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
@@ -76,7 +72,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Keyany_2026.pdf` | Keyany A et al., Impact of CYP2C19 genotyping on clopido…, European journal of hospita… (2026) | pgx | 5 | [10.1136/ejhpharm-2025-004727](https://doi.org/10.1136/ejhpharm-2025-004727) | [41791861](https://www.ncbi.nlm.nih.gov/pubmed/41791861) | metadata signals extractable PGX data (CYP2C19) |
 | `Wright_2023.pdf` | Wright S et al., Development of a point-of-care genetic…, Wellcome open research (2023) | pgx | 5 | [10.12688/wellcomeopenres.19202.1](https://doi.org/10.12688/wellcomeopenres.19202.1) | [37869733](https://www.ncbi.nlm.nih.gov/pubmed/37869733) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-05 14:18 UTC</sub>
+<sub>queue written 2026-12-07 02:14 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +90,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Deckert_1987 | irrelevant | 0 | 0 | The study is an in vitro receptor binding/autoradiography study characterizing adenosine transporters, not a pharmacokinetic study reporting disposition parameters like clearance or volume. |
 | PD | Deckert_1987 | not_relevant | 0 | 0 | The paper reports in vitro receptor binding kinetics (Kd, Bmax, Ki) for [3H]dipyridamole, which are pharmacological binding parameters, not pharmacodynamic (exposure-response) parameters for the drug's physiological effect. |
 | PGx | Desai_1997 | not_relevant | 0 | 0 | The study investigates the pharmacological interaction between dipyridamole and doxorubicin in tumor models, not the effect of a gene variant on dipyridamole's PK or PD. |
+| popPK | DiazDeLeonOrtega_2025_PAGE | irrelevant | 1 | 0 | The study uses a previously published dipyridamole model as a probe for drug-drug interaction (DDI) predictions by semaglutide, and no new quantitative disposition parameter values for dipyridamole are reported in the text. |
 | PGx | Dickens_2013 | not_relevant | 0 | 0 | The paper investigates the functional impact of ABCB1 SNPs on P-gp transport activity using digoxin and imatinib as substrates, and lists dipyridamole only as a reference inhibitor in a rank order, without reporting any pharmacokinetic or pharmacodynamic parameters for dipyridamole itself. |
 | popPK | Dresse_1982 | relevant | 10 | 0 | The study describes a two-compartment pharmacokinetic model for dipyridamole in humans, but the specific numeric parameter values are not present in the provided evidence. |
 | PGx | El_2016 | not_relevant | 0 | 0 | The paper is a clinical trial assessing the efficacy of dipyridamole on myocardial injury markers and does not report any pharmacogenomic effects or gene-variant interactions. |
@@ -138,5 +135,5 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdipyridamole%5D&body=Drug%3A%20dipyridamole%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_dipyridamole/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdipyridamole%5D&amp;body=Drug%3A%20dipyridamole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dipyridamole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary · newest extraction 2026-10-05 14:18 UTC</sub>

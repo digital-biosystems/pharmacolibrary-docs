@@ -56,7 +56,7 @@ Ciclosporin is a calcineurin inhibitor that functions as an immunosuppressant fo
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 00:05 | 4:00 | 1/1/0 | 4/0/0 | 0/0/0 | 213,191/21,505 | einfracz / qwen3.8-27b | 9 | 6/3 | 9/0 | 0 |
+| 2026-12-06 23:46 | 0:00 | 1/1/0 | 4/0/0 | 0/0/0 | 1,073/89 | einfracz / qwen3.8-27b | 9 | 6/3 | 9/0 | 0 |
 
 ## Coverage
 
@@ -64,6 +64,16 @@ Ciclosporin is a calcineurin inhibitor that functions as an immunosuppressant fo
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 2  ·  extracted 0  ·  needs review 1  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Yang_2026_PAGE_3.pdf` | Yujie Yang et al., Optimizing Cyclosporine A Therapy in Pr…, PAGE (2026) | popPK | 7 |  |  | This is a PK modeling study for ciclosporin, but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed as numeric values in the abstract; instead, ratios and dosing recommendations are reported, with model details likely in the full text or supplementary data. |
+
+<sub>queue written 2026-12-06 23:46 UTC</sub>
 
 ## Screened and excluded
 
@@ -74,6 +84,7 @@ Ciclosporin is a calcineurin inhibitor that functions as an immunosuppressant fo
 | popPK | Bergmann_2012 | irrelevant | 0 | 0 | The paper is a review of prednisolone and prednisone pharmacokinetics; ciclosporin is only mentioned as a co-administered agent, and no quantitative PK parameters for ciclosporin are reported. |
 | popPK | Candela-Boix_2021 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of sirolimus, not ciclosporin (which is only mentioned as a covariate/comparator). |
 | popPK | Devineni_2015 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of canagliflozin, with ciclosporin appearing only as a co-administered drug in a drug-drug interaction section without reporting any of its PK parameters. |
+| popPK | DiazDeLeonOrtega_2026_PAGE | irrelevant | 0 | 0 | This is a PBPK modelling study focused on acyclovir and drug-drug interactions, where ciclosporin is used only as a secondary probe drug to predict potential DDI effects, not as the subject of a population-pharmacokinetic parameter estimation. |
 | popPK | Golubovic_2016 | irrelevant | 2 | 0 | The paper is a narrative review of population pharmacokinetic models and does not contain original quantitative parameter values in the provided evidence. |
 | popPK | Hsu_2021 | irrelevant | 0 | 0 | The paper is an in vitro antiviral study reporting EC50 values for virus inhibition and IL-6 suppression, not pharmacokinetic parameters like clearance, volume, or half-life for ciclosporin. |
 | popPK | Kauv_2025 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of mycophenolate acid (MPA), with ciclosporin only mentioned as a co-administered immunosuppressant or a covariate affecting MPA clearance. |
@@ -85,6 +96,7 @@ Ciclosporin is a calcineurin inhibitor that functions as an immunosuppressant fo
 | popPK | Wadsworth_2020 | irrelevant | 0 | 0 | The paper focuses on exposure-response modeling methods for children, mentioning cyclosporine only briefly as a non-linear example in the abstract, without providing any PK parameter values. |
 | popPK | Wan_2025 | irrelevant | 2 | 0 | The study measures trough concentrations for therapeutic drug monitoring and exposure-response analysis, but does not report compartmental pharmacokinetic parameters (CL, V, Q, ka) for ciclosporin. |
 | popPK | Woillard_2025 | irrelevant | 2 | 0 | The study focuses on machine learning prediction of AUC and does not report quantitative PK parameters (CL, V, ka, t1/2) for ciclosporin; it only uses a PopPK model as a comparator. |
+| popPK | Yang_2026_PAGE_3 | relevant | 7 | 3 | This is a PK modeling study for ciclosporin, but specific quantitative disposition parameters (CL, V, Q) are not explicitly listed as numeric values in the abstract; instead, ratios and dosing recommendations are reported, with model details likely in the full text or supplementary data. |
 | popPK | Zimmerman_2004 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics and exposure-response relationships of sirolimus, with ciclosporin mentioned only as a co-administered drug for drug interaction assessment. |
 
 

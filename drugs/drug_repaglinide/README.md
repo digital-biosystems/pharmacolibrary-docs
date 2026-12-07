@@ -44,7 +44,7 @@ Repaglinide is a meglitinide-class medication used to control blood sugar in typ
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 16:14 | 1:44 | 1/2/0 | 0/0/0 | 0/0/0 | 87,416/4,359 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
+| 2026-12-07 03:09 | 0:01 | 1/2/0 | 0/0/0 | 0/0/0 | 2,586/129 | einfracz / qwen3.8-27b | 11 | 3/8 | 11/0 | 0 |
 
 ## Coverage
 
@@ -55,14 +55,10 @@ Repaglinide is a meglitinide-class medication used to control blood sugar in typ
 
 ## Full-text requests
 
-_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ruzilawati_2010.pdf` | Ruzilawati AB et al., Population pharmacokinetic modelling of…, Journal of clinical pharmac… (2010) | popPK | 10 | [10.1111/j.1365-2710.2009.01042.x](https://doi.org/10.1111/j.1365-2710.2009.01042.x) | [20175819](https://pubmed.ncbi.nlm.nih.gov/20175819) | The abstract explicitly reports mean elimination rate constant and volume of distribution for repaglinide in healthy volunteers. |
-| `Gertz_2014.pdf` | Gertz M et al., Reduced physiologically-based pharmacok…, Pharmaceutical research (2014) | popPK | 9 | [10.1007/s11095-014-1333-3](https://doi.org/10.1007/s11095-014-1333-3) | [24623479](https://pubmed.ncbi.nlm.nih.gov/24623479) | The study reports quantitative PK parameters for repaglinide (hepatic uptake clearance CLuptake) based on a PBPK model, and the specific numeric values for CLuptake (217 and 113 μL/min/10^6 cells) are present in the text, though standard disposition parameters like CL or V are derived/implicit rather than explicitly listed as totals. |
-| `Liu_2000.pdf` | Liu XD et al., A double-site absorption model fits to…, European journal of drug me… (2000) | popPK | 9 | [10.1007/BF03190077](https://doi.org/10.1007/BF03190077) | [11112092](https://pubmed.ncbi.nlm.nih.gov/11112092) | The paper reports quantitative pharmacokinetic parameters (Tmax, Cmax, and lag times T1-T3) for repaglinide in humans using a specific double-site absorption model, although it lacks explicit CL/Vd values. |
-| `Cao_2012.pdf` | Cao Y et al., Applications of minimal physiologically…, Journal of pharmacokinetics… (2012) | popPK | 8 | [10.1007/s10928-012-9280-2](https://doi.org/10.1007/s10928-012-9280-2) | [23179857](https://pubmed.ncbi.nlm.nih.gov/23179857) | The study applies a minimal-PBPK model to repaglinide data, but the specific numeric parameter values (clearance, volume, etc.) are not provided in the text evidence. |
 | `Li_2012.pdf` | Li C et al., Effects of efonidipine on the pharmacok…, Journal of pharmacokinetics… (2012) | pd | 5 | [10.1007/s10928-011-9234-0](https://doi.org/10.1007/s10928-011-9234-0) | [22210483](https://www.ncbi.nlm.nih.gov/pubmed/22210483) | metadata signals extractable PD data (indirectresponse) |
 | `Lim_2004.pdf` | Lim JG et al., Taurine block of cloned ATP-sensitive K…, Biochemical pharmacology (2004) | pd | 4 | [10.1016/j.bcp.2004.05.050](https://doi.org/10.1016/j.bcp.2004.05.050) | [15294453](https://www.ncbi.nlm.nih.gov/pubmed/15294453) | metadata signals extractable PD data (IC50) |
 | `Kalliokoski_2010.pdf` | Kalliokoski A et al., SLCO1B1 polymorphism and oral antidiabe…, Basic & clinical pharmacolo… (2010) | pgx | 8 | [10.1111/j.1742-7843.2010.00581.x](https://doi.org/10.1111/j.1742-7843.2010.00581.x) | [20406215](https://www.ncbi.nlm.nih.gov/pubmed/20406215) | metadata signals extractable PGX data (SLCO1B1, PK/PD-context) |
@@ -76,7 +72,7 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Xiao_2015.pdf` | Xiao Q et al., Physiologically based pharmacokinetics…, Biopharmaceutics & drug dis… (2015) | pgx | 7 | [10.1002/bdd.1987](https://doi.org/10.1002/bdd.1987) | [26296069](https://www.ncbi.nlm.nih.gov/pubmed/26296069) | metadata signals extractable PGX data (CYP2C8, PK/PD-context) |
 | `Gan_2010.pdf` | Gan J et al., Repaglinide-gemfibrozil drug interactio…, British journal of clinical… (2010) | pgx | 5 | [10.1111/j.1365-2125.2010.03772.x](https://doi.org/10.1111/j.1365-2125.2010.03772.x) | [21175442](https://www.ncbi.nlm.nih.gov/pubmed/21175442) | metadata signals extractable PGX data (UGT1A1) |
 
-<sub>queue written 2026-10-07 16:12 UTC</sub>
+<sub>queue written 2026-12-07 03:09 UTC</sub>
 
 ## Screened and excluded
 
@@ -97,8 +93,11 @@ _16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Hu_2001 | irrelevant | 0 | 0 | The study focuses on in-vitro insulinotropic effects (mechanism of action) rather than quantitative pharmacokinetic parameters (CL, V, etc.) for repaglinide. |
 | PGx | Ishii_2018 | not_relevant | 0 | 0 | The paper studies a drug-drug interaction (pharmacokinetic effect of a prodrug) and does not report a pharmacogenomic effect of a gene variant on repaglinide. |
 | PGx | Jaiswal_2025 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDI) and PBPK modeling for dordaviprone, with no data or analysis regarding pharmacogenomic variants or genotypes affecting PK/PD. |
+| popPK | Jamei_2025_PAGE | irrelevant | 3 | 8 | The study reports simulation results from a PBPK model, not original quantitative disposition parameters from an in-vivo pharmacokinetic study. |
 | PGx | Kahma_2024 | not_relevant | 0 | 0 | The paper reports on in vitro inhibition of CYP enzymes by drug glucuronides, not pharmacogenomic effects on repaglinide PK/PD. |
 | PGx | Kajosaari_2005 | not_relevant | 0 | 0 | The paper investigates drug-drug interactions and enzyme contributions using pooled human liver microsomes and recombinant enzymes, but does not report pharmacogenomic effects of specific genetic variants on repaglinide PK/PD parameters. |
+| popPK | Kilford_2025_PAGE | irrelevant | 2 | 0 | Repaglinide is used only as a probe substrate in a PBPK network model for drug-drug interactions, and no specific quantitative PK parameter values (CL, V, etc.) are provided in the text. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper describes the development of PBPK models for drug-drug interactions and does not report pharmacogenomic effects or genetic variations impacting repaglinide PK/PD. |
 | PGx | Lenuzza_2016 | not_relevant | 0 | 0 | The paper evaluates the safety and pharmacokinetics of a CYP inhibitor/inducer cocktail (CIME) in healthy volunteers, not the effect of a specific genetic variant on repaglinide pharmacokinetics. |
 | popPK | Li_2012 | irrelevant | 0 | 0 | no_text gate: only 152 chars of text extracted (&lt; 400) |
 | popPK | Lim_2004 | irrelevant | 0 | 0 | no_text gate: only 131 chars of text extracted (&lt; 400) |

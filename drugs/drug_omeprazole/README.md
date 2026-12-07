@@ -178,7 +178,7 @@ This proton-pump inhibitor manages acid-related conditions such as gastroesophag
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 00:11 | 2:31:52 | 45/9/0 | 14/1/0 | 5/0/33 | 2,931,514/460,373 | einfracz / qwen3.8-27b | 140 | 78/54 | 64/76 | 0 |
+| 2026-12-07 00:38 | 0:01 | 45/9/0 | 14/1/0 | 5/0/33 | 1,754/96 | einfracz / qwen3.8-27b | 140 | 78/54 | 64/76 | 0 |
 
 ## Coverage
 
@@ -189,18 +189,10 @@ This proton-pump inhibitor manages acid-related conditions such as gastroesophag
 
 ## Full-text requests
 
-_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_10 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Ala_2013.pdf` | Ala S et al., Population pharmacokinetics of omeprazo…, Caspian journal of internal… (2013) | popPK | 10 |  | [24009966](https://pubmed.ncbi.nlm.nih.gov/24009966) | The paper reports specific quantitative population pharmacokinetic parameters (CL/F, V/F, t1/2) for omeprazole in humans directly in the text. |
-| `Katashima_1995.pdf` | Katashima M et al., Comparative pharmacokinetic/pharmacodyn…, Drug metabolism and disposi… (1995) | popPK | 10 |  | [7587960](https://pubmed.ncbi.nlm.nih.gov/7587960) | The abstract provides specific quantitative pharmacokinetic parameters (clearance, volume of distribution) for omeprazole in rats. |
-| `Baker_1993.pdf` | Baker SJ et al., Effects of single intravenously adminis…, American journal of veterin… (1993) | popPK | 9 |  | [8116940](https://pubmed.ncbi.nlm.nih.gov/8116940) | The study explicitly examines two-compartment pharmacokinetics of omeprazole in ponies, but specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text. |
-| `Chen_2022.pdf` | Chen K et al., Population pharmacokinetics of omeprazo…, Expert review of clinical p… (2022) | popPK | 8 | [10.1080/17512433.2022.2075343](https://doi.org/10.1080/17512433.2022.2075343) | [35522794](https://pubmed.ncbi.nlm.nih.gov/35522794) | The study reports a population PK model for omeprazole in humans, but the specific numeric parameter estimates (clearance, volume, etc.) are not explicitly listed in the provided abstract text, only qualitative descriptions. |
-| `Leucuta_2004.pdf` | Leucuta A et al., A pharmacokinetic interaction study bet…, Drug metabolism and drug in… (2004) | popPK | 8 | [10.1515/dmdi.2004.20.4.273](https://doi.org/10.1515/dmdi.2004.20.4.273) | [15663296](https://pubmed.ncbi.nlm.nih.gov/15663296) | Reports Cmax, Tmax, and AUC for omeprazole in humans using compartmental and non-compartmental analysis, but lacks derived clearance (CL), volume (V), or elimination rate constant (kel) values. |
-| `Lin_2018.pdf` | Lin S et al., Evaluation of Omeprazole Limited Sampli…, Therapeutic drug monitoring (2018) | popPK | 8 | [10.1097/FTD.0000000000000554](https://doi.org/10.1097/FTD.0000000000000554) | [30045358](https://pubmed.ncbi.nlm.nih.gov/30045358) | Reports quantitative CL/F values (NCA and popPK) and model structure for omeprazole in healthy adults. |
-| `Portolés-Pérez_2022.pdf` | Portolés-Pérez A et al., Effect of Obesity and Roux-En-Y Gastric…, Obesity facts (2022) | popPK | 8 | [10.1159/000521570](https://doi.org/10.1159/000521570) | [34979510](https://pubmed.ncbi.nlm.nih.gov/34979510) | The study reports PK parameters for omeprazole in humans, but specific numeric values for clearance, volume, or half-life are not explicitly provided in the text evidence, only qualitative descriptions of change and p-values. |
-| `Li_2023.pdf` | Li S et al., Prediction of Omeprazole Pharmacokineti…, Pharmaceutical research (2023) | popPK | 7 | [10.1007/s11095-023-03531-y](https://doi.org/10.1007/s11095-023-03531-y) | [37226024](https://pubmed.ncbi.nlm.nih.gov/37226024) | The paper develops a PBPK-PK/PD model for omeprazole in humans (based on clinical data), but the specific quantitative parameter values (Vmax, Papp, etc.) are not listed in the provided text. |
 | `Coe_2022.pdf` | Coe KJ et al., Characterization of JNJ-2482272 [4-(4-M…, Drug metabolism and disposi… (2022) | pd | 5 | [10.1124/dmd.121.000825](https://doi.org/10.1124/dmd.121.000825) | [35680134](https://www.ncbi.nlm.nih.gov/pubmed/35680134) | metadata signals extractable PD data (EC50) |
 | `Jacob_2021.pdf` | Jacob RS et al., The environmental risks of pharmaceutic…, Environmental pollution (Ba… (2021) | pd | 5 | [10.1016/j.envpol.2020.115902](https://doi.org/10.1016/j.envpol.2020.115902) | [33160736](https://www.ncbi.nlm.nih.gov/pubmed/33160736) | metadata signals extractable PD data (EC50) |
 | `Harada_1994.pdf` | Harada Y et al., Receptor binding profiles of KB-5492, a…, European journal of pharmac… (1994) | pd | 4 | [10.1016/0014-2999(94)90558-4](https://doi.org/10.1016/0014-2999(94)90558-4) | [8045277](https://www.ncbi.nlm.nih.gov/pubmed/8045277) | metadata signals extractable PD data (IC50) |
@@ -212,7 +204,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Anfinogenova_2026.pdf` | Anfinogenova ND et al., Pharmacogenetic Drug Administration and…, Archives of medical research (2026) | pgx | 5 | [10.1016/j.arcmed.2025.103307](https://doi.org/10.1016/j.arcmed.2025.103307) | [40997434](https://www.ncbi.nlm.nih.gov/pubmed/40997434) | metadata signals extractable PGX data (CYP3A5) |
 | `Rost_1995.pdf` | Rost KL et al., Phenocopies of poor metabolizers of ome…, Journal of hepatology (1995) | pgx | 5 |  | [8550990](https://www.ncbi.nlm.nih.gov/pubmed/8550990) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-11-19 21:52 UTC</sub>
+<sub>queue written 2026-12-07 00:38 UTC</sub>
 
 ## Screened and excluded
 
@@ -308,6 +300,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PD | Huber_1995 | not_relevant | 1 | 0 | The text is a review article that qualitatively discusses the mechanism of action and general pharmacodynamic properties of proton pump inhibitors but does not provide specific numeric PD parameters or exposure-response data for omeprazole. |
 | popPK | Humpage_2005 | irrelevant | 0 | 0 | The paper is an in vitro study on cylindrospermopsin genotoxicity where omeprazole is used only as a CYP450 inhibitor, not as the subject of pharmacokinetic analysis. |
 | PD | Humpage_2005 | not_relevant | 0 | 0 | The paper studies the genotoxicity of Cylindrospermopsin (CYN) and uses omeprazole only as a CYP450 inhibitor to block the effect; it does not report a pharmacodynamic or exposure-response relationship for omeprazole itself. |
+| popPK | Imbriago_2022_WCoP | relevant | 9 | 2 | The paper describes a physiologically based pharmacokinetic (PBPK) model for omeprazole in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, likely residing in the main body or supplementary tables. |
 | popPK | Izzo_2009 | irrelevant | 0 | 0 | This is a systematic review of drug-herb interactions that mentions omeprazole as a drug affected by St John's wort, but does not report quantitative pharmacokinetic parameters or values for omeprazole. |
 | popPK | Jacob_2021 | irrelevant | 0 | 0 | The study assesses environmental toxicity and behavioral responses (avoidance/repellency) in aquatic organisms, not pharmacokinetic parameters. |
 | PD | Jacob_2021 | not_relevant | 3 | 4 | The paper reports environmental toxicity (EC50) and behavioral avoidance thresholds for omeprazole in aquatic organisms, which are toxicological endpoints, not pharmacodynamic exposure-response relationships in a clinical or therapeutic context. |
@@ -358,6 +351,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | popPK | Magalhães_2016 | irrelevant | 2 | 0 | Omeprazole is used as a probe drug in a CYP phenotyping study in rats, not as the primary subject of a dedicated PK parameter determination, and no specific PK values are provided in the evidence. |
 | popPK | Mao_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for methotrexate, not omeprazole. |
 | PD | Mao_2022 | not_relevant | 0 | 0 | The paper focuses exclusively on the population pharmacokinetics (PK) of methotrexate, with no pharmacodynamic (PD) modeling, exposure-response analysis, or numeric PD parameters reported. |
+| popPK | Marin_2026_PAGE | irrelevant | 2 | 0 | The paper is a methodological study on a generic neural network framework (AGM-PK) that mentions omeprazole only as one of 20 benchmark compounds to report a generic error metric (log-RMSE), without reporting specific PK parameter values (CL, V, ka) for the drug. |
 | popPK | Marques_2026 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of propranolol, with omeprazole serving only as a co-administered drug for drug-drug interaction assessment rather than as the subject of PK parameter estimation. |
 | PD | Marques_2026 | not_relevant | 0 | 0 | The paper focuses exclusively on pharmacokinetic (PK) modeling and drug-drug interaction (DDI) simulations for propranolol and omeprazole, with no pharmacodynamic (PD) or exposure-response analysis reported. |
 | PGx | Marques_2026 | not_relevant | 0 | 0 | The paper focuses on non-selective beta-blocker Propranolol PK and its interaction with Omeprazole; it does not report pharmacogenomic effects (gene variants/genotypes) on Omeprazole PK/PD parameters. |

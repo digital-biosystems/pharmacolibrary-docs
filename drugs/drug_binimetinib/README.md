@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:13 | 0:04 | 0/0/0 | 0/0/0 | 0/0/0 | 4,010/202 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 01:57 | 0:01 | 0/0/0 | 0/0/0 | 0/0/0 | 4,600/115 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -39,22 +39,13 @@ _not available_
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Sayadi_2026.pdf` | Sayadi H et al., From empirical caution to precision res…, European journal of clinica… (2026) | popPK | 9 | [10.1007/s00228-026-04040-8](https://doi.org/10.1007/s00228-026-04040-8) | [41896433](https://pubmed.ncbi.nlm.nih.gov/41896433) | The paper is a case report using a population PK model for binimetinib, but it does not report the underlying model parameter estimates (CL, V, etc.), only the simulated concentration outcomes. |
-
-<sub>queue written 2026-11-23 19:13 UTC</sub>
-
 ## Screened and excluded
 
 | domain | paper | verdict | relevance | extractability | reason |
 |---|---|---|---|---|---|
 | popPK | Kim_2019 | irrelevant | 0 | 0 | This is a review article that discusses clinical PK/PD considerations in general without providing original quantitative parameter values for binimetinib in the extracted evidence. |
 | PGx | Kim_2019 | not_relevant | 0 | 0 | The provided text is an abstract of a general review on melanoma treatment and does not contain specific data on pharmacogenomic effects on binimetinib PK/PD. |
+| popPK | Nasim_2025_PAGE | irrelevant | 2 | 0 | The paper focuses on tumor growth modeling and PKPD model comparison without reporting specific quantitative disposition parameters (e.g., CL, V) for binimetinib, and binimetinib is one of three drugs in a methodological study on AI extrapolation. |
 | popPK | Pétermann_2026 | relevant | 9 | 4 | The population-PK model and numeric exposure metrics and half-life are reported, but no numeric compartmental parameter estimates are provided. |
 | popPK | Sayadi_2026 | relevant | 9 | 1 | The paper is a case report using a population PK model for binimetinib, but it does not report the underlying model parameter estimates (CL, V, etc.), only the simulated concentration outcomes. |
 | PGx | Sayadi_2026 | not_relevant | 0 | 0 | The paper discusses Model-Informed Precision Dosing (MIPD) for a binimetinib overdose and mentions a BRAF mutation as the indication for treatment, but it does not report any genetic or phenotypic variations affecting the pharmacokinetics (PK) or pharmacodynamics (PD) of binimetinib. |
@@ -64,5 +55,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bbinimetinib%5D&body=Drug%3A%20binimetinib%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_binimetinib/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbinimetinib%5D&amp;body=Drug%3A%20binimetinib%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_binimetinib%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

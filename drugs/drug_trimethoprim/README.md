@@ -67,7 +67,7 @@ Trimethoprim is an antibiotic used to treat bacterial infections such as urinary
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:20 | 5:45 | 5/1/0 | 2/0/0 | 0/0/0 | 253,892/18,786 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 01:00 | 0:01 | 5/1/0 | 2/0/0 | 0/0/0 | 3,016/28 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 

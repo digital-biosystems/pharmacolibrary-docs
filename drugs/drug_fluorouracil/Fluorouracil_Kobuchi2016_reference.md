@@ -48,7 +48,7 @@ Kobuchi S, Ito Y, Nakano Y, Sakaeda T. Population pharmacokinetic modelling and 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.8). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.455). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +62,7 @@ Kobuchi S, Ito Y, Nakano Y, Sakaeda T. Population pharmacokinetic modelling and 
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Arshad_2020, Valderrama_2025) cannot stand in for this paper's evidence. The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — fluorouracil: V1 0.67 L/kg, V2 0.28 L/kg, Q 0.14 L/h/kg, CL 256 L/h, kabs 0.13 1/h.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of m: this record has none, the second reading 1.93; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has 5-fluorouracil, the second reading fluorouracil; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -108,14 +108,18 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.8 (8/10 fields) | 2 |
+| `gpt-oss-120b` | not confirmed | 0.455 (5/11 fields) | 6 |
 
-<details><summary>2 field discrepancies</summary>
+<details><summary>6 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl5fu]` | 256.0 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[m]` |  | 1.93 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tac].parameter_id` | Q900 | Q83 | mismatch |
+| `gpt-oss-120b` | `parameters[tac]` | 2.02 |  | only_one_extracted |
+| `gpt-oss-120b` | `screen.dose_compound` | 5-fluorouracil | fluorouracil | mismatch |
+| `gpt-oss-120b` | `screen.primary_analyte` | 5-fluorouracil | fluorouracil | mismatch |
 
 </details>
 

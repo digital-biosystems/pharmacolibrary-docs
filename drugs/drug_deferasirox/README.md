@@ -22,6 +22,7 @@ _not available_
 
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Khan_2025_PAGE_ferritin](drugs/drug_deferasirox/pd_Khan_2025_PAGE_ferritin.md) | serum ferritin biomarker turnover ← deferasirox | — | Anisa Khan et al., Exploring the implications of poor acce…, PAGE (2025) | — |
 | <span class="pk-badge pk-badge--orange">Needs review</span> | [Borella_2022_FERRITIN](drugs/drug_deferasirox/pd_Borella_2022_FERRITIN.md) | serum ferritin biomarker turnover ← deferasirox | — | Borella E et al., Characterisation of individual ferritin…, British journal of clinical… (2022) | [10.1111/bcp.15290](https://doi.org/10.1111/bcp.15290) |
 
 <details class="legend">
@@ -36,7 +37,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 20:51 | 0:05 | 0/0/0 | 1/0/0 | 0/0/0 | 4,724/167 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
+| 2026-12-07 02:12 | 0:09 | 0/0/0 | 2/0/0 | 0/0/0 | 10,188/1,507 | einfracz / qwen3.8-27b | 3 | 0/3 | 3/0 | 0 |
 
 ## Coverage
 
@@ -53,11 +54,12 @@ _not available_
 | popPK | Essmann_2022 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for busulfan (the subject drug of the PK analysis), while deferasirox acts only as a co-administered agent affecting busulfan clearance, not as the subject of the PK modeling. |
 | PGx | Essmann_2022 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction between deferasirox and busulfan, not a pharmacogenomic effect of deferasirox. |
 | popPK | Galeotti_2021 | relevant | 9 | 4 | A population PK model (one-compartment, F1, ka, CL, V with covariates) for deferasirox in children is presented, but the actual numeric parameter estimates are in Table 3/equations not fully provided in the evidence. |
+| popPK | Khan_2025_PAGE | irrelevant | 2 | 1 | The paper is an in-silico simulation study on adherence that reports derived exposure metrics (AUC, Cmax) rather than structural pharmacokinetic parameters (CL, V, ka) or a primary population PK model derivation for deferasirox. |
 | popPK | Peppe_2024 | irrelevant | 0 | 0 | This is a nanoparticle formulation/efficacy study of deferasirox with no PK disposition parameters (no CL, V, half-life, or population-PK model); only release kinetics and biodistribution imaging. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bdeferasirox%5D&body=Drug%3A%20deferasirox%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_deferasirox/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdeferasirox%5D&amp;body=Drug%3A%20deferasirox%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_deferasirox%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

@@ -51,7 +51,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 05:44 | 0:03 | 0/0/0 | 0/1/0 | 0/0/3 | 3,975/184 | einfracz / qwen3.8-27b | 6 | 6/0 | 5/1 | 0 |
+| 2026-12-07 03:19 | 0:01 | 0/0/0 | 0/1/0 | 0/0/3 | 1,787/77 | einfracz / qwen3.8-27b | 6 | 6/0 | 5/1 | 0 |
 
 ## Coverage
 
@@ -78,7 +78,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Walsky_2006.pdf` | Walsky RL et al., Evaluation of 227 drugs for in vitro in…, Journal of clinical pharmac… (2006) | pgx | 7 | [10.1177/0091270006293753](https://doi.org/10.1177/0091270006293753) | [17101742](https://www.ncbi.nlm.nih.gov/pubmed/17101742) | metadata signals extractable PGX data (CYP2B6, PK/PD-context) |
 | `Watanabe_2010.pdf` | Watanabe T et al., Functional characterization of 26 CYP2B…, Pharmacogenetics and genomi… (2010) | pgx | 5 | [10.1097/FPC.0b013e32833bba0e](https://doi.org/10.1097/FPC.0b013e32833bba0e) | [20517174](https://www.ncbi.nlm.nih.gov/pubmed/20517174) | metadata signals extractable PGX data (CYP2B6) |
 
-<sub>queue written 2026-11-24 05:44 UTC</sub>
+<sub>queue written 2026-12-07 03:19 UTC</sub>
 
 ## Screened and excluded
 
@@ -104,6 +104,7 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Glezer_2003 | not_relevant | 0 | 0 | The paper reports the pharmacological effects of drug metabolites and does not report any gene variants or genotypes. |
 | popPK | Guay_2006 | irrelevant | 0 | 0 | The paper is a review of rasagiline, a different drug, with selegiline mentioned only as a comparator/context. |
 | PGx | Guay_2006 | not_relevant | 0 | 0 | The paper is a review of Rasagiline, not Selegiline, and does not report any pharmacogenomic effects on Selegiline PK/PD. |
+| popPK | Guo_2025_PAGE | irrelevant | 3 | 8 | The paper is a PBPK methodology study using selegiline as a case study, reporting predicted simulated clearance and AUC rather than empirical population PK parameter estimates (like Vd or ka) from a dedicated PK study. |
 | popPK | Kahma_2021 | irrelevant | 0 | 0 | The study is an in vitro mechanistic assay measuring CYP enzyme inhibition, where selegiline is used as a probe inhibitor rather than being the subject of a pharmacokinetic disposition study. |
 | PGx | Kahma_2021 | not_relevant | 0 | 0 | The paper describes an in vitro CYP inhibition method and mentions selegiline only as a tool compound (CYP2A6 inhibitor), reporting no genetic variants or pharmacogenomic effects on selegiline's PK/PD. |
 | popPK | Kivistö_2001 | irrelevant | 2 | 0 | The abstract states that selegiline PK variables were unaffected but does not report specific quantitative disposition parameter values (such as CL, V, or ka), only relative changes in metabolite AUC. |
@@ -152,5 +153,5 @@ _11 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bselegiline%5D&body=Drug%3A%20selegiline%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_selegiline/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselegiline%5D&amp;body=Drug%3A%20selegiline%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selegiline%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

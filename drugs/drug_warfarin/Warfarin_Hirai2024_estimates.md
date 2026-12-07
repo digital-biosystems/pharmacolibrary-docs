@@ -125,7 +125,7 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 | `gpt-oss-120b` | `parameters[ke / h]` | 0.0284 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mtt1]` |  | 28.2 | only_one_extracted |
 | `gpt-oss-120b` | `parameters[mtt1]` | 28.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[γ]` |  | 1.18 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 14.3 |  | only_one_extracted |
 | `gpt-oss-120b` | `screen.primary_analyte` | warfarin | unknown | mismatch |
 
 </details>

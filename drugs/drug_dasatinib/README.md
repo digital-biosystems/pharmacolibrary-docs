@@ -80,7 +80,7 @@ Dasatinib is a targeted therapy that works by blocking tyrosine kinases to treat
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 19:03 | 0:06 | 1/2/0 | 24/2/0 | 0/0/0 | 4,214/160 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
+| 2026-12-06 23:49 | 0:00 | 1/2/0 | 24/2/0 | 0/0/0 | 1,381/85 | einfracz / qwen3.8-27b | 8 | 2/6 | 8/0 | 0 |
 
 ## Coverage
 
@@ -88,16 +88,6 @@ Dasatinib is a targeted therapy that works by blocking tyrosine kinases to treat
 - **screened:** 4  ·  **relevant:** 4
 - **records:** 3  ·  extracted 0  ·  needs review 1  ·  rejected 2  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Yang_2022.pdf` | Yang F et al., Population Pharmacokinetics and Safety…, Clinical pharmacokinetics (2022) | popPK | 10 | [10.1007/s40262-021-01054-6](https://doi.org/10.1007/s40262-021-01054-6) | [34240339](https://pubmed.ncbi.nlm.nih.gov/34240339) | The study is a population PK analysis of dasatinib in humans, but the specific parameter values (CL, V, etc.) are not listed in the abstract, only AUC summary statistics. |
-
-<sub>queue written 2026-11-23 19:03 UTC</sub>
 
 ## Screened and excluded
 
@@ -108,6 +98,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Araujo_2009 | not_relevant | 0 | 0 | The study reports in vitro pharmacodynamic effects of dasatinib on osteoclast differentiation but contains no genetic variants or pharmacogenomic data. |
 | popPK | Chen_2024 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of methotrexate, with dasatinib only mentioned as a covariate for concurrent administration, not as the subject of PK analysis. |
 | PGx | Chen_2024 | not_relevant | 0 | 0 | The paper investigates the pharmacokinetics of methotrexate, not dasatinib, and does not report pharmacogenomic effects. |
+| popPK | Croxo_2026_PAGE | irrelevant | 2 | 0 | The paper is a simulation study on bioequivalence methodology using dasatinib as a reference drug example, but it does not report specific quantitative pharmacokinetic parameter values (e.g., CL, V, ka) for dasatinib in the evidence provided. |
 | popPK | Gibson_2021 | irrelevant | 0 | 0 | The study reports pharmacokinetic parameters for crizotinib, with dasatinib only serving as a co-administered agent to assess drug-drug interaction. |
 | PGx | Gibson_2021 | not_relevant | 0 | 0 | The study focuses on crizotinib PK and covariates, not on pharmacogenomic effects on dasatinib PK/PD parameters. |
 | PGx | He_2023 | not_relevant | 1 | 0 | The study explicitly states that none of the genetic factors were confirmed as significant covariates for dasatinib PK, finding only age as a significant covariate. |

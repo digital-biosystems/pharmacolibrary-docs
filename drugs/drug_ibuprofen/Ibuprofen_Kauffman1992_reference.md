@@ -49,7 +49,7 @@ Kauffman RE, Nelson MV. Effect of age on ibuprofen pharmacokinetics and antipyre
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.9). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.692). Primary extraction retained.">cross-check: partial</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,7 +63,7 @@ Kauffman RE, Nelson MV. Effect of age on ibuprofen pharmacokinetics and antipyre
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Aranda_1997, Li_2012) cannot stand in for this paper's evidence. Extracted — ibuprofen: Cmax 35.8 mg/L, tmax 0.7 hr, t1/2ka 0.3 hr, t1/2z 1.6 hr, AUC 103 mg*hr/L, kel 0.564 hr-1, V 62.1 ml/kg, kabs 23.7 h -1, … (+1).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of koe: this record has 0.564, the second reading none. That field does not shape the model.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of k a: this record has 23.7, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -107,13 +107,16 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.9 (9/10 fields) | 1 |
+| `gpt-oss-120b` | partly confirmed | 0.692 (9/13 fields) | 4 |
 
-<details><summary>1 field discrepancy</summary>
+<details><summary>4 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
+| `gpt-oss-120b` | `parameters[k a]` | 23.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[koe]` | 0.564 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.1 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[vd]` | 62.1 |  | only_one_extracted |
 
 </details>
 

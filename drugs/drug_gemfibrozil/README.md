@@ -30,7 +30,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:22 | 10:40 | 0/0/0 | 0/0/0 | 0/0/0 | 188,138/5,544 | ollama / qwen3.8:27b-mtp-q8_0 | 14 | 3/6 | 11/3 | 0 |
+| 2026-12-07 02:25 | 0:02 | 0/0/0 | 0/0/0 | 0/0/0 | 3,192/153 | einfracz / qwen3.8-27b | 14 | 3/6 | 11/3 | 0 |
 
 ## Coverage
 
@@ -38,16 +38,6 @@ _not available_
 - **screened:** 1  ·  **relevant:** 1
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Liu_1996.pdf` | Liu XD et al., [Two-site absorption model fits to phar…, Yao xue xue bao = Acta phar… (1996) | popPK | 9 |  | [9863240](https://pubmed.ncbi.nlm.nih.gov/9863240) | The study reports a compartmental model (one-compartment with two absorption sites) and provides specific numeric parameters (Tmax, Cmax, and time constants T1-T3) for gemfibrozil in humans. |
-
-<sub>queue written 2026-10-07 11:18 UTC</sub>
 
 ## Screened and excluded
 
@@ -69,6 +59,8 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | PGx | Ji_2018 | not_relevant | 0 | 0 | The paper investigates the metabolism of clopidogrel by UGT2B7 and mentions gemfibrozil only as a reference inhibitor/substrate, not as the primary drug of interest for pharmacogenomic analysis. |
 | PGx | Kahma_2021 | not_relevant | 0 | 0 | The paper describes an in vitro method for CYP inhibition and does not report any pharmacogenomic effects (gene variants) on PK or PD parameters. |
 | PGx | Karonen_2011 | not_relevant | 0 | 0 | The study investigates a drug-drug interaction (gemfibrozil affecting zafirlukast PK) rather than a pharmacogenomic effect of a gene variant on gemfibrozil's PK or PD. |
+| popPK | Kilford_2025_PAGE | irrelevant | 1 | 0 | Gemfibrozil is used as a probe/modulator in a network-based PBPK study, but no quantitative disposition parameters (CL, V, etc.) for gemfibrozil are reported in the provided abstract or evidence. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper describes PBPK models for drug-drug interactions (DDI) involving gemfibrozil, but it does not report pharmacogenomic effects (gene variants/genotypes) on its PK/PD parameters. |
 | PGx | Klotz_2003 | not_relevant | 0 | 0 | The paper discusses statins and mentions gemfibrozil only as a drug interaction risk factor for rhabdomyolysis, without reporting any pharmacogenomic effects on gemfibrozil's PK or PD parameters. |
 | popPK | Kocarek_1989 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of enzyme induction in rat hepatocytes and does not report pharmacokinetic parameters for gemfibrozil. |
 | PGx | Krause_1985 | not_relevant | 0 | 0 | The study investigates the pharmacodynamic effects of gemfibrozil on lipoproteins in rats but does not report any pharmacogenomic effects (gene variants/genotypes) on PK or PD parameters. |
@@ -116,5 +108,5 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Bgemfibrozil%5D&body=Drug%3A%20gemfibrozil%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_gemfibrozil/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgemfibrozil%5D&amp;body=Drug%3A%20gemfibrozil%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gemfibrozil%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

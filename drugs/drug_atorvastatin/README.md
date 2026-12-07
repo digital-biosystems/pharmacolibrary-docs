@@ -167,7 +167,7 @@ Atorvastatin is a statin used to treat high cholesterol and reduce the risk of h
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 10:08 | 1:22:31 | 10/12/0 | 12/1/0 | 5/0/52 | 1,789,431/284,437 | einfracz / qwen3.8-27b | 81 | 41/38 | 50/31 | 0 |
+| 2026-12-07 01:54 | 0:02 | 10/12/0 | 12/1/0 | 5/0/52 | 1,777/82 | einfracz / qwen3.8-27b | 81 | 41/38 | 50/31 | 0 |
 
 ## Coverage
 
@@ -175,19 +175,6 @@ Atorvastatin is a statin used to treat high cholesterol and reduce the risk of h
 - **screened:** 42  ·  **relevant:** 13
 - **records:** 22  ·  extracted 2  ·  needs review 8  ·  rejected 12  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Li_2024.pdf` | Li Y et al., Population Pharmacokinetics of Atorvast…, Journal of clinical pharmac… (2024) | popPK | 10 | [10.1002/jcph.2376](https://doi.org/10.1002/jcph.2376) | [37864509](https://pubmed.ncbi.nlm.nih.gov/37864509) | The study reports a population PK model for atorvastatin with specific numeric values for clearance (174.22 L/h), volume of distribution (1119.62 L), and absorption rate (0.76 hour-1) provided in the text. |
-| `Zhang_2025.pdf` | Zhang D et al., Population Pharmacokinetic and Pharmaco…, Journal of clinical pharmac… (2025) | popPK | 10 | [10.1002/jcph.6146](https://doi.org/10.1002/jcph.6146) | [39404135](https://pubmed.ncbi.nlm.nih.gov/39404135) | The paper describes a population PK/PD model for atorvastatin in lung transplant recipients, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Stern_2000.pdf` | Stern RH et al., Pharmacodynamics and pharmacokinetic-ph…, Journal of clinical pharmac… (2000) | popPK | 8 |  | [10868312](https://pubmed.ncbi.nlm.nih.gov/10868312) | The study reports PK parameters (AUC, Cmax, Cmin) for atorvastatin, but the specific numeric values are not provided in the extracted evidence text. |
-| `Morse_2025.pdf` | Morse BL et al., Effect of Gastric pH on the Pharmacokin…, European journal of drug me… (2025) | popPK | 7 | [10.1007/s13318-025-00937-4](https://doi.org/10.1007/s13318-025-00937-4) | [39956861](https://pubmed.ncbi.nlm.nih.gov/39956861) | The paper reports a clinical PK study of atorvastatin in humans, but the evidence provided contains only qualitative descriptions of the results (Cmax, tmax, exposure) without specific numeric parameter values. |
-
-<sub>queue written 2026-11-20 08:51 UTC</sub>
 
 ## Screened and excluded
 
@@ -219,6 +206,8 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Chase_2025 | irrelevant | 0 | 0 | The study is a clinical trial evaluating the anti-inflammatory and clinical outcomes of atorvastatin in influenza patients, not a pharmacokinetic study measuring disposition parameters. |
 | popPK | Chen_2025 | irrelevant | 0 | 0 | The study models the pharmacokinetics of quetiapine, not atorvastatin; atorvastatin is only listed as a concomitant medication. |
 | PD | Chen_2025 | not_relevant | 0 | 0 | The paper focuses on the pharmacokinetics (PPK) and drug-drug interactions of quetiapine, not atorvastatin, and does not report any pharmacodynamic (exposure-response) parameters. |
+| popPK | Chen_2025_PAGE | relevant | 10 | 2 | The paper describes a PBPK model for atorvastatin, but the specific quantitative parameter values (CL, V, Q, etc.) are not listed in the provided abstract or text; only prediction performance metrics (fold errors) are reported, implying the actual model parameters are in the full text or supplementary material. |
+| PGx | Chen_2025_PAGE | not_relevant | 4 | 2 | The paper describes a PBPK model validated across genetic variants but the provided text lacks specific quantitative PK parameter changes (e.g., Cmax/AUC ratios) for the genotypes. |
 | PGx | Chiba_2011 | not_relevant | 0 | 0 | The paper is a review focusing on genetic risk factors for statin-induced myopathy (safety/adverse events) and does not report specific PK/PD parameter changes for atorvastatin. |
 | popPK | Choi_2017 | relevant | 4 | 5 | The study reports standard non-compartmental PK parameters (AUC, t1/2) for atorvastatin, but it is a bioequivalence study which does not derive compartmental population-PK parameters (CL, V, Q, ka). |
 | popPK | Clark_2022 | irrelevant | 0 | 0 | The paper is a theoretical mathematical analysis of dosing irregularities using general compartmental models, but it does not report original experimental or clinical pharmacokinetic parameter values (CL, V, etc.) for atorvastatin. |
@@ -232,6 +221,7 @@ _4 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Faltaos_2006 | irrelevant | 2 | 0 | The study is a PK/PD model of LDL response where atorvastatin's pharmacokinetic parameters (ka, t1/2) were fixed to literature values rather than estimated from data, and no quantitative disposition parameters (CL, V) were reported. |
 | popPK | Filppula_2021 | irrelevant |  |  | The study is strictly in vitro, reporting only intrinsic clearance in microsomes without any in vivo population or compartmental pharmacokinetic parameters for atorvastatin. |
 | PGx | Flanagan_2025 | not_relevant | 1 | 2 | The paper focuses on HMGCR protein expression and tumor lethality, not on genetic variants affecting atorvastatin pharmacokinetics or pharmacodynamics. |
+| popPK | Fraczkiewicz_2025_PAGE | irrelevant | 2 | 0 | The study is a PBPK simulation modeling gastric emptying effects on multiple drugs including atorvastatin as a probe/comedication, but provides no specific quantitative PK parameter values (CL, V, etc.) for atorvastatin in the evidence. |
 | popPK | Friedrich_2014 | irrelevant | 0 | 0 | The study focuses on the pharmacokinetics of evacetrapib, a CETP inhibitor, with atorvastatin serving only as a co-administered statin comparator. |
 | PGx | Fukunaga_2016 | not_relevant | 5 | 10 | The study reports an association with a clinical adverse event (hepatotoxicity) and in vitro cell viability, but does not report changes in standard in vivo pharmacokinetic (PK) or pharmacodynamic (PD) parameters such as AUC, Cmax, or LDL-C. |
 | PGx | Gallo_2019 | not_relevant | 0 | 0 | The paper reports the prevalence of drug-drug interactions involving CYP3A4 and P-gp substrates (like atorvastatin) but does not analyze gene variants or pharmacogenomic effects on PK/PD parameters. |

@@ -53,7 +53,7 @@ Niclosamide is an anthelmintic that targets parasitic worm infections in the int
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:38 | 0:05 | 0/5/0 | 4/0/0 | 0/0/0 | 3,679/164 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
+| 2026-12-07 00:35 | 0:01 | 0/5/0 | 4/0/0 | 0/0/0 | 1,554/73 | einfracz / qwen3.8-27b | 7 | 0/7 | 7/0 | 0 |
 
 ## Coverage
 
@@ -61,6 +61,16 @@ Niclosamide is an anthelmintic that targets parasitic worm infections in the int
 - **screened:** 2  ·  **relevant:** 2
 - **records:** 5  ·  extracted 0  ·  needs review 0  ·  rejected 5  ·  stale 0
 - **scholar-agent fallback query used:** not captured
+
+## Full-text requests
+
+_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+
+| save as | citation | domain | score | DOI | PubMed | why wanted |
+|---|---|---|---|---|---|---|
+| `Yang_2026_PAGE_2.pdf` | Hyunju Yang et al., DEVELOPMENT OF NASAL PHYSIOLOGICALLY BA…, PAGE (2026) | popPK | 9 |  |  | The paper reports a PBPK model for niclosamide in rats but specific clearance (CL) and volume (V) parameter values are not explicitly listed in the provided text, only model error metrics. |
+
+<sub>queue written 2026-12-07 00:35 UTC</sub>
 
 ## Screened and excluded
 
@@ -88,6 +98,7 @@ Niclosamide is an anthelmintic that targets parasitic worm infections in the int
 | PGx | Wen_2007 | not_relevant | 0 | 0 | The study evaluates antiviral activity of plant compounds using niclosamide only as a reference control; it contains no pharmacogenomic analysis or data on how genetic variants affect niclosamide PK/PD. |
 | popPK | Yang_2020 | irrelevant | 0 | 0 | The study is an in-vitro virology screening report determining EC50 values for niclosamide against coronaviruses, not a pharmacokinetic study reporting disposition parameters. |
 | PGx | Yang_2020 | not_relevant | 0 | 0 | The paper describes in vitro antiviral screening of drugs including niclosamide against coronaviruses and reports no pharmacogenomic analysis or data on gene variants affecting pharmacokinetics or pharmacodynamics. |
+| popPK | Yang_2026_PAGE_2 | relevant | 9 | 2 | The paper reports a PBPK model for niclosamide in rats but specific clearance (CL) and volume (V) parameter values are not explicitly listed in the provided text, only model error metrics. |
 | popPK | Zhang_2019 | irrelevant | 0 | 0 | The PK parameters reported are for oxyclozanide in cattle; niclosamide is only used as an internal standard, so no niclosamide disposition parameters exist. |
 
 

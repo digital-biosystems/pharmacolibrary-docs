@@ -49,6 +49,7 @@ Imatinib is a protein kinase inhibitor used to treat cancers like chronic myelog
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Said_2025_WHO_score](drugs/drug_imatinib/pd_Said_2025_WHO_score.md) | WHO score ← imatinib (total and unbound) and N-desmethyl-imatinib (total; included in PM) · model not identified | — | Said MM et al., Exposure-response analysis of oral and…, European journal of pharmac… (2025) | [10.1016/j.ejps.2025.107332](https://doi.org/10.1016/j.ejps.2025.107332) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Said_2025_mortality](drugs/drug_imatinib/pd_Said_2025_mortality.md) | mortality ← imatinib (total and unbound) and N-desmethyl-imatinib (total; included in PM) · model not identified | — | Said MM et al., Exposure-response analysis of oral and…, European journal of pharmac… (2025) | [10.1016/j.ejps.2025.107332](https://doi.org/10.1016/j.ejps.2025.107332) |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Said_2025_ventilator_free_days](drugs/drug_imatinib/pd_Said_2025_ventilator_free_days.md) | ventilator-free days ← imatinib (total and unbound) and N-desmethyl-imatinib (total; included in PM) · model not identified | — | Said MM et al., Exposure-response analysis of oral and…, European journal of pharmac… (2025) | [10.1016/j.ejps.2025.107332](https://doi.org/10.1016/j.ejps.2025.107332) |
+| <span class="pk-badge pk-badge--red">Rejected</span> | [Said_2025_PAGE_AEs](drugs/drug_imatinib/pd_Said_2025_PAGE_AEs.md) | adverse events ← total imatinib · direct Emax (saturable) effect | — | Medhat M. Said et al., Optimizing Imatinib Dosing in Pulmonary…, PAGE (2025) | — |
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,7 +63,7 @@ Imatinib is a protein kinase inhibitor used to treat cancers like chronic myelog
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 00:13 | 0:05 | 2/1/0 | 3/5/0 | 0/0/0 | 3,862/173 | einfracz / qwen3.8-27b | 12 | 2/10 | 10/2 | 0 |
+| 2026-12-07 02:30 | 0:09 | 2/1/0 | 3/6/0 | 0/0/0 | 7,700/1,546 | einfracz / qwen3.8-27b | 12 | 2/10 | 10/2 | 0 |
 
 ## Coverage
 

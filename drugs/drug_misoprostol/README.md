@@ -48,7 +48,7 @@ Misoprostol is a synthetic prostaglandin medication indicated for the prevention
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 10:16 | 9:54 | 0/1/0 | 1/1/0 | 0/0/0 | 222,059/21,810 | ollama / qwen3.8:27b-mtp-q8_0 | 7 | 1/6 | 7/0 | 0 |
+| 2026-12-07 00:30 | 0:00 | 0/1/0 | 1/1/0 | 0/0/0 | 1,408/87 | einfracz / qwen3.8-27b | 7 | 1/6 | 7/0 | 0 |
 
 ## Coverage
 
@@ -59,13 +59,14 @@ Misoprostol is a synthetic prostaglandin medication indicated for the prevention
 
 ## Full-text requests
 
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
+| `Yu_2026_PAGE_3.pdf` | Zhiheng Yu et al., Does Nonlinear Absorption of Oral Misop…, PAGE (2026) | popPK | 10 |  |  | The paper describes a population pharmacokinetic model for misoprostol, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided text, which is an abstract/poster summary lacking the results tables or statistical output. |
 | `Morrison_2016.pdf` | Morrison JJ et al., In vitro contractile effects of agents…, European journal of pharmac… (2016) | pd | 5 | [10.1016/j.ejphar.2016.07.025](https://doi.org/10.1016/j.ejphar.2016.07.025) | [27423315](https://www.ncbi.nlm.nih.gov/pubmed/27423315) | metadata signals extractable PD data (EC50) |
 
-<sub>queue written 2026-10-04 10:07 UTC</sub>
+<sub>queue written 2026-12-07 00:30 UTC</sub>
 
 ## Screened and excluded
 
@@ -94,6 +95,7 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Talpain_1995 | irrelevant | 0 | 0 | The study is an in-vitro pharmacological investigation of PGE receptor subtypes in human neutrophils and does not report any pharmacokinetic parameters for misoprostol. |
 | popPK | Wheeldon_1993 | irrelevant | 0 | 0 | The study is an in-vitro mechanistic investigation of prostanoid receptor activity on neutrophils, not a pharmacokinetic study, and reports no disposition parameters for misoprostol. |
 | PGx | Wing_2015 | not_relevant | 0 | 0 | The paper is a general review of labor induction agents and explicitly states that there are currently no pharmacogenomic findings affecting dosing for prostaglandins or oxytocin. |
+| popPK | Yu_2026_PAGE_3 | relevant | 10 | 0 | The paper describes a population pharmacokinetic model for misoprostol, but the specific numeric parameter values (CL, V, ka, etc.) are not present in the provided text, which is an abstract/poster summary lacking the results tables or statistical output. |
 
 
 </details>

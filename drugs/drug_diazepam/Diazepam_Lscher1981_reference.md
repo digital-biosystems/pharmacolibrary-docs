@@ -44,7 +44,7 @@ Löscher W, Frey HH. Pharmacokinetics of diazepam in the dog. Archives internati
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.375). Primary extraction retained.">cross-check: partial</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,7 +58,7 @@ Löscher W, Frey HH. Pharmacokinetics of diazepam in the dog. Archives internati
 
 A volume and a clearance/elimination estimate from this paper are needed to build its model. Review values from other papers (Greenblatt_1989) cannot stand in for this paper's evidence. Only the abstract was available, so reported summary statistics stand in for a fitted model. Extracted — diazepam: t1/2β 3.2 hr, Cmax 100 ng/ml, CL 0.5 ml/min/kg, V 0.13 L/kg; desmethyldiazepam: t1/2z 5.7 hr.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has diazepam → desmethyldiazepam (metabolism); desmethyldiazepam → oxazepam (metabolism); diazepam → 3-hydroxydiazepam (metabolism), the second reading diazepam → desmethyldiazepam (metabolism); diazepam → oxazepam (metabolism); diazepam → 3-hydroxydiazepam (metabolism); it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has none, the second reading -100; it also differs on 9 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -103,29 +103,27 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
+**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
 Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (4/16 fields) | 12 |
+| `gpt-oss-120b` | partly confirmed | 0.375 (6/16 fields) | 10 |
 
-<details><summary>12 field discrepancies</summary>
+<details><summary>10 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
 | `gpt-oss-120b` | `model.bioavailability.theta` |  | -100 | only_one_extracted |
-| `gpt-oss-120b` | `model.links` | [['diazepam', 'desmethyldiazepam', 'metabolism'], ['desmethyldiazepam', 'oxazepam', 'metabolism'], ['diazepam', '3-hydroxydiazepam', 'metabolism']] | [['diazepam', 'desmethyldiazepam', 'metabolism'], ['diazepam', 'oxazepam', 'metabolism'], ['diazepam', '3-hydroxydiazepam', 'metabolism']] | mismatch |
 | `gpt-oss-120b` | `parameters[average elimination half-life t0.5]` |  | 3.2 | only_one_extracted |
+| `gpt-oss-120b` | `parameters[cl]` | 0.5 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[elimination half-life t0.5]` | 3.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[half-life]` | 5.7 |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[half-life]` |  | 5.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximal diazepam concentrations]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximal plasma concentrations]` | 100 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximal plasma concentrations]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[share of unmetabolized diazepam in the total area under curve after oral administration]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[half-life]` | 5.7 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[share of unmetabolized diazepam in the total area under curve]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[steady state plasma concentrations of desmethyldiazepam]` |  |  | only_one_extracted |
 | `gpt-oss-120b` | `parameters[steady state plasma concentrations]` |  |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[v.]` | 0.13 |  | only_one_extracted |
 
 </details>
 

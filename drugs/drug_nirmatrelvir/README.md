@@ -74,7 +74,7 @@ It is given orally as a tablet. It is an approved antiviral medication.
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:50 | 2:21 | 13/0/0 | 4/0/0 | 0/0/0 | 3,540/155 | einfracz / qwen3.8-27b | 48 | 5/43 | 47/1 | 0 |
+| 2026-12-07 00:35 | 0:01 | 13/0/0 | 4/0/0 | 0/0/0 | 2,945/31 | einfracz / qwen3.8-27b | 48 | 5/43 | 47/1 | 0 |
 
 ## Coverage
 

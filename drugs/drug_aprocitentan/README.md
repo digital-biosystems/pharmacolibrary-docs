@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 15:04 | 1:42 | 0/0/0 | 1/0/0 | 0/0/0 | 57,050/1,891 | ollama / qwen3.8:27b-mtp-q8_0 | 3 | 0/4 | 3/0 | 0 |
+| 2026-12-06 23:34 | 0:01 | 0/0/0 | 1/0/0 | 0/0/0 | 2,649/85 | einfracz / qwen3.8-27b | 3 | 0/4 | 3/0 | 0 |
 
 ## Coverage
 
@@ -47,17 +47,14 @@ _not available_
 
 ## Full-text requests
 
-_5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_2 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Bartolucci_2021.pdf` | Bartolucci R et al., A Population Pharmacokinetic Model of M…, Clinical pharmacokinetics (2021) | popPK | 10 | [10.1007/s40262-021-01049-3](https://doi.org/10.1007/s40262-021-01049-3) | [34159557](https://pubmed.ncbi.nlm.nih.gov/34159557) | The paper describes a population PK model for aprocitentan (active metabolite of macitentan) in humans, but specific numeric parameter values (CL, V, Q) are not explicitly listed in the provided abstract text, likely residing in the full text or supplementary tables. |
-| `Brussee_2024.pdf` | Brussee JM et al., Population pharmacokinetics of the dual…, Journal of pharmacokinetics… (2024) | popPK | 10 | [10.1007/s10928-024-09902-1](https://doi.org/10.1007/s10928-024-09902-1) | [38332190](https://pubmed.ncbi.nlm.nih.gov/38332190) | The paper describes a population PK model for aprocitentan, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Sidharta_2019_2.pdf` | Sidharta PN et al., Single-Dose Pharmacokinetics and Tolera…, Clinical drug investigation (2019) | popPK | 9 | [10.1007/s40261-019-00837-x](https://doi.org/10.1007/s40261-019-00837-x) | [31435905](https://pubmed.ncbi.nlm.nih.gov/31435905) | The study reports quantitative PK parameters (tmax, t1/2, GMR for Cmax and AUC) for aprocitentan in humans, though specific clearance (CL) and volume (V) values are not explicitly listed in the text. |
-| `Fontes_2021.pdf` | Fontes MSC et al., Multiple-Dose Pharmacokinetics, Safety,…, Clinical pharmacology in dr… (2021) | popPK | 8 | [10.1002/cpdd.881](https://doi.org/10.1002/cpdd.881) | [33063477](https://pubmed.ncbi.nlm.nih.gov/33063477) | The study reports quantitative PK parameters (tmax, t1/2, accumulation index) for aprocitentan in humans, though full compartmental model parameters (CL, V) are not explicitly listed in the provided text. |
+| `Khan_2026_PAGE.pdf` | Anisa Khan et al., Population pharmacokinetics of aprocite…, PAGE (2026) | popPK | 8 |  |  | The study uses a population PK model for aprocitentan derived from macitentan data to predict pediatric dosing, reporting specific predicted exposure metrics (AUC, Cmax) but not primary compartmental parameters (CL, V) directly in the text. |
 | `Nguyen_2025.pdf` | Nguyen T et al., Aprocitentan: The First Endothelin Rece…, American journal of therape… (2025) | pgx | 7 | [10.1097/MJT.0000000000001950](https://doi.org/10.1097/MJT.0000000000001950) | [40638911](https://www.ncbi.nlm.nih.gov/pubmed/40638911) | metadata signals extractable PGX data (UGT1A1, PK/PD-context) |
 
-<sub>queue written 2026-10-06 15:03 UTC</sub>
+<sub>queue written 2026-12-06 23:34 UTC</sub>
 
 ## Screened and excluded
 
@@ -70,6 +67,7 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Cabré_2026 | irrelevant | 0 | 0 | The paper is a narrative review of cardiovascular pharmacotherapy and does not report quantitative pharmacokinetic parameters for aprocitentan. |
 | PD | Cabré_2026 | not_relevant | 1 | 0 | The text is a narrative review of cardiovascular pharmacotherapy that mentions endothelin pathway modulators but does not provide specific numeric PD parameters or exposure-response data for aprocitentan. |
 | popPK | Gueneau_2021 | irrelevant | 1 | 0 | The study focuses on fluid homeostasis and body weight, and while it mentions a half-life of ~44 hours, it does not report quantitative disposition parameters like clearance, volume, or compartmental model values. |
+| popPK | Khan_2026_PAGE | relevant | 8 | 4 | The study uses a population PK model for aprocitentan derived from macitentan data to predict pediatric dosing, reporting specific predicted exposure metrics (AUC, Cmax) but not primary compartmental parameters (CL, V) directly in the text. |
 | popPK | Naseralallah_2024 | irrelevant | 2 | 0 | This is a narrative review summarizing efficacy and safety, and while it mentions pharmacokinetics, it does not provide specific quantitative disposition parameters (CL, V, etc.) in the text. |
 | PD | Naseralallah_2024 | not_relevant | 2 | 0 | The text is a narrative review summarizing general efficacy and safety without providing specific numeric PD parameters, exposure-response curves, or detailed PK/PD modeling results. |
 | popPK | Nguyen_2025 | irrelevant | 0 | 0 | no_text gate: only 81 chars of text extracted (&lt; 400) |
@@ -96,5 +94,5 @@ _5 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Baprocitentan%5D&body=Drug%3A%20aprocitentan%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_aprocitentan/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baprocitentan%5D&amp;body=Drug%3A%20aprocitentan%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aprocitentan%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

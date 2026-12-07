@@ -20,12 +20,13 @@ Metronidazole is an antibiotic and antiprotozoal medication used to treat bacter
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| metronidazole | parent | 171.154 | C6H9N3O3 | DrugBank | [4173](https://pubchem.ncbi.nlm.nih.gov/compound/4173) | Suyagh_2011 |
+| metronidazole | parent | 171.154 | C6H9N3O3 | DrugBank | [4173](https://pubchem.ncbi.nlm.nih.gov/compound/4173) | Mirasbekov_2026_PAGE, Suyagh_2011 |
 
 ## popPK records
 
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
+| <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Not simulated" data-sim="no"></span><span class="pk-badge pk-badge--neutral">Not simulated</span> | [Mirasbekov_2026_PAGE_reference](drugs/drug_metronidazole/Metronidazole_Mirasbekov2026_reference.md) | — | 2-compartment (no model) | 5 | Yersultan Mirasbekov et al., Population pharmacokinetic modelling of…, PAGE (2026) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Suyagh_2011_reference](drugs/drug_metronidazole/Metronidazole_Suyagh2011_reference.md) | — | 1-compartment (no model) | 0 | Suyagh M et al., Metronidazole population pharmacokineti…, Pediatrics (2011) | [10.1542/peds.2010-0807](https://doi.org/10.1542/peds.2010-0807) |
 
 <details class="legend">
@@ -40,25 +41,22 @@ Metronidazole is an antibiotic and antiprotozoal medication used to treat bacter
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 01:57 | 4:35 | 0/1/0 | 0/0/0 | 0/0/0 | 89,641/8,858 | ollama / qwen3.8:27b-mtp-q8_0 | 17 | 2/15 | 17/0 | 0 |
+| 2026-12-07 00:29 | 0:29 | 1/1/0 | 0/0/0 | 0/0/0 | 19,678/4,610 | einfracz / qwen3.8-27b | 17 | 2/15 | 17/0 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 267 matched, 63 returned
-- **screened:** 1  ·  **relevant:** 1
-- **records:** 1  ·  extracted 0  ·  needs review 0  ·  rejected 1  ·  stale 0
+- **screened:** 2  ·  **relevant:** 2
+- **records:** 2  ·  extracted 1  ·  needs review 0  ·  rejected 1  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_12 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Child_2019.pdf` | Child J et al., Pharmacokinetic and Pharmacodynamic Pro…, Journal of the Pediatric In… (2019) | popPK | 10 | [10.1093/jpids/piy040](https://doi.org/10.1093/jpids/piy040) | [29788329](https://pubmed.ncbi.nlm.nih.gov/29788329) | The study is a population PK/PD analysis of metronidazole in humans, but the specific numeric parameter values (CL, V, etc.) are not listed in the provided abstract text, only AUC target attainment percentages. |
-| `Randell_2024.pdf` | Randell RL et al., Opportunistic dried blood spot sampling…, Antimicrobial agents and ch… (2024) | popPK | 10 | [10.1128/aac.01533-23](https://doi.org/10.1128/aac.01533-23) | [38477706](https://pubmed.ncbi.nlm.nih.gov/38477706) | The paper describes a population pharmacokinetic model for metronidazole in infants, but the specific numeric parameter values (clearance, volume, etc.) are not present in the provided abstract text. |
-| `Ryan_2026.pdf` | Ryan R et al., Population pharmacokinetics of cefazoli…, International journal of an… (2026) | popPK | 10 | [10.1016/j.ijantimicag.2026.107742](https://doi.org/10.1016/j.ijantimicag.2026.107742) | [41690639](https://pubmed.ncbi.nlm.nih.gov/41690639) | The study reports a population PK model for metronidazole, but specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Suyagh_2011.pdf` | Suyagh M et al., Metronidazole population pharmacokineti…, Pediatrics (2011) | popPK | 10 | [10.1542/peds.2010-0807](https://doi.org/10.1542/peds.2010-0807) | [21220396](https://pubmed.ncbi.nlm.nih.gov/21220396) | The paper reports a population pharmacokinetic model for metronidazole in preterm neonates with explicit numeric equations for clearance and volume of distribution. |
+| `Mirasbekov_2026_PAGE.pdf` | Yersultan Mirasbekov et al., Population pharmacokinetic modelling of…, PAGE (2026) | popPK | 10 |  |  | The paper reports a full population PK model for metronidazole with explicit numeric values for CL, Vc, Q, Vp, and fu in the text. |
 | `Cao_2007.pdf` | Cao YG et al., Warfarin maintenance dose adjustment wi…, European journal of pharmac… (2007) | pd | 5 | [10.1016/j.ejps.2006.10.009](https://doi.org/10.1016/j.ejps.2006.10.009) | [17169538](https://www.ncbi.nlm.nih.gov/pubmed/17169538) | metadata signals extractable PD data (pharmacodynamicmodel) |
 | `Isla_2005.pdf` | Isla A et al., [Pharmacokinetic/pharmacodynamic analys…, Enfermedades infecciosas y… (2005) | pd | 5 | [10.1157/13072159](https://doi.org/10.1157/13072159) | [15757581](https://www.ncbi.nlm.nih.gov/pubmed/15757581) | metadata signals extractable PD data (PK/PD) |
 | `Isla_2008.pdf` | Isla A et al., [Antibiotic therapy in odontogenic infe…, Enfermedades infecciosas y… (2008) | pd | 5 | [10.1016/s0213-005x(08)75278-9](https://doi.org/10.1016/s0213-005x(08)75278-9) | [19100192](https://www.ncbi.nlm.nih.gov/pubmed/19100192) | metadata signals extractable PD data (PK/PD) |
@@ -71,7 +69,7 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Kurzawski_2006.pdf` | Kurzawski M et al., Effect of CYP2C19*17 gene variant on He…, European journal of clinica… (2006) | pgx | 5 | [10.1007/s00228-006-0183-2](https://doi.org/10.1007/s00228-006-0183-2) | [16912869](https://www.ncbi.nlm.nih.gov/pubmed/16912869) | metadata signals extractable PGX data (CYP2C19*17) |
 | `Sezgin_2014.pdf` | Sezgin O et al., Modified sequential Helicobacter pylori…, Acta gastro-enterologica Be… (2014) | pgx | 5 |  | [24761684](https://www.ncbi.nlm.nih.gov/pubmed/24761684) | metadata signals extractable PGX data (CYP2C19) |
 
-<sub>queue written 2026-10-04 01:53 UTC</sub>
+<sub>queue written 2026-12-07 00:29 UTC</sub>
 
 ## Screened and excluded
 
@@ -143,4 +141,4 @@ _15 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetronidazole%5D&amp;body=Drug%3A%20metronidazole%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metronidazole%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 01:54 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 00:29 UTC</sub>

@@ -81,7 +81,7 @@ Diltiazem is a nondihydropyridine calcium channel blocker prescribed for high bl
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 22:45 | 11:51 | 3/2/0 | 2/0/0 | 0/0/2 | 167,429/36,089 | ollama / qwen3.8:27b-mtp-q8_0 | 17 | 6/11 | 15/2 | 0 |
+| 2026-12-07 02:14 | 0:02 | 3/2/0 | 2/0/0 | 0/0/2 | 3,192/126 | einfracz / qwen3.8-27b | 17 | 6/11 | 15/2 | 0 |
 
 ## Coverage
 
@@ -92,18 +92,10 @@ Diltiazem is a nondihydropyridine calcium channel blocker prescribed for high bl
 
 ## Full-text requests
 
-_28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_20 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Fu_1987.pdf` | Fu M et al., Pharmacokinetics and pharmacodynamic ef…, Journal of clinical pharmac… (1987) | popPK | 10 | [10.1002/j.1552-4604.1987.tb02169.x](https://doi.org/10.1002/j.1552-4604.1987.tb02169.x) | [3680561](https://pubmed.ncbi.nlm.nih.gov/3680561) | The abstract provides quantitative pharmacokinetic parameters (half-lives, Cmax, Tmax, AUC) for diltiazem in humans, though specific clearance and volume values are not explicitly listed. |
-| `Guan_2018.pdf` | Guan XF et al., Population Pharmacokinetic Modeling of…, European journal of drug me… (2018) | popPK | 10 | [10.1007/s13318-017-0425-y](https://doi.org/10.1007/s13318-017-0425-y) | [28646274](https://pubmed.ncbi.nlm.nih.gov/28646274) | The paper reports a population pharmacokinetic model for diltiazem with explicit numeric values for Ka, V/F, and CL/F in the abstract. |
-| `Höglund_1989.pdf` | Höglund P et al., Pharmacokinetics of diltiazem and its m…, Therapeutic drug monitoring (1989) | popPK | 10 |  | [2815231](https://pubmed.ncbi.nlm.nih.gov/2815231) | The study reports quantitative pharmacokinetic parameters (half-lives, AUC trends, excretion data) for diltiazem in humans, though specific clearance and volume values are not explicitly listed in the provided text. |
-| `Kölle_1983.pdf` | Kölle EU et al., Pharmacokinetic model of diltiazem, Arzneimittel-Forschung (1983) | popPK | 10 |  | [6684932](https://pubmed.ncbi.nlm.nih.gov/6684932) | The paper reports a compartmental PK model for diltiazem in humans with explicit numeric values for clearance, volume, and half-lives. |
-| `Murata_1989.pdf` | Murata K et al., Pharmacokinetics of an oral sustained-r…, Journal of pharmaceutical s… (1989) | popPK | 10 | [10.1002/jps.2600781116](https://doi.org/10.1002/jps.2600781116) | [2621582](https://pubmed.ncbi.nlm.nih.gov/2621582) | The study reports quantitative pharmacokinetic parameters (absorption rate constants, lag times, and component amounts) for diltiazem in both dogs and humans, with specific numeric values provided in the text. |
-| `Bertera_2007.pdf` | Bertera FM et al., Pharmacokinetic-pharmacodynamic modelin…, Journal of pharmacological… (2007) | popPK | 9 | [10.1016/j.vascn.2007.04.001](https://doi.org/10.1016/j.vascn.2007.04.001) | [17560132](https://pubmed.ncbi.nlm.nih.gov/17560132) | The study reports PK parameters (Vd, CL) for diltiazem in rats, but the specific numeric values are not present in the provided text. |
-| `Murata_1993.pdf` | Murata K et al., Pharmacokinetic analysis of an oral sus…, Pharmaceutical research (1993) | popPK | 9 | [10.1023/a:1018976203610](https://doi.org/10.1023/a:1018976203610) | [8321842](https://pubmed.ncbi.nlm.nih.gov/8321842) | The paper describes a population pharmacokinetic analysis of diltiazem, but the specific numeric parameter values are not present in the provided evidence text. |
-| `Tsui_1998.pdf` | Tsui BC et al., Pharmacokinetics and haemodynamic effec…, The Journal of pharmacy and… (1998) | popPK | 8 | [10.1111/j.2042-7158.1998.tb06174.x](https://doi.org/10.1111/j.2042-7158.1998.tb06174.x) | [9530986](https://pubmed.ncbi.nlm.nih.gov/9530986) | The study reports pharmacokinetics of diltiazem in rats, but the provided evidence only contains haemodynamic parameters (Emax, EC50) and qualitative statements about plasma concentrations, lacking specific PK values like CL, V, or t1/2. |
 | `Yeung_1998.pdf` | Yeung PK et al., Pharmacokinetics and haemodynamic effec…, Biopharmaceutics & drug dis… (1998) | pd | 5 | [10.1002/(sici)1099-081x(199803)19:2&lt;109::aid-bdd84&gt;3.0.co;2-v](https://doi.org/10.1002/(sici)1099-081x(199803)19:2<109::aid-bdd84>3.0.co;2-v) | [9533111](https://www.ncbi.nlm.nih.gov/pubmed/9533111) | metadata signals extractable PD data (Emax) |
 | `Zimmerman_2004.pdf` | Zimmerman JJ, Exposure-response relationships and dru…, The AAPS journal (2004) | pd | 5 | [10.1208/aapsj060428](https://doi.org/10.1208/aapsj060428) | [15760093](https://www.ncbi.nlm.nih.gov/pubmed/15760093) | metadata signals extractable PD data (Exposure-response) |
 | `Burke_1999.pdf` | Burke TJ et al., Hemolysate-mediated renal vasoconstrict…, Renal failure (1999) | pd | 4 | [10.3109/08860229909066967](https://doi.org/10.3109/08860229909066967) | [10048115](https://www.ncbi.nlm.nih.gov/pubmed/10048115) | metadata signals extractable PD data (EC50) |
@@ -125,7 +117,7 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Suroowan_2019.pdf` | Suroowan S et al., Herbal Medicine of the 21st Century: A…, Current topics in medicinal… (2019) | pgx | 7 | [10.2174/1568026619666191112121330](https://doi.org/10.2174/1568026619666191112121330) | [31721714](https://www.ncbi.nlm.nih.gov/pubmed/31721714) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `Terkeltaub_2011.pdf` | Terkeltaub RA et al., Novel evidence-based colchicine dose-re…, Arthritis and rheumatism (2011) | pgx | 7 | [10.1002/art.30389](https://doi.org/10.1002/art.30389) | [21480191](https://www.ncbi.nlm.nih.gov/pubmed/21480191) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-06 22:34 UTC</sub>
+<sub>queue written 2026-12-07 02:14 UTC</sub>
 
 ## Screened and excluded
 
@@ -165,6 +157,8 @@ _28 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | PGx | Jing_2022 | not_relevant | 0 | 0 | The paper focuses on a PBPK model for ipatasertib and its drug-drug interactions; it does not report pharmacogenomic effects on diltiazem PK/PD. |
 | PGx | Kalow_1989 | not_relevant | 0 | 0 | The text discusses debrisoquine and mephenytoin polymorphisms and lists substrates, but does not report any pharmacogenomic effects on the PK or PD of diltiazem. |
 | PGx | Kazierad_1989 | not_relevant | 0 | 0 | The paper reports a drug-drug interaction (diltiazem inhibiting encainide metabolism) rather than a pharmacogenomic effect on diltiazem's own PK/PD parameters. |
+| popPK | Kilford_2025_PAGE | irrelevant | 0 | 0 | Diltiazem is included only as a moderate CYP3A4 inhibitor in a DDI prediction model, not as the subject drug for PK parameter estimation. |
+| PGx | Kilford_2025_PAGE | not_relevant | 0 | 0 | The paper focuses on PBPK modeling of drug-drug interactions involving diltiazem as an inhibitor, with no data on pharmacogenomic effects or genetic variants. |
 | PGx | Kollipara_2023 | not_relevant | 0 | 0 | The paper focuses on drug-drug interactions (DDIs) involving diltiazem as a perpetrator for encorafenib, not on pharmacogenomic effects of diltiazem itself. |
 | PGx | Levin_2010 | not_relevant | 0 | 0 | The paper describes a drug-drug interaction (diltiazem inhibiting CYP3A4 affecting fentanyl) rather than a pharmacogenomic effect of a gene variant on diltiazem's PK/PD. |
 | PGx | Li_2021 | not_relevant | 0 | 0 | The study investigates the pharmacokinetics of tacrolimus, not diltiazem; diltiazem is only included as a covariate affecting tacrolimus clearance. |

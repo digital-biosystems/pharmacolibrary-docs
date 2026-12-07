@@ -36,7 +36,7 @@ _not available_
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 11:23 | 0:39 | 0/0/0 | 0/2/0 | 0/0/0 | 20,868/828 | ollama / qwen3.8:27b-mtp-q8_0 | 1 | 0/1 | 1/0 | 0 |
+| 2026-12-07 02:30 | 0:02 | 0/0/0 | 0/2/0 | 0/0/0 | 4,882/122 | einfracz / qwen3.8-27b | 1 | 0/1 | 1/0 | 0 |
 
 ## Coverage
 
@@ -44,16 +44,6 @@ _not available_
 - **screened:** 0  ·  **relevant:** 0
 - **records:** 0  ·  extracted 0  ·  needs review 0  ·  rejected 0  ·  stale 0
 - **scholar-agent fallback query used:** not captured
-
-## Full-text requests
-
-_1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
-
-| save as | citation | domain | score | DOI | PubMed | why wanted |
-|---|---|---|---|---|---|---|
-| `Gosselin_2023.pdf` | Gosselin NH et al., Translational Population-Pharmacodynami…, Clinical pharmacology and t… (2023) | popPK | 8 | [10.1002/cpt.2774](https://doi.org/10.1002/cpt.2774) | [36281788](https://pubmed.ncbi.nlm.nih.gov/36281788) | The paper describes a translational population PK/PD model for inclisiran, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-
-<sub>queue written 2026-10-07 11:22 UTC</sub>
 
 ## Screened and excluded
 
@@ -63,11 +53,12 @@ _1 abstract-screened relevant papers lack full text. Retrieve via the DOI, save 
 | popPK | Jeon_2022 | irrelevant | 2 | 0 | This is a minireview discussing modeling approaches for siRNA therapeutics generally, and the provided evidence contains no original quantitative PK parameter values for inclisiran. |
 | popPK | Lumen_2024 | irrelevant | 2 | 0 | The paper describes a mechanistic PBPK-PD modeling framework for organ impairment and does not report specific quantitative disposition parameters (CL, V, Q, ka) for inclisiran in the provided evidence. |
 | popPK | McDougall_2022 | irrelevant | 2 | 0 | This is a minireview discussing general GalNAc-siRNA properties without providing specific quantitative PK parameter values for inclisiran. |
+| popPK | Mohan_2025_PAGE | irrelevant | 2 | 0 | This is a QSP modeling poster that simulates PK/PD for multiple siRNAs, including inclisiran, but does not report specific quantitative disposition parameters (like CL or V) for inclisiran as primary results, and no numeric values for inclisiran are provided in the evidence. |
 | popPK | Nguyen_2026 | irrelevant | 0 | 0 | The paper is a clinical practice study analyzing lipid management variability and does not report any pharmacokinetic parameters for inclisiran. |
 
 
 </details>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. [Report a problem with this page](https://github.com/pharmacolibrary/pharmacolibrary.github.io/issues/new?title=%5Binclisiran%5D&body=Drug%3A%20inclisiran%0APage%3A%20https%3A//pharmacolibrary.github.io/%23/drugs/drug_inclisiran/%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A)</sub>  
+<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binclisiran%5D&amp;body=Drug%3A%20inclisiran%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_inclisiran%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
 <sub>Pharmacolibrary</sub>

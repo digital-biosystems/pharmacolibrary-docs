@@ -56,7 +56,7 @@ Dowling PM, Wilson RC, Tyler JW, Duran SH. Pharmacokinetics of ciprofloxacin in 
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.211). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,7 +70,7 @@ Dowling PM, Wilson RC, Tyler JW, Duran SH. Pharmacokinetics of ciprofloxacin in 
 
 A reported unit could not be converted (A1, equation variable, AUC and AUCt), so that value has no SI equivalent. Extracted — ciprofloxacin: A1 4.31 µg/mL, λ1 0.105 min⁻¹, t1/2α 6.52 min, kel 0.0044 min⁻¹, t1/2β 158 min, AUC 290 µg/mL/min, MRT 195 min, CL 18.1 mL/min/kg, … (+5).
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has 6.80, the second reading 3.10; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
+A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[a].parameter_id`: this record has Q415, the second reading Q75; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -125,27 +125,17 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 | second reader | verdict | agreement | disagreements |
 |---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.211 (4/19 fields) | 15 |
+| `gpt-oss-120b` | not confirmed | 0.75 (15/20 fields) | 5 |
 
-<details><summary>15 field discrepancies</summary>
+<details><summary>5 field discrepancies</summary>
 
 | second reader | field | first reading | second reading | agreement |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 6.80 | 3.10 | mismatch |
 | `gpt-oss-120b` | `parameters[a].parameter_id` | Q415 | Q75 | mismatch |
-| `gpt-oss-120b` | `parameters[a].value` | 4.31 | 9.06 | mismatch |
-| `gpt-oss-120b` | `parameters[auc].value` | 289.91 | 406.15 | mismatch |
 | `gpt-oss-120b` | `parameters[aucpo.*]` | 16.88 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[b].parameter_id` | Q900 | Q32 | mismatch |
-| `gpt-oss-120b` | `parameters[b].value` | 1.06 | 1.83 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 18.12 | 12.31 | mismatch |
-| `gpt-oss-120b` | `parameters[f].value` | 6.80 | 3.10 | mismatch |
-| `gpt-oss-120b` | `parameters[mrt].value` | 195.03 | 208.61 | mismatch |
-| `gpt-oss-120b` | `parameters[t1⁄2α].value` | 6.52 | 2.39 | mismatch |
-| `gpt-oss-120b` | `parameters[t1⁄2β].value` | 157.89 | 155.42 | mismatch |
-| `gpt-oss-120b` | `parameters[vd].value` | 3.45 | 2.57 | mismatch |
-| `gpt-oss-120b` | `parameters[α].value` | 0.105 | 0.290 | mismatch |
-| `gpt-oss-120b` | `parameters[β].value` | 0.0044 | 0.0045 | mismatch |
+| `gpt-oss-120b` | `parameters[b]` | 1.06 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[k 01]` | 2.25 |  | only_one_extracted |
+| `gpt-oss-120b` | `parameters[t lag]` | 0.33 |  | only_one_extracted |
 
 </details>
 

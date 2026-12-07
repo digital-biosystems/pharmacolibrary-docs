@@ -21,7 +21,7 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | molecule | role | molar mass (g/mol) | formula | source | PubChem | records |
 |---|---|---|---|---|---|---|
-| prednisolone | parent | 360.444 | C21H28O5 | DrugBank | [5755](https://pubchem.ncbi.nlm.nih.gov/compound/5755) | Bouazza_2025, Purcell_2025, de_2023 |
+| prednisolone | parent | 360.444 | C21H28O5 | DrugBank | [5755](https://pubchem.ncbi.nlm.nih.gov/compound/5755) | Bouazza_2025, Möhlmann_2025_PAGE, Purcell_2025, de_2023 |
 | prednisone | metabolite | 358.434 | C21H26O5 | PubChem | [5865](https://pubchem.ncbi.nlm.nih.gov/compound/5865) | Bouazza_2025, de_2023 |
 
 ## Start here
@@ -35,6 +35,7 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 | status | detail | model | model structure | params | citation | doi |
 |---|---|---|---|---|---|---|
 | <span class="pk-rf" hidden data-species="human" data-age="mixed" data-status="Needs review" data-sim="yes"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: cross_check_disputed</sub> | [Bouazza_2025_reference](drugs/drug_prednisolone/Prednisolone_Bouazza2025_reference.md) | ▶ model + simulator | 1-compartment, oral | 4 | Bouazza N et al., Population pharmacokinetic modelling of…, British journal of clinical… (2025) | [10.1002/bcp.70103](https://doi.org/10.1002/bcp.70103) |
+| <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Needs review" data-sim="no"></span><span class="pk-badge pk-badge--orange">Needs review</span><br><sub>blocking: disposition incomplete — only clearance/elimination extracted — the engineer ne…</sub> | [Möhlmann_2025_PAGE_reference](drugs/drug_prednisolone/Prednisolone_Mhlmann2025PAGE_reference.md) | — | 1-compartment (no model) | 1 | JE Möhlmann et al., Population pharmacokinetics of total an…, PAGE (2025) | — |
 | <span class="pk-rf" hidden data-species="human" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: missing key parameters — none reported by this paper</sub> | [Magee_2002_reference](drugs/drug_prednisolone/Prednisolone_Magee2002_reference.md) | — | 1-compartment (no model) | 0 | Magee MH et al., Pharmacokinetic/pharmacodynamic model f…, British journal of clinical… (2002) | [10.1046/j.1365-2125.2002.01567.x](https://doi.org/10.1046/j.1365-2125.2002.01567.x) |
 | <span class="pk-rf" hidden data-species="dog" data-age="adult" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">dog</span><br><sub>blocking: no distribution volume and no clearance/elimination — not a compartmental popPK…</sub> | [Purcell_2025_reference](drugs/drug_prednisolone/Prednisolone_Purcell2025_reference.md) | — | 1-compartment (no model) | 1 | Purcell BL et al., Influence of bodyweight on prednisolone…, PloS one (2025) | [10.1371/journal.pone.0326586](https://doi.org/10.1371/journal.pone.0326586) |
 | <span class="pk-rf" hidden data-species="human" data-age="paediatric" data-status="Rejected" data-sim="no"></span><span class="pk-badge pk-badge--red">Rejected</span><br><sub>blocking: C5 dimension mismatch on a structural parameter — unit dimension conflicts with…</sub> | [de_2023_reference](drugs/drug_prednisolone/Prednisolone_de2023_reference.md) | — | 1-compartment (no model) | 6 | de Truchis C et al., Prednisolone pharmacokinetics after ora…, British journal of clinical… (2023) | [10.1111/bcp.15610](https://doi.org/10.1111/bcp.15610) |
@@ -174,24 +175,22 @@ Prednisolone is a glucocorticoid steroid used to manage inflammation, allergic r
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 03:22 | 20:48 | 1/3/0 | 6/0/0 | 1/0/99 | 399,895/59,815 | ollama / qwen3.8:27b-mtp-q8_0 | 29 | 10/19 | 27/2 | 0 |
+| 2026-12-07 03:08 | 0:24 | 2/3/0 | 6/0/0 | 1/0/99 | 11,564/3,081 | einfracz / qwen3.8-27b | 29 | 10/19 | 27/2 | 0 |
 
 ## Coverage
 
 - **PubMed hits:** 340 matched, 78 returned
-- **screened:** 5  ·  **relevant:** 5
-- **records:** 4  ·  extracted 0  ·  needs review 1  ·  rejected 3  ·  stale 0
+- **screened:** 6  ·  **relevant:** 6
+- **records:** 5  ·  extracted 0  ·  needs review 2  ·  rejected 3  ·  stale 0
 - **scholar-agent fallback query used:** not captured
 
 ## Full-text requests
 
-_18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
+_16 abstract-screened relevant papers lack full text. Retrieve via the DOI, save to `papers/` as `&lt;save as&gt;.pdf`, and rerun extraction._
 
 | save as | citation | domain | score | DOI | PubMed | why wanted |
 |---|---|---|---|---|---|---|
-| `Magee_2001.pdf` | Magee MH et al., Prednisolone pharmacokinetics and pharm…, Journal of clinical pharmac… (2001) | popPK | 10 | [10.1177/00912700122012733](https://doi.org/10.1177/00912700122012733) | [11697751](https://pubmed.ncbi.nlm.nih.gov/11697751) | The study reports compartmental PK parameters (clearance, volume) for prednisolone in humans, but the specific numeric values are not present in the provided abstract text, only relative percentage differences. |
-| `Oosterhuis_1984.pdf` | Oosterhuis B et al., Pharmacokinetic-pharmacodynamic modelin…, The Journal of pharmacology… (1984) | popPK | 9 |  | [6716275](https://pubmed.ncbi.nlm.nih.gov/6716275) | The study is a PK-PD modeling study of prednisolone in humans, but the specific numeric parameter values (CL, V, etc.) are not present in the provided abstract text. |
-| `Xu_2007.pdf` | Xu J et al., A pharmacokinetic/pharmacodynamic appro…, Journal of pharmacokinetics… (2007) | popPK | 9 | [10.1007/s10928-007-9050-8](https://doi.org/10.1007/s10928-007-9050-8) | [17318442](https://pubmed.ncbi.nlm.nih.gov/17318442) | The paper describes a pharmacokinetic model for prednisolone, but the specific numeric parameter values are not present in the provided evidence text. |
+| `Möhlmann_2025_PAGE.pdf` | JE Möhlmann et al., Population pharmacokinetics of total an…, PAGE (2025) | popPK | 10 |  |  | The study reports a population PK model for prednisolone in children with specific numeric values for clearance (155 L/h) and binding affinities provided in the text. |
 | `Honoré_2014.pdf` | Honoré PM et al., What do we know about steroids metaboli…, Blood purification (2014) | pd | 5 | [10.1159/000368390](https://doi.org/10.1159/000368390) | [25471548](https://www.ncbi.nlm.nih.gov/pubmed/25471548) | metadata signals extractable PD data (PK/PD) |
 | `Möllmann_1995.pdf` | Möllmann H et al., Pharmacokinetic/pharmacodynamic evaluat…, Pharmaceutical research (1995) | pd | 5 | [10.1023/a:1016287104656](https://doi.org/10.1023/a:1016287104656) | [7494809](https://www.ncbi.nlm.nih.gov/pubmed/7494809) | metadata signals extractable PD data (PK-PD) |
 | `Benkali_2010.pdf` | Benkali K et al., Population pharmacokinetics and Bayesia…, Clinical pharmacokinetics (2010) | pgx | 8 | [10.2165/11535950-000000000-00000](https://doi.org/10.2165/11535950-000000000-00000) | [20818834](https://www.ncbi.nlm.nih.gov/pubmed/20818834) | metadata signals extractable PGX data (CYP3A5, PK/PD-context) |
@@ -208,7 +207,7 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 | `Zhang_2009.pdf` | Zhang ZY et al., Biotransformation and in vitro assessme…, Journal of pharmaceutical a… (2009) | pgx | 7 | [10.1016/j.jpba.2009.04.013](https://doi.org/10.1016/j.jpba.2009.04.013) | [19467820](https://www.ncbi.nlm.nih.gov/pubmed/19467820) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 | `van_2003.pdf` | van Duijnhoven EM et al., Increase in tacrolimus trough levels af…, Transplant international :… (2003) | pgx | 7 | [10.1007/s00147-003-0615-1](https://doi.org/10.1007/s00147-003-0615-1) | [12827231](https://www.ncbi.nlm.nih.gov/pubmed/12827231) | metadata signals extractable PGX data (CYP3A4, PK/PD-context) |
 
-<sub>queue written 2026-10-04 03:03 UTC</sub>
+<sub>queue written 2026-12-07 03:07 UTC</sub>
 
 ## Screened and excluded
 
@@ -282,4 +281,4 @@ _18 abstract-screened relevant papers lack full text. Retrieve via the DOI, save
 
 ---
 <sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprednisolone%5D&amp;body=Drug%3A%20prednisolone%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_prednisolone%2F%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this page</a></sub>  
-<sub>Pharmacolibrary · newest extraction 2026-10-04 03:04 UTC</sub>
+<sub>Pharmacolibrary · newest extraction 2026-12-07 03:07 UTC</sub>

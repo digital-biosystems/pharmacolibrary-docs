@@ -43,6 +43,8 @@ Molnupiravir is an antiviral medication used to treat severe respiratory illness
 | status | detail | about | model | citation | doi |
 |---|---|---|---|---|---|
 | <span class="pk-badge pk-badge--neutral">Not simulated</span> <span class="pk-badge pk-badge--species" title="Animal study (fish), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">fish</span> | [Chi_2026_GGNNV_propagation_in_GB_cells](drugs/drug_molnupiravir/pd_Chi_2026_GGNNV_propagation_in_GB_cells.md) | GGNNV propagation in GB cells ← Molnupiravir · inhibition effect | — | Chi CK et al., Molnupiravir: A Prodrug of the Ribonucl…, Journal of fish diseases (2026) | [10.1111/jfd.70121](https://doi.org/10.1111/jfd.70121) |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2026_PAGE_spike_antibody_responses](drugs/drug_molnupiravir/pd_Zhang_2026_PAGE_spike_antibody_responses.md) | spike antibody responses ← molnupiravir · model not identified | — | Shengyuan Zhang et al., Mechanistic Modelling of SARS-CoV-2 Vir…, PAGE (2026) | — |
+| <span class="pk-badge pk-badge--neutral">Not simulated</span> | [Zhang_2026_PAGE_viral_load](drugs/drug_molnupiravir/pd_Zhang_2026_PAGE_viral_load.md) | viral load ← molnupiravir · disease-progression model | — | Shengyuan Zhang et al., Mechanistic Modelling of SARS-CoV-2 Vir…, PAGE (2026) | — |
 | <span class="pk-badge pk-badge--red">Rejected</span> | [Chawla_2023_hospitalization](drugs/drug_molnupiravir/pd_Chawla_2023_hospitalization.md) | hospitalization (COVID-19 clinical outcome) ← β-D-N4-hydroxycytidine (NHC) · direct Emax (saturable) effect | — | Chawla A et al., Factors Influencing COVID-19 Risk: Insi…, Clinical pharmacology and t… (2023) | [10.1002/cpt.2895](https://doi.org/10.1002/cpt.2895) |
 
 <details class="legend">
@@ -57,7 +59,7 @@ Molnupiravir is an antiviral medication used to treat severe respiratory illness
 
 | extracted at | time | popPK e/r/o | PD e/r/o (paper) | PGx e/r/o | tokens in/out | LLM | papers | GROBID/JATS | OA/non-OA | NONMEM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-24 01:18 | 0:14 | 2/1/0 | 1/1/0 | 0/0/0 | 6,377/1,552 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
+| 2026-12-07 00:31 | 0:08 | 2/1/0 | 3/1/0 | 0/0/0 | 7,940/1,314 | einfracz / qwen3.8-27b | 10 | 0/10 | 10/0 | 0 |
 
 ## Coverage
 
